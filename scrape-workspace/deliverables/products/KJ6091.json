@@ -2,10 +2,10 @@
   "id": "KJ6091",
   "slug": "adidas-f50-hyperfast-pro-fg-black",
   "name": "adidas F50 Hyperfast Pro FG",
-  "model": "F50 Hyperfast Pro",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,19 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas FG football boots for natural or artificial grass of the latest generation - black",
-    "tagline": "Explosive speed for breaking lines",
-    "intro": "The adidas F50 Hyperfast Pro FG are designed for footballers who live off the imbalance, acceleration and explosive rhythm changes. Inspired by the purest speed of the F50 saga, they combine advanced technologies with ultra-light construction ready to make differences in each sprint.",
+    "subtitle": "Black adidas F50 Hyperfast Pro FG football boots for natural grass and modern artificial grass.",
+    "tagline": "Explosive speed to break through",
+    "intro": "The adidas F50 Hyperfast Pro FG is made for players who rely on quick movement, acceleration and sharp changes of pace. Its lightweight build combines the Haloskin+ upper, F50 Speedsystem sole and Lightstrike Pro cushioning to support speed and control with every sprint.",
     "collection": "BLACK PACK",
     "key_benefits": [
-      "Haloskin+: Ultralight spline with grip optimized for greater accuracy.",
-      "F50 Speedsystem: Reactive sole designed for explosive accelerations.",
-      "Lightstrike Pro: Light dampening with great energy return."
+      "Haloskin+: An ultra-light upper with added grip for precise ball contact.",
+      "F50 Speedsystem: A responsive soleplate designed for explosive acceleration.",
+      "Lightstrike Pro: Lightweight cushioning with strong energy return."
     ],
     "technical_details": {
       "range": "F50 Hyperfast Pro",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Synthetic Haloskin+",
       "adjustment": "Lace-up"
     }
   },

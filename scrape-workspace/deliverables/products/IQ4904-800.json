@@ -2,10 +2,10 @@
   "id": "IQ4904-800",
   "slug": "nike-mercurial-vapor-17-elite-ag-pro-vjr-orange",
   "name": "Nike Mercurial Vapor 17 Elite AG-PRO VJR",
-  "model": "Mercurial Vapor 17 Elite VJR",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Orange",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG-PRO football boots for artificial grass from Vinicius Jr - oranges",
-    "tagline": "Explosive speed and maximum lightness in the style of Vinicius Jr",
-    "intro": "Nike Mercurial Vapor 17 Elite AG-PRO VJR football boots are designed for footballers looking for maximum speed, lightness and agility to beat their rivals on artificial grass. Inspired by Vinicius Jr’s electric and creative style, they combine the innovative FlyLite plate with the ultralight Atomknit material to provide a sense of close contact with the ball and to favor rapid and explosive movements. The configuration of hollowed heels and additional traction elements on the forefoot are ready to facilitate accelerations, rhythm changes and agile cuts on synthetic surfaces.",
+    "subtitle": "Orange Nike Mercurial Vapor 17 Elite AG-PRO VJR football boots for artificial grass, inspired by Vinícius Júnior.",
+    "tagline": "Explosive speed and lightness",
+    "intro": "The Nike Mercurial Vapor 17 Elite AG-PRO VJR is made for players who rely on speed, lightness and quick changes of direction. Inspired by Vinícius Júnior, it combines the ultra-light Atomknit upper with a thin FlyLite plate. The hollow studs and added forefoot traction support fast acceleration and sharp turns on artificial grass.",
     "collection": "NIKE VINICIUS JR PACK",
     "key_benefits": [
-      "Maximum lightness: Ultralight construction reduces the weight of the boot to favor rapid movements and greater freedom during actions at maximum speed.",
-      "Explosive acceleration: The structure of the sole favors rapid start-ups and dynamic movements to overcome defenders and attack free spaces.",
-      "Close contact with the ball: The light upper part brings the foot closer to the ball to provide greater sensitivity during driving, bargaining and fast action.",
-      "Agility in cuts: The traction configuration favors rapid transitions between accelerations, braking and steering changes to overflow rivals with confidence.",
-      "Artificial grass traction: The tacos distribution provides grip and stability during explosive movements on synthetic surfaces of greater hardness."
+      "Ultra-light build: Reduces weight to support fast movement and quick reactions.",
+      "Explosive acceleration: The sole structure helps you start quickly and attack open space.",
+      "Close ball feel: The lightweight upper keeps your foot close to the ball when dribbling at speed.",
+      "Agile turns: The traction layout supports quick stops, starts and changes of direction.",
+      "Artificial grass grip: The stud layout provides grip and stability on synthetic pitches."
     ],
     "technical_details": {
       "range": "Mercurial Vapor 17 Elite AG-PRO VJR",
       "sole_type": "AG-PRO",
-      "upper_material": "",
+      "upper_material": "Synthetic Atomknit",
       "adjustment": "Lace-up"
     }
   },

@@ -1,11 +1,11 @@
 {
   "id": "IO1560-900",
-  "slug": "nike-mercurial-vapor-17-elite-fg-blanco-rosa",
+  "slug": "nike-mercurial-vapor-17-elite-fg-pink-white",
   "name": "Nike Mercurial Vapor 17 Elite FG",
-  "model": "Mercurial Vapor 17 Elite",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Pink",
@@ -19,19 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots for natural or artificial grass of the latest generation - pink, white",
-    "tagline": "Velocidad absoluta para romper defensas",
-    "intro": "Nike Mercurial Vapor 17 Elite FG football boots are designed for explosive footballers who live from acceleration, imbalance and tip speed. Their ultra-light construction allows rapid and natural movements to make differences in each sprint and offensive action.",
+    "subtitle": "Nike FG football boots for natural grass and modern artificial grass, in pink and white.",
+    "tagline": "Speed to break through",
+    "intro": "The Nike Mercurial Vapor 17 Elite FG is made for players who use acceleration and top speed to create chances. Its light build supports quick, natural movement when sprinting and attacking.",
     "collection": "BREAKOUT PACK (WC26)",
     "key_benefits": [
-      "Atomknit: Ultralight and adaptable for maximum speed.",
-      "FlyLite Plate: Placa reactiva para aceleraciones explosivas.",
-      "Chevron Studs: Tacos optimized for fast steering changes."
+      "Atomknit: An ultra-light upper designed to support fast play.",
+      "FlyLite Plate: A responsive plate helps power quick acceleration.",
+      "Chevron studs: The stud design supports fast changes of direction."
     ],
     "technical_details": {
       "range": "Mercurial Vapor 17 Elite",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Atomknit",
       "adjustment": "Lace-up"
     }
   },

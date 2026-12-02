@@ -1,11 +1,11 @@
 {
   "id": "JP6271",
-  "slug": "adidas-predator-league-ft-fg-rojo-rosa",
+  "slug": "adidas-predator-league-ft-fg-red",
   "name": "adidas Predator League FT FG",
-  "model": "Predator League FT",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red / Pink",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas FG Tab Football Boots for Next Generation Natural or Artificial Grass - Red",
-    "tagline": "Total precision to dominate each play",
-    "intro": "The adidas Predator League FT FG are designed for footballers who seek control, precision and confidence in each offensive action. Inspired by the most iconic legacy of the Predator saga, they combine modern technologies with a light and stable construction ready to make a difference on the field of play.",
+    "subtitle": "Red adidas Predator League FT FG football boots with a fold-over tongue for firm natural grass.",
+    "tagline": "Precise control for every attack",
+    "intro": "The adidas Predator League FT FG is made for players who want control and accuracy in attacking play. Its Nanostrike upper has a textured surface to help with ball contact, while the fold-over tongue creates a smooth striking area. The lightweight Strikeframe plate supports grip and stability on firm natural grass.",
     "collection": "ROAD TO GLORY (WC26)",
     "key_benefits": [
-      "Fold-Over Tongue: Classic tongue that improves the hitting surface.",
-      "Nanostrike: Lightweight upper with grippy texture for greater control.",
-      "Strikeframe: Lightweight plate with optimized stability and traction."
+      "Fold-over tongue: Creates a smooth striking surface for cleaner contact with the ball.",
+      "Nanostrike: A textured upper helps improve control and accuracy.",
+      "Strikeframe: A lightweight plate supports traction and stability."
     ],
     "technical_details": {
       "range": "Predator League FT",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic Nanostrike",
+      "adjustment": "Lace-up with fold-over tongue"
     }
   },
   "traction": "FG",

@@ -1,11 +1,11 @@
 {
   "id": "IO8216-008",
-  "slug": "nike-phantom-6-high-elite-fg-lv8-azul-naranja",
+  "slug": "nike-phantom-6-high-elite-fg-lv8-blue-orange",
   "name": "Nike Phantom 6 High Elite FG LV8",
-  "model": "Phantom 6 High Elite LV8",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue / Orange",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG Ankle Football Boots for Next Generation Natural or Artificial Grass - Light Blue, Peach",
-    "tagline": "Total precision to dominate the game",
-    "intro": "The Nike Phantom 6 High Elite FG LV8 football boots are designed for players who set the pace of the match with their control and precision. Its sock fit and innovative design allow you to execute every pass, dribble or shot with maximum confidence.",
+    "subtitle": "Blue and peach Nike Phantom 6 High Elite FG LV8 football boots for firm natural grass.",
+    "tagline": "Total precision to control the game",
+    "intro": "The Nike Phantom 6 High Elite FG LV8 is made for players who control the pace of the match. Its sock-like fit and close-touch design support confident passing, dribbling and shooting. Gripknit helps with ball control, Cyclone 360 supports quick turns, and the Dynamic Fit collar wraps around the ankle.",
     "collection": "SHOWTIME PACK",
     "key_benefits": [
-      "Nike Gripknit: Adhesive texture for total control of the ball.",
-      "Cyclone 360: Circular traction that facilitates quick turns and direction changes.",
-      "Sock-like fit: Flyknit upper with Dynamic Fit collar for added support.",
-      "Ghost Lacing: Sistema de cordones ocultos para un golpeo limpio.",
-      "FG Sole: Designed for firm ground."
+      "Nike Gripknit: A grippy texture helps you control the ball.",
+      "Cyclone 360: Circular traction supports quick turns and changes of direction.",
+      "Sock-like fit: The Flyknit upper and Dynamic Fit collar help hold your foot securely.",
+      "Ghost Lacing: Hidden laces create a clean striking surface.",
+      "FG sole: Designed for firm ground."
     ],
     "technical_details": {
       "range": "Phantom 6 High Elite FG LV8",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic Gripknit with Flyknit collar",
+      "adjustment": "Ghost Lacing with Dynamic Fit collar"
     }
   },
   "traction": "FG",

@@ -2,10 +2,10 @@
   "id": "FQ8685-001",
   "slug": "nike-mercurial-zoom-vapor-16-pro-fg-black",
   "name": "Nike Mercurial Zoom Vapor 16 Pro FG",
-  "model": "Mercurial Zoom Vapor 16 Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots for natural or artificial grass of the latest generation - black",
-    "tagline": "Velocidad pura para campos firmes",
-    "intro": "With Nike Mercurial Zoom Vapor 16 Pro FG you will achieve your maximum performance on natural or artificial grass of the latest generation. They incorporate Zoom Air and a lightweight structure that improves acceleration and precise touch in race.",
+    "subtitle": "Black Nike Mercurial Zoom Vapor 16 Pro FG football boots for firm natural grass and modern artificial grass.",
+    "tagline": "Pure speed on firm pitches",
+    "intro": "The Nike Mercurial Zoom Vapor 16 Pro FG is made for players who want quick acceleration and precise control at speed. Zoom Air cushioning in the forefoot gives a responsive feel, while the textured synthetic upper helps you keep contact with the ball. The stud layout supports fast changes of pace on firm natural grass and modern artificial grass.",
     "collection": "SHADOW PACK",
     "key_benefits": [
-      "Instant reactivity: Zoom Air on the forefoot for immediate impulse.",
-      "Toque veloz: Textura 3D para control en alta velocidad.",
-      "Fit tight: Adaptable material that embraces the foot without sacrificing mobility.",
-      "Effective Traction: Optimised tacos for rapid rhythm changes.",
-      "Aggressive look: Black design that transmits power and decision."
+      "Instant response: Forefoot Zoom Air cushioning gives you a quick, propulsive feel.",
+      "Touch at speed: The 3D texture helps you control the ball while moving quickly.",
+      "Close fit: The adaptable upper wraps around your foot without limiting movement.",
+      "Effective traction: The stud layout supports quick changes of pace and direction.",
+      "Black design: A bold black finish gives the boot a focused look."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Vapor 16 Pro",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Synthetic",
       "adjustment": "Lace-up"
     }
   },

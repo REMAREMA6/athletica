@@ -1,11 +1,11 @@
 {
   "id": "HQ2278-446",
-  "slug": "nike-phantom-6-high-academy-fg-mg-azul-blanco",
+  "slug": "nike-phantom-6-high-academy-fg-mg-blue-white",
   "name": "Nike Phantom 6 High Academy FG/MG",
-  "model": "Phantom 6 High Academy /MG",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue / White",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG/MG anklet boots for artificial grass - blue, white",
-    "tagline": "Pro performance adapted to the youngest",
-    "intro": "Nike Phantom 6 High Academy FG/MG offers stability, control and ease of use for young players who are taking their first steps in the field. Design adapted to the natural movement and the needs of base football.",
+    "subtitle": "Blue and white Nike Phantom 6 High Academy FG/MG football boots for young players on natural and artificial grass.",
+    "tagline": "Pro-inspired control for young players",
+    "intro": "The Nike Phantom 6 High Academy FG/MG is designed for young players who are learning the game and want a secure fit and better ball control. Its textured synthetic upper helps with close touches, while the FG/MG sole is made for natural and artificial grass.",
     "collection": "ATTACK PACK",
     "key_benefits": [
-      "Junior Pro Style: Inspired by Phantom 6 Pro with adapted design",
-      "Precise adjustment: Designed to provide security on each tread",
-      "Youth Control: Texturized Upper that improves ball handling"
+      "Junior Pro style: Inspired by the Phantom 6 Pro, with a design adapted for young players.",
+      "Secure fit: Made to help young players feel stable with every step.",
+      "Youthful control: The textured upper helps improve ball handling."
     ],
     "technical_details": {
       "range": "Phantom 6 High Academy FG/MG",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/MG",
+      "upper_material": "Synthetic",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "FG",

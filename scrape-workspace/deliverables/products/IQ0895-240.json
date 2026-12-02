@@ -1,11 +1,11 @@
 {
   "id": "IQ0895-240",
-  "slug": "nike-tiempo-ligera-pro-fg-ft-marron",
+  "slug": "nike-tiempo-ligera-pro-fg-ft-beige",
   "name": "Nike Tiempo Ligera Pro FG FT",
-  "model": "Tiempo Ligera Pro FT",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Brown",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots for natural or artificial grass of the latest generation - beige",
-    "tagline": "Classic elegance with modern performance",
-    "intro": "Nike Tiempo Lightweight Pro FG FT football boots combine traditional style with current technologies to provide precise control and superior comfort in each play. Designed for footballers who set the pace of the game.",
+    "subtitle": "Beige Nike Tiempo Ligera Pro FG FT football boots with a fold-over tongue for firm natural grass.",
+    "tagline": "Classic style with modern control",
+    "intro": "The Nike Tiempo Ligera Pro FG FT combines a traditional look with modern materials for a soft touch and comfortable fit. Its TechLeather upper adapts to your foot, while the conical FG studs support quick, stable movement. The fold-over tongue adds a classic finish and lets you adjust the fit.",
     "collection": "",
     "key_benefits": [
-      "TechLeather: Softer and more adaptable material that improves the ball touch.",
-      "FG Conical Tacos: Versatile traction for fast and stable movements.",
-      "Folding tab: Customizable fit with a classic touch.",
-      "Light construction: Feeling agile without losing control.",
-      "Comfortable fit: Natural adaptation to the foot for greater security."
+      "TechLeather: Soft, flexible material adapts to your foot and improves ball feel.",
+      "FG conical studs: Provide grip for quick, stable movement.",
+      "Fold-over tongue: Offers an adjustable fit with a classic look.",
+      "Lightweight build: Helps you move freely without losing control.",
+      "Comfortable fit: Follows the shape of your foot for a secure feel."
     ],
     "technical_details": {
       "range": "Tiempo Ligera Pro FG FT",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic TechLeather",
+      "adjustment": "Lace-up with fold-over tongue"
     }
   },
   "traction": "FG",

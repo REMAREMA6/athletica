@@ -2,10 +2,10 @@
   "id": "IO1496-100",
   "slug": "nike-mercurial-superfly-11-academy-ag-white",
   "name": "Nike Mercurial Superfly 11 Academy AG",
-  "model": "Mercurial Superfly 11 Academy",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG ankle boots for artificial grass - white",
-    "tagline": "Speed and traction to master the game",
-    "intro": "Nike Mercurial Superfly 11 Academy AG football boots are designed for footballers who want to exploit their speed on artificial grass fields. The top with NikeSkin brings the foot closer to the ball to improve control in driving and bargaining, while the Dynamic Fit anklet provides a firm and safe fit throughout the game. The AG-specific lightweight plug plate for synthetic surfaces offers excellent traction, stability and confidence in every acceleration.",
+    "subtitle": "White Nike Mercurial Superfly 11 Academy AG football boots for artificial grass.",
+    "tagline": "Speed and grip to control the game",
+    "intro": "The Nike Mercurial Superfly 11 Academy AG is made for players who want to use their speed on artificial grass. The NikeSkin upper brings your foot closer to the ball for better control when running and dribbling. A Dynamic Fit collar gives a secure feel around the ankle, while the lightweight AG plate supports grip and stability during acceleration.",
     "collection": "NIKE BREAK'EM",
     "key_benefits": [
-      "NikeSkin: Lightweight material that improves contact with the ball and high speed control.",
-      "Dynamic Fit Necklace: Elastic tobillera that provides a greater feel of holding.",
-      "AG sole: Hollow heels optimized to improve traction on artificial turf.",
-      "Light plate: Promotes explosive accelerations and rapid rhythm changes."
+      "NikeSkin: Lightweight material helps you stay close to the ball and control it at speed.",
+      "Dynamic Fit collar: The elastic collar gives your ankle a secure, supported fit.",
+      "AG sole: Hollow studs are designed to improve grip on artificial grass.",
+      "Lightweight plate: Supports fast acceleration and quick changes of pace."
     ],
     "technical_details": {
       "range": "Mercurial Superfly 11 Academy",
       "sole_type": "AG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic NikeSkin",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "AG",

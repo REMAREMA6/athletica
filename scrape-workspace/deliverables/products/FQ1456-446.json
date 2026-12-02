@@ -2,10 +2,10 @@
   "id": "FQ1456-446",
   "slug": "nike-mercurial-zoom-superfly-10-academy-fg-mg-blue",
   "name": "Nike Mercurial Zoom Superfly 10 Academy FG/MG",
-  "model": "Mercurial Zoom Superfly 10 Academy /MG",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG/MG anklet boots for artificial grass - blue",
-    "tagline": "Designed for overflow and acceleration",
-    "intro": "The Nike Mercurial Zoom Superfly 10 Academy FG/MG are designed for players who make the difference in each move. Its technical design and cutting-edge technologies enhance speed, control and agility from the first contact with the ball.",
+    "subtitle": "Blue Nike Mercurial Zoom Superfly 10 Academy FG/MG football boots for natural and artificial grass.",
+    "tagline": "Made for quick runs and acceleration",
+    "intro": "The Nike Mercurial Zoom Superfly 10 Academy FG/MG is made for players who want speed, control and agility in every move. Air Zoom cushioning supports quick sprints and changes of pace. The high-cut design gives a close fit around the ankle, while the textured upper helps with ball control.",
     "collection": "ATTACK PACK",
     "key_benefits": [
-      "Impulso optimizado: Air Zoom para velocidad en sprints y cambios de ritmo",
-      "Aerodynamic design: High cut that favors stability and adjustment",
-      "Safe control: Texturized Upper that improves ball handling"
+      "Responsive drive: Air Zoom supports speed during sprints and changes of pace.",
+      "High-cut design: The collar helps provide a stable, close fit.",
+      "Secure control: The textured upper helps improve ball handling."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 10 Academy FG/MG",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/MG",
+      "upper_material": "Synthetic Gripknit",
+      "adjustment": "Lace-up with ankle collar"
     }
   },
   "traction": "FG",

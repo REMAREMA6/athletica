@@ -2,10 +2,10 @@
   "id": "JS0952",
   "slug": "adidas-predator-pro-ft-fg-black",
   "name": "adidas Predator Pro FT FG",
-  "model": "Predator Pro FT",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas FG Tab Football Boots for Next Generation Natural or Artificial Grass - Black",
-    "tagline": "Dominate the area with precision and power",
-    "intro": "Inspired by the scoring instinct, these adidas Predator are designed for those who want to stand out with their shots. The folding tongue design evokes the classic essence of the Predator range, updated with modern materials and precise fit.",
+    "subtitle": "Black adidas Predator Pro FT FG football boots with a fold-over tongue.",
+    "tagline": "Control and power in the box",
+    "intro": "The adidas Predator Pro FT FG is made for players who want to strike the ball with power and accuracy. Its fold-over tongue keeps the classic Predator look, while modern materials and a secure fit support confident play. The NanoStrike Pro upper, PowerSpine and Controlplate are designed to support precise shooting and stability on firm natural grass.",
     "collection": "IMMORTAL DNA BLACK PACK",
     "key_benefits": [
-      "Controlled power: The design of the sole and upper favors greater force in the shot without losing precision",
-      "Classic, secure fit: Lace-up and fold-over tongue for a secure fit",
-      "Offensive design: Designed for players who seek prominence in the area"
+      "Controlled power: The sole and upper are designed to support powerful, accurate shots.",
+      "Classic, secure fit: Laces and a fold-over tongue help hold the foot in place.",
+      "Attacking design: Made for players who want to make an impact in the box."
     ],
     "technical_details": {
       "range": "Predator Pro FT",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic NanoStrike Pro",
+      "adjustment": "Lace-up with fold-over tongue"
     }
   },
   "traction": "FG",

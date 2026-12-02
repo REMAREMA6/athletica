@@ -2,10 +2,10 @@
   "id": "IB4479-001",
   "slug": "nike-tiempo-maestro-academy-ag-black",
   "name": "Nike Tiempo Maestro Academy AG",
-  "model": "Tiempo Maestro Academy",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG football boots for artificial grass - black",
-    "tagline": "Control and precision to make a difference",
-    "intro": "The Nike Tiempo Maestro Academy AG football boots are designed for players who prioritize control and comfort in every action. They incorporate soft FlyTouch synthetic leather, developed to provide a uniform and precise touch in both dry and wet conditions. Its low-profile construction offers a comfortable and stable fit, while the AG outsole for artificial grass ensures excellent traction during changes of direction and accelerations.",
+    "subtitle": "Black Nike Tiempo Maestro Academy AG football boots with a FlyTouch upper for artificial grass.",
+    "tagline": "Control and precision on artificial grass",
+    "intro": "The Nike Tiempo Maestro Academy AG is made for players who value control and comfort. Its soft FlyTouch synthetic upper gives a consistent feel on the ball in dry and wet conditions. The low-cut shape provides a comfortable, stable fit, while the AG sole and hollow studs support grip and quick changes of pace on artificial grass.",
     "collection": "BLACK PACK",
     "key_benefits": [
-      "FlyTouch: Soft synthetic material that improves control and touch with the ball.",
-      "Comfortable fit: Adapts to the foot to offer comfort throughout the game.",
-      "AG Sole: Optimized for latest generation artificial grass fields.",
-      "Hollow studs: They improve traction and promote safer changes of pace."
+      "FlyTouch: Soft synthetic material helps improve ball control and touch.",
+      "Comfortable fit: Adapts to your foot for comfort throughout the match.",
+      "AG sole: Designed for modern artificial grass pitches.",
+      "Hollow studs: Support traction and safer changes of pace."
     ],
     "technical_details": {
       "range": "Tiempo Maestro Academy",
       "sole_type": "AG",
-      "upper_material": "",
+      "upper_material": "Synthetic FlyTouch",
       "adjustment": "Lace-up"
     }
   },

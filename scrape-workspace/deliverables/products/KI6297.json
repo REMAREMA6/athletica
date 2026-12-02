@@ -2,10 +2,10 @@
   "id": "KI6297",
   "slug": "adidas-predator-pro-ft-ag-black",
   "name": "adidas Predator Pro FT AG",
-  "model": "Predator Pro FT",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas AG football boots for artificial grass - black",
-    "tagline": "Rendimiento pro, control absoluto",
-    "intro": "Predator Pro FT AG combines an AG-optimized sole with flexible materials that improve stability and response.",
+    "subtitle": "Black adidas Predator Pro FT AG football boots for artificial grass, with a fold-over tongue.",
+    "tagline": "Pro performance and control",
+    "intro": "The adidas Predator Pro FT AG combines an AG sole with flexible materials to support stability and a quick response on artificial grass. Reinforced zones are designed to improve control, while the fold-over tongue helps create a natural fit around the foot.",
     "collection": "IMMORTAL DNA BLACK PACK",
     "key_benefits": [
-      "Effortless control: Reinforced areas for greater precision.",
-      "Natural adjustment: Linguette that adapts the pressure to the foot.",
-      "Stability in AG: Sole designed for firmness without stiffness."
+      "Easy control: Reinforced zones help improve accuracy on the ball.",
+      "Natural fit: The fold-over tongue helps spread pressure across the foot.",
+      "AG stability: The sole is designed to provide a firm, stable feel without feeling stiff."
     ],
     "technical_details": {
       "range": "Predator Pro FT",
       "sole_type": "AG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic",
+      "adjustment": "Fold-over tongue"
     }
   },
   "traction": "AG",

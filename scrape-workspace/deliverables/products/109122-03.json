@@ -2,10 +2,10 @@
   "id": "109122-03",
   "slug": "puma-future-9-ultimate-ag-blue",
   "name": "Puma Future 9 Ultimate AG",
-  "model": "Future 9 Ultimate",
+  "model": "",
   "brand": "Puma",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Puma AG Ankle Football Boots for Artificial Grass - Blue",
-    "tagline": "Freedom and control to create without limits",
-    "intro": "The Puma Future 9 Ultimate AG football boots are designed for creative footballers looking for fit, control and agility to unbalance in every action. Its FUZIONFIT upper adapts to the foot like a second skin and combines a technical mesh with 3D grip zones and GripControl Pro to promote ball control. The FLEXGILITY sole, optimized for artificial grass, facilitates quick turns and multidirectional movements to find spaces and overcome rivals.",
+    "subtitle": "Blue Puma Future 9 Ultimate AG football boots for artificial grass.",
+    "tagline": "Freedom and control to create your game",
+    "intro": "The Puma Future 9 Ultimate AG is made for creative players who want a flexible fit, close ball control and quick movement. Its FUZIONFIT upper wraps around your foot, while 3D grip zones and GripControl Pro help you control the ball. PWRTAPE supports the midfoot, and the FLEXGILITY sole is designed for quick turns on artificial grass.",
     "collection": "PUMA UNSCRIPTED PACK",
     "key_benefits": [
-      "Second-skin fit: Adaptive construction wraps your foot to provide support without limiting freedom of movement.",
-      "Greater ball control: Strategic grip zones promote secure contact to dribble, pass and finish with confidence.",
-      "Stability in intense movements: The midfoot reinforcement helps keep the foot supported during changes of pace and direction.",
-      "Multi-directional agility: The sole configuration facilitates quick pivots and 360-degree movements to escape pressure.",
-      "Freedom to create: The combination of flexible fit and traction allows you to move between the lines and find solutions with the ball."
+      "Second-skin fit: The adaptable upper wraps around your foot without limiting movement.",
+      "Greater ball control: Grip zones help you dribble, pass and shoot with confidence.",
+      "Stable movement: Midfoot support helps keep your foot secure during quick changes of pace and direction.",
+      "Multi-directional agility: The sole supports quick pivots and 360-degree movement.",
+      "Freedom to create: A flexible fit and responsive traction help you find space with the ball."
     ],
     "technical_details": {
       "range": "Future 9 Ultimate",
       "sole_type": "AG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic FUZIONFIT",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "AG",

@@ -2,10 +2,10 @@
   "id": "108883-01",
   "slug": "puma-future-9-ultimate-fg-red",
   "name": "Puma Future 9 Ultimate FG",
-  "model": "Future 9 Ultimate",
+  "model": "",
   "brand": "Puma",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Football boots Puma with FG anklet for natural or artificial grass of the latest generation - red",
-    "tagline": "Domina cada zona del campo",
-    "intro": "With the Puma Future 9 Ultimate FG you will enjoy elite performance in high-level matches. Accuracy, stability and power in each play.",
+    "subtitle": "Red Puma Future 9 Ultimate FG football boots for natural grass.",
+    "tagline": "Control, support and explosive speed",
+    "intro": "The Puma Future 9 Ultimate FG is made for players who want a secure fit, strong traction and quick movement. Its FUZIONFIT360 construction adapts to your foot and can be worn with or without laces. PWRTAPE adds support, while the lightweight PEBAX plate helps with speed and traction on natural grass.",
     "collection": "THE UNLEASHED PACK",
     "key_benefits": [
-      "Elite technology: Fitting, holding and traction to play at the highest level.",
-      "Explosividad asegurada: La placa PEBAX impulsa tu velocidad.",
-      "Dynamic adjustment: With or without laces, they adapt to you."
+      "Elite technology: The fit, support and traction are designed for high-level play.",
+      "Explosive speed: The PEBAX plate helps you accelerate.",
+      "Dynamic fit: The construction adapts to your foot and can be worn with or without laces."
     ],
     "technical_details": {
       "range": "Future 9 Ultimate",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic",
+      "adjustment": "Lace-up or laceless with FUZIONFIT360"
     }
   },
   "traction": "FG",

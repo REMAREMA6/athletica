@@ -2,10 +2,10 @@
   "id": "KI0621",
   "slug": "adidas-copa-pure-4-elite-ll-ag-white",
   "name": "adidas Copa Pure 4 Elite LL AG",
-  "model": "Copa Pure 4 Elite LL",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas AG natural leather football boots for artificial grass - white",
-    "tagline": "The elegance of the purest touch",
-    "intro": "The adidas Copa Pure 4 Elite LL AG are designed for footballers who turn each control and pass into a precision work. Its cordless construction combines the softness of the skin with state-of-the-art materials to offer an enveloping fit, cleaner contact with the ball and elite performance on artificial grass.",
+    "subtitle": "White adidas Copa Pure 4 Elite LL AG laceless football boots with a natural leather upper for artificial grass.",
+    "tagline": "A clean touch for precise play",
+    "intro": "The adidas Copa Pure 4 Elite LL AG is made for players who value a soft touch and accurate passing. Its laceless design creates a clean striking surface and an even fit around the foot. FUSIONSKIN combines leather with technical materials, while 3D TouchPrint adds texture for ball control. The AG sole is designed for artificial grass.",
     "collection": "CHAOS VS CONTROL",
     "key_benefits": [
-      "Laceless design: Cordless construction that provides a cleaner punching surface and a uniform fit around the foot.",
-      "FUSIONSKIN: A skin-melting beginning and technical materials for a smoother and more precise touch.",
-      "3D TouchPrint: Microtexture in the instep that improves the contact and control of the ball.",
-      "AG Traxionframe: Light sole developed specifically for artificial grass fields, offering excellent traction and stability.",
-      "Formfit+: Ortholite anatomical template that improves fit and comfort throughout the match."
+      "Laceless design: Creates a clean striking surface and an even fit.",
+      "FUSIONSKIN: Combines leather and technical materials for a soft, precise touch.",
+      "3D TouchPrint: A raised texture helps improve contact with the ball.",
+      "AG Traxionframe: A lightweight sole supports grip and stability on artificial grass.",
+      "Formfit+: The anatomical Ortholite insole improves fit and comfort during play."
     ],
     "technical_details": {
       "range": "Copa Pure 4 Elite LL",
       "sole_type": "AG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Natural leather with technical materials (FUSIONSKIN)",
+      "adjustment": "Laceless"
     }
   },
   "traction": "AG",

@@ -2,10 +2,10 @@
   "id": "KJ3419",
   "slug": "adidas-f50-hyperfast-league-ll-fg-black",
   "name": "adidas F50 Hyperfast League LL FG",
-  "model": "F50 Hyperfast League LL",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas FG laceless football boots for natural or artificial grass of the latest generation - black",
-    "tagline": "Pure speed with cordless design",
-    "intro": "The adidas F50 Hyperfast League LL FG are created for players who live the game at full speed and seek a cleaner feel in the ball stroke. Inspired by the mythical F50 saga, they combine lightness, adjustment and acceleration to help you overcome rivals in each sprint and change of pace.",
+    "subtitle": "Black adidas F50 Hyperfast League LL FG laceless football boots for natural grass and modern artificial grass.",
+    "tagline": "Pure speed with a laceless design",
+    "intro": "The adidas F50 Hyperfast League LL FG is made for players who play at top speed and want a clean feel when striking the ball. Inspired by the F50 range, it combines a lightweight build and a close fit to support acceleration and quick changes of pace.",
     "collection": "BLACK PACK",
     "key_benefits": [
-      "Design Laceless: Cordless construction for a cleaner punch.",
-      "Haloskin: Empeine ligero y flexible para mejorar el control.",
-      "F50 Speedsystem: Reactive sole designed to accelerate quickly."
+      "Laceless design: Creates a clean striking surface with no laces in the way.",
+      "Haloskin: A light, flexible upper helps with ball control.",
+      "F50 Speedsystem: A responsive soleplate is designed for quick acceleration."
     ],
     "technical_details": {
       "range": "F50 Hyperfast League LL",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic Haloskin",
+      "adjustment": "Laceless"
     }
   },
   "traction": "FG",

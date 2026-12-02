@@ -2,10 +2,10 @@
   "id": "KH6028",
   "slug": "adidas-f50-hyperfast-evo-fg-green",
   "name": "adidas F50 Hyperfast Evo FG",
-  "model": "F50 Hyperfast Evo",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Green",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas FG football boots for natural or artificial grass of the latest generation - light green",
-    "tagline": "Explosive speed with ultralight construction",
-    "intro": "The adidas F50 Hyperfast Evo FG football boots are designed for footballers who seek maximum lightness, speed and response in each movement. Their F50 Shell EVO mesh upper combines a high performance construction with the TPU F50 Cage+ deck, while the F50 SpeedSystem EVO plate provides a lightweight and reactive base to accelerate and change direction quickly.",
+    "subtitle": "Light green adidas F50 Hyperfast Evo FG football boots for firm natural grass and modern artificial grass.",
+    "tagline": "Explosive speed with an ultra-light build",
+    "intro": "The adidas F50 Hyperfast Evo FG is made for players who want lightness, speed and a quick response. Its F50 Shell EVO mesh upper and F50 Cage+ support the foot during sharp cuts, while the F50 SpeedSystem EVO plate is designed for fast acceleration and changes of direction. Lightstrike Pro cushioning adds a responsive feel underfoot.",
     "collection": "adidas FINAL RUSH PACK",
     "key_benefits": [
-      "Maximum lightness: Ultralight construction reduces unnecessary elements to favor quick and agile movements.",
-      "Explosive response: The upper-level structure accompanies demanding accelerations, cuts and steering changes.",
-      "Safe fit: The cord system allows to adjust the grip to keep the foot stable during actions at maximum speed.",
-      "Greater reactivity: The combination of template and plate favors a dynamic tread to respond quickly in each support.",
-      "High-speed traction: The tacos configuration provides grip to accelerate, brake and make directional changes on firm terrain."
+      "Ultra-light build: Reduces unnecessary weight to support fast, agile movement.",
+      "Explosive response: The upper construction supports acceleration and sharp changes of direction.",
+      "Secure fit: The lace-up design lets you adjust support around your foot.",
+      "Greater reactivity: The insole and plate create a dynamic feel with each step.",
+      "High-speed traction: The stud layout supports acceleration, braking and quick turns on firm ground."
     ],
     "technical_details": {
       "range": "F50 Hyperfast Evo",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Synthetic F50 Shell EVO mesh with F50 Cage+ TPU cover",
       "adjustment": "Lace-up"
     }
   },

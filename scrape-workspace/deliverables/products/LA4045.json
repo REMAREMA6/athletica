@@ -1,11 +1,11 @@
 {
   "id": "LA4045",
-  "slug": "adidas-f50-sparkfusion-pro-fg-ag-t-rodman-blue",
+  "slug": "adidas-f50-sparkfusion-pro-fg-ag-trinity-rodman-blue",
   "name": "adidas F50 Sparkfusion Pro FG/AG T.Rodman",
-  "model": "F50 Sparkfusion Pro /AG T.Rodman",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Women's football boots with adidas FG/AG anklet for natural and artificial grass from Trinity Rodman - light blue",
-    "tagline": "Speed designed for female football",
-    "intro": "The adidas F50 Sparkfusion Pro FG/AG T.Rodman are developed for footballers who seek to accelerate, rotate and change direction with confidence. Its advanced range configuration offers high performance features to face demanding workouts and matches. The specific construction for biomechanics and female foot anatomy provides a more precise fit, stable hold and explosive response on natural and artificial grass.",
+    "subtitle": "Light blue adidas F50 Sparkfusion Pro FG/AG T. Rodman football boots for women, for natural and artificial grass.",
+    "tagline": "Speed designed for the women's game",
+    "intro": "The adidas F50 Sparkfusion Pro FG/AG T. Rodman is made for women who want speed, a precise fit and support during quick changes of direction. Its shape is designed around the anatomy of the female foot, while the lightweight, textured upper helps with ball control. The plate supports acceleration and stability on natural and artificial grass.",
     "collection": "TRINITY RODMAN PACK",
     "key_benefits": [
-      "Specific fit for women: The fit adapted to the female foot offers greater precision in the heel, instep and toe.",
-      "Explosive acceleration: The plate optimized for female biomechanics favors quick exits and rhythm changes.",
-      "Contacto preciso: El empeine ligero y texturizado mejora el toque durante conducciones y acciones decisivas.",
-      "Clamping the clippings: The structure stabilizes the foot during explosive twists and steering changes.",
-      "Comfort for competition: The anklet and the specific staff for women provide support throughout the match."
+      "Women's fit: The shape is adapted to the female foot for a more precise fit around the heel, instep and toes.",
+      "Explosive acceleration: The plate is designed to support quick starts and changes of pace.",
+      "Precise contact: The lightweight, textured upper helps with ball control when moving quickly.",
+      "Support on turns: The structure helps keep your foot stable during sharp changes of direction.",
+      "Match comfort: The ankle collar and women's insole add support during play."
     ],
     "technical_details": {
       "range": "F50 Sparkfusion Pro FG/AG T.Rodman",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/AG",
+      "upper_material": "Synthetic Haloskin+",
+      "adjustment": "Lace-up with Primeknit mid-cut collar"
     }
   },
   "traction": "FG",

@@ -2,10 +2,10 @@
   "id": "FQ8685-446",
   "slug": "nike-mercurial-zoom-vapor-16-pro-fg-blue",
   "name": "Nike Mercurial Zoom Vapor 16 Pro FG",
-  "model": "Mercurial Zoom Vapor 16 Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -19,19 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots for natural or artificial grass of the latest generation - blue",
-    "tagline": "Designed to define precisely",
-    "intro": "Nike Mercurial Zoom Vapor 16 Pro FG combines innovative design, speed and control on each play. Perfect for players looking to get the most out of the game from the first minute.",
+    "subtitle": "Blue Nike Mercurial Zoom Vapor 16 Pro FG football boots for firm natural grass.",
+    "tagline": "Speed and control in every run",
+    "intro": "The Nike Mercurial Zoom Vapor 16 Pro FG combines a textured synthetic upper with responsive Zoom Air cushioning. It is made for players who want to keep control of the ball while moving at speed. The FG sole is designed for grip and stability on firm natural grass.",
     "collection": "ATTACK PACK",
     "key_benefits": [
-      "Speed Control: Synthetic Upper with texture for best touch",
-      "Enhanced stability: FG sole that keeps pace in accelerations",
-      "Effective technology: Zoom Air for more energy on each tread"
+      "Control at speed: The textured synthetic upper helps you keep a close touch on the ball.",
+      "Stable traction: The FG sole supports grip and stability during acceleration.",
+      "Zoom Air: Responsive cushioning adds energy to every step."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Vapor 16 Pro",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Synthetic",
       "adjustment": "Lace-up"
     }
   },

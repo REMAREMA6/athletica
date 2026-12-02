@@ -2,10 +2,10 @@
   "id": "IO1485-100",
   "slug": "nike-mercurial-superfly-11-academy-fg-mg-white",
   "name": "Nike Mercurial Superfly 11 Academy FG/MG",
-  "model": "Mercurial Superfly 11 Academy /MG",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG/MG anklet boots for artificial grass - white",
-    "tagline": "Speed and fastening to overcome any rival",
-    "intro": "Nike Mercurial Superfly 11 Academy FG/MG football boots are designed for players who base their game on speed and acceleration. Their top with NikeSkin brings the foot to the ball to offer better control in driving and bargaining, while the Dynamic Fit anklet provides a safe fit from the first step. The lightweight Chevron and conical tacos plate ensures versatile traction on dry natural grass and artificial grass.",
+    "subtitle": "White Nike Mercurial Superfly 11 Academy FG/MG football boots for natural and artificial grass.",
+    "tagline": "Speed and support to beat every rival",
+    "intro": "The Nike Mercurial Superfly 11 Academy FG/MG is made for players who rely on speed and acceleration. The NikeSkin upper brings your foot closer to the ball for better control when running and dribbling. The Dynamic Fit collar gives a secure feel around the ankle, while the lightweight plate with Chevron and conical studs provides grip on dry natural grass and artificial grass.",
     "collection": "NIKE BREAK'EM",
     "key_benefits": [
-      "NikeSkin: Lightweight material that improves ball contact and control in race.",
-      "Dynamic Fit Necklace: Elastic tobillera that provides a greater feel of holding.",
-      "Light plate: Promotes rapid accelerations and explosive rhythm changes.",
-      "FG/MG sole: Versatile traction for dry natural grass and artificial grass."
+      "NikeSkin: Lightweight material helps improve ball contact and control at speed.",
+      "Dynamic Fit collar: Stretch ankle support gives a secure feel.",
+      "Lightweight plate: Supports quick acceleration and explosive changes of pace.",
+      "FG/MG sole: Provides versatile grip on dry natural grass and artificial grass."
     ],
     "technical_details": {
       "range": "Mercurial Superfly 11 Academy FG/MG",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/MG",
+      "upper_material": "Textured synthetic NikeSkin",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "FG",

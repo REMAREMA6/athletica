@@ -2,10 +2,10 @@
   "id": "P1GA2695-54",
   "slug": "mizuno-morelia-neo-5-beta-pro-ag-white",
   "name": "Mizuno Morelia Neo 5 Beta Pro AG",
-  "model": "Morelia Neo 5 Beta Pro",
+  "model": "",
   "brand": "Mizuno",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Mizuno AG kangaroo fur football boots for artificial grass - white",
-    "tagline": "Optimized comfort and performance for artificial grass",
-    "intro": "The Mizuno Morelia Neo 5 Beta Pro AG have been developed for footballers looking for a balanced combination of lightness, comfort and natural touch on artificial surfaces. Its construction incorporates high quality natural leather along with technical materials that improve adjustment and stability during the game.",
+    "subtitle": "White Mizuno Morelia Neo 5 Beta Pro AG football boots with a kangaroo leather upper for artificial grass.",
+    "tagline": "Natural touch and comfort on artificial grass",
+    "intro": "The Mizuno Morelia Neo 5 Beta Pro AG is made for players who want a natural feel on the ball and a close fit on artificial grass. Its premium kangaroo leather upper gives a soft touch, while the lightweight construction supports quick movement. The Engineered Fit Last NEO shape helps the boot adapt to your foot, and the AG sole is designed for synthetic pitches.",
     "collection": "PRISM WHITE PACK",
     "key_benefits": [
-      "Premium natural skin: Soft touch and great sensitivity with the ball.",
-      "Light construction: Approximately 220 grams for greater agility.",
-      "Anatomical adjustment: Natural adaptation thanks to the engineered fit.",
-      "Specialized AG sole: Designed to maximize performance on artificial grass."
+      "Premium natural leather: Gives a soft feel and precise contact with the ball.",
+      "Lightweight build: Weighs about 220 grams to support quick movement.",
+      "Anatomical fit: The Engineered Fit Last NEO shape adapts to your foot.",
+      "Specialist AG sole: Designed to provide grip on artificial grass."
     ],
     "technical_details": {
       "range": "Morelia Neo 5 Beta Pro",
       "sole_type": "AG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Kangaroo leather and technical synthetic materials",
+      "adjustment": "Lace-up with Engineered Fit Last NEO"
     }
   },
   "traction": "AG",

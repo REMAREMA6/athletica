@@ -1,11 +1,11 @@
 {
   "id": "IQ2390-900",
-  "slug": "nike-phantom-6-high-academy-fg-mg-blanco-rosa",
+  "slug": "nike-phantom-6-high-academy-fg-mg-pink-white",
   "name": "Nike Phantom 6 High Academy FG/MG",
-  "model": "Phantom 6 High Academy /MG",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Pink",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG/MG Artificial Grass Ankle Football Boots - Pink, White",
-    "tagline": "Precision, control and secure fit to dominate the match",
-    "intro": "The Nike Phantom 6 High Academy FG/MG are designed for footballers who seek to improve their accuracy and control every action of the game. Their NikeSkin contact area incorporates a strategically positioned adherent texture to optimize touch, passes and shooting, bringing the foot closer to the ball for a more natural and effective feel.",
+    "subtitle": "Pink and white Nike Phantom 6 High Academy FG/MG football boots for natural and artificial grass.",
+    "tagline": "Precision, control and a secure fit",
+    "intro": "The Nike Phantom 6 High Academy FG/MG is made for players who want better accuracy and control in every play. Its textured NikeSkin striking area helps with touches, passes and shots while keeping your foot close to the ball. The Dynamic Fit collar gives a secure ankle fit, and the Cyclone 360 traction pattern supports quick turns.",
     "collection": "BREAKOUT PACK (WC26)",
     "key_benefits": [
-      "NikeSkin: Texturized surface to improve control and accuracy.",
-      "Dynamic Fit Collar: Secure and comfortable fit around the ankle.",
-      "Cyclone 360: Facilitates quick turns and explosive movements.",
-      "FG/MG Sole: Versatile traction for natural and artificial grass."
+      "NikeSkin: A textured surface helps improve control and accuracy.",
+      "Dynamic Fit collar: Gives a secure, comfortable fit around the ankle.",
+      "Cyclone 360: Supports quick turns and explosive movement.",
+      "FG/MG sole: Provides versatile grip on natural and artificial grass."
     ],
     "technical_details": {
       "range": "Phantom 6 High Academy FG/MG",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/MG",
+      "upper_material": "Technical mesh with NikeSkin finish",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "FG",

@@ -2,10 +2,10 @@
   "id": "IQ7695-900",
   "slug": "nike-mercurial-zoom-superfly-11-elite-fg-nu4-blue",
   "name": "Nike Mercurial Zoom Superfly 11 Elite FG NU4",
-  "model": "Mercurial Zoom Superfly 11 Elite NU4",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots for natural or artificial grass of the latest generation - light blue",
-    "tagline": "Explosive speed and maximum reactivity in each race",
-    "intro": "Nike Mercurial Zoom Superfly 11 Elite FG NU4 football boots are designed for footballers looking for explosive speed, lightness and immediate response in each movement. Their construction combines Air Zoom damping with ZoomX ultra-reactive foam to favor a dynamic tread and a high return of energy, while the Flyweave Ultra material provides a firm and lightweight hold. The tacos configuration is ready to offer traction during accelerations, brakings and maximum speed steering changes.",
+    "subtitle": "Light blue Nike Mercurial Zoom Superfly 11 Elite FG NU4 football boots for firm natural grass.",
+    "tagline": "Explosive speed and energy return",
+    "intro": "The Nike Mercurial Zoom Superfly 11 Elite FG NU4 is made for players who want speed, a light fit and a quick response. Air Zoom cushioning and ZoomX foam help return energy with every step, while the Flyweave Ultra upper wraps around your foot for lightweight support. The stud layout supports acceleration, braking and quick changes of direction.",
     "collection": "NIKE UNITED 4 PACK",
     "key_benefits": [
-      "Explosive acceleration: The combination of cushioning and response under the foot favors quick start and dynamic movements to overcome defenders.",
-      "Higher energy return: The reactive structure provides a feeling of impulse and elasticity in each step to maintain a high pace during play.",
-      "Firm and lightweight fit: The upper layer is built around the foot to provide a secure hold without compromising the freedom of movement.",
-      "Maximum speed comfort: The cushioning of the forefoot helps to maintain a comfortable feeling during races, supports and explosive actions.",
-      "Multidirectional traction: The distribution of tacos favors accelerations, brakings and rapid turns to respond with agility at decisive moments."
+      "Explosive acceleration: Responsive cushioning supports quick starts and dynamic movement.",
+      "Energy return: The reactive build gives a springy feel with every step.",
+      "Light, secure fit: The upper wraps around your foot without restricting movement.",
+      "Comfort at speed: Forefoot cushioning adds comfort during sprints and sharp movements.",
+      "Multi-directional grip: The stud layout supports acceleration, braking and quick turns."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 11 Elite FG NU4",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Synthetic Flyweave Ultra",
       "adjustment": "Lace-up"
     }
   },

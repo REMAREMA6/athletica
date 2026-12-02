@@ -2,10 +2,10 @@
   "id": "IO5000-701",
   "slug": "nike-mercurial-superfly-11-academy-fg-mg-km-gold",
   "name": "Nike Mercurial Superfly 11 Academy FG/MG KM",
-  "model": "Mercurial Superfly 11 Academy /MG KM",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Gold",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG/MG anklet football boots for Kylian Mbappé artificial grass - golden",
-    "tagline": "Speed to mark differences like Mbappé",
-    "intro": "The Nike Mercurial Superfly 11 Academy FG/MG KM are created for footballers who seek to attack spaces, accelerate and overcome rivals frequently. Its mid-range construction balances support, comfort and durability, while the FG/MG sole offers versatility to play on firm and artificial natural grass.",
+    "subtitle": "Gold Nike Mercurial Superfly 11 Academy FG/MG KM football boots for firm natural and artificial grass, inspired by Kylian Mbappé.",
+    "tagline": "Speed to make the difference",
+    "intro": "The Nike Mercurial Superfly 11 Academy FG/MG KM is made for players who attack space, accelerate and take on defenders. Its mid-level build balances support, comfort and durability. The textured upper helps with ball contact, while the ankle collar gives a secure fit and the FG/MG sole is designed for firm natural and artificial grass.",
     "collection": "KYLIAN MBAPPÉ PACK",
     "key_benefits": [
-      "Accurate touch in race: The texture of the instep improves contact with the ball during fast conductions.",
-      "Explosive action attachment: The elastic ankle strap wraps the ankle and provides a safe feeling during movement.",
-      "Speed to Unbalance: Light construction helps attack spaces and overcome rivals.",
-      "Versatile Traction: The FG/MG sole allows you to accelerate and change direction on firm and artificial natural grass."
+      "Precise touch at speed: The textured upper helps you keep contact with the ball when running.",
+      "Support during explosive moves: The elastic ankle collar gives a secure feel as you move.",
+      "Speed to beat defenders: The lightweight build helps you attack open space.",
+      "Versatile traction: The FG/MG sole supports acceleration and turns on firm natural and artificial grass."
     ],
     "technical_details": {
       "range": "Mercurial Superfly 11 Academy FG/MG KM",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/MG",
+      "upper_material": "Textured synthetic",
+      "adjustment": "Lace-up with ankle collar"
     }
   },
   "traction": "FG",

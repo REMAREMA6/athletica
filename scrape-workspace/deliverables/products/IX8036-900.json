@@ -2,10 +2,10 @@
   "id": "IX8036-900",
   "slug": "nike-tiempo-maestro-elite-ag-pro-nu4-blue",
   "name": "Nike Tiempo Maestro Elite AG-PRO NU4",
-  "model": "Tiempo Maestro Elite NU4",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG-PRO football boots for artificial grass - light blue",
-    "tagline": "Absolute control and exceptional touch on artificial grass",
-    "intro": "Nike Team Time Elite AG-PRO NU4 football boots are designed for footballers who seek maximum sensitivity, control and comfort in each action. Their revolutionary TechLeather material provides an extremely smooth and uniform touch on the ball, even in wet conditions, while its construction adapts to the shape of the foot to offer a natural and safe fit. The Master360 flexible plate promotes freedom of movement and improves the feel of holding, while the tacos configuration is prepared to provide traction and stability on artificial grass surfaces.",
+    "subtitle": "Light blue Nike Tiempo Maestro Elite AG-PRO NU4 football boots for artificial grass.",
+    "tagline": "Soft touch and control on artificial grass",
+    "intro": "The Nike Tiempo Maestro Elite AG-PRO NU4 is made for players who want a sensitive touch, control and comfort. Its soft TechLeather upper gives a consistent feel on the ball, even in wet conditions. The flexible Maestro360 plate moves with your foot, while the stud layout supports grip and stability on firm artificial grass.",
     "collection": "NIKE UNITED 4 PACK",
     "key_benefits": [
-      "Exceptional touch: The soft surface of the upper favors a natural and uniform contact with the ball to execute controls, passes and haggling with maximum sensitivity.",
-      "Control in any condition: The construction of the upper part maintains a consistent sense of contact with the ball in both dry and wet conditions.",
-      "Natural and comfortable fit: Flexible material adapts to the shape of the foot to provide an enveloping and comfortable feel during play.",
-      "Greater freedom of movement: The flexible structure of the sole accompanies the natural movements of the foot to facilitate dynamic supports and changes of direction.",
-      "Artificial turf traction: The configuration of tacos favors safe supports, accelerations and speed changes on synthetic surfaces of greater hardness."
+      "Exceptional touch: The soft upper gives a natural, consistent feel on the ball.",
+      "Control in all conditions: The upper keeps its feel on the ball in dry and wet weather.",
+      "Natural, comfortable fit: Flexible material adapts to your foot for a close fit.",
+      "Freedom to move: The flexible sole supports natural foot movement and quick turns.",
+      "Artificial grass grip: The stud layout supports secure footing, acceleration and changes of pace."
     ],
     "technical_details": {
       "range": "Tiempo Maestro Elite AG-PRO NU4",
       "sole_type": "AG-PRO",
-      "upper_material": "",
+      "upper_material": "TechLeather",
       "adjustment": "Lace-up"
     }
   },

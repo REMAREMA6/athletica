@@ -2,10 +2,10 @@
   "id": "U41FM27E",
   "slug": "new-balance-442-elite-knit-fg-black",
   "name": "New Balance 442 Elite Knit FG",
-  "model": "442 Elite Knit",
+  "model": "",
   "brand": "New Balance",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "New Balance FG football boots for natural or artificial grass of the latest generation - black",
-    "tagline": "Classic design with modern soul",
-    "intro": "The New Balance 442 Elite Knit FG v3 combine the legacy of football with state-of-the-art materials. Their refined silhouette and high-performance comfort make them the ideal choice for demanding players looking for a balance between style, control and technology.",
+    "subtitle": "Black New Balance 442 Elite Knit FG football boots with a TrueTouch upper for firm natural grass.",
+    "tagline": "Classic design with modern comfort",
+    "intro": "The New Balance 442 Elite Knit FG combines a classic football boot shape with modern materials. Its TrueTouch microfibre upper gives a soft feel close to natural leather, while the low-cut knit construction supports a comfortable fit. The lightweight nylon outsole adds flexibility and energy return, with conical TPU studs for traction in different directions.",
     "collection": "NEW BALANCE CORE PACK",
     "key_benefits": [
-      "Premium Touch: Top TrueTouch for a feel close to natural leather.",
-      "Technical comfort: Lightweight and optimized fit thanks to low cut and technical fabric.",
-      "Elite performance: Nylon sole with energy return and multi-terrain traction.",
-      "Style with history: Inspiration in iconic boots from the 90s and 2000."
+      "Premium touch: The TrueTouch upper gives a feel close to natural leather.",
+      "Technical comfort: The lightweight knit construction supports a comfortable, close fit.",
+      "Elite performance: The nylon sole provides flexibility, energy return and multi-directional traction.",
+      "Classic style: The design takes inspiration from iconic football boots of the 1990s and 2000s."
     ],
     "technical_details": {
       "range": "Balance 442 Elite Knit",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "TrueTouch technical microfibre with knit construction",
       "adjustment": "Lace-up"
     }
   },

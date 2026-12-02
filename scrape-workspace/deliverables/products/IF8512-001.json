@@ -2,10 +2,10 @@
   "id": "IF8512-001",
   "slug": "nike-mercurial-vapor-17-pro-fg-black",
   "name": "Nike Mercurial Vapor 17 Pro FG",
-  "model": "Mercurial Vapor 17 Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots for natural or artificial grass of the latest generation - black",
-    "tagline": "Speed ​​to overcome any defense",
-    "intro": "The Nike Mercurial Vapor 17 Pro FG football boots are designed for footballers looking to accelerate each play. Its Flyknit upper provides a lightweight, secure fit, while the high-performance plate delivers explosive response for quick pace changes and precise movements. Its optimized design brings the foot closer to the ball to improve control at maximum speed.",
+    "subtitle": "Black Nike Mercurial Vapor 17 Pro FG football boots for firm natural grass and modern artificial grass.",
+    "tagline": "Speed to get past every defence",
+    "intro": "The Nike Mercurial Vapor 17 Pro FG is made for players who want to accelerate and change pace quickly. Its Flyknit upper gives a light, secure fit and keeps your foot close to the ball. The responsive plate and Chevron studs support fast movement and sharp changes of direction on firm natural grass and modern artificial grass.",
     "collection": "BLACK PACK",
     "key_benefits": [
-      "Flyknit: Light and adaptable fit that improves the sensation of contact with the ball.",
-      "High-performance plate: Promotes greater reactivity and acceleration in each stride.",
-      "Chevron Lugs: Designed for quick direction changes and explosive traction.",
-      "FG Sole: Optimized for dry natural grass and latest generation artificial grass."
+      "Flyknit: Lightweight, flexible material gives a secure fit and close ball feel.",
+      "Responsive plate: Supports quick acceleration with every stride.",
+      "Chevron studs: Designed for fast turns and explosive grip.",
+      "FG sole: Made for firm natural grass and modern artificial grass."
     ],
     "technical_details": {
       "range": "Mercurial Vapor 17 Pro",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Synthetic Flyknit",
       "adjustment": "Lace-up"
     }
   },

@@ -2,10 +2,10 @@
   "id": "HM0265-103",
   "slug": "nike-premier-3-fg-white",
   "name": "Nike Premier 3 FG",
-  "model": "Premier 3",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG leather football boots for natural or artificial grass of the latest generation - white",
-    "tagline": "Classic touch and precision in every touch",
-    "intro": "Nike Premier 3 FG football boots recover the essence of classic models with a timeless silhouette and a soft and flexible premium leather instep. Its construction favors a natural contact with the ball, while the folding tongue allows adapting the style and the conical heels provide the necessary traction to move safely on the playing field.",
+    "subtitle": "White Nike Premier 3 FG football boots with a premium leather upper and fold-over tongue.",
+    "tagline": "Classic feel and precise touch",
+    "intro": "The Nike Premier 3 FG brings a classic football boot design together with a soft, flexible leather upper. The upper gives you a natural feel on the ball, while the fold-over tongue lets you choose a traditional or cleaner look. Conical studs support smooth turns and confident movement on the pitch.",
     "collection": "",
     "key_benefits": [
-      "Natural touch: The soft and flexible premium skin favors a direct and accurate feeling during contact with the ball.",
-      "Prolonged comfort: The instep adapts to the foot to offer a comfortable feeling during the game.",
-      "Fluid movements: Conical heels facilitate twists and steering changes to move with confidence.",
-      "Customizable fit: The folding tab incorporates a cut line that allows you to choose between a traditional style or a more modern configuration.",
-      "Pisada confortable: La plantilla acolchada aporta comodidad adicional durante entrenamientos y partidos."
+      "Natural touch: Soft, flexible premium leather gives you a direct feel on the ball.",
+      "Lasting comfort: The upper adapts to your foot for a comfortable fit during play.",
+      "Smooth movement: Conical studs support turns and changes of direction.",
+      "Adjustable style: The fold-over tongue can be worn in a traditional or modern way.",
+      "Comfort underfoot: The padded insole adds comfort during training and matches."
     ],
     "technical_details": {
       "range": "Premier 3",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Premium leather",
+      "adjustment": "Lace-up with fold-over tongue"
     }
   },
   "traction": "FG",

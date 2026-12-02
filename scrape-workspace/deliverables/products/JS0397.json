@@ -2,10 +2,10 @@
   "id": "JS0397",
   "slug": "adidas-predator-elite-ll-sg-black",
   "name": "adidas Predator Elite LL SG",
-  "model": "Predator Elite LL",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas SG Laceless Soft Natural Grass Football Boots - Black",
-    "tagline": "Designed to dominate the area",
-    "intro": "The adidas Predator Elite LL SG are made for those who control the game from the center of the field or finish with surgical precision. Its laceless design fits like a glove, while the SG sole optimizes traction on soft terrain.",
+    "subtitle": "Black adidas Predator Elite LL SG laceless football boots for soft natural grass.",
+    "tagline": "Control and traction on soft ground",
+    "intro": "The adidas Predator Elite LL SG is made for players who want a clean striking surface and strong grip on soft natural grass. Its laceless design gives an even fit, while the Nanostrike+ upper supports precise ball contact. PowerSpine adds stability when striking, and the SG sole uses replaceable studs for traction on soft pitches.",
     "collection": "IMMORTAL DNA BLACK PACK",
     "key_benefits": [
-      "Slip-on fit: Offers uniform support without distractions so you can focus only on the ball.",
-      "Elite touch: Nanostrike+ that combines softness and lightness.",
-      "Precise hitting zone: PowerSpine technology that channels the energy of the shot.",
-      "Traction for difficult conditions: SG sole for maximum grip on soft surfaces"
+      "Laceless fit: Gives your foot even support without distractions.",
+      "Elite touch: Nanostrike+ combines a soft feel with a lightweight build.",
+      "Precise striking: PowerSpine supports stability and power when shooting.",
+      "Soft-ground traction: The SG sole provides grip on wet and soft natural grass."
     ],
     "technical_details": {
       "range": "Predator Elite LL",
-      "sole_type": "SG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "SG with replaceable aluminium studs",
+      "upper_material": "Synthetic Nanostrike+",
+      "adjustment": "Laceless"
     }
   },
   "traction": "SG",

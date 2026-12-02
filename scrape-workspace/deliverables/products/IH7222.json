@@ -1,11 +1,11 @@
 {
   "id": "IH7222",
-  "slug": "adidas-predator-pro-ft-ag-negro-verde",
+  "slug": "adidas-predator-pro-ft-ag-black",
   "name": "adidas Predator Pro FT AG",
-  "model": "Predator Pro FT",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black / Green",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "adidas AG Artificial Turf Tongue Football Boots - Black",
-    "tagline": "Precision and stability to make a difference",
-    "intro": "The adidas Predator Pro FT AG football boots are designed for footballers looking for precision, control and stability on artificial grass. Its Nanostrike Pro upper combines a soft, light mesh with haptic zones that promote precise contact with the ball, while the iconic folding tongue creates a clean hitting surface. Powerspine provides stability in the midfoot to face decisive moments with confidence.",
+    "subtitle": "Black adidas Predator Pro FT AG football boots with a fold-over tongue for artificial grass.",
+    "tagline": "Precision and stability for decisive plays",
+    "intro": "The adidas Predator Pro FT AG is made for players who want accuracy and stability on artificial grass. Its Nanostrike Pro upper combines soft, lightweight mesh with textured grip zones for precise ball contact. The fold-over tongue creates a smooth striking surface, while Powerspine supports the midfoot during powerful shots.",
     "collection": "adidas FINAL RUSH PACK",
     "key_benefits": [
-      "Cleaner Hit: The folding tongue covers the lace area to create a uniform surface during ball contact.",
-      "Greater precision: The grip areas of the upper favor control of contact with the ball in passes, crosses and shots.",
-      "Stability in striking: The midfoot structure provides support to face shots and demanding actions with confidence.",
-      "Lightweight comfort: The soft and light construction of the upper promotes a comfortable feeling during the game.",
-      "Traction on artificial grass: The configuration of the sole favors secure support for accelerating, braking and changing direction."
+      "Clean striking surface: The fold-over tongue covers the laces for smooth contact with the ball.",
+      "Greater precision: Grip zones on the upper help with accurate passes, crosses and shots.",
+      "Stable strikes: Midfoot support helps you stay steady when shooting.",
+      "Lightweight comfort: The soft, light upper feels comfortable during play.",
+      "Artificial grass traction: The sole supports secure footing when accelerating, braking and turning."
     ],
     "technical_details": {
       "range": "Predator Pro FT",
       "sole_type": "AG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic Nanostrike Pro",
+      "adjustment": "Lace-up with fold-over tongue"
     }
   },
   "traction": "AG",

@@ -2,10 +2,10 @@
   "id": "HJ2146-100",
   "slug": "nike-phantom-6-low-elite-fg-white",
   "name": "Nike Phantom 6 Low Elite FG",
-  "model": "Phantom 6 Low Elite",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots for natural or artificial grass of the latest generation - white",
-    "tagline": "Lethal precision to decide each move",
-    "intro": "Nike Phantom 6 Low Elite FG football boots are designed for footballers who turn each touch into a goal opportunity. Their innovative instep with Gripknit technology provides accurate and uniform contact with the ball, while the Cyclone 360 plate allows for fast spins, explosive steering changes and decisive actions at the most demanding moments of the game. Ready to perform at the highest level on dry natural grass fields and state-of-the-art artificial surfaces.",
+    "subtitle": "White Nike Phantom 6 Low Elite FG football boots for firm natural grass and modern artificial grass.",
+    "tagline": "Sharp precision for decisive plays",
+    "intro": "The Nike Phantom 6 Low Elite FG is made for players who turn every touch into a chance. Its Gripknit upper gives precise, consistent contact with the ball, while the Cyclone 360 plate supports quick turns and sharp changes of direction. The FG sole is designed for grip on firm ground.",
     "collection": "NIKE BRIGHT LIGHTS PACK",
     "key_benefits": [
-      "Gripknit: Adherent surface that improves control and contact with the ball.",
-      "Cyclone 360: Circular traction pattern that favors rapid turns and explosive movements.",
-      "Elite Fit: Structure that fits the foot for greater comfort and stability.",
-      "FG sole: Designed to offer maximum traction on firm ground."
+      "Gripknit: A grippy surface helps improve control and ball contact.",
+      "Cyclone 360: The circular traction pattern supports quick turns and explosive movement.",
+      "Elite fit: The structure adapts to your foot for comfort and stability.",
+      "FG sole: Designed to provide grip on firm ground."
     ],
     "technical_details": {
       "range": "Phantom 6 Low Elite",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Synthetic Gripknit",
       "adjustment": "Lace-up"
     }
   },

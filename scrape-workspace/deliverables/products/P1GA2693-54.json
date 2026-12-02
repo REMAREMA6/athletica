@@ -2,10 +2,10 @@
   "id": "P1GA2693-54",
   "slug": "mizuno-morelia-neo-5-beta-elite-ag-white",
   "name": "Mizuno Morelia Neo 5 Beta Elite AG",
-  "model": "Morelia Neo 5 Beta Elite",
+  "model": "",
   "brand": "Mizuno",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Mizuno AG kangaroo fur football boots for artificial grass - white",
-    "tagline": "Lightness, stability and premium touch for artificial grass",
-    "intro": "The Mizuno Morelia Neo 5 Beta Elite AG have been designed for footballers who seek the perfect balance between speed, comfort and natural sensation with the ball in artificial grass fields. Its construction combines premium natural leather with state-of-the-art technical materials to offer precise fit and exceptional touch.",
+    "subtitle": "White Mizuno Morelia Neo 5 Beta Elite AG football boots with a kangaroo leather upper.",
+    "tagline": "Lightweight comfort and premium touch",
+    "intro": "The Mizuno Morelia Neo 5 Beta Elite AG is made for players who want speed, comfort and a natural feel on artificial grass. It combines premium natural leather with technical materials for a precise fit and a soft touch on the ball.",
     "collection": "PRISM WHITE PACK",
     "key_benefits": [
-      "Premium natural skin: Provides a smooth and precise touch in each contact with the ball.",
-      "Ultralight design: Approximately 210 grams to favor speed and agility.",
-      "Anatomical adjustment: Second skin sensation thanks to its engineered Fit structure.",
-      "Specialized AG sole: Optimised traction for state-of-the-art artificial grass."
+      "Premium natural leather: Gives a soft, precise feel with every touch.",
+      "Ultra-light build: Weighs about 210 grams to support speed and agility.",
+      "Anatomical fit: The Engineered Fit structure gives a close, second-skin feel.",
+      "Specialist AG sole: Designed for grip on modern artificial grass."
     ],
     "technical_details": {
       "range": "Morelia Neo 5 Beta Elite",
       "sole_type": "AG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Kangaroo leather and technical synthetic materials",
+      "adjustment": "Lace-up with Engineered Fit"
     }
   },
   "traction": "AG",

@@ -1,11 +1,11 @@
 {
   "id": "HJ2146-446",
-  "slug": "nike-phantom-6-low-elite-fg-azul-blanco",
+  "slug": "nike-phantom-6-low-elite-fg-blue-white",
   "name": "Nike Phantom 6 Low Elite FG",
-  "model": "Phantom 6 Low Elite",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue / White",
@@ -19,19 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots for natural or artificial grass of the latest generation - blue, white",
-    "tagline": "Precision touch with low profile",
-    "intro": "Nike Phantom 6 Low Elite FG offers accurate fit, immediate drive and technical materials designed for maximum performance on each play.",
+    "subtitle": "Blue and white Nike Phantom 6 Low Elite FG football boots for firm natural grass.",
+    "tagline": "Precise touch with a low-cut fit",
+    "intro": "The Nike Phantom 6 Low Elite FG is made for players who want precise control and freedom to move. Its Gripknit upper helps you make clean contact with the ball, while the low-cut shape supports quick movement. The FG studs are designed for grip and a responsive feel on firm natural grass.",
     "collection": "ATTACK PACK",
     "key_benefits": [
-      "Low Profile: Greater Freedom of Movement for Technical Players",
-      "Millimeter control: Optimised punching zone for precision",
-      "Professional Traction: FG Tacos for maximum response"
+      "Low-cut shape: Gives you freedom of movement for quick, technical play.",
+      "Precise control: The striking area is designed to support accurate ball contact.",
+      "Professional traction: FG studs provide grip and a responsive feel on firm ground."
     ],
     "technical_details": {
       "range": "Phantom 6 Low Elite",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Synthetic Gripknit",
       "adjustment": "Lace-up"
     }
   },

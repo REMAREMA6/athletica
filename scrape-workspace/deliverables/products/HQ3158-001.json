@@ -2,10 +2,10 @@
   "id": "HQ3158-001",
   "slug": "nike-tiempo-ligera-pro-fg-silver",
   "name": "Nike Tiempo Ligera Pro FG",
-  "model": "Tiempo Ligera Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Silver",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots for natural or artificial grass of the latest generation - silver",
-    "tagline": "Ligereza y control para dominar el juego",
-    "intro": "Nike Time Lightweight Pro FG football boots combine lightness and precision to offer total ball control in every action. Designed for players looking for comfort without giving up performance.",
+    "subtitle": "Silver Nike Tiempo Ligera Pro FG football boots for firm natural grass.",
+    "tagline": "Lightweight comfort and control",
+    "intro": "The Nike Tiempo Ligera Pro FG combines a lightweight build with a soft, precise feel on the ball. Its TechLeather upper adapts to your foot for natural comfort, while the conical FG studs support grip and agile movement on firm ground.",
     "collection": "",
     "key_benefits": [
-      "TechLeather: Ultra soft material that improves touch and accuracy.",
-      "Natural adjustment: Fits the foot without losing stability.",
-      "FG sole: Conical heels for versatile traction and agile movements.",
-      "Lightweight design: Sensation of speed without sacrificing control."
+      "TechLeather: Soft material helps improve touch and precision.",
+      "Natural fit: Adapts to your foot while keeping it stable.",
+      "FG sole: Conical studs provide versatile grip and support agile movement.",
+      "Lightweight design: Helps you move quickly without losing control."
     ],
     "technical_details": {
       "range": "Tiempo Ligera Pro",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Synthetic TechLeather",
       "adjustment": "Lace-up"
     }
   },

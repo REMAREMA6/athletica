@@ -2,10 +2,10 @@
   "id": "IF8507-101",
   "slug": "nike-mercurial-zoom-superfly-11-elite-fg-white",
   "name": "Nike Mercurial Zoom Superfly 11 Elite FG",
-  "model": "Mercurial Zoom Superfly 11 Elite",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots for natural or artificial grass of the latest generation - white",
-    "tagline": "Explosive speed to make a difference",
-    "intro": "The Nike Mercurial Zoom Superfly 11 Elite FG football boots are created for the fastest players on the field. The Air Zoom unit integrated in the forefoot and the ZoomX foam insole provide an explosive response with every acceleration, while the FlyWeave Ultra fabric offers a light and precise fit to maintain maximum control of the ball at high speed. Its FG sole is optimized to offer exceptional traction on dry natural grass and state-of-the-art artificial grass.",
+    "subtitle": "White Nike Mercurial Zoom Superfly 11 Elite FG football boots for dry natural grass and modern artificial grass.",
+    "tagline": "Explosive speed to make the difference",
+    "intro": "The Nike Mercurial Zoom Superfly 11 Elite FG is made for the fastest players on the pitch. The Air Zoom unit in the forefoot and responsive ZoomX foam help power each acceleration. The lightweight FlyWeave Ultra upper gives a close fit and good ball feel, while the FG sole is designed for grip on dry natural grass and modern artificial grass.",
     "collection": "NIKE BREAK'EM",
     "key_benefits": [
-      "Air Zoom: Reactive unit that boosts speed and improves response in each sprint.",
-      "ZoomX: Ultra-reactive foam insole that maximizes energy return.",
-      "FlyWeave Ultra: Lightweight fabric that provides a snug fit and excellent ball contact.",
-      "FG Sole: Designed to offer maximum traction on dry natural grass and latest generation artificial grass."
+      "Air Zoom: The responsive unit helps you accelerate and react quickly.",
+      "ZoomX: Responsive foam returns energy with every step.",
+      "FlyWeave Ultra: Lightweight material gives a close fit and clear ball feel.",
+      "FG sole: Designed for grip on dry natural grass and modern artificial grass."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 11 Elite",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Synthetic FlyWeave Ultra",
       "adjustment": "Lace-up"
     }
   },

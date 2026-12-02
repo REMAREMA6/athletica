@@ -1,11 +1,11 @@
 {
   "id": "IQ8139-900",
-  "slug": "nike-phantom-6-low-pro-ag-pro-blanco-rosa",
+  "slug": "nike-phantom-6-low-pro-ag-pro-pink-white",
   "name": "Nike Phantom 6 Low Pro AG-Pro",
-  "model": "Phantom 6 Low Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Pink",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG-PRO football boots for artificial grass - pink, white",
-    "tagline": "Professional precision to master artificial grass",
-    "intro": "The Nike Phantom 6 Low Pro AG-Pro are designed for footballers who seek maximum precision and control over state-of-the-art artificial grass fields. Its instep combines VNMSkin and Flyknit technologies, creating an adherent surface that improves contact with the ball and provides a closer and more natural feel in bargains, passes and shooting.",
+    "subtitle": "Pink and white Nike Phantom 6 Low Pro AG-PRO football boots for artificial grass.",
+    "tagline": "Professional precision on artificial grass",
+    "intro": "The Nike Phantom 6 Low Pro AG-PRO is made for players who want control and accuracy on modern artificial grass. Its VNMSkin and Flyknit upper creates a grippy surface that helps with close control, passing and shooting. The low-profile shape supports natural movement and a close feel on the ball.",
     "collection": "BREAKOUT PACK (WC26)",
     "key_benefits": [
-      "VNMSkin: Adherent surface to improve control and accuracy.",
-      "Flyknit: Light, adaptable fit that brings your foot closer to the ball.",
-      "AG-Pro: Specific traction for artificial turf fields.",
-      "Low profile: Greater freedom of movement and natural feel."
+      "VNMSkin: A grippy surface helps improve control and accuracy.",
+      "Flyknit: A light, flexible fit brings your foot closer to the ball.",
+      "AG-PRO: The sole is designed for artificial grass pitches.",
+      "Low profile: Supports natural movement and a close feel on the ball."
     ],
     "technical_details": {
       "range": "Phantom 6 Low Pro",
       "sole_type": "AG-PRO",
-      "upper_material": "",
+      "upper_material": "Flyknit with VNMSkin coating",
       "adjustment": "Lace-up"
     }
   },

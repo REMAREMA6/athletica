@@ -2,10 +2,10 @@
   "id": "IH4707",
   "slug": "adidas-predator-elite-ft-ag-white",
   "name": "adidas Predator Elite FT AG",
-  "model": "Predator Elite FT",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "adidas AG Artificial Turf Tongue Football Boots - White",
-    "tagline": "Total precision to master artificial grass",
-    "intro": "The adidas Predator Elite FT AG are designed for soccer players looking for maximum control on artificial grass fields. Its iconic Fold-Over tongue, NanoStrike+ upper and specific AG sole offer precise striking, optimized traction and exceptional stability throughout the match.",
+    "subtitle": "White adidas Predator Elite FT AG football boots for artificial grass, with a fold-over tongue.",
+    "tagline": "Total precision on artificial grass",
+    "intro": "The adidas Predator Elite FT AG is made for players who want maximum control on artificial grass. Its classic Fold-Over tongue and NanoStrike+ upper support clean, accurate strikes, while the AG sole is designed for grip and lower pressure on synthetic pitches. PowerSpine and StrikeFrame add stability through the midfoot and a responsive feel.",
     "collection": "CHAOS VS CONTROL",
     "key_benefits": [
-      "Fold-Over Tongue: The classic Predator tongue provides a cleaner, more precise hitting surface.",
-      "NanoStrike+: Upper with integrated rubber elements that improve control and precision of hitting.",
-      "AG Sole: Specific stud configuration to maximize traction and reduce pressure on artificial grass.",
-      "PowerSpine + StrikeFrame: Lightweight chassis that provides stability in the midfoot and maximum reactivity in every action."
+      "Fold-Over tongue: Creates a cleaner, more precise striking surface.",
+      "NanoStrike+: Integrated rubber elements on the upper help improve control and shooting accuracy.",
+      "AG sole: The stud layout is designed for grip while helping reduce pressure on artificial grass.",
+      "PowerSpine and StrikeFrame: A lightweight chassis supports midfoot stability and a quick response."
     ],
     "technical_details": {
       "range": "Predator Elite FT",
       "sole_type": "AG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic NanoStrike+",
+      "adjustment": "Lace-up with Fold-Over tongue"
     }
   },
   "traction": "AG",

@@ -2,10 +2,10 @@
   "id": "IX7935-900",
   "slug": "nike-phantom-6-low-elite-ag-pro-nu4-blue",
   "name": "Nike Phantom 6 Low Elite AG-PRO NU4",
-  "model": "Phantom 6 Low Elite NU4",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG-PRO football boots for artificial grass - light blue",
-    "tagline": "Absolute precision and control to master artificial grass",
-    "intro": "Nike Phantom 6 Low Elite AG-PRO NU4 football boots are designed for footballers who seek maximum precision, control and agility on artificial grass surfaces. Their revolutionary Nike Gripknit technology provides an adherent surface that favors contact with the ball to run passes, bargains and shots with confidence, while the new structure offers a more natural fit and increased sensitivity in the hit area. The AG-PRO sole combines conical heels with the Nike Cyclone 360 traction pattern to facilitate fast spins and precise direction changes during the game.",
+    "subtitle": "Light blue Nike Phantom 6 Low Elite AG-PRO NU4 football boots for artificial grass.",
+    "tagline": "Precise control on artificial grass",
+    "intro": "The Nike Phantom 6 Low Elite AG-PRO NU4 is made for players who want control, accuracy and agility on artificial grass. Its grippy upper helps you make clean passes, dribble with confidence and take accurate shots in dry or wet conditions. The updated shape gives a natural fit, while the AG-PRO sole combines conical studs with Nike Cyclone 360 traction for quick, controlled turns.",
     "collection": "NIKE UNITED 4 PACK",
     "key_benefits": [
-      "Accuracy in each hit: The upper's adherent surface favors a clean and controlled contact with the ball to execute shots and passes with greater confidence.",
-      "Control in any condition: The texture of the top maintains a reliable grip on the ball both in dry and wet conditions to respond safely during play.",
-      "More natural fit: The new structure adapts to the shape of the foot, especially on the toe, to provide a comfortable feel and improve contact with the ball.",
-      "Agility in the cuts: The traction configuration favors fast and stable turns to change direction accurately and outpace the defenders.",
-      "Artificial turf traction: The tacos distribution provides grip and stability during accelerations, braking and explosive movements on synthetic surfaces."
+      "Accurate strikes: The grippy upper helps you make clean, controlled contact with the ball.",
+      "Control in all conditions: The upper keeps its grip on the ball in dry and wet weather.",
+      "Natural fit: The updated shape adapts to your foot, especially around the toe.",
+      "Agile turns: The traction pattern supports quick, stable changes of direction.",
+      "Artificial grass grip: The stud layout supports grip and stability when accelerating, stopping and moving quickly."
     ],
     "technical_details": {
       "range": "Phantom 6 Low Elite AG-PRO NU4",
       "sole_type": "AG-PRO",
-      "upper_material": "",
+      "upper_material": "Nike Gripknit",
       "adjustment": "Lace-up"
     }
   },

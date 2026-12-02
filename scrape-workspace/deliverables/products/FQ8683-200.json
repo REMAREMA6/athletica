@@ -1,11 +1,11 @@
 {
   "id": "FQ8683-200",
-  "slug": "nike-mercurial-zoom-vapor-16-elite-km-fg-marron",
+  "slug": "nike-mercurial-zoom-vapor-16-elite-km-fg-brown",
   "name": "Nike Mercurial Zoom Vapor 16 Elite KM FG",
-  "model": "Mercurial Zoom Vapor 16 Elite KM",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Brown",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots for natural or artificial grass of the latest generation from Kylian Mbappé - brown",
-    "tagline": "Maximum expression of speed",
-    "intro": "The Nike Mercurial Zoom Vapor 16 Elite KM FG represent the highest level of performance within the Mercurial line. Designed for speed-obsessed players, they incorporate a 3/4 Air Zoom unit that provides an explosive drive sensation on each stride. Inspired by Kylian Mbappé, they are designed for players who live off the score, acceleration and definition in the last third.",
+    "subtitle": "Brown Nike Mercurial Zoom Vapor 16 Elite KM FG football boots for firm natural grass, inspired by Kylian Mbappé.",
+    "tagline": "Elite speed for decisive players",
+    "intro": "The Nike Mercurial Zoom Vapor 16 Elite KM FG is made for players who build their game around speed. Its three-quarter-length Air Zoom unit gives a propulsive feel with every stride, while the Gripknit upper helps you keep control in dry and wet conditions. The lightweight Flyknit construction wraps around your foot for a close fit.",
     "collection": "KYLIAN MBAPPÉ PACK",
     "key_benefits": [
-      "Elite Propulsion: 3/4 Air Zoom unit that maximizes energy return and reactivity.",
-      "Exceptional touch: Upper with Gripknit technology that offers grip and precision in dry and wet.",
-      "Sock fit: Flyknit construction that wraps the foot for a total connection.",
-      "Explosive Traction: FG plate with wavy pattern and Chevron tacos for fulminating rhythm changes.",
-      "Designed for fast players: Ideal for extremes and fronts that constantly attack spaces."
+      "Elite propulsion: The three-quarter-length Air Zoom unit adds a responsive feel to every stride.",
+      "Exceptional touch: Gripknit gives you grip and precise control in dry and wet conditions.",
+      "Sock-like fit: Flyknit wraps around your foot for a close, secure feel.",
+      "Explosive traction: The FG plate and Chevron studs support quick changes of pace and direction.",
+      "Made for fast players: Designed for wide players and forwards who attack open space."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Vapor 16 Elite KM",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Synthetic Gripknit with Flyknit construction",
       "adjustment": "Lace-up"
     }
   },

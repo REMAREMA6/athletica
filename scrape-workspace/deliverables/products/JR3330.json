@@ -2,10 +2,10 @@
   "id": "JR3330",
   "slug": "adidas-predator-club-ft-fg-mg-black",
   "name": "adidas Predator Club FT FG/MG",
-  "model": "Predator Club FT /MG",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas FG/MG Turf Football Boots with Tongue - Black",
-    "tagline": "Get started with control and confidence",
-    "intro": "The Predator Club FT FG/MG are perfect for your first matches. Good fit, improved control and comfortable design.",
+    "subtitle": "Black adidas Predator Club FT FG/MG football boots with a fold-over tongue for natural and artificial grass.",
+    "tagline": "Start playing with control and confidence",
+    "intro": "The adidas Predator Club FT FG/MG is made for players who are learning the game and want a comfortable fit with better ball control. Its CONTROLZONE striking area adds texture to help with accuracy, while the fold-over tongue keeps the classic Predator style. The multi-surface sole is designed for natural and artificial grass.",
     "collection": "IMMORTAL DNA BLACK PACK",
     "key_benefits": [
-      "Improved hitting zone: CONTROLZONE for greater precision.",
-      "Lace-up design: Customizable and comfortable fit.",
-      "Multisole: Versatility for natural or artificial grass."
+      "Improved striking area: CONTROLZONE texture helps you make more accurate contact with the ball.",
+      "Lace-up design: Lets you adjust the fit for comfort and support.",
+      "Multi-surface sole: Designed for use on natural and artificial grass."
     ],
     "technical_details": {
       "range": "Predator Club FT FG/MG",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/MG",
+      "upper_material": "Synthetic",
+      "adjustment": "Lace-up with fold-over tongue"
     }
   },
   "traction": "FG",

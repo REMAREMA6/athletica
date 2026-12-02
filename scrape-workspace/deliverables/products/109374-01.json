@@ -2,10 +2,10 @@
   "id": "109374-01",
   "slug": "puma-future-9-ultimate-fg-white",
   "name": "Puma Future 9 Ultimate FG",
-  "model": "Future 9 Ultimate",
+  "model": "",
   "brand": "Puma",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Puma FG football boots with ankle support for natural or artificial grass of the latest generation - white",
-    "tagline": "Professional-level creativity and precision",
-    "intro": "The Puma Future 9 Ultimate FG is created to receive between the lines, turn freely and find the pass that breaks the defense. Its professional construction offers an adaptable fit and precise control to decide the most demanding actions.",
+    "subtitle": "White Puma Future 9 Ultimate FG football boots for natural and modern artificial grass.",
+    "tagline": "Professional creativity and precise control",
+    "intro": "The Puma Future 9 Ultimate FG is made for creative players who want to turn, move freely and find passes between the lines. Its FUZIONFIT upper wraps around your foot for support without limiting movement. GripControl Pro and 3D grip zones help with ball control, while the FLEXGILITY sole supports quick turns and multi-directional movement.",
     "collection": "WHITE PACK",
     "key_benefits": [
-      "Adaptive fit: The upper wraps the foot like a second skin to offer support without limiting freedom of movement.",
-      "Control with confidence: 3D grip zones promote precision during passing, dribbling and finishing.",
-      "Agility in all directions: The sole facilitates quick turns, pivots and changes of direction.",
-      "Cushioned touch: The upper construction softens contact with the ball and maintains a natural feel.",
-      "Design with recycled materials: The upper is made with at least 20% recycled materials."
+      "Adaptable fit: The upper wraps around your foot for support and freedom to move.",
+      "Confident control: 3D grip zones help you pass, dribble and shoot with precision.",
+      "Multi-directional agility: The sole supports quick turns, pivots and changes of direction.",
+      "Cushioned touch: The upper softens contact with the ball while keeping a natural feel.",
+      "Recycled materials: The upper contains at least 20% recycled materials."
     ],
     "technical_details": {
       "range": "Future 9 Ultimate",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic FUZIONFIT",
+      "adjustment": "Lace-up with integrated ankle collar"
     }
   },
   "traction": "FG",

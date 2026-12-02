@@ -119,7 +119,7 @@ Every product starts as not done. Update this table after each product.
 
 | Category | Total | Done | Left |
 |---|---:|---:|---:|
-| Boots | 2,903 | 267 | 2,636 |
+| Boots | 2,903 | 287 | 2,616 |
 | Jerseys | 2,341 | 0 | 2,341 |
 | Apparel | 1,634 | 0 | 1,634 |
 | Accessories | 1,389 | 0 | 1,389 |
@@ -130,7 +130,7 @@ Every product starts as not done. Update this table after each product.
 | Clothing | 132 | 0 | 132 |
 | Shin Guards | 114 | 0 | 114 |
 | Indoor Shoes | 108 | 1 | 107 |
-| **Total** | **9,786** | **268** | **9,518** |
+| **Total** | **9,786** | **288** | **9,498** |
 
 Done-list: `scrape-workspace/plans/product-rewrite-done.txt` — one product file per line.
 

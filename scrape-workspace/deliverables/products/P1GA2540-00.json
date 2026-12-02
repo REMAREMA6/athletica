@@ -2,10 +2,10 @@
   "id": "P1GA2540-00",
   "slug": "mizuno-morelia-neo-4-beta-japan-fg-black",
   "name": "Mizuno Morelia Neo 4 Beta Japan FG",
-  "model": "Morelia Neo 4 Beta Japan",
+  "model": "",
   "brand": "Mizuno",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Mizuno FG kangaroo fur football boots for natural or artificial grass of the latest generation - black",
-    "tagline": "Japanese design, world precision",
-    "intro": "Mizuno technical boots made with premium kangaroo leather for maximum performance.",
+    "subtitle": "Black Mizuno Morelia Neo 4 Beta Japan FG football boots with a premium kangaroo leather upper.",
+    "tagline": "Japanese design and natural precision",
+    "intro": "The Mizuno Morelia Neo 4 Beta Japan FG is made for players who want a natural feel on the ball and a close fit. Its premium kangaroo leather upper gives a soft touch, while the adaptable materials wrap around your foot. The FG sole is designed for grip on firm natural grass.",
     "collection": "SHADOW GEM PACK",
     "key_benefits": [
-      "Natural touch: The skin cut offers a superior feel to the contact with the ball",
-      "Total stability: Optimized sole for firm grass that improves every stride",
-      "Custom adjustment: Technical materials that fit perfectly to the foot"
+      "Natural touch: The leather upper gives a soft, direct feel on the ball.",
+      "Stable movement: The sole is designed for firm natural grass and supports each stride.",
+      "Custom fit: Technical materials adapt to your foot for a close, secure feel."
     ],
     "technical_details": {
       "range": "Morelia Neo 4 Beta Japan",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Premium kangaroo leather",
+      "adjustment": "Lace-up with Barefoot Knit NEO"
     }
   },
   "traction": "FG",

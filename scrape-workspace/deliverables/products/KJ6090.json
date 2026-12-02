@@ -1,11 +1,11 @@
 {
   "id": "KJ6090",
-  "slug": "adidas-f50-hyperfast-elite-ll-ag-blanco-rosa",
+  "slug": "adidas-f50-hyperfast-elite-ll-ag-white-pink",
   "name": "adidas F50 Hyperfast Elite LL AG",
-  "model": "F50 Hyperfast Elite LL",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Pink",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas AG football boots for artificial grass - white, pink",
-    "tagline": "Absolute speed without laces to dominate artificial grass",
-    "intro": "The adidas F50 Hyperfast Elite LL AG are designed for players looking for maximum speed with a cordless fit. Its ultra-light construction and latest generation adidas technologies offer clean contact with the ball, exceptional stability and explosive acceleration on artificial turf.",
+    "subtitle": "White and pink adidas F50 Hyperfast Elite LL AG laceless football boots for artificial grass.",
+    "tagline": "Unmatched speed without laces",
+    "intro": "The adidas F50 Hyperfast Elite LL AG is made for players who want speed and a laceless fit on artificial grass. Its lightweight build gives you a clean striking surface, while the boot is designed to support stability, grip and quick acceleration on synthetic pitches.",
     "collection": "CHAOS VS CONTROL",
     "key_benefits": [
-      "Layless design: Totally clean punching surface for more precise contact with the ball.",
-      "Explosive speed: Ultralight construction designed to speed up and change pace at maximum speed.",
-      "Specific Traction AG: Optimized tacos configuration to provide stability and grip on artificial turf.",
-      "Enveloping fit: Design that fits the foot to provide a feeling of maximum grip.",
-      "Comfort throughout the game: Premium materials that maintain performance from the first to the last minute."
+      "Laceless design: Creates a smooth striking surface for cleaner contact with the ball.",
+      "Explosive speed: A lightweight build supports quick acceleration and changes of pace.",
+      "AG traction: The stud layout is designed for grip and stability on artificial grass.",
+      "Close fit: The boot wraps around your foot for a secure feel.",
+      "All-game comfort: Premium materials are designed to stay comfortable throughout the match."
     ],
     "technical_details": {
       "range": "F50 Hyperfast Elite LL",
       "sole_type": "AG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic Haloskin+",
+      "adjustment": "Laceless"
     }
   },
   "traction": "AG",

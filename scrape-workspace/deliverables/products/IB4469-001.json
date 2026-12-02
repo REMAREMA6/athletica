@@ -2,10 +2,10 @@
   "id": "IB4469-001",
   "slug": "nike-tiempo-maestro-elite-ag-pro-black",
   "name": "Nike Tiempo Maestro Elite AG-PRO",
-  "model": "Tiempo Maestro Elite",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG-PRO football boots for artificial grass - black",
-    "tagline": "Absolute control to dominate the game",
-    "intro": "The Nike Tiempo Maestro Elite AG-PRO football boots are designed for footballers who base their game on precision, control and elegance with the ball. Its innovative TECHLEATHER material offers a soft touch, while the Maestro360 plate optimizes stability and comfort throughout the match. Its AG-PRO sole has been developed specifically for next-generation artificial grass fields.",
+    "subtitle": "Black Nike Tiempo Maestro Elite AG-PRO football boots for artificial grass.",
+    "tagline": "Full control of the game",
+    "intro": "The Nike Tiempo Maestro Elite AG-PRO is made for players who value accuracy, control and a clean feel on the ball. The soft TECHLEATHER upper helps with touch, while the Maestro360 plate supports a stable, comfortable fit. The AG-PRO sole is designed for modern artificial grass pitches.",
     "collection": "BLACK PACK",
     "key_benefits": [
-      "TECHLEATHER: Ultra-soft premium material that improves control and precision in every contact.",
-      "Maestro360 Plate: Anatomical fit that wraps the foot for a glove-like feel.",
-      "AG-PRO Sole: Designed to maximize traction on artificial grass.",
-      "Optimized hollow studs: They promote stability and quick changes of pace."
+      "TECHLEATHER: Soft material helps improve control and accuracy with every touch.",
+      "Maestro360 plate: Wraps around the foot for a close, glove-like fit.",
+      "AG-PRO sole: Designed to provide grip on artificial grass.",
+      "Hollow studs: Support stability and quick changes of pace."
     ],
     "technical_details": {
       "range": "Tiempo Maestro Elite",
       "sole_type": "AG-PRO",
-      "upper_material": "",
+      "upper_material": "Synthetic TECHLEATHER",
       "adjustment": "Lace-up"
     }
   },

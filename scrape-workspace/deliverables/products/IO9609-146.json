@@ -2,10 +2,10 @@
   "id": "IO9609-146",
   "slug": "nike-tiempo-ligera-pro-ag-white",
   "name": "Nike Tiempo Ligera Pro AG",
-  "model": "Tiempo Ligera Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG football boots for artificial grass - white",
-    "tagline": "Designed to stand out on artificial grass",
-    "intro": "The Nike Tiempo Lightera Pro AG offers an ideal combination of lightness, control and fit adapted to artificial surfaces. Inspired by players who prioritize precise touch and pass in dense areas of the field, these boots are perfect for setting the pace from behind.",
+    "subtitle": "White Nike Tiempo Ligera Pro AG football boots for artificial grass.",
+    "tagline": "Precise touch and comfort on artificial grass",
+    "intro": "The Nike Tiempo Ligera Pro AG is made for players who value a soft touch and accurate passing. Its lightweight synthetic upper helps you keep control of the ball, while the AG sole is designed for grip on artificial grass. The padded interior supports comfort during long sessions.",
     "collection": "ATTACK PACK",
     "key_benefits": [
-      "Precise touch: Lightweight material that favors a clean contact with the ball.",
-      "Optimised traction: AG sole specially designed for artificial grass.",
-      "Durable comfort: Safe fit with padded feel inside.",
-      "Strategic Lightness: Reduce weight without compromising control."
+      "Precise touch: The lightweight upper helps you make clean contact with the ball.",
+      "Optimised traction: The AG sole is designed for artificial grass.",
+      "Lasting comfort: A secure fit and padded interior help keep your feet comfortable.",
+      "Lightweight build: Reduces weight while helping you stay in control."
     ],
     "technical_details": {
       "range": "Tiempo Ligera Pro",
       "sole_type": "AG",
-      "upper_material": "",
+      "upper_material": "Synthetic TechLeather",
       "adjustment": "Lace-up"
     }
   },

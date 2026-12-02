@@ -1,11 +1,11 @@
 {
   "id": "FQ1456-300",
-  "slug": "nike-mercurial-zoom-superfly-10-academy-fg-mg-amarillo-verde",
+  "slug": "nike-mercurial-zoom-superfly-10-academy-fg-mg-yellow-green",
   "name": "Nike Mercurial Zoom Superfly 10 Academy FG/MG",
-  "model": "Mercurial Zoom Superfly 10 Academy /MG",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Yellow / Green",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG/MG anklet boots for artificial grass - light green",
-    "tagline": "Explosion of speed and power",
-    "intro": "The new Mercurial are designed for players who lose their balance in the race.",
+    "subtitle": "Yellow and green Nike Mercurial Zoom Superfly 10 Academy FG/MG football boots for natural and artificial grass.",
+    "tagline": "Explosive speed on different surfaces",
+    "intro": "The Nike Mercurial Zoom Superfly 10 Academy FG/MG is made for players who use speed to get past opponents. Its lightweight build and wraparound fit support quick movement, while Zoom Air cushioning helps with explosive push-offs. The FG/MG sole is designed for use on natural and artificial grass.",
     "collection": "MAX VOLTAGE PACK",
     "key_benefits": [
-      "Explosive speed: Aerodynamic design that favors unmarking",
-      "All-wheel drive: Plates adapted to each surface",
-      "Snug fit: Wrap-around construction that follows your every movement",
-      "Eye-catching design: Fluorescent color that does not go unnoticed"
+      "Explosive speed: The streamlined design supports fast runs into open space.",
+      "Reliable traction: The sole is designed to provide grip on different playing surfaces.",
+      "Close fit: The wraparound construction moves with your foot.",
+      "Bold colour: The bright yellow and green design stands out on the pitch."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 10 Academy FG/MG",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/MG",
+      "upper_material": "Synthetic",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "FG",

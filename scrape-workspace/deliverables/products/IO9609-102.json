@@ -2,10 +2,10 @@
   "id": "IO9609-102",
   "slug": "nike-tiempo-ligera-pro-ag-white",
   "name": "Nike Tiempo Ligera Pro AG",
-  "model": "Tiempo Ligera Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG football boots for artificial grass - white",
-    "tagline": "Control y comodidad para dominar cada jugada",
-    "intro": "Nike Tiempo Lightweight Pro AG football boots are designed for players who are looking for a precise touch and a sense of comfort on artificial grass fields. Their top incorporates the innovative, soft and adaptable Techleather material, which improves contact with the ball and provides an ideal fit. Light construction and the traditional plate complete ensure stability and security in each movement, while the AG configuration optimizes traction on state-of-the-art synthetic surfaces.",
+    "subtitle": "White Nike Tiempo Ligera Pro AG football boots for artificial grass.",
+    "tagline": "Control and comfort in every play",
+    "intro": "The Nike Tiempo Ligera Pro AG is made for players who want a precise touch and a comfortable feel on artificial grass. Its soft, flexible Techleather upper helps with ball control and gives a close fit. The lightweight build and full-length plate support stability, while the AG sole is designed for grip on modern synthetic pitches.",
     "collection": "NIKE BRIGHT LIGHTS PACK",
     "key_benefits": [
-      "Techleather: Soft and adaptable material for better ball control.",
-      "Comfortable fit: Fits the foot without losing stability during play.",
-      "AG sole: Designed to offer excellent traction on artificial grass.",
-      "Light construction: Promotes mobility and rapid pace changes."
+      "Techleather: Soft, flexible material helps improve ball control.",
+      "Comfortable fit: Adapts to your foot while keeping it stable during play.",
+      "AG sole: Designed to provide grip on artificial grass.",
+      "Lightweight build: Supports quick movement and changes of pace."
     ],
     "technical_details": {
       "range": "Tiempo Ligera Pro",
       "sole_type": "AG",
-      "upper_material": "",
+      "upper_material": "Synthetic Techleather",
       "adjustment": "Lace-up"
     }
   },

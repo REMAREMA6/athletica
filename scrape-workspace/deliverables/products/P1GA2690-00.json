@@ -2,10 +2,10 @@
   "id": "P1GA2690-00",
   "slug": "mizuno-morelia-neo-5-beta-japan-fg-black",
   "name": "Mizuno Morelia Neo 5 Beta Japan FG",
-  "model": "Morelia Neo 5 Beta Japan",
+  "model": "",
   "brand": "Mizuno",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Mizuno FG kangaroo fur football boots for natural or artificial grass of the latest generation - black",
-    "tagline": "La excelencia japonesa llevada al siguiente nivel",
-    "intro": "The Mizuno Morelia Neo 5 Beta Japan FG represent the maximum expression of Japanese craftsmanship applied to modern football. Designed for footballers looking for a natural touch with the ball, they combine exquisite kangaroo skin with technical innovations that reduce weight without compromising stability. Made in Japan with the highest quality standards, they are designed for demanding players who prioritize speed, accuracy and absolute comfort.",
+    "subtitle": "Black Mizuno Morelia Neo 5 Beta Japan FG football boots with a kangaroo leather upper.",
+    "tagline": "Japanese craftsmanship and a natural touch",
+    "intro": "The Mizuno Morelia Neo 5 Beta Japan FG combines Japanese craftsmanship with a lightweight, modern design. Its premium kangaroo leather upper gives a soft, natural feel on the ball and adapts to your foot. At about 205 grams, it is built for players who want speed, precision and a close fit.",
     "collection": "BRIGHT BLACK PACK",
     "key_benefits": [
-      "Premium kangaroo skin: Maximum softness, adjustment and sensitivity in contact with the ball.",
-      "Japanese manufacture: Artisanal finishes of maximum quality and performance.",
-      "Peso ultraligero: Aproximadamente 205 gramos para favorecer la velocidad.",
-      "Second skin fit: Optimized design for a natural adaptation to the foot."
+      "Premium kangaroo leather: Gives a soft feel and helps the boot adapt to your foot.",
+      "Made in Japan: Crafted with care and attention to detail.",
+      "Ultra-lightweight: Weighs about 205 grams to support fast movement.",
+      "Second-skin fit: The anatomical shape follows your foot for a natural feel."
     ],
     "technical_details": {
       "range": "Morelia Neo 5 Beta Japan",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Premium kangaroo leather and technical synthetic materials",
+      "adjustment": "Lace-up with Engineered Fit Last NEO"
     }
   },
   "traction": "FG",

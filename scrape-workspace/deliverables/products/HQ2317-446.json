@@ -1,11 +1,11 @@
 {
   "id": "HQ2317-446",
-  "slug": "nike-phantom-6-low-pro-ag-pro-azul-blanco",
+  "slug": "nike-phantom-6-low-pro-ag-pro-blue-white",
   "name": "Nike Phantom 6 Low Pro AG-PRO",
-  "model": "Phantom 6 Low Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue / White",
@@ -19,19 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG-PRO football boots for artificial grass - blue, white",
-    "tagline": "Professional traction for artificial surfaces",
-    "intro": "Nike Phantom 6 Low Pro AG-PRO combines adjustment, accuracy and stability for players looking to control every action of the game. Technology and design at the service of technical performance.",
+    "subtitle": "Blue and white Nike Phantom 6 Low Pro AG-PRO football boots for artificial grass.",
+    "tagline": "Pro-level grip on artificial grass",
+    "intro": "The Nike Phantom 6 Low Pro AG-PRO combines a comfortable fit, precision and stability for players who want control on artificial grass. Its lightweight feel and responsive sole support quick movement, while the Flyknit upper adapts to your foot for a close fit.",
     "collection": "ATTACK PACK",
     "key_benefits": [
-      "AG-PRO Traction: Designed for artificial surfaces with optimal tacos distribution",
-      "Comfortable fit: Ergonomic design that adapts to the foot without pressure points",
-      "Reactivity: Light feel and reactive sole for continuous sprints"
+      "AG-PRO traction: The stud layout is designed for artificial grass.",
+      "Comfortable fit: The shape adapts to your foot without pressure points.",
+      "Responsive feel: A lightweight build and reactive sole support repeated sprints."
     ],
     "technical_details": {
       "range": "Phantom 6 Low Pro",
       "sole_type": "AG-PRO",
-      "upper_material": "",
+      "upper_material": "Synthetic Flyknit",
       "adjustment": "Lace-up"
     }
   },

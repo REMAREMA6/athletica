@@ -2,10 +2,10 @@
   "id": "IM2514-102",
   "slug": "nike-mercurial-zoom-superfly-11-elite-sg-pro-white",
   "name": "Nike Mercurial Zoom Superfly 11 Elite SG-PRO",
-  "model": "Mercurial Zoom Superfly 11 Elite",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike SG-PRO soft natural grass football boots - white",
-    "tagline": "Explosive speed on the most demanding terrain",
-    "intro": "The Nike Mercurial Zoom Superfly 11 Elite SG-PRO football boots are created for footballers who want to make a difference even on soft natural grass. They incorporate the Air Zoom unit in the forefoot and the ZoomX reactive foam, offering explosive acceleration and exceptional energy return. The FlyWeave Ultra fabric provides a firm, lightweight fit, while the SG-PRO sole ensures outstanding traction on wet fields to maintain maximum speed in any situation.",
+    "subtitle": "White Nike Mercurial Zoom Superfly 11 Elite SG-PRO football boots for soft natural grass.",
+    "tagline": "Explosive speed on demanding pitches",
+    "intro": "The Nike Mercurial Zoom Superfly 11 Elite SG-PRO is made for fast players who need acceleration and grip on soft natural grass. Air Zoom cushioning and ZoomX foam give a responsive feel with every step, while the lightweight FlyWeave Ultra upper supports a close fit. The SG-PRO sole uses metal studs for traction on soft, wet pitches.",
     "collection": "NIKE BRIGHT LIGHTS PACK",
     "key_benefits": [
-      "Air Zoom: Reactive unit that improves acceleration and response in the race.",
-      "ZoomX: High energy return foam to power every stride.",
-      "FlyWeave Ultra: Lightweight, tight fit that maximizes ball contact.",
-      "SG-PRO Sole: Designed to offer excellent traction on soft natural grass."
+      "Air Zoom: The responsive unit helps improve acceleration and running response.",
+      "ZoomX: Lightweight foam returns energy with every stride.",
+      "FlyWeave Ultra: Technical fabric gives a light, close fit and precise ball feel.",
+      "SG-PRO sole: Metal studs are designed for grip on soft natural grass."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 11 Elite SG-PRO",
-      "sole_type": "SG",
-      "upper_material": "",
+      "sole_type": "SG-PRO",
+      "upper_material": "Synthetic FlyWeave Ultra",
       "adjustment": "Lace-up"
     }
   },

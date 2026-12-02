@@ -2,10 +2,10 @@
   "id": "IQ8240-900",
   "slug": "nike-tiempo-maestro-elite-fg-nu4-blue",
   "name": "Nike Tiempo Maestro Elite FG NU4",
-  "model": "Tiempo Maestro Elite NU4",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots for natural or artificial grass of the latest generation - light blue",
-    "tagline": "Control absoluto y tacto excepcional para dominar cada jugada",
-    "intro": "Nike Time Master Elite FG NU4 football boots are designed for footballers who seek maximum sensitivity, control and comfort in each action. Their revolutionary TechLeather material provides an extremely smooth and uniform touch on the ball, even in wet conditions, while its construction adapts to the shape of the foot to offer a natural and safe fit. The Master360 flexible plate promotes freedom of movement and improves the feel of holding, while the tacos configuration provides traction to perform accelerations, braking and direction changes with confidence.",
+    "subtitle": "Light blue Nike Tiempo Maestro Elite FG NU4 football boots with a TechLeather upper.",
+    "tagline": "Natural touch and control in every play",
+    "intro": "The Nike Tiempo Maestro Elite FG NU4 is made for players who want a soft touch, control and comfort. Its TechLeather upper gives a smooth, consistent feel on the ball in dry and wet conditions. The flexible Maestro360 plate moves with your foot, while the stud layout supports acceleration, braking and quick changes of direction.",
     "collection": "NIKE UNITED 4 PACK",
     "key_benefits": [
-      "Exceptional touch: The soft surface of the upper favors a natural and uniform contact with the ball to execute controls, passes and haggling with maximum sensitivity.",
-      "Control in any condition: The construction of the upper part maintains a consistent sense of contact with the ball in both dry and wet conditions.",
-      "Natural and comfortable fit: Flexible material adapts to the shape of the foot to provide an enveloping and comfortable feel during play.",
-      "Greater freedom of movement: The flexible structure of the sole accompanies the natural movements of the foot to facilitate dynamic supports and changes of direction.",
-      "Multidirectional traction: The combination of elongated and conical heels favors accelerations, braking and rapid turns to maintain control at decisive moments."
+      "Exceptional touch: The soft upper gives a natural, even feel on the ball.",
+      "Control in all conditions: The upper keeps its feel on the ball in dry and wet weather.",
+      "Natural, comfortable fit: Flexible material adapts to your foot for a close fit.",
+      "Freedom to move: The flexible sole supports natural foot movement and quick turns.",
+      "Multi-directional traction: A mix of longer and conical studs supports acceleration, braking and quick turns."
     ],
     "technical_details": {
       "range": "Tiempo Maestro Elite FG NU4",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Synthetic TechLeather",
       "adjustment": "Lace-up"
     }
   },

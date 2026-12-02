@@ -2,10 +2,10 @@
   "id": "IQ7696-900",
   "slug": "nike-mercurial-superfly-11-academy-fg-mg-nu4-blue",
   "name": "Nike Mercurial Superfly 11 Academy FG/MG NU4",
-  "model": "Mercurial Superfly 11 Academy /MG NU4",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG/MG anklet boots for artificial grass - light blue",
-    "tagline": "Explosive speed and fastening to dominate each race",
-    "intro": "Nike Mercurial Superfly 11 Academy FG/MG NU4 football boots are designed for footballers looking for speed, lightness and safety in each movement. Its NikeSkin top provides close contact with the ball to favor control during maximum speed bargains, while the Dynamic Fit high neck offers a firm and comfortable hold around the ankle. The lightweight plate incorporates a tacos configuration prepared to facilitate rapid accelerations and rhythm changes on natural and synthetic surfaces.",
+    "subtitle": "Blue Nike Mercurial Superfly 11 Academy FG/MG NU4 football boots for natural and artificial grass.",
+    "tagline": "Explosive speed and support for every run",
+    "intro": "The Nike Mercurial Superfly 11 Academy FG/MG NU4 is made for players who want speed, lightness and a secure fit. Its NikeSkin upper keeps your foot close to the ball for control during fast dribbles. The high Dynamic Fit collar wraps around the ankle, while the lightweight plate and stud layout support quick acceleration and changes of pace on natural and synthetic surfaces.",
     "collection": "NIKE UNITED 4 PACK",
     "key_benefits": [
-      "Explosive acceleration: Light construction and sole configuration favor quick start to overcome defenders in open spaces.",
-      "Maximum speed control: The soft and light surface of the upper brings the foot closer to the ball to facilitate precise bargains, conductions and contacts during fast races.",
-      "Ankle Hold: The high neck provides a feeling of firm fit and continuity between the foot and ankle to maintain confidence during intense movements.",
-      "Safe and comfortable fit: The combination of the cord system and the surrounding structure helps keep the foot stable during accelerations and directional changes.",
-      "Multidirectional traction: The distribution of tacos favors safe supports, quick starters and changes of speed on natural and synthetic surfaces."
+      "Explosive acceleration: The lightweight build and sole layout support quick starts into open space.",
+      "Control at top speed: The soft, light upper keeps your foot close to the ball for precise touches and dribbling.",
+      "Ankle support: The high collar gives a secure fit around the ankle during intense movement.",
+      "Secure, comfortable fit: Laces and the wraparound structure help keep your foot stable.",
+      "Multi-directional grip: The stud layout supports quick starts and changes of pace on natural and synthetic surfaces."
     ],
     "technical_details": {
       "range": "Mercurial Superfly 11 Academy FG/MG NU4",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/MG",
+      "upper_material": "Textured synthetic NikeSkin",
+      "adjustment": "Lace-up with high Dynamic Fit collar"
     }
   },
   "traction": "FG",

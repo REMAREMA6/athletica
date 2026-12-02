@@ -2,10 +2,10 @@
   "id": "P1GA2640-50",
   "slug": "mizuno-morelia-neo-4-beta-japan-fg-white",
   "name": "Mizuno Morelia Neo 4 Beta Japan FG",
-  "model": "Morelia Neo 4 Beta Japan",
+  "model": "",
   "brand": "Mizuno",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Mizuno FG kangaroo fur football boots for natural or artificial grass of the latest generation - white",
-    "tagline": "Japanese Craftsmanship for Pure Elite",
-    "intro": "The Morelia Neo 4 Beta Japan FG combine the best premium kangaroo skin with an ultra lightweight modern structure. A boot made by hand for footballers who value natural contact and performance without concessions.",
+    "subtitle": "White Mizuno Morelia Neo 4 Beta Japan FG football boots with a premium kangaroo leather upper.",
+    "tagline": "Japanese craftsmanship for top-level play",
+    "intro": "The Mizuno Morelia Neo 4 Beta Japan FG combines premium kangaroo leather with a modern, lightweight build. Made in Japan, it is designed for players who want a natural feel on the ball, a close fit and a quick response. The Beta Frame supports traction and fast movement on firm natural grass.",
     "collection": "",
     "key_benefits": [
-      "Made in Japan: Superior quality control and premium finishes.",
-      "Elite touch: Kangaroo skin treated for maximum sensitivity.",
-      "Explosiveness: Beta Frame plate for greater reaction in speed.",
-      "Natural setting: Feels like a barefoot that wraps the foot."
+      "Made in Japan: Built with careful quality control and premium finishing.",
+      "Elite touch: Treated kangaroo leather gives you a sensitive feel on the ball.",
+      "Explosive movement: The Beta Frame supports a quick response when accelerating.",
+      "Natural fit: The shape wraps around your foot for a close, barefoot-like feel."
     ],
     "technical_details": {
       "range": "Morelia Neo 4 Beta Japan",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Premium kangaroo leather",
       "adjustment": "Lace-up"
     }
   },

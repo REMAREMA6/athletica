@@ -2,10 +2,10 @@
   "id": "JR7900",
   "slug": "adidas-predator-league-ft-ag-black",
   "name": "adidas Predator League FT AG",
-  "model": "Predator League FT",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "adidas AG Artificial Turf Tongue Football Boots - Black",
-    "tagline": "Precision in every play",
-    "intro": "Designed for artificial turf, the Predator League FT AG offers control, stability and a perfect fit",
+    "subtitle": "Black adidas Predator League FT AG football boots for artificial grass, with a fold-over tongue.",
+    "tagline": "Control in every play",
+    "intro": "The adidas Predator League FT AG is made for artificial grass pitches. Its textured surface is designed to improve your touch and passing, while the AG sole supports grip and stability. The flexible, durable build is designed to feel comfortable from the first wear.",
     "collection": "IMMORTAL DNA BLACK PACK",
     "key_benefits": [
-      "Precise control: Surface that improves touch and passing.",
-      "Total stability: Ideal sole for artificial fields.",
-      "Comfort from the first use: Flexible and durable material."
+      "Precise control: The textured surface helps improve your touch and passing.",
+      "Stable footing: The AG sole is made for artificial grass pitches.",
+      "Comfort from the start: Flexible, durable materials give a comfortable fit."
     ],
     "technical_details": {
       "range": "Predator League FT",
       "sole_type": "AG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic",
+      "adjustment": "Fold-over tongue"
     }
   },
   "traction": "AG",

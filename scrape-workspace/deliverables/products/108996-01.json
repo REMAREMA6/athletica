@@ -1,11 +1,11 @@
 {
   "id": "108996-01",
-  "slug": "puma-ultra-6-ultimate-ag-amarillo-verde",
+  "slug": "puma-ultra-6-ultimate-ag-yellow-green",
   "name": "Puma Ultra 6 Ultimate AG",
-  "model": "Ultra 6 Ultimate",
+  "model": "",
   "brand": "Puma",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Yellow / Green",
@@ -19,19 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Puma AG football boots for artificial grass - fluorine yellow",
-    "tagline": "Control total en superficies exigentes",
-    "intro": "Designed to offer stability and power in artificial fields. Their technical design makes them ideal for ambitious players.",
+    "subtitle": "Yellow and green Puma Ultra 6 Ultimate AG football boots for artificial grass.",
+    "tagline": "Stable power on artificial grass",
+    "intro": "The Puma Ultra 6 Ultimate AG is made for players who want stability and power on artificial grass. Its synthetic upper is reinforced with PWRTAPE to help keep your foot secure during intense movement. The AG stud layout is designed for grip on synthetic pitches.",
     "collection": "THE UNLEASHED PACK",
     "key_benefits": [
-      "High performance: Ideal for players who train intensely.",
-      "Potencia precisa: Estabilidad para disparos y regates.",
-      "Upper grip: AG tacos for artificial grass."
+      "High performance: Built for players who train hard and demand a responsive fit.",
+      "Precise power: The stable construction supports confident shooting and dribbling.",
+      "Strong grip: AG studs are designed for traction on artificial grass."
     ],
     "technical_details": {
       "range": "Ultra 6 Ultimate",
       "sole_type": "AG",
-      "upper_material": "",
+      "upper_material": "Synthetic with PWRTAPE reinforcement",
       "adjustment": "Lace-up"
     }
   },

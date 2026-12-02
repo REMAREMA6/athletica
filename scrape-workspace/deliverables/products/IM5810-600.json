@@ -2,10 +2,10 @@
   "id": "IM5810-600",
   "slug": "nike-mercurial-vapor-17-pro-ag-red",
   "name": "Nike Mercurial Vapor 17 Pro AG",
-  "model": "Mercurial Vapor 17 Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG football boots for artificial grass - red",
-    "tagline": "Velocidad precisa para dominar el partido",
-    "intro": "Nike Mercurial Vapor 17 Pro AG football boots are designed for players who are looking for maximum speed and agility on artificial grass fields. Its Flyknit top provides a lightweight and accurate fit, while the high performance plate optimizes response at every acceleration and direction change. The specific configuration of the AG sole enhances traction and stability on state-of-the-art synthetic surfaces.",
+    "subtitle": "Red Nike Mercurial Vapor 17 Pro AG football boots for artificial grass.",
+    "tagline": "Precise speed for the whole match",
+    "intro": "The Nike Mercurial Vapor 17 Pro AG is made for players who want speed and agility on artificial grass. Its Flyknit upper gives a light, close fit, while the performance plate supports quick acceleration and changes of direction. The AG sole is designed to provide grip and stability on modern synthetic pitches.",
     "collection": "NIKE BREAK'EM",
     "key_benefits": [
-      "Flyknit: Light, adaptable fit that improves contact with the ball.",
-      "Light plate: Promotes explosive acceleration and immediate response.",
-      "Chevron Studs: Designed for quick direction changes and maximum traction.",
-      "AG Sole: Specific to offer stability and grip on artificial grass."
+      "Flyknit: A light, flexible fit helps you feel the ball.",
+      "Lightweight plate: Supports quick acceleration and a fast response.",
+      "Chevron studs: Designed for quick changes of direction and strong grip.",
+      "AG sole: Built to provide stability and grip on artificial grass."
     ],
     "technical_details": {
       "range": "Mercurial Vapor 17 Pro",
       "sole_type": "AG",
-      "upper_material": "",
+      "upper_material": "Flyknit",
       "adjustment": "Lace-up"
     }
   },

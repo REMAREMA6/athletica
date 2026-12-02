@@ -1,11 +1,11 @@
 {
   "id": "DJ5596-600",
-  "slug": "nike-mercurial-zoom-superfly-9-pro-ag-pro-white",
+  "slug": "nike-mercurial-zoom-superfly-9-pro-ag-pro-white-red",
   "name": "Nike Mercurial Zoom Superfly 9 Pro AG-PRO",
-  "model": "Mercurial Zoom Superfly 9 Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,16 +19,16 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
-    "tagline": "",
-    "intro": "",
+    "subtitle": "White and red Nike Mercurial Zoom Superfly 9 Pro AG-PRO football boots for artificial grass.",
+    "tagline": "Speed and traction for artificial grass",
+    "intro": "The Nike Mercurial Zoom Superfly 9 Pro AG-PRO is a high-cut football boot designed for artificial grass. Its lace-up closure helps secure the foot, while the AG-PRO outsole is made for traction on synthetic pitches.",
     "collection": "",
     "key_benefits": [],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 9 Pro",
       "sole_type": "AG-PRO",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic",
+      "adjustment": "Lace-up with high-cut collar"
     }
   },
   "traction": "AG-PRO",

@@ -130,7 +130,7 @@ Every product starts as not done. Update this table after each product.
 | Clothing | 132 | 0 | 132 |
 | Shin Guards | 114 | 0 | 114 |
 | Indoor Shoes | 108 | 1 | 107 |
-| **Total** | **9,786** | **377** | **9,409** |
+| **Total** | **9,786** | **395** | **9,391** |
 
 Done-list: `scrape-workspace/plans/product-rewrite-done.txt` — one product file per line.
 

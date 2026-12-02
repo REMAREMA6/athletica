@@ -2,10 +2,10 @@
   "id": "IX7263-900",
   "slug": "nike-mercurial-superfly-11-academy-ag-nu4-blue",
   "name": "Nike Mercurial Superfly 11 Academy AG NU4",
-  "model": "Mercurial Superfly 11 Academy NU4",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG ankle boots for artificial grass - light blue",
-    "tagline": "Explosive speed and fastening to dominate artificial grass",
-    "intro": "Nike Mercurial Superfly 11 Academy AG NU4 football boots are designed for footballers looking for speed, lightness and safety in every move on artificial grass. Its NikeSkin top provides close contact with the ball to favor control during maximum speed bargains, while the Dynamic Fit high neck offers a firm and comfortable hold around the ankle. The lightweight plate incorporates a specific tacos configuration for synthetic surfaces, prepared to facilitate fast accelerations and pace changes with confidence.",
+    "subtitle": "Light blue Nike Mercurial Superfly 11 Academy AG NU4 football boots for artificial grass.",
+    "tagline": "Explosive speed and secure support",
+    "intro": "The Nike Mercurial Superfly 11 Academy AG NU4 is made for players who want speed, lightness and a secure fit on artificial grass. Its NikeSkin upper keeps your foot close to the ball for control at high speed, while the high Dynamic Fit collar wraps around the ankle. The lightweight AG plate supports quick acceleration and changes of pace on synthetic pitches.",
     "collection": "NIKE UNITED 4 PACK",
     "key_benefits": [
-      "Explosive acceleration: Light construction and sole configuration favor quick start to overcome defenders in open spaces.",
-      "Maximum speed control: The soft and light surface of the upper brings the foot closer to the ball to facilitate precise bargains, conductions and contacts during fast races.",
-      "Ankle Hold: The high neck provides a feeling of firm fit and continuity between the foot and ankle to maintain confidence during intense movements.",
-      "Safe and comfortable fit: The combination of the cord system and the surrounding structure helps keep the foot stable during accelerations and directional changes.",
-      "Traction on artificial grass: The distribution of studs favors secure footing, quick starts and changes of speed on harder synthetic surfaces."
+      "Explosive acceleration: The lightweight build and stud layout support quick starts.",
+      "Control at top speed: The NikeSkin upper keeps your foot close to the ball for precise touches.",
+      "Ankle support: The high collar wraps around your ankle for a secure feel.",
+      "Secure, comfortable fit: The lacing and wraparound construction help keep your foot stable.",
+      "Artificial grass traction: The stud layout supports safe footing, quick starts and changes of pace."
     ],
     "technical_details": {
       "range": "Mercurial Superfly 11 Academy AG NU4",
       "sole_type": "AG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic NikeSkin",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "AG",

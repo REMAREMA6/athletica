@@ -1,11 +1,11 @@
 {
   "id": "UF1M5XC",
-  "slug": "new-balance-furon-v9-elite-mg-blanco-naranja",
+  "slug": "new-balance-furon-v9-elite-mg-white-orange",
   "name": "New Balance Furon V9 Elite MG",
-  "model": "Furon V9 Elite",
+  "model": "",
   "brand": "New Balance",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Orange",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "New Balance MG football boots for artificial grass - white, orange",
-    "tagline": "Speed created to leave your professional level rivals behind",
-    "intro": "The New Balance Furon V9 Elite MG football boots are created for footballers who prioritize speed above all. Their professional range construction brings together premium materials and elite technologies to compete with professional football sensations. Its lightweight construction brings the foot to the ball and is designed to accelerate, slow and restart with confidence.",
+    "subtitle": "White and orange New Balance Furon V9 Elite MG football boots for artificial grass.",
+    "tagline": "Professional speed on artificial grass",
+    "intro": "The New Balance Furon V9 Elite MG is made for players who put speed first. At about 173 grams, its lightweight construction supports explosive acceleration and quick movement. The Engineered Mesh upper helps keep your foot secure, while the Hypoknit collar wraps around the ankle. The multi-ground plate is designed for grip and agility on artificial grass.",
     "collection": "CATALYST PACK",
     "key_benefits": [
-      "Ultralight speed: Its weight of approximately 173 grams favors explosive accelerations and rapid movements.",
-      "Explosive acceleration: Light construction favors quick exits to attack spaces and overcome rivals.",
-      "Brake Control: The sole configuration helps to enter and exit sudden movements safely.",
-      "Maximum speed grip: The fit keeps the foot stable during sprints and rhythm changes.",
-      "Multidirectional traction: Forefoot heels favor rapid accelerations and directional changes."
+      "Ultra-light speed: At about 173 grams, the boot supports fast movement and acceleration.",
+      "Explosive acceleration: The lightweight build helps you start quickly and attack open space.",
+      "Control when stopping: The stud layout supports safe, controlled stops and sharp movements.",
+      "Secure at speed: The fit helps keep your foot stable during sprints and changes of pace.",
+      "Multi-directional grip: Forefoot studs support acceleration and quick turns."
     ],
     "technical_details": {
       "range": "Balance Furon V9 Elite",
       "sole_type": "MG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Engineered Mesh with Hypoknit collar",
+      "adjustment": "Lace-up with central lacing and Hypoknit collar"
     }
   },
   "traction": "MG",

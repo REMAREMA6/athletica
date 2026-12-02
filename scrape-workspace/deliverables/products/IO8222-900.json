@@ -1,11 +1,11 @@
 {
   "id": "IO8222-900",
-  "slug": "nike-mercurial-zoom-superfly-11-elite-sg-pro-blanco-rosa",
+  "slug": "nike-mercurial-zoom-superfly-11-elite-sg-pro-white-pink",
   "name": "Nike Mercurial Zoom Superfly 11 Elite SG-Pro",
-  "model": "Mercurial Zoom Superfly 11 Elite",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Pink",
@@ -19,19 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike SG-PRO soft natural grass football boots - pink, white",
-    "tagline": "Explosividad imparable en terrenos blandos",
-    "intro": "The Nike Mercurial Zoom Superfly 11 Elite SG-Pro football boots are designed for fast footballers looking for maximum acceleration, aggressive traction and immediate response on soft natural grass. Its ultralight design combines elite technologies to deliver a responsive feel and explosive speed with every sprint.",
+    "subtitle": "Pink and white Nike Mercurial Zoom Superfly 11 Elite SG-PRO football boots for soft natural grass.",
+    "tagline": "Explosive speed on soft ground",
+    "intro": "The Nike Mercurial Zoom Superfly 11 Elite SG-PRO is made for fast players who want quick acceleration and strong grip on soft natural grass. Air Zoom cushioning and ZoomX foam give a responsive feel with every step, while the lightweight FlyWeave Ultra upper supports a secure fit. Metal studs provide traction on soft pitches.",
     "collection": "BREAKOUT PACK (WC26)",
     "key_benefits": [
-      "Air Zoom: Reactive cushioning to accelerate explosively.",
-      "ZoomX: Ultralight foam with maximum energy return.",
-      "SG-Pro: Metal studs for maximum traction on soft grass."
+      "Air Zoom: Responsive cushioning helps you accelerate quickly.",
+      "ZoomX: Lightweight foam returns energy with every step.",
+      "SG-PRO: Metal studs provide grip on soft natural grass."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 11 Elite SG-Pro",
-      "sole_type": "SG",
-      "upper_material": "",
+      "sole_type": "SG-PRO with metal studs",
+      "upper_material": "FlyWeave Ultra",
       "adjustment": "Lace-up"
     }
   },

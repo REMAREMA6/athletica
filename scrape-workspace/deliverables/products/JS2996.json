@@ -2,10 +2,10 @@
   "id": "JS2996",
   "slug": "adidas-predator-league-ll-fg-black",
   "name": "adidas Predator League LL FG",
-  "model": "Predator League LL",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas FG laceless football boots for natural or latest generation artificial grass - black",
-    "tagline": "Easy to put on, hard to stop",
-    "intro": "The Predator League LL FG combines control technology and laceless fit to offer an agile experience on natural fields.",
+    "subtitle": "Black adidas Predator League LL FG laceless football boots for natural grass and modern artificial grass.",
+    "tagline": "Easy to put on, ready to play",
+    "intro": "The adidas Predator League LL FG combines ball-control features with a laceless fit. Its textured surface is designed to improve your touch, while the internal cushioning adds comfort during play. The FG sole is made for natural grass pitches.",
     "collection": "IMMORTAL DNA BLACK PACK",
     "key_benefits": [
-      "Intuitive control: Surface designed to improve touch.",
-      "Laceless practicality: Ready to play without adjustments.",
-      "Comfort at play: Internal cushioning that improves sensation."
+      "Ball control: A textured surface is designed to improve your touch.",
+      "Laceless fit: No laces to adjust before you play.",
+      "Comfort: Internal cushioning adds a more comfortable feel."
     ],
     "technical_details": {
       "range": "Predator League LL",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic",
+      "adjustment": "Laceless"
     }
   },
   "traction": "FG",

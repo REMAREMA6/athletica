@@ -1,10 +1,10 @@
 {
   "id": "019310A",
-  "slug": "adidas-munidal-goal-black",
-  "name": "adidas Munidal Goal",
-  "model": "Munidal Goal",
+  "slug": "adidas-mundial-goal-black",
+  "name": "adidas Mundial Goal",
+  "model": "",
   "brand": "adidas",
-  "category": "Indoor Shoes",
+  "category": "",
   "category_slug": "indoor-shoes",
   "audience": "adult",
   "gender": "Unisex",
@@ -19,15 +19,15 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Black futsal shoes made with kangaroo leather and a flat rubber sole.",
     "tagline": "",
     "intro": "",
     "collection": "",
     "key_benefits": [],
     "technical_details": {
-      "range": "Munidal Goal",
+      "range": "",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "Kangaroo leather",
       "adjustment": ""
     }
   },

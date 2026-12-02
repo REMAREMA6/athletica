@@ -2,10 +2,10 @@
   "id": "IM9321-801",
   "slug": "nike-mercurial-zoom-superfly-10-pro-fg-km-orange",
   "name": "Nike Mercurial Zoom Superfly 10 Pro FG KM",
-  "model": "Mercurial Zoom Superfly 10 Pro KM",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Orange",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG anklet football boots for natural or artificial grass of the latest generation from Kylian Mbappé - oranges",
-    "tagline": "Professional speed and adjustment",
-    "intro": "The Superfly 10 Pro FG KM offer stability, traction and lightness to perform to the highest level. Its Dynamic Fit anklet and Zoom cushioning give you the advantage in every action.",
+    "subtitle": "Orange Nike Mercurial Zoom Superfly 10 Pro FG KM football boots for natural grass, inspired by Kylian Mbappé.",
+    "tagline": "Professional speed and fit",
+    "intro": "The Nike Mercurial Zoom Superfly 10 Pro FG KM combines stability, grip and a lightweight feel for high-level play. Its Dynamic Fit collar supports the ankle without feeling stiff, while Zoom Air cushioning adds a responsive feel with every step. The FG sole is designed for speed on natural grass.",
     "collection": "KYLIAN MBAPPÉ PACK",
     "key_benefits": [
-      "Professional Traction: FG sole for speed in natural fields.",
-      "Zoom Shock: More impulse at every step.",
-      "Integrated tobillera: Rigid attachment for explosive movements.",
-      "KM aesthetics: Exclusive edition with Mbappé details."
+      "Professional traction: The FG sole supports speed and grip on natural grass.",
+      "Zoom cushioning: Adds a responsive feel to every step.",
+      "Integrated ankle collar: Supports your ankle while allowing explosive movement.",
+      "Mbappé edition: A special design with details inspired by Kylian Mbappé."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 10 Pro FG KM",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Textured synthetic fabric",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "FG",

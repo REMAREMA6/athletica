@@ -2,10 +2,10 @@
   "id": "JQ0425",
   "slug": "adidas-copa-pure-4-pro-fg-black",
   "name": "adidas Copa Pure 4 Pro FG",
-  "model": "Copa Pure 4 Pro",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,19 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas FG fur football boots for natural or artificial grass of the latest generation - black",
-    "tagline": "Classic design with modern fit",
-    "intro": "The Pure 4 Pro FG Cup combines traditional style with technologies designed for modern football. Accuracy, adjustment and stability.",
+    "subtitle": "Black adidas Copa Pure 4 Pro FG football boots with a leather upper for firm natural grass.",
+    "tagline": "Classic design with a secure fit",
+    "intro": "The adidas Copa Pure 4 Pro FG combines a classic football boot look with a modern fit. Its leather upper and anatomical forefoot are designed to give a natural feel on the ball, while SENSEPODS cushioning in the heel helps reduce foot movement inside the boot. The FG sole supports grip on firm natural grass.",
     "collection": "IMMORTAL DNA BLACK PACK",
     "key_benefits": [
-      "Comfort in the heel: SENSEPODS system that reduces slip.",
-      "Classic style: Design with premium materials and anatomical forefoot.",
-      "Reliable Traction: FG sole optimized for firmness and safety."
+      "Heel comfort: SENSEPODS cushioning helps reduce heel movement inside the boot.",
+      "Classic style: Premium materials and an anatomical forefoot create a traditional feel.",
+      "Reliable traction: The FG sole is designed for grip and stability on firm ground."
     ],
     "technical_details": {
       "range": "Copa Pure 4 Pro",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Leather",
       "adjustment": "Lace-up"
     }
   },

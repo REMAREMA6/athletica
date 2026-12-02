@@ -2,10 +2,10 @@
   "id": "HJ7311-600",
   "slug": "nike-mercurial-zoom-superfly-10-academy-fg-mg-lv8-white",
   "name": "Nike Mercurial Zoom Superfly 10 Academy FG/MG LV8",
-  "model": "Mercurial Zoom Superfly 10 Academy /MG LV8",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG/MG anklet boots for natural and artificial grass - white",
-    "tagline": "Explosiveness and style in every acceleration",
-    "intro": "The Nike Mercurial Zoom Superfly 10 Academy are designed for those who play with speed and determination. With a wrap-around anklet and a versatile sole, they drive you in every sprint on natural or artificial grass. The striking design underlines your bold character in the field.",
+    "subtitle": "Nike Mercurial Zoom Superfly 10 Academy FG/MG LV8 football boots for natural and artificial grass.",
+    "tagline": "Speed and style with every acceleration",
+    "intro": "The Nike Mercurial Zoom Superfly 10 Academy is made for players who play with speed and confidence. The Dynamic Fit collar wraps around the ankle, and the FG/MG sole is designed for natural and artificial grass. Its light, padded build supports comfort and quick movement during the game.",
     "collection": "FEAR NOTHING",
     "key_benefits": [
-      "Immediate acceleration: Versatile FG/MG sole for maximum traction.",
-      "Stability on the ankle: Dynamic Fit collar for firm fit.",
-      "Comodidad interior: Plantilla suave y estructura acolchada.",
-      "Shocking Style: Color and design to stand out on the pitch.",
-      "Agilidad total: Estructura ligera que potencia el movimiento veloz."
+      "Quick acceleration: The FG/MG sole is designed for grip on natural and artificial grass.",
+      "Ankle support: The Dynamic Fit collar gives a close, secure fit.",
+      "Comfort inside: A soft insole and padded build add comfort.",
+      "Bold look: A bright design helps you stand out on the pitch.",
+      "Agile movement: The lightweight build supports quick play."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 10 Academy FG/MG LV8",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/MG",
+      "upper_material": "Synthetic",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "FG",

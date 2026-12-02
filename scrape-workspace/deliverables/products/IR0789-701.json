@@ -2,10 +2,10 @@
   "id": "IR0789-701",
   "slug": "nike-mercurial-zoom-superfly-11-elite-ag-pro-km-gold",
   "name": "Nike Mercurial Zoom Superfly 11 Elite AG-PRO KM",
-  "model": "Mercurial Zoom Superfly 11 Elite KM",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Gold",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG-PRO football boots for artificial grass from Kylian Mbappé - golden",
+    "subtitle": "Gold Nike Mercurial Zoom Superfly 11 Elite AG-PRO KM football boots for artificial grass, inspired by Kylian Mbappé.",
     "tagline": "Elite speed inspired by Kylian Mbappé",
-    "intro": "The Nike Mercurial Zoom Superfly 11 Elite AG-PRO KM are created to attack spaces, win each race and decide the game with explosive acceleration. Its professional construction combines the Air Zoom and ZoomX response with an instep FlyWeave Ultra that keeps the foot fastened. The AG-PRO sole is ready to accelerate and change pace safely on artificial grass.",
+    "intro": "The Nike Mercurial Zoom Superfly 11 Elite AG-PRO KM is made for players who attack space and rely on explosive speed. Air Zoom and responsive ZoomX foam help power each step, while the FlyWeave Ultra upper keeps your foot secure at speed. The AG-PRO sole is designed for grip and quick changes of pace on artificial grass.",
     "collection": "KYLIAN MBAPPÉ PACK",
     "key_benefits": [
-      "Immediate drive: The damping under the forefoot offers a rebound sensation to accelerate from each support.",
-      "Power Return: Reactive foam helps to chain sprints and explosive movements quickly.",
-      "Maximum speed grip: The technical fabric wraps the foot from the heel to the toe to keep it stable during the race.",
-      "Artificial turf traction: Specific tacos configuration favors speed changes and distributes grip on synthetic surfaces."
+      "Quick push-off: Forefoot cushioning gives a springy feel to help you accelerate.",
+      "Energy return: Responsive foam supports repeated sprints and explosive movement.",
+      "Secure at speed: The technical upper wraps around your foot to keep it stable as you run.",
+      "Artificial grass grip: The stud layout supports changes of pace and grip on synthetic surfaces."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 11 Elite AG-PRO KM",
       "sole_type": "AG-PRO",
-      "upper_material": "",
+      "upper_material": "FlyWeave Ultra",
       "adjustment": "Lace-up"
     }
   },

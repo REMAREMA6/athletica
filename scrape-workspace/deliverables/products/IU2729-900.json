@@ -1,11 +1,11 @@
 {
   "id": "IU2729-900",
-  "slug": "nike-mercurial-vapor-17-pro-ag-blanco-rosa",
+  "slug": "nike-mercurial-vapor-17-pro-ag-pink-white",
   "name": "Nike Mercurial Vapor 17 Pro AG",
-  "model": "Mercurial Vapor 17 Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Pink",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG football boots for artificial grass - roses, white",
-    "tagline": "Professional speed designed for artificial grass",
-    "intro": "The Nike Mercurial Vapor 17 Pro AG are designed for footballers who are looking for maximum speed and explosiveness in artificial grass fields. Its ultralight Flyknit instep provides a safe and adaptable fit that brings the foot closer to the ball to improve control during racing, bargaining and steering changes at maximum intensity.",
+    "subtitle": "Pink and white Nike Mercurial Vapor 17 Pro AG football boots for artificial grass.",
+    "tagline": "Pro speed for artificial grass",
+    "intro": "The Nike Mercurial Vapor 17 Pro AG is made for players who want speed and quick movement on artificial grass. Its lightweight Flyknit upper gives a secure, flexible fit and keeps your foot close to the ball during runs, dribbles and sharp turns.",
     "collection": "BREAKOUT PACK (WC26)",
     "key_benefits": [
-      "Flyknit: Light and adaptable fit with close-to-ball feel.",
-      "Placa ligera AG: Mayor reactividad y velocidad en cada movimiento.",
-      "Hollow studs: Optimized traction for latest generation artificial grass.",
-      "Mercurial Design: Construction aimed at explosive accelerations and rapid changes of direction."
+      "Flyknit: A light, flexible fit keeps you close to the ball.",
+      "Light AG plate: Helps deliver a quick response as you move.",
+      "Hollow studs: Designed for grip on modern artificial grass.",
+      "Mercurial design: Built to support fast acceleration and sharp changes of direction."
     ],
     "technical_details": {
       "range": "Mercurial Vapor 17 Pro",
       "sole_type": "AG",
-      "upper_material": "",
+      "upper_material": "Flyknit",
       "adjustment": "Lace-up"
     }
   },

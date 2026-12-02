@@ -2,10 +2,10 @@
   "id": "IX7247-900",
   "slug": "nike-mercurial-zoom-superfly-11-elite-ag-pro-nu4-blue",
   "name": "Nike Mercurial Zoom Superfly 11 Elite AG-PRO NU4",
-  "model": "Mercurial Zoom Superfly 11 Elite NU4",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG-PRO football boots for artificial grass - light blue",
-    "tagline": "Explosive speed and maximum reactivity on artificial grass",
-    "intro": "Nike Mercurial Zoom Superfly 11 Elite AG-PRO NU4 football boots are designed for footballers looking for explosive speed, lightness and immediate response on artificial grass. Their construction combines Air Zoom damping with the ZoomX ultra-reactive foam to favor a dynamic tread and a high return of energy, while the Flyweave Ultra material provides a firm and lightweight hold. The AG-PRO sole incorporates a developed tacos configuration to provide traction and stability during accelerations, braking and rhythm changes on synthetic surfaces.",
+    "subtitle": "Light blue Nike Mercurial Zoom Superfly 11 Elite AG-PRO NU4 football boots for artificial grass.",
+    "tagline": "Explosive speed and quick response",
+    "intro": "The Nike Mercurial Zoom Superfly 11 Elite AG-PRO NU4 is made for players who need speed and a quick response on artificial grass. Air Zoom cushioning and responsive ZoomX foam help return energy with each step. The Flyweave Ultra upper gives a light, secure fit, while the AG-PRO sole supports grip and stability when you accelerate, stop and change pace.",
     "collection": "NIKE UNITED 4 PACK",
     "key_benefits": [
-      "Explosive acceleration: The combination of cushioning and response under the foot favors quick start and dynamic movements to overcome defenders.",
-      "Higher energy return: The reactive structure provides a feeling of impulse and elasticity in each step to maintain a high pace during play.",
-      "Firm and lightweight fit: The upper layer is built around the foot to provide a secure hold without compromising the freedom of movement.",
-      "Maximum speed comfort: The cushioning of the forefoot and the padding of the ankle area favor a comfortable feeling during races, supports and explosive actions.",
-      "Traction on artificial turf: The distribution of tacos favors accelerations, brakings and speed changes with safety on synthetic surfaces."
+      "Explosive acceleration: Responsive cushioning helps you start quickly and move with power.",
+      "Energy return: The foam gives a springy feel with every step.",
+      "Secure, light fit: The upper holds your foot without restricting movement.",
+      "Comfort at speed: Forefoot cushioning and ankle padding add comfort during fast runs.",
+      "Artificial grass grip: The stud layout supports acceleration, braking and changes of pace on synthetic surfaces."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 11 Elite AG-PRO NU4",
       "sole_type": "AG-PRO",
-      "upper_material": "",
+      "upper_material": "Synthetic Flyweave Ultra",
       "adjustment": "Lace-up"
     }
   },

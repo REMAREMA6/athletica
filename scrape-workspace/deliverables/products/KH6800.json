@@ -1,11 +1,11 @@
 {
   "id": "KH6800",
-  "slug": "adidas-f50-hyperfast-pro-ll-ag-blanco-rosa",
+  "slug": "adidas-f50-hyperfast-pro-ll-ag-white-pink",
   "name": "adidas F50 Hyperfast Pro LL AG",
-  "model": "F50 Hyperfast Pro LL",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Pink",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas AG football boots for artificial grass - white, pink",
-    "tagline": "Speed without limits to dominate artificial grass",
-    "intro": "The adidas F50 Hyperfast Pro LL AG are designed for footballers looking for explosive speed with the comfort of a cordless design. Its lightweight construction and second skin fit allow speed, change direction and control the ball with total confidence on artificial grass.",
+    "subtitle": "White and pink adidas F50 Hyperfast Pro LL AG laceless football boots for artificial grass.",
+    "tagline": "Laceless speed on artificial grass",
+    "intro": "The adidas F50 Hyperfast Pro LL AG is made for players who want explosive speed and a clean striking surface. Its laceless design and lightweight Haloskin+ upper give a close, second-skin feel. Halocage+ adds support during quick changes of direction, while the AG sole is built for artificial grass.",
     "collection": "CHAOS VS CONTROL",
     "key_benefits": [
-      "Layless design: Totally clean punching surface for more precise contact with the ball.",
-      "Explosive speed: Light construction designed to speed up and change pace at maximum speed.",
-      "Stability in artificial grass: Specific configuration of tacos that improves traction and balance.",
-      "Second skin fit: Elastic collar that wraps the foot to offer greater grip and comfort.",
-      "Preparadas para competir: Materiales de alto rendimiento que mantienen un excelente nivel de respuesta durante todo el partido."
+      "Laceless design: Leaves a clean surface for direct contact with the ball.",
+      "Explosive speed: The lightweight build supports fast acceleration and changes of pace.",
+      "Artificial grass stability: The stud layout helps provide grip and balance on synthetic pitches.",
+      "Second-skin fit: The elastic collar wraps around your foot for a secure, comfortable feel.",
+      "Match-ready response: High-performance materials support a quick response throughout the game."
     ],
     "technical_details": {
       "range": "F50 Hyperfast Pro LL",
       "sole_type": "AG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic Haloskin+",
+      "adjustment": "Laceless with Primeknit collar"
     }
   },
   "traction": "AG",

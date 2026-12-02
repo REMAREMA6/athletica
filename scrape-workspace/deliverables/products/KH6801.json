@@ -2,10 +2,10 @@
   "id": "KH6801",
   "slug": "adidas-f50-hyperfast-pro-ll-ag-green",
   "name": "adidas F50 Hyperfast Pro LL AG",
-  "model": "F50 Hyperfast Pro LL",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Green",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas AG laceless football boots for artificial grass - light green",
-    "tagline": "Speed without cords on artificial grass",
-    "intro": "The adidas F50 Hyperfast Pro LL AG football boots are designed for footballers looking for lightness, precision and a laceless fit to play high intensity on artificial grass. Its upper Haloskin+ combines a lightweight and adaptable construction with a precision grip coating, while Halocage+ provides support during explosive movements. Primeknit’s neck fits at the foot to favor the grip and the AG sole completes the set with a specific configuration for artificial grass.",
+    "subtitle": "Green adidas F50 Hyperfast Pro LL AG laceless football boots for artificial grass.",
+    "tagline": "Speed without laces on artificial grass",
+    "intro": "The adidas F50 Hyperfast Pro LL AG is made for players who want a light, precise laceless fit at high speed. The Haloskin+ upper has a grip coating for close ball control, while Halocage+ supports the foot during explosive movement. The Primeknit collar adapts around your foot, and the AG sole is designed for artificial grass.",
     "collection": "adidas FINAL RUSH PACK",
     "key_benefits": [
-      "Clean contact without laces: The cordless construction releases the hit area to favor direct and precise contact with the ball.",
-      "Adaptable Clamp: The elastic neck is fitted to the foot to provide comfort and maintain a firm fit during movement.",
-      "Greater precision: The upper surface favors gripping on the ball to control, drive and bargain with confidence.",
-      "Support for directional changes: The cutting structure helps to stabilize the foot during rapid supports and explosive movements.",
-      "Specific Traction AG: The sole configuration is optimized to provide grip and response on artificial turf."
+      "Clean ball contact: The laceless build leaves a clear striking area for direct contact with the ball.",
+      "Adaptive support: The elastic collar wraps around your foot for a secure fit.",
+      "Precise control: The upper's grip surface helps with control, dribbling and close touches.",
+      "Support on turns: The boot structure helps stabilise your foot during quick, explosive movements.",
+      "AG traction: The sole is designed for grip and response on artificial grass."
     ],
     "technical_details": {
       "range": "F50 Hyperfast Pro LL",
       "sole_type": "AG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Haloskin+ with Primeknit collar",
+      "adjustment": "Laceless"
     }
   },
   "traction": "AG",

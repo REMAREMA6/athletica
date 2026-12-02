@@ -2,10 +2,10 @@
   "id": "IR0786-701",
   "slug": "nike-mercurial-zoom-superfly-11-pro-fg-km-gold",
   "name": "Nike Mercurial Zoom Superfly 11 Pro FG KM",
-  "model": "Mercurial Zoom Superfly 11 Pro KM",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Gold",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots for natural or artificial grass of the latest generation from Kylian Mbappé - golden",
-    "tagline": "High performance speed inspired by Mbappé",
-    "intro": "The Nike Mercurial Zoom Superfly 11 Pro FG KM are designed for footballers who want to attack the spaces and accelerate with confidence. Its advanced range construction combines response, lightness and support to face demanding workouts and matches with a vertical and explosive game.",
+    "subtitle": "Gold Nike Mercurial Zoom Superfly 11 Pro FG KM football boots for natural and modern artificial grass, inspired by Kylian Mbappé.",
+    "tagline": "High-performance speed inspired by Mbappé",
+    "intro": "The Nike Mercurial Zoom Superfly 11 Pro FG KM is made for players who attack open space and accelerate with confidence. Its advanced build combines a quick response, lightweight materials and a secure fit for demanding training and matches. The technical upper wraps around your foot for stability, while the FG sole supports quick starts, stops and acceleration.",
     "collection": "KYLIAN MBAPPÉ PACK",
     "key_benefits": [
-      "Reactive acceleration: The response under the forefoot helps to gain speed from the first supports.",
-      "Sprinting: The technical fabric wraps the foot to provide stability in explosive actions.",
-      "Competitive Lightness: Flexible construction favors quick movements without limiting adjustment.",
-      "Traction in open spaces: The sole helps to start, slow and accelerate again with confidence."
+      "Responsive acceleration: The forefoot response helps you build speed from your first steps.",
+      "Secure during sprints: The technical upper wraps around your foot for stability during explosive movement.",
+      "Lightweight performance: Flexible construction supports quick movement without losing a close fit.",
+      "Grip in open space: The sole helps you start, stop and accelerate again with confidence."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 11 Pro FG KM",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Technical synthetic fabric",
+      "adjustment": "Lace-up with integrated ankle collar"
     }
   },
   "traction": "FG",

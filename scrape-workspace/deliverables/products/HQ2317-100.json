@@ -2,10 +2,10 @@
   "id": "HQ2317-100",
   "slug": "nike-phantom-6-low-pro-ag-pro-white",
   "name": "Nike Phantom 6 Low Pro AG-PRO",
-  "model": "Phantom 6 Low Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG-PRO football boots for artificial grass - white",
-    "tagline": "Advanced precision to dominate the match",
-    "intro": "Nike Phantom 6 Low Pro AG-PRO football boots are designed for players who are looking for maximum accuracy in each match action. The combination of VNMSkin and Flyknit technologies improves ball contact, favouring cleaner controls, more accurate passes and more effective shots. Its specific AG-PRO configuration offers optimized traction for artificial grass fields, providing stability and safety in rapid movements and directional changes.",
+    "subtitle": "White Nike Phantom 6 Low Pro AG-PRO football boots for artificial grass.",
+    "tagline": "Advanced precision for every play",
+    "intro": "The Nike Phantom 6 Low Pro AG-PRO is made for players who want accuracy in every action. VNMSkin and Flyknit help create clean control, accurate passes and more effective shots. The AG-PRO sole is designed for grip and stability on artificial grass, including during quick turns.",
     "collection": "NIKE BRIGHT LIGHTS PACK",
     "key_benefits": [
-      "VNMSkin: Adherent material that improves control and accuracy in bargains, passes and shooting.",
-      "Flyknit: It favors a comfortable and natural fit that adapts to the foot.",
-      "AG-PRO Tacos: Designed to maximize traction on artificial turf surfaces.",
-      "Anatomical adjustment: Improves the feel of contact with the ball and comfort during play."
+      "VNMSkin: A grippy surface helps improve control when dribbling, passing and shooting.",
+      "Flyknit: Flexible material gives a comfortable fit that adapts to your foot.",
+      "AG-PRO studs: Designed to improve grip on artificial grass.",
+      "Anatomical fit: Helps you feel close to the ball and stay comfortable during play."
     ],
     "technical_details": {
       "range": "Phantom 6 Low Pro",
       "sole_type": "AG-PRO",
-      "upper_material": "",
+      "upper_material": "Synthetic VNMSkin",
       "adjustment": "Lace-up"
     }
   },

@@ -1,11 +1,11 @@
 {
   "id": "JI1169",
-  "slug": "adidas-predator-league-ll-fg-mg-blanco-verde",
+  "slug": "adidas-predator-league-ll-fg-mg-white-green",
   "name": "adidas Predator League LL FG/MG",
-  "model": "Predator League LL /MG",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Green",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas FG/MG Laceless Football Boots for Artificial Grass - White, Light Green",
-    "tagline": "Absolute control without distractions",
-    "intro": "The adidas Predator League LL FG/MG are designed for those looking for comfort, precision and performance on natural and artificial surfaces. Its laceless design provides a tight, uniform fit for a more fluid game.",
+    "subtitle": "White and light green adidas Predator League LL FG/MG laceless football boots for natural and artificial grass.",
+    "tagline": "Full control, without distractions",
+    "intro": "The adidas Predator League LL FG/MG is made for players who want comfort, accuracy and performance on natural and artificial grass. Its laceless design gives a close, even fit and a clean striking surface. The textured upper helps with ball control, while the FG/MG sole is designed for dry natural grass and modern artificial grass.",
     "collection": "RADIANT BLAZE",
     "key_benefits": [
-      "Freedom without laces: Laceless system that provides a firm and clean fit.",
-      "Total versatility: FG/MG sole ideal for dry natural grass and latest generation artificial grass.",
-      "Ball control: Textured upper to improve touch.",
-      "Continuous comfort: Flexible material that adapts to the foot.",
-      "Competitive design: Inspired by professional Predators."
+      "Laceless freedom: A no-lace design gives a close fit and clean striking surface.",
+      "Versatile use: The FG/MG sole is made for dry natural grass and modern artificial grass.",
+      "Ball control: The textured upper helps improve your touch.",
+      "All-game comfort: Flexible material adapts to your foot.",
+      "Competitive design: Inspired by the professional Predator range."
     ],
     "technical_details": {
       "range": "Predator League LL FG/MG",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/MG",
+      "upper_material": "Textured synthetic",
+      "adjustment": "Laceless"
     }
   },
   "traction": "FG",

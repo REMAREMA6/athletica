@@ -2,10 +2,10 @@
   "id": "JS0375",
   "slug": "adidas-predator-elite-ft-fg-black",
   "name": "adidas Predator Elite FT FG",
-  "model": "Predator Elite FT",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas FG Tab Football Boots for Next Generation Natural or Artificial Grass - Black",
-    "tagline": "Master the lawn with total precision",
-    "intro": "The Predator Elite FT FG are designed for creative footballers. Its professional structure and integrated technologies offer you maximum control and powerful hitting on natural fields.",
+    "subtitle": "Black adidas Predator Elite FT FG football boots with a fold-over tongue.",
+    "tagline": "Precise control on the pitch",
+    "intro": "The adidas Predator Elite FT FG is made for creative players who want control and powerful strikes. Reinforced areas across the instep help with accurate contact, while the integrated tongue adapts to the foot. The FG plate is designed for grip on natural grass.",
     "collection": "IMMORTAL DNA BLACK PACK",
     "key_benefits": [
-      "Powerful strike: Reinforcements on the instep for greater precision.",
-      "Professional fit: Integrated tongue that adapts to the foot.",
-      "Advanced traction: Specific plate for natural grass."
+      "Powerful strikes: Reinforced areas across the instep support accurate contact with the ball.",
+      "Pro fit: The integrated tongue adapts to your foot for a secure fit.",
+      "Advanced traction: The plate is designed for natural grass pitches."
     ],
     "technical_details": {
       "range": "Predator Elite FT",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Technical fabric and synthetic materials",
+      "adjustment": "Fold-over tongue"
     }
   },
   "traction": "FG",

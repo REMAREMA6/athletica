@@ -2,10 +2,10 @@
   "id": "DD9482-446",
   "slug": "nike-phantom-gx-club-df-fg-mg-blue",
   "name": "Nike Phantom GX Club DF FG/MG",
-  "model": "Phantom GX Club DF /MG",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -19,16 +19,16 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
-    "tagline": "",
-    "intro": "",
+    "subtitle": "Blue Nike Phantom GX Club DF FG/MG football boots for natural and artificial grass.",
+    "tagline": "Clean contact and secure fit",
+    "intro": "The Nike Phantom GX Club DF FG/MG has a soft synthetic leather upper that gives a comfortable feel on the ball. A small sock-like collar helps the boot fit around your foot, while Ghost Laces hide the laces under a thin fabric layer for a clean striking surface. The mixed conical and blade-shaped studs provide grip on the pitch.",
     "collection": "",
     "key_benefits": [],
     "technical_details": {
       "range": "Phantom GX Club DF FG/MG",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/MG",
+      "upper_material": "Soft synthetic leather",
+      "adjustment": "Ghost Laces with sock-like collar"
     }
   },
   "traction": "FG",

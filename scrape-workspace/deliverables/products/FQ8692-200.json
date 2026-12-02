@@ -1,11 +1,11 @@
 {
   "id": "FQ8692-200",
-  "slug": "nike-mercurial-zoom-superfly-10-elite-km-fg-marron",
+  "slug": "nike-mercurial-zoom-superfly-10-elite-km-fg-brown",
   "name": "Nike Mercurial Zoom Superfly 10 Elite KM FG",
-  "model": "Mercurial Zoom Superfly 10 Elite KM",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Brown",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG anklet football boots for natural or artificial grass of the latest generation from Kylian Mbappé - brown",
-    "tagline": "Limitless speed with Dynamic Fit setting",
-    "intro": "The Nike Mercurial Zoom Superfly 10 Elite KM FG are designed for footballers who live obsessed with speed. They incorporate a 3/4 Air Zoom unit integrated into the plate that provides explosive propulsion on each boot. Their Dynamic Fit Collar ankle strap wraps around the ankle to offer a firm hold and a full connection to the ball.",
+    "subtitle": "Brown Nike Mercurial Zoom Superfly 10 Elite KM FG football boots for firm natural grass, inspired by Kylian Mbappé.",
+    "tagline": "Unrestricted speed with a Dynamic Fit",
+    "intro": "The Nike Mercurial Zoom Superfly 10 Elite KM FG is made for players who build their game around speed. Its three-quarter-length Air Zoom unit gives a propulsive feel during acceleration, while the Gripknit upper helps with control in dry and wet conditions. Flyknit and Atomknit create a light, close fit, and the Dynamic Fit collar supports the ankle.",
     "collection": "KYLIAN MBAPPÉ PACK",
     "key_benefits": [
-      "Maximum thrust: 3/4 Air Zoom unit that drives each stride and improves reactivity.",
-      "Elite touch: Upper with Gripknit technology that provides grip and precision in dry and wet.",
-      "Professional fit: Flyknit construction with Atomknit and Dynamic Fit necklace for total clamping.",
-      "Explosive Traction: FG plate with wavy pattern and Chevron tacos for fulminating steering changes.",
-      "Designed for differential players: Perfect for ends and fronts that constantly attack spaces."
+      "Maximum drive: The three-quarter-length Air Zoom unit helps power every stride.",
+      "Elite touch: Gripknit gives you grip and precise control in dry and wet conditions.",
+      "Professional fit: Flyknit, Atomknit and the Dynamic Fit collar wrap around your foot and ankle.",
+      "Explosive traction: The FG plate combines a wave pattern and Chevron studs for quick changes of direction.",
+      "Made for attacking players: Designed for wide players and forwards who attack open space."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 10 Elite KM",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic Gripknit with Flyknit and Atomknit",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "FG",

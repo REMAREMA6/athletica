@@ -2,10 +2,10 @@
   "id": "HQ2281-001",
   "slug": "nike-phantom-6-high-academy-ag-black",
   "name": "Nike Phantom 6 High Academy AG",
-  "model": "Phantom 6 High Academy",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG ankle boots for artificial grass - black",
-    "tagline": "Accuracy and stability to master each move",
-    "intro": "Nike Phantom 6 High Academy AG football boots are designed for players who are looking to improve their accuracy and control in each match action. NikeSkin’s contact area expands the bump surface to favor more accurate passes, controls and shooting. In addition, the combination of technical mesh and the Dynamic Fit Collar anklet provides a comfortable and secure fit that accompanies each move. Its AG sole provides excellent traction on state-of-the-art artificial grass fields.",
+    "subtitle": "Black Nike Phantom 6 High Academy AG football boots for artificial grass.",
+    "tagline": "Precision and stability in every play",
+    "intro": "The Nike Phantom 6 High Academy AG is made for players who want better accuracy and control. Its NikeSkin contact area helps with passes, touches and shots, while the technical mesh upper and Dynamic Fit collar create a comfortable, secure fit. The AG sole is designed for grip and stability on modern artificial grass.",
     "collection": "BLACK PACK",
     "key_benefits": [
-      "NikeSkin: Adherent surface that improves ball accuracy and control.",
-      "Dynamic Fit Necklace: Elastic tobillera that provides stability and safe fit.",
-      "Flyknit: Flexible material that provides a comfortable and natural fit.",
-      "AG Outsole: Designed to offer traction and stability on artificial grass."
+      "NikeSkin: A grippy surface helps improve accuracy and ball control.",
+      "Dynamic Fit collar: Stretch ankle support adds stability and a secure fit.",
+      "Flyknit: Flexible material gives a comfortable, natural fit.",
+      "AG sole: Designed to provide grip and stability on artificial grass."
     ],
     "technical_details": {
       "range": "Phantom 6 High Academy",
       "sole_type": "AG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic NikeSkin with Engineered Mesh and Flyknit",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "AG",

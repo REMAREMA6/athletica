@@ -2,10 +2,10 @@
   "id": "IV6172-701",
   "slug": "nike-mercurial-zoom-superfly-11-pro-ag-km-gold",
   "name": "Nike Mercurial Zoom Superfly 11 Pro AG KM",
-  "model": "Mercurial Zoom Superfly 11 Pro KM",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Gold",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG football boots for artificial grass from Kylian Mbappé - golden",
-    "tagline": "High performance speed inspired by Mbappé",
-    "intro": "The Nike Mercurial Zoom Superfly 11 Pro AG KM are designed to attack open spaces, accelerate with confidence and maintain stability when the game reaches its maximum speed. Its advanced range construction combines Air Zoom's response with a lightweight and safe FlyWeave instep. The AG configuration provides the traction needed to perform demarcations and rhythm changes on artificial grass.",
+    "subtitle": "Gold Nike Mercurial Zoom Superfly 11 Pro AG KM football boots for artificial grass, inspired by Kylian Mbappé.",
+    "tagline": "Fast play inspired by Mbappé",
+    "intro": "The Nike Mercurial Zoom Superfly 11 Pro AG KM is made for players who attack open space and change pace at speed. Air Zoom gives a responsive feel under the forefoot, while the lightweight FlyWeave upper helps hold the foot in place. The AG sole is designed for grip on artificial grass.",
     "collection": "KYLIAN MBAPPÉ PACK",
     "key_benefits": [
-      "Reactive acceleration: The damping under the forefoot provides a rebound sensation to gain speed from each support.",
-      "Sprint support: Technical fabric wraps the foot to keep it firm during sprints and explosive movements.",
-      "Lightweight, secure fit: The upper construction conforms to the foot without adding a heavy feel.",
-      "Traction on artificial grass: The specific stud configuration facilitates acceleration and changes of speed on synthetic surfaces."
+      "Responsive acceleration: Air Zoom under the forefoot gives a springy feel with each step.",
+      "Secure support: The technical upper helps hold your foot during sprints and quick movements.",
+      "Lightweight fit: The upper adapts to your foot without feeling heavy.",
+      "Artificial grass grip: The stud layout supports acceleration and changes of pace on synthetic surfaces."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 11 Pro AG KM",
       "sole_type": "AG",
-      "upper_material": "",
+      "upper_material": "FlyWeave",
       "adjustment": "Lace-up"
     }
   },

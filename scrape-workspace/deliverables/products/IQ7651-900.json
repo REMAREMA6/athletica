@@ -2,10 +2,10 @@
   "id": "IQ7651-900",
   "slug": "nike-phantom-6-high-elite-fg-nu4-blue",
   "name": "Nike Phantom 6 High Elite FG NU4",
-  "model": "Phantom 6 High Elite NU4",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG anklet boots for natural or artificial grass of the latest generation - light blue",
-    "tagline": "Absolute precision and control to master each move",
-    "intro": "Nike Phantom 6 High Elite FG NU4 football boots are designed for footballers who seek maximum precision, control and stability at decisive times. Its top incorporates Nike Gripknit technology, an adherent texture that favors contact with the ball both in dry and wet conditions, while the Dynamic Fit high neck provides a firm and comfortable hold around the ankle. Nike Cyclone 360 plate offers dynamic traction to facilitate quick spins, cuts and direction changes with confidence.",
+    "subtitle": "Light blue Nike Phantom 6 High Elite FG NU4 football boots for firm natural grass and modern artificial grass.",
+    "tagline": "Precision and control for decisive moments",
+    "intro": "The Nike Phantom 6 High Elite FG NU4 is made for players who want precise control and stability. Its Gripknit upper provides a grippy surface for clean contact in dry and wet conditions, while the high Dynamic Fit collar wraps around your ankle for support. Cyclone 360 traction helps you turn quickly and change direction with confidence.",
     "collection": "NIKE UNITED 4 PACK",
     "key_benefits": [
-      "Maximum accuracy: The upper side of the surface favors precise contact with the ball to execute controls, passes and shots with greater confidence.",
-      "Control in any condition: The texture of the top maintains a reliable grip on the ball both in dry and wet conditions to respond safely during play.",
-      "Natural and comfortable fit: The new structure adapts to the shape of the foot, especially on the toe, to provide a more natural feel and improve contact with the ball.",
-      "Ankle Hold: The high neck of soft and elastic fabric wraps the ankle area to provide stability and comfort during intense movements.",
-      "Agility in cuttings: The traction configuration favors quick turns, directional changes and stable supports to react accurately at decisive moments."
+      "Maximum precision: The grippy upper supports clean contact for accurate passes and shots.",
+      "Control in all conditions: The textured surface helps maintain grip in dry and wet weather.",
+      "Natural, comfortable fit: The shape follows your foot for a close feel.",
+      "Ankle support: The soft, stretchy high collar wraps around your ankle for stability.",
+      "Agile turns: The traction pattern supports quick turns and sharp changes of direction."
     ],
     "technical_details": {
       "range": "Phantom 6 High Elite FG NU4",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic Gripknit with Flyknit collar",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "FG",

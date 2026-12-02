@@ -2,10 +2,10 @@
   "id": "IF8509-102",
   "slug": "nike-mercurial-zoom-superfly-11-pro-fg-white",
   "name": "Nike Mercurial Zoom Superfly 11 Pro FG",
-  "model": "Mercurial Zoom Superfly 11 Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots with ankle support for natural or artificial grass of the latest generation - white",
-    "tagline": "Speed ​​to overcome any defense",
-    "intro": "The Nike Mercurial Zoom Superfly 11 Pro FG football boots are designed for explosive footballers who thrive on getting off the mark, acceleration and changes of pace. The Air Zoom unit in the forefoot provides immediate response with every step, while FlyWeave fabric wraps the foot in a firm, lightweight fit that promotes stability at maximum speed. The FG sole offers optimal traction on dry natural grass and state-of-the-art artificial grass fields so that every sprint makes a difference.",
+    "subtitle": "White Nike Mercurial Zoom Superfly 11 Pro FG football boots for dry natural grass and modern artificial grass.",
+    "tagline": "Speed to get past every defender",
+    "intro": "The Nike Mercurial Zoom Superfly 11 Pro FG is made for players who use quick runs, acceleration and changes of pace to beat defenders. The Air Zoom unit in the forefoot gives a quick response with each step. The lightweight FlyWeave upper helps hold your foot securely at speed, while the FG sole is designed for dry natural grass and modern artificial grass.",
     "collection": "NIKE BRIGHT LIGHTS PACK",
     "key_benefits": [
-      "Air Zoom: Reactive unit that boosts acceleration and improves running response.",
-      "FlyWeave: Lightweight material that provides a secure fit and a great feeling of support.",
-      "Chevron Studs: Specific design that favors acceleration, braking and changes of direction.",
-      "FG Sole: Optimized for dry natural grass and latest generation artificial grass."
+      "Air Zoom: The responsive forefoot unit helps power acceleration.",
+      "FlyWeave: Lightweight material gives your foot a secure fit.",
+      "Chevron studs: Designed to support acceleration, braking and quick turns.",
+      "FG sole: Made for dry natural grass and modern artificial grass."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 11 Pro",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Synthetic FlyWeave",
       "adjustment": "Lace-up"
     }
   },

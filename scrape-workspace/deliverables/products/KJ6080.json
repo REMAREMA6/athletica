@@ -1,11 +1,11 @@
 {
   "id": "KJ6080",
-  "slug": "adidas-f50-hyperfast-elite-ll-fg-rojo-rosa",
+  "slug": "adidas-f50-hyperfast-elite-ll-fg-red-pink",
   "name": "adidas F50 Hyperfast Elite LL FG",
-  "model": "F50 Hyperfast Elite LL",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red / Pink",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas FG laceless football boots for natural or artificial grass of the latest generation - red",
-    "tagline": "Velocidad sin distracciones para futbolistas explosivos",
-    "intro": "The adidas F50 Hyperfast Elite LL FG are designed for players looking for maximum speed and clean contact with the ball. Its cordless construction offers a more uniform hit surface and tight fit that favors fast and precise movements in each offensive action.",
+    "subtitle": "Red and pink adidas F50 Hyperfast Elite LL FG laceless football boots for firm natural grass.",
+    "tagline": "Unrestricted speed and clean ball contact",
+    "intro": "The adidas F50 Hyperfast Elite LL FG is made for explosive players who want speed and direct contact with the ball. Its laceless design creates a smooth striking surface and a close fit. The lightweight Haloskin+ upper supports ball feel, while the F50 Speedsystem+ plate is designed for fast acceleration.",
     "collection": "ROAD TO GLORY (WC26)",
     "key_benefits": [
-      "Design Laceless: Clean punching surface for more precise contact.",
-      "Haloskin+: Upper ultraligero con tacto optimizado y gran sensibilidad.",
-      "F50 Speedsystem+: Reactive plate designed to accelerate to the maximum."
+      "Laceless design: Creates a clean striking surface for more precise contact with the ball.",
+      "Haloskin+: A lightweight upper gives a close fit and a sensitive feel on the ball.",
+      "F50 Speedsystem+: The responsive plate is designed to support explosive acceleration."
     ],
     "technical_details": {
       "range": "F50 Hyperfast Elite LL",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic Haloskin+",
+      "adjustment": "Laceless"
     }
   },
   "traction": "FG",

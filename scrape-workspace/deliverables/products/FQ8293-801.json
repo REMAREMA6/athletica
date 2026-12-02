@@ -2,10 +2,10 @@
   "id": "FQ8293-801",
   "slug": "nike-mercurial-zoom-superfly-10-academy-fg-mg-km-orange",
   "name": "Nike Mercurial Zoom Superfly 10 Academy FG/MG KM",
-  "model": "Mercurial Zoom Superfly 10 Academy /MG KM",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Orange",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG/MG anklet football boots for Kylian Mbappé artificial grass - oranges",
-    "tagline": "Explosiveness and total adjustment",
-    "intro": "The Superfly 10 Academy FG/MG KM combines Zoom Air technology with an enveloping anklet, providing safety and speed. A design that responds to the aggressive play of the fastest ends.",
+    "subtitle": "Orange Nike Mercurial Zoom Superfly 10 Academy FG/MG KM football boots for natural and artificial grass, inspired by Kylian Mbappé.",
+    "tagline": "Explosive speed with a secure fit",
+    "intro": "The Nike Mercurial Zoom Superfly 10 Academy FG/MG KM combines Zoom Air cushioning with a wraparound Dynamic Fit collar for a secure feel and quick movement. It is made for fast players who want support around the ankle without losing freedom to move. The FG/MG sole is designed for natural and artificial grass.",
     "collection": "KYLIAN MBAPPÉ PACK",
     "key_benefits": [
-      "Enveloping fit: Dynamic Fit collar that holds the ankle without restricting movement.",
-      "Drive and damping: Zoom Air technology that boosts acceleration.",
-      "Aggressive aesthetics: striking design with professional finishes.",
-      "Total Versatility: Guaranteed performance on natural or artificial grass."
+      "Close fit: The Dynamic Fit collar supports your ankle without restricting movement.",
+      "Responsive drive: Zoom Air cushioning helps power acceleration.",
+      "Bold design: A striking look with performance-inspired details.",
+      "Versatile sole: Made for natural and artificial grass."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 10 Academy FG/MG KM",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/MG",
+      "upper_material": "Textured synthetic",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "FG",

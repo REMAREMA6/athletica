@@ -1,11 +1,11 @@
 {
   "id": "IO8224-900",
-  "slug": "nike-mercurial-zoom-superfly-11-pro-fg-blanco-rosa",
+  "slug": "nike-mercurial-zoom-superfly-11-pro-fg-pink-white",
   "name": "Nike Mercurial Zoom Superfly 11 Pro FG",
-  "model": "Mercurial Zoom Superfly 11 Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Pink",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots with ankle support for natural or artificial grass of the latest generation - pink, white",
-    "tagline": "Velocidad explosiva para marcar diferencias en cada carrera",
-    "intro": "The Nike Mercurial Zoom Superfly 11 Pro FG are created for footballers who base their game on speed, acceleration and constant changes of pace. Its FlyWeave technology upper provides a light and secure fit that keeps the foot perfectly supported during the most explosive actions.",
+    "subtitle": "Pink and white Nike Mercurial Zoom Superfly 11 Pro FG football boots for natural grass and modern artificial grass.",
+    "tagline": "Explosive speed with every run",
+    "intro": "The Nike Mercurial Zoom Superfly 11 Pro FG is made for players who rely on speed, acceleration and quick changes of pace. The FlyWeave upper gives a light, secure fit that holds your foot in place during fast movements. Its Dynamic Fit ankle collar creates a close feel between the foot and lower leg.",
     "collection": "BREAKOUT PACK (WC26)",
     "key_benefits": [
-      "FlyWeave: Lightweight, secure fit for maximum speed movements.",
-      "Air Zoom: Reactive cushioning that boosts every acceleration.",
-      "Dynamic Fit Ankle Support: Feeling of continuity between foot and leg.",
-      "Speed sole: Optimised traction for sprints and directional changes."
+      "FlyWeave: A light, secure fit supports fast movement.",
+      "Air Zoom: Responsive cushioning helps power each acceleration.",
+      "Dynamic Fit collar: Creates a close connection between the foot and lower leg.",
+      "Speed sole: Designed for grip during sprints and changes of direction."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 11 Pro",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "FlyWeave",
       "adjustment": "Lace-up"
     }
   },

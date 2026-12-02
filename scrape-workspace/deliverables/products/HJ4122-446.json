@@ -1,11 +1,11 @@
 {
   "id": "HJ4122-446",
-  "slug": "nike-phantom-6-low-pro-fg-azul-blanco",
+  "slug": "nike-phantom-6-low-pro-fg-blue-white",
   "name": "Nike Phantom 6 Low Pro FG",
-  "model": "Phantom 6 Low Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue / White",
@@ -19,19 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots for natural or artificial grass of the latest generation - blue, white",
-    "tagline": "Control total en cada pase y golpeo",
-    "intro": "Nike Phantom 6 Low Pro FG is designed to offer precise touch, stability and fit adapted to each player type. A versatile boot that boosts control without losing speed or comfort.",
+    "subtitle": "Blue and white Nike Phantom 6 Low Pro FG football boots for firm natural grass.",
+    "tagline": "Full control in every pass and shot",
+    "intro": "The Nike Phantom 6 Low Pro FG is made for players who want a precise touch, stability and a comfortable fit. Its synthetic upper gives a clean feel on the ball, while the FG studs support grip and stability on firm natural grass. The low-profile shape is designed for technical players who value control.",
     "collection": "ATTACK PACK",
     "key_benefits": [
-      "Professional precision: Clean touch material for passes and blows with intent",
-      "Safe Traction: FG tacos for maximum stability in natural field",
-      "Ergonomic design: Comfort even in intense matches"
+      "Professional precision: A clean-touch upper supports accurate passes and shots.",
+      "Secure traction: FG studs are designed for stability on natural grass.",
+      "Ergonomic design: A comfortable fit supports you through intense matches."
     ],
     "technical_details": {
       "range": "Phantom 6 Low Pro",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Synthetic",
       "adjustment": "Lace-up"
     }
   },

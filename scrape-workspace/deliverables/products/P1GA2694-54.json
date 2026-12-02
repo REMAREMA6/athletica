@@ -2,10 +2,10 @@
   "id": "P1GA2694-54",
   "slug": "mizuno-morelia-neo-5-beta-pro-fg-white",
   "name": "Mizuno Morelia Neo 5 Beta Pro FG",
-  "model": "Morelia Neo 5 Beta Pro",
+  "model": "",
   "brand": "Mizuno",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Mizuno FG kangaroo fur football boots for natural or artificial grass of the latest generation - white",
-    "tagline": "Lightness and precision to dominate each game",
-    "intro": "The Mizuno Morelia Neo 5 Beta Pro FG combine Japanese craft tradition with modern technologies to offer an exceptional gaming experience. Designed for footballers who prioritize speed, fit and natural contact with the ball, they incorporate high quality natural skin and a lightweight structure that favors fast and precise movements.",
+    "subtitle": "White Mizuno Morelia Neo 5 Beta Pro FG football boots with a kangaroo leather upper.",
+    "tagline": "Lightweight comfort and natural touch",
+    "intro": "The Mizuno Morelia Neo 5 Beta Pro FG combines Japanese craftsmanship with modern football technology. Its premium kangaroo leather upper gives a natural feel on the ball, while the lightweight build supports quick movement. The anatomical shape is designed to fit closely around your foot for comfort and control.",
     "collection": "PRISM WHITE PACK",
     "key_benefits": [
-      "Premium natural skin: Excellent touch and adaptation to the foot.",
-      "Lightweight design: Approximately 220 grams to favor speed.",
-      "Anatomical adjustment: Second skin sensation for greater control.",
-      "Durable comfort: Soft fabric spline that improves fit."
+      "Premium natural leather: Gives a soft touch and adapts to your foot.",
+      "Lightweight design: Weighs about 220 grams to support quick movement.",
+      "Anatomical fit: The close shape gives a second-skin feel for better control.",
+      "Lasting comfort: The soft upper helps create a comfortable fit."
     ],
     "technical_details": {
       "range": "Morelia Neo 5 Beta Pro",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Kangaroo leather and technical synthetic materials",
+      "adjustment": "Lace-up with Engineered Fit Last NEO"
     }
   },
   "traction": "FG",

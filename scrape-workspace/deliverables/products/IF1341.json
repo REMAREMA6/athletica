@@ -2,10 +2,10 @@
   "id": "IF1341",
   "slug": "adidas-f50-league-mg-white",
   "name": "adidas F50 League MG",
-  "model": "F50 League",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,16 +19,16 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
-    "tagline": "",
-    "intro": "",
+    "subtitle": "White adidas F50 League MG football boots for natural and artificial grass.",
+    "tagline": "Fast movement on different surfaces",
+    "intro": "The adidas F50 League MG is made for speed on both natural and artificial grass. Its MultiGround sole uses a mix of rounded and longer studs to support comfort and quick movement across different pitches. The Fiberskin upper has a Sprintgrid texture to help with ball control, while the fitted tongue helps hold the foot securely.",
     "collection": "",
     "key_benefits": [],
     "technical_details": {
       "range": "F50 League",
       "sole_type": "MG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Fiberskin with Sprintgrid texture",
+      "adjustment": "Lace-up with fitted tongue"
     }
   },
   "traction": "MG",

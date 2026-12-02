@@ -2,10 +2,10 @@
   "id": "HQ2335-102",
   "slug": "nike-phantom-6-low-elite-ag-pro-white",
   "name": "Nike Phantom 6 Low Elite AG-PRO",
-  "model": "Phantom 6 Low Elite",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG-PRO football boots for artificial grass - white",
-    "tagline": "Total precision to dominate the party",
-    "intro": "Nike Phantom 6 Low Elite AG-PRO football boots are designed for players who seek maximum precision in each action of the game. Their innovative instep with Gripknit technology provides exceptional contact with the ball, offering a uniform grip both in dry and wet conditions. Combined with a specific AG-PRO plate and synthetic surface-optimized heels, these boots allow to execute fast steering changes, precise bargains and more controlled auctions on state-of-the-art artificial grass fields.",
+    "subtitle": "White Nike Phantom 6 Low Elite AG-PRO football boots for artificial grass.",
+    "tagline": "Precise control in every play",
+    "intro": "The Nike Phantom 6 Low Elite AG-PRO is made for players who want control and accuracy. The Gripknit upper gives a close feel on the ball and a consistent grip in dry or wet conditions. The AG-PRO plate and studs are designed for artificial grass, helping with quick turns, close dribbling and controlled shots.",
     "collection": "NIKE BRIGHT LIGHTS PACK",
     "key_benefits": [
-      "Gripknit: Adherent material that improves control and accuracy in each contact with the ball.",
-      "Elite fit: Fits to the foot for maximum comfort and natural feeling.",
-      "AG-PRO sole: Designed specifically to optimize traction on artificial turf.",
-      "High-performance tacos: Promote pace changes and stability in fast movements."
+      "Gripknit: A grippy material helps improve control with every touch.",
+      "Elite fit: The boot adapts to your foot for comfort and a natural feel.",
+      "AG-PRO sole: Designed to improve traction on artificial grass.",
+      "High-performance studs: Support quick changes of pace and stability."
     ],
     "technical_details": {
       "range": "Phantom 6 Low Elite",
       "sole_type": "AG-PRO",
-      "upper_material": "",
+      "upper_material": "Synthetic Gripknit",
       "adjustment": "Lace-up"
     }
   },

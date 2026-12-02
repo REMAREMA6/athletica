@@ -1,11 +1,11 @@
 {
   "id": "IO4400-901",
-  "slug": "nike-tiempo-ligera-pro-fg-rojo-rosa",
+  "slug": "nike-tiempo-ligera-pro-fg-red-pink",
   "name": "Nike Tiempo Ligera Pro FG",
-  "model": "Tiempo Ligera Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red / Pink",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG/MG football boots for artificial grass - roses",
-    "tagline": "Ligereza, comodidad y toque preciso para dominar el juego",
-    "intro": "The Nike Tiempo Lightera Pro FG are designed for footballers looking for a perfect balance between control, comfort and performance. Its instep incorporates TECHLEATHER, a soft touch material that offers sensations similar to natural skin, maintaining a uniform contact with the ball both dry and wet.",
+    "subtitle": "Pink and red Nike Tiempo Ligera Pro FG football boots with a TechLeather upper.",
+    "tagline": "Lightweight comfort and precise touch",
+    "intro": "The Nike Tiempo Ligera Pro FG is made for players who want control, comfort and a natural feel on the ball. Its soft TechLeather upper adapts to your foot and keeps a consistent touch in dry and wet conditions. The lightweight build and conical FG studs support stable movement and quick turns.",
     "collection": "BREAKOUT PACK (WC26)",
     "key_benefits": [
-      "TECHLEATHER: Material suave y flexible con tacto similar a la piel natural.",
-      "Adaptable fit: The instep adapts to the foot without losing stability.",
-      "FG sole: Balanced traction for safe and natural movements.",
-      "Lightweight design: Promote comfort during training and matches."
+      "TechLeather: Soft, flexible material feels similar to natural leather.",
+      "Adaptive fit: The upper follows your foot while keeping it stable.",
+      "FG sole: Provides balanced grip for confident, natural movement.",
+      "Lightweight design: Helps keep you comfortable during training and matches."
     ],
     "technical_details": {
       "range": "Tiempo Ligera Pro",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Synthetic premium TechLeather",
       "adjustment": "Lace-up"
     }
   },

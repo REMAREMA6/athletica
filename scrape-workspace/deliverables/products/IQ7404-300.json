@@ -1,11 +1,11 @@
 {
   "id": "IQ7404-300",
-  "slug": "nike-mercurial-superfly-11-academy-fg-mg-sk-verde-azul",
+  "slug": "nike-mercurial-superfly-11-academy-fg-mg-sk-green-blue",
   "name": "Nike Mercurial Superfly 11 Academy FG/MG SK",
-  "model": "Mercurial Superfly 11 Academy /MG SK",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Green / Blue",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG/MG anklet boots for artificial grass from Sam Kerr - light green, cyan",
-    "tagline": "Velocidad y control con el sello de Sam Kerr",
-    "intro": "Nike Mercurial Superfly 11 Academy FG/MG SK football boots are designed for footballers looking for speed, adjustment and control on each start. This special edition of Sam Kerr combines a lightweight and close to ball instep with Dynamic Fit fastening and an optimized plate to speed, brake and change direction with confidence.",
+    "subtitle": "Green and blue Nike Mercurial Superfly 11 Academy FG/MG SK football boots, inspired by Sam Kerr.",
+    "tagline": "Speed and control with Sam Kerr's signature style",
+    "intro": "The Nike Mercurial Superfly 11 Academy FG/MG SK is made for players who want speed, a secure fit and control. This Sam Kerr edition has a lightweight NikeSkin upper that keeps your foot close to the ball, plus a Dynamic Fit collar for ankle support. The plate is designed to help you accelerate, stop and change direction with confidence.",
     "collection": "SAM KERR PACK",
     "key_benefits": [
-      "Greater speed control: The soft and light instep brings the foot closer to the ball to maintain accuracy when you increase the pace.",
-      "Safe fit: The elastic area of the ankle wraps the foot and provides support from the first support to the sprint.",
-      "Quick start: The light plate favors an agile response to speed up and attack open spaces.",
-      "Multidirectional Traction: The taco configuration provides grip to accelerate, brake, rotate and change direction with confidence.",
-      "Comfort in each step: The cushioned insole helps to maintain a comfortable feeling during the game."
+      "Control at speed: The soft, lightweight upper keeps your foot close to the ball as you move faster.",
+      "Secure fit: The stretchy ankle area wraps around your foot for support from the first step to the sprint.",
+      "Quick starts: The lightweight plate supports fast acceleration into open space.",
+      "Multi-directional grip: The stud layout helps you accelerate, stop, turn and change direction.",
+      "Comfort with every step: The cushioned insole adds comfort during play."
     ],
     "technical_details": {
       "range": "Mercurial Superfly 11 Academy FG/MG SK",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/MG",
+      "upper_material": "Textured synthetic NikeSkin",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "FG",

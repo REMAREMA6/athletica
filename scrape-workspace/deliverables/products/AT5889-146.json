@@ -2,10 +2,10 @@
   "id": "AT5889-146",
   "slug": "nike-premier-3-fg-white",
   "name": "Nike Premier 3 FG",
-  "model": "Premier 3",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG kangaroo fur football boots for natural or artificial grass of the latest generation - white and blue",
-    "tagline": "The classic touch to control the game",
-    "intro": "Nike Premier 3 FG football boots are designed for footballers who value natural contact with the ball, comfort and a traditional fit. The top kangaroo leather offers a soft and flexible touch, while the conical tacos configuration provides the traction needed to move safely and change direction on the playing field.",
+    "subtitle": "White and blue Nike Premier 3 FG football boots with a kangaroo leather upper.",
+    "tagline": "Classic touch for confident control",
+    "intro": "The Nike Premier 3 FG is made for players who want a natural feel on the ball, comfort and a traditional fit. Its kangaroo leather upper is soft and flexible, while the conical studs provide grip for steady movement and changes of direction.",
     "collection": "",
     "key_benefits": [
-      "Natural touch: The kangaroo skin provides a soft and direct feel to control, pass and hit the ball with confidence.",
-      "Adaptable fit: Flexible construction is progressively adapted to the shape of the foot to provide comfort during play.",
-      "Balanced Traction: Conical tacos favor safe supports and fluid movements in different directions.",
-      "Traditional Style: The folding tongue allows to maintain the classic aesthetic feature of Premier."
+      "Natural touch: Soft kangaroo leather gives you a direct feel when controlling, passing and shooting.",
+      "Flexible fit: The upper adapts to your foot for comfort during play.",
+      "Balanced grip: Conical studs support steady footing and smooth movement in different directions.",
+      "Classic style: The fold-over tongue keeps the traditional Premier look."
     ],
     "technical_details": {
       "range": "Premier 3",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Kangaroo leather",
+      "adjustment": "Lace-up with fold-over tongue"
     }
   },
   "traction": "FG",

@@ -2,10 +2,10 @@
   "id": "IX7271-900",
   "slug": "nike-mercurial-vapor-17-elite-ag-pro-nu4-blue",
   "name": "Nike Mercurial Vapor 17 Elite AG-PRO NU4",
-  "model": "Mercurial Vapor 17 Elite NU4",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG-PRO football boots for artificial grass - light blue",
-    "tagline": "Explosive speed and maximum lightness on artificial grass",
-    "intro": "Nike Mercurial Vapor 17 Elite AG-PRO NU4 football boots are designed for footballers looking for maximum speed, lightness and agility in every move on artificial grass. Their construction combines the innovative FlyLite plate with the ultralight Atomknit material to provide a close touch with the ball and to favor rapid and explosive movements. The configuration of hollowed heels and additional traction elements on the forefoot are prepared to facilitate accelerations, rhythm changes and agile movements on synthetic surfaces of greater hardness.",
+    "subtitle": "Light blue Nike Mercurial Vapor 17 Elite AG-PRO NU4 football boots for artificial grass.",
+    "tagline": "Explosive speed with a lightweight feel",
+    "intro": "The Nike Mercurial Vapor 17 Elite AG-PRO NU4 is made for players who want speed, lightness and agility on artificial grass. Its Atomknit upper gives a close feel on the ball, while the FlyLite plate supports quick, explosive movement. Hollow studs and extra forefoot traction help with acceleration and changes of pace on firm synthetic surfaces.",
     "collection": "NIKE UNITED 4 PACK",
     "key_benefits": [
-      "Maximum lightness: Ultralight construction reduces the weight of the boot to favor rapid movements and greater freedom during actions at maximum speed.",
-      "Explosive acceleration: The structure of the sole favors rapid start-ups and dynamic movements to overcome defenders and attack free spaces.",
-      "Close contact with the ball: The light upper part brings the foot closer to the ball to provide greater sensitivity during driving, bargaining and fast action.",
-      "Agility in rhythm changes: The traction configuration favors rapid transitions between accelerations, braking and speed changes to respond safely during the game.",
-      "Artificial grass traction: The tacos distribution provides grip and stability during explosive movements on synthetic surfaces of greater hardness."
+      "Lightweight build: Reduced weight supports quick movement and freedom at speed.",
+      "Explosive acceleration: The sole structure supports fast starts into open space.",
+      "Close ball feel: The lightweight upper brings your foot closer to the ball for better touch.",
+      "Quick changes of pace: The traction pattern supports fast transitions between acceleration, braking and turning.",
+      "Artificial grass grip: The stud layout provides grip and stability on firm synthetic surfaces."
     ],
     "technical_details": {
       "range": "Mercurial Vapor 17 Elite AG-PRO NU4",
       "sole_type": "AG-PRO",
-      "upper_material": "",
+      "upper_material": "Synthetic Atomknit",
       "adjustment": "Lace-up"
     }
   },

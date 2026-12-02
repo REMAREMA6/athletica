@@ -2,10 +2,10 @@
   "id": "JH7679",
   "slug": "adidas-f50-pro-mg-orange",
   "name": "adidas F50 Pro MG",
-  "model": "F50 Pro",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Orange",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas MG football boots for natural or artificial grass - oranges",
-    "tagline": "Fast for tireless players",
-    "intro": "Las F50 Pro MG son tus aliadas para dominar superficies mixtas con confianza, manteniendo velocidad y agarre sin sacrificar el control.",
+    "subtitle": "Orange adidas F50 Pro MG football boots for natural and artificial grass.",
+    "tagline": "Fast movement on mixed surfaces",
+    "intro": "The adidas F50 Pro MG is made for players who want speed and grip across different surfaces. Its lightweight Fiberskin upper uses a textured finish to support ball control, while the multi-ground sole is designed for artificial grass and mixed playing surfaces. The lace-up fit lets you adjust support around your foot.",
     "collection": "CORAL BLAZE",
     "key_benefits": [
-      "Agile Traction: MG sole that adapts to multiple synthetic surfaces.",
-      "Light feeling: Upper that gives you freedom of movement with control.",
-      "Total Versatility: It is the same in training as in competition.",
-      "Professional inspiration: Based on models used by elite players."
+      "Agile traction: The MG sole is designed for grip on different synthetic surfaces.",
+      "Lightweight feel: The upper supports freedom of movement and control.",
+      "Versatile performance: Made for both training and competitive matches.",
+      "Pro-inspired design: Based on the look of boots worn by elite players."
     ],
     "technical_details": {
       "range": "F50 Pro",
       "sole_type": "MG",
-      "upper_material": "",
+      "upper_material": "Synthetic Fiberskin",
       "adjustment": "Lace-up"
     }
   },

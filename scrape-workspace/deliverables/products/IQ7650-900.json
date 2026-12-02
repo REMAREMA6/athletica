@@ -2,10 +2,10 @@
   "id": "IQ7650-900",
   "slug": "nike-phantom-6-high-academy-fg-mg-nu4-blue",
   "name": "Nike Phantom 6 High Academy FG/MG NU4",
-  "model": "Phantom 6 High Academy /MG NU4",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG/MG anklet boots for artificial grass - light blue",
-    "tagline": "Accuracy and control to master each move",
-    "intro": "Nike Phantom 6 High Academy FG/MG NU4 football boots are designed for footballers looking for precision, control and agility in each movement. Its top incorporates NikeSkin technology with an expanded contact area that integrates Engineered Mesh to facilitate contact with the ball, while the Dynamic Fit high neck provides a firm and comfortable hold around the ankle. Nike Cyclone 360 traction pattern facilitates quick spins, cuts and direction changes with confidence on natural and synthetic surfaces.",
+    "subtitle": "Light blue Nike Phantom 6 High Academy FG/MG NU4 football boots for natural and artificial grass.",
+    "tagline": "Precision and control in every play",
+    "intro": "The Nike Phantom 6 High Academy FG/MG NU4 is made for players who want precision, control and agility. Its NikeSkin upper has an expanded contact area with Engineered Mesh to help with ball control. The high Dynamic Fit collar gives a secure, comfortable fit around the ankle, while Nike Cyclone 360 traction supports quick turns and changes of direction on natural and synthetic surfaces.",
     "collection": "NIKE UNITED 4 PACK",
     "key_benefits": [
-      "Greater precision: The upper side of the surface favors precise contact with the ball to execute controls, passes and shots with greater confidence.",
-      "Control in any condition: The texture of the contact zone maintains a reliable grip on the ball both in dry and wet conditions to respond safely during play.",
-      "Natural and comfortable fit: The new structure adapts to the shape of the foot, especially on the toe, to provide a more natural feel and improve contact with the ball.",
-      "Ankle Hold: The high neck of soft and elastic fabric wraps the ankle area to provide stability and comfort during intense movements.",
-      "Agility in cuttings: The traction configuration favors quick turns, directional changes and stable supports to react accurately at decisive moments."
+      "Greater precision: The grippy upper supports clean contact for passes, controls and shots.",
+      "Control in all conditions: The textured contact area helps maintain grip on the ball in dry and wet conditions.",
+      "Natural, comfortable fit: The shape adapts to your foot, especially around the toe.",
+      "Ankle support: The soft, stretchy high collar wraps around your ankle for stability and comfort.",
+      "Agile turns: The traction pattern supports quick turns, changes of direction and stable footing."
     ],
     "technical_details": {
       "range": "Phantom 6 High Academy FG/MG NU4",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/MG",
+      "upper_material": "NikeSkin with Engineered Mesh",
+      "adjustment": "Lace-up with high Dynamic Fit collar"
     }
   },
   "traction": "FG",

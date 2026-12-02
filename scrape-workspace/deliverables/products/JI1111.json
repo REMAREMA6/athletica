@@ -1,11 +1,11 @@
 {
   "id": "JI1111",
-  "slug": "adidas-predator-league-ft-fg-mg-blanco-verde",
+  "slug": "adidas-predator-league-ft-fg-mg-white-green",
   "name": "adidas Predator League FT FG/MG",
-  "model": "Predator League FT /MG",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Green",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "adidas FG/MG Turf Football Boots with Tongue - White, Light Green",
-    "tagline": "Complete control on every playing surface",
-    "intro": "The adidas Predator League FT FG/MG are the ideal option for players looking for versatility and precision on firm surfaces and artificial grass. With a tongue construction and dynamic design, these boots offer a secure fit and precise strikes with every play.",
+    "subtitle": "White and light green adidas Predator League FT FG/MG football boots for natural and modern artificial grass.",
+    "tagline": "Control on every playing surface",
+    "intro": "The adidas Predator League FT FG/MG is made for players who want a versatile boot with a focus on control. Its raised textures are designed to support powerful shots, while the flexible synthetic upper and lacing provide a secure fit. The FG/MG sole is suited to dry natural grass and modern artificial grass.",
     "collection": "RADIANT BLAZE",
     "key_benefits": [
-      "Total versatility: Sole adapted to dry natural grass and latest generation artificial grass.",
-      "Power in hitting: Raised textures that enhance strong shots.",
-      "Comfort of use: Flexible synthetic material for playing without distractions.",
-      "Custom fit: Lace system for a firm and adaptable fit.",
-      "Distinctive style: Vibrant colors that stand out on the playing field."
+      "Versatile use: The sole is made for dry natural grass and modern artificial grass.",
+      "Powerful strikes: Raised textures help support stronger shots.",
+      "Comfort: Flexible synthetic material helps you play without distraction.",
+      "Secure fit: Laces let you adjust the fit around your foot.",
+      "Distinctive look: Bright colours stand out on the pitch."
     ],
     "technical_details": {
       "range": "Predator League FT FG/MG",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/MG",
+      "upper_material": "Synthetic",
+      "adjustment": "Lace-up with fold-over tongue"
     }
   },
   "traction": "FG",

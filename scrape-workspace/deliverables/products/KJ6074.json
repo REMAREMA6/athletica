@@ -1,11 +1,11 @@
 {
   "id": "KJ6074",
-  "slug": "adidas-f50-hyperfast-elite-ll-fg-blanco-rosa",
+  "slug": "adidas-f50-hyperfast-elite-ll-fg-white-pink",
   "name": "adidas F50 Hyperfast Elite LL FG",
-  "model": "F50 Hyperfast Elite LL",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Pink",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas FG laceless football boots for natural or artificial grass of the latest generation - white, roses",
-    "tagline": "Pure speed without limits",
-    "intro": "The adidas F50 Hyperfast Elite LL FG are designed for the fastest and most decisive footballers. Its cordless construction offers a completely clean hit surface, while the most advanced adidas technologies enhance acceleration, control and stability in each action.",
+    "subtitle": "White and pink adidas F50 Hyperfast Elite LL FG laceless football boots for dry natural grass and modern artificial grass.",
+    "tagline": "Pure speed with a clean striking surface",
+    "intro": "The adidas F50 Hyperfast Elite LL FG is made for fast players who want a light, secure fit and direct contact with the ball. Its laceless design creates a smooth striking area, while Haloskin+ and Halocage+ support ball control and stability. The full-length Speedsystem+ plate is designed for explosive acceleration.",
     "collection": "CHAOS VS CONTROL",
     "key_benefits": [
-      "Maximum speed: Ultralight construction designed to speed up and change pace with total ease.",
-      "Cleaner hit: The cordless design creates a uniform surface that improves contact with the ball.",
-      "High-speed stability: Its structure keeps its foot steady even in the most explosive directional changes.",
-      "Comfort throughout the match: Premium materials that adapt to the foot offering a natural fit.",
-      "Elite performance: Developed for footballers looking for the highest level in competition."
+      "Maximum speed: The lightweight build supports quick acceleration and changes of pace.",
+      "Clean striking surface: The laceless design gives you direct contact with the ball.",
+      "Stable at speed: The boot structure helps keep your foot secure during sharp turns.",
+      "All-match comfort: Premium materials adapt to your foot for a natural fit.",
+      "Elite performance: Designed for players who want high-level performance in competition."
     ],
     "technical_details": {
       "range": "F50 Hyperfast Elite LL",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic Haloskin+",
+      "adjustment": "Laceless with adaptive collar"
     }
   },
   "traction": "FG",

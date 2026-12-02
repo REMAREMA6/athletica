@@ -2,10 +2,10 @@
   "id": "IO1489-001",
   "slug": "nike-mercurial-zoom-superfly-11-pro-ag-black",
   "name": "Nike Mercurial Zoom Superfly 11 Pro AG",
-  "model": "Mercurial Zoom Superfly 11 Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG football boots for artificial grass - black",
-    "tagline": "Velocidad para dominar el encuentro",
-    "intro": "Nike Mercurial Zoom Superfly 11 Pro AG football boots are designed for explosive players looking for maximum speed and acceleration on artificial grass fields. The Air Zoom forefoot unit provides an immediate response on each stride, while the FlyWeave fabric wraps the foot with a lightweight and secure fit. The AG sole enhances traction and stability on state-of-the-art synthetic surfaces so you can change pace with total confidence.",
+    "subtitle": "Black Nike Mercurial Zoom Superfly 11 Pro AG football boots for artificial grass.",
+    "tagline": "Speed to take on the game",
+    "intro": "The Nike Mercurial Zoom Superfly 11 Pro AG is made for players who rely on speed on artificial grass. The Air Zoom unit in the forefoot gives a quick response with each step. The FlyWeave upper keeps the fit light and secure, while the AG sole helps with grip and stability on modern synthetic pitches.",
     "collection": "BLACK PACK",
     "key_benefits": [
-      "Air Zoom: Reactive drive that drives acceleration and improves race response.",
-      "FlyWeave: Lightweight material that provides a firm and stable fit.",
-      "AG sole: Hollow heels optimized to maximize traction on artificial grass.",
-      "Additional heels on the forefoot: Promote rapid pace changes and stability."
+      "Air Zoom: The forefoot unit helps you accelerate and respond quickly.",
+      "FlyWeave: Lightweight material gives the foot a secure, stable fit.",
+      "AG sole: Hollow studs are designed to improve grip on artificial grass.",
+      "Forefoot studs: Extra studs help with quick changes of pace and stability."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 11 Pro",
       "sole_type": "AG",
-      "upper_material": "",
+      "upper_material": "Synthetic FlyWeave",
       "adjustment": "Lace-up"
     }
   },

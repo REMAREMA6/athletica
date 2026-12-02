@@ -1,11 +1,11 @@
 {
   "id": "IM5806-900",
-  "slug": "nike-mercurial-vapor-17-elite-ag-pro-blanco-rosa",
+  "slug": "nike-mercurial-vapor-17-elite-ag-pro-pink-white",
   "name": "Nike Mercurial Vapor 17 Elite AG-Pro",
-  "model": "Mercurial Vapor 17 Elite",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Pink",
@@ -19,19 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG-PRO football boots for artificial grass - pink, white",
-    "tagline": "Explosive speed to dominate the artificial grass",
-    "intro": "The Nike Mercurial Vapor 17 Elite AG-Pro football boots are designed for electric players looking for maximum speed, acceleration and agility on artificial grass. Its ultralight construction reduces weight to a minimum to promote explosive movements and unstoppable changes of pace.",
+    "subtitle": "Pink and white Nike Mercurial Vapor 17 Elite AG-PRO football boots for artificial grass.",
+    "tagline": "Explosive speed on artificial grass",
+    "intro": "The Nike Mercurial Vapor 17 Elite AG-PRO is made for players who need speed, acceleration and agility on artificial grass. Its ultra-light build supports explosive movement and quick changes of pace. The Atomknit upper adapts closely to the foot, while the FlyLite plate helps you accelerate and the AG-PRO sole provides grip on synthetic pitches.",
     "collection": "BREAKOUT PACK (WC26)",
     "key_benefits": [
-      "Atomknit: Empeine ultraligero que se adapta al pie como una segunda piel.",
-      "FlyLite Plate: Reactive plate for maximum acceleration and agility.",
-      "AG-Pro: Specific traction for artificial grass."
+      "Atomknit: An ultra-light upper that adapts closely to your foot.",
+      "FlyLite plate: A responsive plate supports acceleration and agility.",
+      "AG-PRO: The sole is designed for grip on artificial grass."
     ],
     "technical_details": {
       "range": "Mercurial Vapor 17 Elite",
       "sole_type": "AG-PRO",
-      "upper_material": "",
+      "upper_material": "Flyknit Atomknit",
       "adjustment": "Lace-up"
     }
   },

@@ -2,10 +2,10 @@
   "id": "KI6298",
   "slug": "adidas-predator-elite-ft-sg-black",
   "name": "adidas Predator Elite FT SG",
-  "model": "Predator Elite FT",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas SG football boots for soft natural grass - black",
-    "tagline": "Designed for difficult conditions",
-    "intro": "The Predator Elite FT SG dominates the mud and soft grass with a strategically thought out taco configuration. Choose power and firmness when you need it most.",
+    "subtitle": "Black adidas Predator Elite FT SG football boots for soft, wet natural grass, with a fold-over tongue.",
+    "tagline": "Grip and power on soft ground",
+    "intro": "The adidas Predator Elite FT SG is made for players who need grip on wet or soft natural grass. Its technical upper supports contact with the ball and powerful strikes, while the SG plate uses replaceable aluminium studs for traction in difficult conditions. The fold-over tongue keeps the classic Predator look.",
     "collection": "IMMORTAL DNA BLACK PACK",
     "key_benefits": [
-      "SG plate: Perfect grip in damp and soft fields.",
-      "Structured design: Promotes power in the coup.",
-      "Professional touch: Technical Upper that optimizes contact."
+      "SG plate: Provides grip on wet and soft natural grass.",
+      "Structured design: Supports powerful strikes and a stable feel.",
+      "Professional touch: The technical upper helps improve contact with the ball."
     ],
     "technical_details": {
       "range": "Predator Elite FT",
-      "sole_type": "SG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "SG with replaceable aluminium studs",
+      "upper_material": "Seamless technical fabric",
+      "adjustment": "Lace-up with fold-over tongue"
     }
   },
   "traction": "SG",

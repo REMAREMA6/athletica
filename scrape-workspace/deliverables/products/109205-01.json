@@ -1,11 +1,11 @@
 {
   "id": "109205-01",
-  "slug": "puma-future-9-ultimate-brilliance-fg-wn-s-white",
+  "slug": "puma-future-9-ultimate-brilliance-fg-womens-white",
   "name": "Puma Future 9 Ultimate Brilliance FG Wn's",
-  "model": "Future 9 Ultimate Brilliance Wn's",
+  "model": "",
   "brand": "Puma",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Puma FG women's football boots with ankle support for natural or latest generation artificial grass - white",
-    "tagline": "Professional creativity with a fit designed for women",
-    "intro": "The Puma Future 9 Ultimate Brilliance FG Wn's are created for footballers who receive between the lines, turn freely and find the pass that breaks the defense. Its professional construction combines an adaptable FUZIONFIT upper, precise control and multi-directional agility. The specific fit for the female foot incorporates a lower vamp and greater arch support for racing comfort and safety.",
+    "subtitle": "White Puma Future 9 Ultimate Brilliance FG women's football boots for natural and modern artificial grass.",
+    "tagline": "Professional creativity with a women's fit",
+    "intro": "The Puma Future 9 Ultimate Brilliance FG is made for women who want to turn, move freely and create chances. Its FUZIONFIT upper wraps around your foot for support without limiting movement, while GripControl Pro and 3D grip zones help with ball control. The shape is designed for the female foot, with a lower instep and added arch support.",
     "collection": "BRILLIANCE PACK",
     "key_benefits": [
-      "Women's specific fit: Proportions adapted to the female foot offer greater precision in the instep and better arch support.",
-      "Control with confidence: The grippy finish and 3D grip zones promote precision in passing, dribbling and finishing.",
-      "Agility in all directions: The sole facilitates quick turns, pivots and changes of direction on firm ground.",
-      "Design with recycled materials: The upper is made with at least 20% recycled materials."
+      "Women's fit: The shape is adapted to the female foot for a precise fit and added arch support.",
+      "Confident control: GripControl Pro and 3D grip zones help improve passing, dribbling and shooting.",
+      "Multi-directional agility: The sole supports quick turns, pivots and changes of direction.",
+      "Recycled materials: The upper contains at least 20% recycled materials."
     ],
     "technical_details": {
       "range": "Future 9 Ultimate Brilliance FG Wn's",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic FUZIONFIT with GripControl Pro finish",
+      "adjustment": "Lace-up with integrated ankle collar and PWRTAPE midfoot support"
     }
   },
   "traction": "FG",

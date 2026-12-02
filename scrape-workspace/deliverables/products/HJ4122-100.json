@@ -2,10 +2,10 @@
   "id": "HJ4122-100",
   "slug": "nike-phantom-6-low-pro-fg-white",
   "name": "Nike Phantom 6 Low Pro FG",
-  "model": "Phantom 6 Low Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots for natural or artificial grass of the latest generation - white",
-    "tagline": "Advanced precision to mark differences",
-    "intro": "Nike Phantom 6 Low Pro FG football boots are created for players who seek to transform every opportunity into a decisive action. Their combination of VNMSkin and Flyknit technologies provides cleaner and more accurate contact with the ball, improving control, bargaining and definition at the key moments of the game. In addition, Cyclone 360 traction favors fast steering changes and explosive turns on dry natural grass and state-of-the-art artificial surfaces.",
+    "subtitle": "White Nike Phantom 6 Low Pro FG football boots for firm natural grass and modern artificial grass.",
+    "tagline": "Advanced precision for decisive plays",
+    "intro": "The Nike Phantom 6 Low Pro FG is made for players who want clean contact and precise control. Its VNMSkin and Flyknit upper help you control the ball when passing, dribbling and shooting. Cyclone 360 traction supports quick turns and sharp changes of direction on firm natural grass and modern artificial grass.",
     "collection": "NIKE BRIGHT LIGHTS PACK",
     "key_benefits": [
-      "VNMSkin: Adherent material that improves control and accuracy in shooting, passing and haggling.",
-      "Flyknit: It favors a comfortable fit and a more natural feeling on the foot.",
-      "Cyclone 360: Circular traction pattern designed for rapid turns and explosive movements.",
-      "FG sole: Optimized for dry natural grass and state-of-the-art artificial grass."
+      "VNMSkin: A grippy surface helps improve control and accuracy when passing, shooting and dribbling.",
+      "Flyknit: Flexible material gives a comfortable fit and a natural feel on your foot.",
+      "Cyclone 360: Circular traction supports quick turns and explosive movement.",
+      "FG sole: Designed for firm natural grass and modern artificial grass."
     ],
     "technical_details": {
       "range": "Phantom 6 Low Pro",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Synthetic VNMSkin with Flyknit",
       "adjustment": "Lace-up"
     }
   },

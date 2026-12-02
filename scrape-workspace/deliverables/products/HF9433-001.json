@@ -2,10 +2,10 @@
   "id": "HF9433-001",
   "slug": "nike-mercurial-zoom-superfly-10-pro-fg-black",
   "name": "Nike Mercurial Zoom Superfly 10 Pro FG",
-  "model": "Mercurial Zoom Superfly 10 Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG anklet boots for natural or artificial grass of the latest generation - black",
-    "tagline": "Comodidad envolvente para jugadas a toda velocidad",
-    "intro": "The Nike Mercurial Zoom Superfly 10 Pro FG are designed for footballers who require a firm fit and explosive performance. Its Dynamic Fit ankle collar provides additional support without compromising mobility.",
+    "subtitle": "Black Nike Mercurial Zoom Superfly 10 Pro FG football boots for natural and modern artificial grass.",
+    "tagline": "Secure comfort for high-speed play",
+    "intro": "The Nike Mercurial Zoom Superfly 10 Pro FG is made for players who want a secure fit and explosive performance. Its Dynamic Fit collar wraps around the ankle for extra support without limiting movement. The lightweight build, moulded studs and textured synthetic upper support fast runs, quick changes of pace and close ball control.",
     "collection": "SHADOW PACK",
     "key_benefits": [
-      "Dynamic adjustment: Elastic neck that wraps the ankle for greater stability.",
-      "Improved speed: Lightweight design that favors sprints and rhythm changes.",
-      "Accurate Traction: Molded tacos for quick response in each movement.",
-      "Optimized touch: Texturized synthetic surface for total control.",
-      "Estabilidad sin peso: Refuerzos internos que sujetan sin comprometer la ligereza."
+      "Dynamic fit: The stretchy collar wraps around your ankle for added stability.",
+      "More speed: The lightweight build supports sprints and quick changes of pace.",
+      "Precise traction: Moulded studs give a fast response as you move.",
+      "Better touch: The textured synthetic upper supports ball control.",
+      "Lightweight stability: Internal support holds your foot without adding bulk."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 10 Pro",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Textured synthetic",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "FG",

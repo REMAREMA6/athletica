@@ -1,11 +1,11 @@
 {
   "id": "IO8228-900",
-  "slug": "nike-mercurial-vapor-17-academy-fg-mg-blanco-rosa",
+  "slug": "nike-mercurial-vapor-17-academy-fg-mg-white-pink",
   "name": "Nike Mercurial Vapor 17 Academy FG/MG",
-  "model": "Mercurial Vapor 17 Academy /MG",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Pink",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG/MG football boots for artificial grass - roses, white",
-    "tagline": "Velocidad pura para superar a cualquier rival",
-    "intro": "The Nike Mercurial Vapor 17 Academy FG/MG are designed for players who live off the overflow, acceleration and rhythm changes. Its instep with NikeSkin technology brings the foot closer to the ball to improve control during fast driving, offering a more natural feel in each contact.",
+    "subtitle": "White and pink Nike Mercurial Vapor 17 Academy FG/MG football boots for natural and artificial grass.",
+    "tagline": "Pure speed to get past every opponent",
+    "intro": "The Nike Mercurial Vapor 17 Academy FG/MG is made for players who rely on speed, acceleration and quick changes of pace. Its NikeSkin upper brings your foot closer to the ball for a more natural touch when running and dribbling. The lightweight build and low-cut shape support agile movement, while the FG/MG sole is designed for natural and artificial grass.",
     "collection": "BREAKOUT PACK (WC26)",
     "key_benefits": [
-      "NikeSkin: Greater sensation of contact and control of the ball.",
-      "Lightweight design: Promotes speed and agility in the race.",
-      "Perfil de corte bajo: Libertad total de movimientos en acciones explosivas.",
-      "FG/MG Sole: Versatile traction for natural and artificial grass."
+      "NikeSkin: Helps you stay close to the ball for better control.",
+      "Lightweight design: Supports speed and agility when running.",
+      "Low-cut shape: Gives you freedom to move during explosive plays.",
+      "FG/MG sole: Provides versatile traction on natural and artificial grass."
     ],
     "technical_details": {
       "range": "Mercurial Vapor 17 Academy FG/MG",
-      "sole_type": "FG",
-      "upper_material": "",
+      "sole_type": "FG/MG",
+      "upper_material": "Textured synthetic NikeSkin",
       "adjustment": "Lace-up"
     }
   },

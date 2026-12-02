@@ -1,11 +1,11 @@
 {
   "id": "FQ8685-301",
-  "slug": "nike-mercurial-zoom-vapor-16-pro-fg-blue",
+  "slug": "nike-mercurial-zoom-vapor-16-pro-fg-light-blue",
   "name": "Nike Mercurial Zoom Vapor 16 Pro FG",
-  "model": "Mercurial Zoom Vapor 16 Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -19,15 +19,15 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
-    "tagline": "",
-    "intro": "",
+    "subtitle": "Light blue Nike Mercurial Zoom Vapor 16 Pro FG football boots for firm natural grass.",
+    "tagline": "Speed and control in every run",
+    "intro": "The Nike Mercurial Zoom Vapor 16 Pro FG combines a textured synthetic upper with responsive Zoom Air cushioning. It is made for players who want to keep control of the ball while moving at speed. The FG sole is designed for grip and stability on firm natural grass.",
     "collection": "",
     "key_benefits": [],
     "technical_details": {
       "range": "Mercurial Zoom Vapor 16 Pro",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Synthetic",
       "adjustment": "Lace-up"
     }
   },

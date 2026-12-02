@@ -2,10 +2,10 @@
   "id": "P1GA2000-01",
   "slug": "mizuno-morelia-2-japan-md-black",
   "name": "Mizuno Morelia 2 Japan MD",
-  "model": "Morelia 2 Japan MD",
+  "model": "",
   "brand": "Mizuno",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,16 +19,16 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
-    "tagline": "",
-    "intro": "",
+    "subtitle": "Black Mizuno Morelia 2 Japan MD football boots with an authentic kangaroo leather upper for natural and artificial grass.",
+    "tagline": "Japanese craftsmanship and a natural feel",
+    "intro": "The Mizuno Morelia 2 Japan MD is made in Japan with authentic kangaroo leather and an Engineered Fit Last for a close, natural fit. At about 205 grams, it has a lightweight construction designed for comfort and a precise feel on the ball. Its Septon outsole is suitable for both natural and artificial grass.",
     "collection": "",
     "key_benefits": [],
     "technical_details": {
       "range": "Morelia 2 Japan MD",
-      "sole_type": "",
-      "upper_material": "",
-      "adjustment": ""
+      "sole_type": "MD / Septon multi-surface outsole",
+      "upper_material": "Authentic kangaroo leather with microfiber synthetic leather and micro taffeta reinforcement",
+      "adjustment": "Lace-up with Engineered Fit Last"
     }
   },
   "traction": "",

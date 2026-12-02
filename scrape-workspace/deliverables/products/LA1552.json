@@ -1,11 +1,11 @@
 {
   "id": "LA1552",
-  "slug": "adidas-f50-hyperfast-league-ll-ag-blanco-rosa",
+  "slug": "adidas-f50-hyperfast-league-ll-ag-white-pink",
   "name": "adidas F50 Hyperfast League LL AG",
-  "model": "F50 Hyperfast League LL",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Pink",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas AG football boots for artificial grass - white, pink",
+    "subtitle": "White and pink adidas F50 Hyperfast League LL AG laceless football boots for artificial grass.",
     "tagline": "Pure speed with a laceless fit",
-    "intro": "The adidas F50 Hyperfast League LL AG are designed for footballers who want to speed up every move. Its cordless construction creates a cleaner bump surface, while its lightweight design and AG sole provide speed, stability and confidence on artificial grass.",
+    "intro": "The adidas F50 Hyperfast League LL AG is made for players who want to accelerate and change pace quickly. Its laceless design creates a smooth striking surface, while the lightweight build and AG sole support speed, stability and grip on artificial grass.",
     "collection": "CHAOS VS CONTROL",
     "key_benefits": [
-      "Clean hit surface: Cordless design that favors a more precise contact with the ball.",
-      "Speed in each action: Light construction that facilitates accelerations and changes in explosive rhythm.",
-      "Second skin fit: Elastic collar that wraps the foot to provide a greater sense of security.",
-      "Optimised Traction: AG sole developed to provide stability and grip on artificial turf.",
-      "Professional Inspiration: Legacy design from the F50 family used by faster players."
+      "Clean striking surface: The laceless design supports precise contact with the ball.",
+      "Speed in every move: The lightweight build helps with acceleration and quick changes of pace.",
+      "Close fit: The elastic collar wraps around the foot for a secure feel.",
+      "Better grip: The AG sole is designed for stability and traction on artificial grass.",
+      "F50 design: Part of the F50 range, made for fast players."
     ],
     "technical_details": {
       "range": "F50 Hyperfast League LL",
       "sole_type": "AG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Haloskin",
+      "adjustment": "Laceless"
     }
   },
   "traction": "AG",

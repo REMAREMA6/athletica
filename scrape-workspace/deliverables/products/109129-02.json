@@ -2,10 +2,10 @@
   "id": "109129-02",
   "slug": "puma-future-9-pro-fg-ag-black",
   "name": "Puma Future 9 Pro FG/AG",
-  "model": "Future 9 Pro /AG",
+  "model": "",
   "brand": "Puma",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Puma FG/AG Ankle Football Boots for Natural and Artificial Grass - Black",
-    "tagline": "Creativity and precision to compete at your best",
-    "intro": "The Puma Future 9 Pro FG/AG are created for footballers who want to control the ball, overcome rivals and decide offensive actions. Its advanced configuration combines a double-layer upper with a firm fit, specific grip zones and a versatile sole for firm natural and artificial grass.",
+    "subtitle": "Black Puma Future 9 Pro FG/AG football boots for firm natural and artificial grass.",
+    "tagline": "Creativity and precision for competitive play",
+    "intro": "The Puma Future 9 Pro FG/AG is made for players who want close control and freedom to move. Its double-layer upper wraps around your foot for support, while 3D grip zones help with touches, passes and shots. PWRTAPE adds midfoot support, and the 360-degree stud layout helps you turn quickly on natural and artificial grass.",
     "collection": "ECLIPSE PACK",
     "key_benefits": [
-      "Firm Support: The double-layer upper wraps the foot and provides stability during dribbles and changes of direction.",
-      "Control with confidence: 3D grip zones improve ball contact during driving, passing and hitting.",
-      "Freedom of movement: The distribution of the studs around the pivot point facilitates agile movements in all directions.",
-      "FG/AG Versatility: The sole allows you to play safely on firm natural and artificial grass.",
-      "Design with recycled materials: The upper is made with at least 20% recycled materials."
+      "Secure support: The double-layer upper wraps around your foot during dribbles and sharp turns.",
+      "Confident control: 3D grip zones improve contact with the ball when running, passing and shooting.",
+      "Freedom to move: The stud layout around the pivot point supports agile movement in every direction.",
+      "FG/AG versatility: The sole is designed for firm natural grass and artificial grass.",
+      "Recycled materials: The upper contains at least 20% recycled materials."
     ],
     "technical_details": {
       "range": "Future 9 Pro FG/AG",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/AG",
+      "upper_material": "Double-layer synthetic upper",
+      "adjustment": "Lace-up with integrated ankle collar"
     }
   },
   "traction": "FG",

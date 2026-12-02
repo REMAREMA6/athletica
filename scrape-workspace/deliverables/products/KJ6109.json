@@ -1,11 +1,11 @@
 {
   "id": "KJ6109",
-  "slug": "adidas-f50-hyperfast-evo-fg-blanco-rosa",
+  "slug": "adidas-f50-hyperfast-evo-fg-white-pink",
   "name": "adidas F50 Hyperfast Evo FG",
-  "model": "F50 Hyperfast Evo",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Pink",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas FG football boots for natural or artificial grass of the latest generation - white, roses",
-    "tagline": "The maximum expression of speed and lightness",
-    "intro": "The adidas F50 Hyperfast Evo FG are designed for footballers who play at the speed limit and seek the most advanced performance of the F50 saga. Its ultra-light construction allows explosive acceleration while maintaining stability and precision in maximum intensity actions.",
+    "subtitle": "White and pink adidas F50 Hyperfast Evo FG football boots for firm natural grass and modern artificial grass.",
+    "tagline": "Extreme speed with an ultra-light build",
+    "intro": "The adidas F50 Hyperfast Evo FG is made for players who want maximum speed and a quick response. Its Haloshell Evo upper reduces weight, while Halocage+ adds support during sharp changes of direction. The F50 Speedsystem Evo plate is designed for explosive acceleration, and Lightstrike Pro cushioning adds a responsive feel underfoot.",
     "collection": "CHAOS VS CONTROL",
     "key_benefits": [
-      "Haloshell Evo: Ultralight Upper designed for maximum speed.",
-      "F50 Speedsystem Evo: Placa reactiva optimizada para aceleraciones explosivas.",
-      "Halocage+: Dynamic stability for aggressive rhythm changes."
+      "Haloshell Evo: An ultra-light upper is designed to support maximum speed.",
+      "F50 Speedsystem Evo: A responsive plate supports explosive acceleration.",
+      "Halocage+: Strategic reinforcement adds stability during sharp changes of pace."
     ],
     "technical_details": {
       "range": "F50 Hyperfast Evo",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic Haloshell Evo",
+      "adjustment": "Lace-up with floating tongue"
     }
   },
   "traction": "FG",

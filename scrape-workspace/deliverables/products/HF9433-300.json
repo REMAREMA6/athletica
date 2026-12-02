@@ -1,11 +1,11 @@
 {
   "id": "HF9433-300",
-  "slug": "nike-mercurial-zoom-superfly-10-pro-fg-amarillo-verde",
+  "slug": "nike-mercurial-zoom-superfly-10-pro-fg-yellow-green",
   "name": "Nike Mercurial Zoom Superfly 10 Pro FG",
-  "model": "Mercurial Zoom Superfly 10 Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Yellow / Green",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG anklet boots for natural or artificial grass of the latest generation - light green",
-    "tagline": "Explota cada sprint",
-    "intro": "Superfly Pro FG are designed for fast players who take advantage of every inch of the field.",
+    "subtitle": "Yellow and green Nike Mercurial Zoom Superfly 10 Pro FG football boots for natural and modern artificial grass.",
+    "tagline": "Explosive response for fast play",
+    "intro": "The Nike Mercurial Zoom Superfly 10 Pro FG is made for fast players who use every metre of the pitch. Its synthetic upper offers a flexible, durable fit, while the textured surface helps with ball control. Zoom Air cushioning adds energy to each stride, and the versatile plate supports grip in different directions.",
     "collection": "MAX VOLTAGE PACK",
     "key_benefits": [
-      "Optimized fit: Strategically placed cordons for better locking",
-      "Technical material: Synthetic cutting with flexibility and resistance",
-      "Highlighting design: Fluorine aesthetics that stands out in the field of play",
-      "Speed Response: Versatile plate for multidirectional traction"
+      "Secure fit: The lace placement helps hold your foot in place.",
+      "Technical upper: Flexible, durable synthetic material supports comfortable movement.",
+      "Bold design: The bright yellow and green colour stands out on the pitch.",
+      "Responsive speed: The versatile plate supports grip in different directions."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 10 Pro",
-      "sole_type": "FG",
-      "upper_material": "",
+      "sole_type": "FG/MG",
+      "upper_material": "Synthetic",
       "adjustment": "Lace-up"
     }
   },

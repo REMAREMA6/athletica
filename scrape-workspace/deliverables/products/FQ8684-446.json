@@ -2,10 +2,10 @@
   "id": "FQ8684-446",
   "slug": "nike-mercurial-zoom-vapor-16-pro-ag-pro-blue",
   "name": "Nike Mercurial Zoom Vapor 16 Pro AG-PRO",
-  "model": "Mercurial Zoom Vapor 16 Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -19,19 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG-PRO football boots for artificial grass - blue",
-    "tagline": "Potencia explosiva en campos artificiales",
-    "intro": "Nike Mercurial Zoom Vapor 16 Pro AG-PRO combines innovative design, speed and control on each play. Perfect for players looking to get the most out of the game from the first minute.",
+    "subtitle": "Blue Nike Mercurial Zoom Vapor 16 Pro AG-PRO football boots for artificial grass.",
+    "tagline": "Explosive power on artificial grass",
+    "intro": "The Nike Mercurial Zoom Vapor 16 Pro AG-PRO combines responsive Zoom Air cushioning with a sole designed for artificial grass. Its lightweight build and anatomical shape support a secure, comfortable fit, while the AG-PRO stud layout helps provide grip and stability on synthetic pitches.",
     "collection": "ATTACK PACK",
     "key_benefits": [
-      "Immediate Drive: Zoom Air Technology that improves foot response",
-      "Advanced Traction: AG-PRO plate with optimized taco distribution",
-      "Pro Comfort: Anatomical design that favors adjustment"
+      "Instant response: Zoom Air helps your foot react quickly as you move.",
+      "Advanced traction: The AG-PRO plate is designed to improve grip on artificial grass.",
+      "Pro comfort: The anatomical shape supports a comfortable fit."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Vapor 16 Pro",
       "sole_type": "AG-PRO",
-      "upper_material": "",
+      "upper_material": "Synthetic",
       "adjustment": "Lace-up"
     }
   },

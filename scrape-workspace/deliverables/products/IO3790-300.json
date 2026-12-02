@@ -1,11 +1,11 @@
 {
   "id": "IO3790-300",
-  "slug": "nike-mercurial-zoom-superfly-11-elite-fg-sk-verde-azul",
+  "slug": "nike-mercurial-zoom-superfly-11-elite-fg-sk-green-blue",
   "name": "Nike Mercurial Zoom Superfly 11 Elite FG SK",
-  "model": "Mercurial Zoom Superfly 11 Elite SK",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Green / Blue",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots for natural or artificial grass of the latest generation by Sam Kerr - light green, cyan",
-    "tagline": "Velocidad imparable con el sello de Sam Kerr",
-    "intro": "Nike Mercurial Zoom Superfly 11 Elite FG SK football boots are designed for footballers looking for maximum speed, response and precision at every acceleration. This special edition of Sam Kerr combines the Air Zoom and ZoomX response with an instep FlyWeave Ultra that keeps the foot fastened to leave the defense behind.",
+    "subtitle": "Green and blue Nike Mercurial Zoom Superfly 11 Elite FG SK football boots, inspired by Sam Kerr.",
+    "tagline": "Fast play with Sam Kerr's signature style",
+    "intro": "The Nike Mercurial Zoom Superfly 11 Elite FG SK is made for players who want speed, a quick response and control. This Sam Kerr edition combines Air Zoom cushioning and responsive ZoomX foam with a FlyWeave Ultra upper that helps hold your foot in place at speed. Its FG sole is designed for grip on firm natural grass and modern artificial grass.",
     "collection": "SAM KERR PACK",
     "key_benefits": [
-      "Explosive acceleration: The combination of elastic damping and high energy return helps to boost each start.",
-      "Safe fit: The fabric wraps the foot to offer fastening even when you increase the rhythm.",
-      "Greater lightness: The optimized construction from the heel to the toe reduces weight to favor quick movements.",
-      "Aggressive steering changes: The tacos configuration provides the traction needed to brake and re-accelerate with confidence.",
-      "Response on each footstep: The cushioning of the forefoot provides an elastic feel to maintain dynamism during the game."
+      "Explosive acceleration: Responsive cushioning and energy return help power each start.",
+      "Secure fit: The woven upper wraps around your foot to hold it in place at speed.",
+      "Lightweight build: The streamlined construction supports quick movement.",
+      "Sharp turns: The stud layout provides grip when slowing down and accelerating again.",
+      "Responsive steps: Forefoot cushioning gives a springy feel as you move."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 11 Elite FG SK",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "FlyWeave Ultra",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "FG",

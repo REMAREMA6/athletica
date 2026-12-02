@@ -2,10 +2,10 @@
   "id": "HF9433-700",
   "slug": "nike-mercurial-zoom-superfly-10-pro-fg-yellow",
   "name": "Nike Mercurial Zoom Superfly 10 Pro FG",
-  "model": "Mercurial Zoom Superfly 10 Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Yellow",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG anklet football boots for natural or artificial grass of last generation - fluor yellow",
-    "tagline": "Disenadas para romper los limites de la velocidad",
-    "intro": "The Nike Mercurial Zoom Superfly 10 Pro FG offer an explosive combination of lightness, traction and adjustment for players who make the difference. Its specific sole for firm natural turf and Zoom Air technology give you the momentum you need to beat your opponent in every move.",
+    "subtitle": "Fluorescent yellow Nike Mercurial Zoom Superfly 10 Pro FG football boots for firm natural grass.",
+    "tagline": "Built to push your speed further",
+    "intro": "The Nike Mercurial Zoom Superfly 10 Pro FG combines a light build, grip and a close fit for fast players. The FG sole is made for firm natural grass, while Zoom Air cushioning gives a responsive feel to help you accelerate. The textured upper supports close ball contact, and the integrated ankle collar and laces help keep the fit secure.",
     "collection": "",
     "key_benefits": [
-      "Optimised traction: FG sole that improves grip and acceleration in natural fields.",
-      "Explosive impulse: Zoom Air unit that provides reactive damping for rapid sprints.",
-      "Precise control: Texturized upper part that maximizes contact with the ball.",
-      "Safe fit: Integrated tobillera and cord system for a stable and zenith fit.",
-      "Diseno ligero: Construccion pensada para minimizar peso sin sacrificar resistencia."
+      "Optimised grip: The FG sole supports traction and acceleration on natural grass.",
+      "Explosive drive: Zoom Air cushioning gives a responsive feel for quick sprints.",
+      "Precise control: The textured upper helps keep close contact with the ball.",
+      "Secure fit: The integrated ankle collar and laces help hold your foot in place.",
+      "Lightweight design: Built to reduce weight while staying durable."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 10 Pro",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Textured synthetic",
+      "adjustment": "Lace-up with integrated ankle collar"
     }
   },
   "traction": "FG",

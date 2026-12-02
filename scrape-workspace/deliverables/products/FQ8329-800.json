@@ -1,11 +1,11 @@
 {
   "id": "FQ8329-800",
-  "slug": "nike-mercurial-zoom-superfly-10-academy-ag-naranja-rojo",
+  "slug": "nike-mercurial-zoom-superfly-10-academy-ag-orange-red",
   "name": "Nike Mercurial Zoom Superfly 10 Academy AG",
-  "model": "Mercurial Zoom Superfly 10 Academy",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Orange / Red",
@@ -19,16 +19,16 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
-    "tagline": "",
-    "intro": "",
+    "subtitle": "Orange and red Nike Mercurial Zoom Superfly 10 Academy AG football boots for artificial grass.",
+    "tagline": "Speed and grip on artificial grass",
+    "intro": "The Nike Mercurial Zoom Superfly 10 Academy AG is made for players who want to accelerate and change pace on artificial grass. Its lightweight synthetic upper and ankle collar give a close, secure fit, while Zoom Air cushioning supports explosive push-offs. The AG sole is designed for grip and stability on synthetic pitches.",
     "collection": "",
     "key_benefits": [],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 10 Academy",
       "sole_type": "AG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "AG",

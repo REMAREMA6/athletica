@@ -1,11 +1,11 @@
 {
   "id": "IH4709",
-  "slug": "adidas-predator-elite-ft-ag-negro-verde",
+  "slug": "adidas-predator-elite-ft-ag-black",
   "name": "adidas Predator Elite FT AG",
-  "model": "Predator Elite FT",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black / Green",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "adidas AG Artificial Turf Tongue Football Boots - Black",
-    "tagline": "Precision and power with the classic Predator touch",
-    "intro": "The adidas Predator Elite FT AG football boots are designed for footballers who seek precision, control and stability in every action on artificial grass. Its Nanostrike+ upper combines a soft, lightweight mesh with rubber grip elements that promote precise contact with the ball, while the iconic folding tongue creates a clean hitting surface. Powerspine provides stability in the midfoot and the Strikeframe plate provides the necessary traction during the game.",
+    "subtitle": "Black adidas Predator Elite FT AG football boots with a fold-over tongue for artificial grass.",
+    "tagline": "Precision and power with classic Predator style",
+    "intro": "The adidas Predator Elite FT AG is made for players who want control and powerful strikes on artificial grass. Its Nanostrike+ upper combines soft, lightweight mesh with rubber grip zones for precise ball contact. The fold-over tongue creates a smooth striking surface, while Powerspine supports the midfoot and Strikeframe provides traction.",
     "collection": "adidas FINAL RUSH PACK",
     "key_benefits": [
-      "Cleaner hitting: The folding tongue creates a uniform surface over the lace area to promote contact with the ball.",
-      "Greater precision: The gripping surface of the upper helps control contact with the ball in passes, crosses and shots.",
-      "Stability in striking: The midfoot structure provides support to face shots and demanding actions with confidence.",
-      "Adaptive Fit: The upper construction adapts to the natural movement of the foot to provide comfortable support during play.",
-      "Traction on artificial grass: The configuration of the sole favors stable support for accelerating, braking and changing direction."
+      "Clean striking surface: The fold-over tongue covers the laces for smooth contact with the ball.",
+      "Greater precision: Grip zones on the upper help with accurate passes, crosses and shots.",
+      "Stable strikes: Midfoot support helps you stay steady when shooting.",
+      "Adaptive fit: The upper moves with your foot for a comfortable, secure fit.",
+      "Artificial grass traction: The sole supports stable footing when accelerating, braking and turning."
     ],
     "technical_details": {
       "range": "Predator Elite FT",
       "sole_type": "AG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic Nanostrike+",
+      "adjustment": "Lace-up with fold-over tongue"
     }
   },
   "traction": "AG",

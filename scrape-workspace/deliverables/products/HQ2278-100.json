@@ -2,10 +2,10 @@
   "id": "HQ2278-100",
   "slug": "nike-phantom-6-high-academy-fg-mg-white",
   "name": "Nike Phantom 6 High Academy FG/MG",
-  "model": "Phantom 6 High Academy /MG",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG/MG anklet boots for artificial grass - white",
-    "tagline": "Accuracy and stability to master each move",
-    "intro": "Nike Phantom 6 High Academy FG/MG football boots are designed for players who seek to improve their accuracy and control in each match action. NikeSkin Contact Area expands the hit surface to favor more precise passes, controls and shots. In addition, the combination of technical mesh and Dynamic Fit Collar anklet provides a comfortable and secure fit that accompanies each move. Its FG/MG configuration allows you to perform with guarantees both on natural grass and artificial grass.",
+    "subtitle": "White Nike Phantom 6 High Academy FG/MG football boots with an ankle collar for natural and artificial grass.",
+    "tagline": "Precision and stability in every play",
+    "intro": "The Nike Phantom 6 High Academy FG/MG is made for players who want better accuracy and control. The NikeSkin striking area helps with accurate passes, touches and shots. A technical mesh upper and Dynamic Fit collar create a comfortable, secure fit, while the FG/MG sole is designed for natural and artificial grass.",
     "collection": "NIKE BRIGHT LIGHTS PACK",
     "key_benefits": [
-      "NikeSkin: Adherent surface that improves ball accuracy and control.",
-      "Dynamic Fit Necklace: Elastic tobillera that provides stability and safe fit.",
-      "Flyknit: Flexible material that provides a comfortable and natural fit.",
-      "Cyclone 360: Circular traction pattern that favors fast turns and agility.",
-      "FG/MG sole: Versatile traction for natural and artificial surfaces."
+      "NikeSkin: A grippy surface helps improve accuracy and ball control.",
+      "Dynamic Fit collar: Stretch ankle support adds stability and a secure fit.",
+      "Flyknit: Flexible material gives a comfortable, natural fit.",
+      "Cyclone 360: Circular traction supports quick turns and agility.",
+      "FG/MG sole: Provides versatile grip on natural and artificial surfaces."
     ],
     "technical_details": {
       "range": "Phantom 6 High Academy FG/MG",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/MG",
+      "upper_material": "Synthetic NikeSkin with Flyknit",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "FG",

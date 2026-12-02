@@ -1,11 +1,11 @@
 {
   "id": "DV4344-100",
-  "slug": "nike-tiempo-legend-10-club-fg-mg-white",
+  "slug": "nike-tiempo-legend-10-club-fg-mg-white-red",
   "name": "Nike Tiempo Legend 10 Club FG/MG",
-  "model": "Tiempo Legend 10 Club /MG",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG/MG synthetic leather football boots for artificial grass - white, red",
-    "tagline": "Comodidad y control para disfrutar del juego",
-    "intro": "Nike Tiempo Legend 10 Club FG/MG football boots are designed for footballers looking for comfort, good contact with the ball and versatility on the playing ground. The synthetic molded leather top fits the shape of the foot and provides a padded feel when touching the ball, while the multisurface plate provides stability and traction to play on natural and artificial grass.",
+    "subtitle": "White and red Nike Tiempo Legend 10 Club FG/MG football boots for natural and artificial grass.",
+    "tagline": "Comfort and control for every match",
+    "intro": "The Nike Tiempo Legend 10 Club FG/MG is made for players who want comfort, good ball contact and a sole that works on different surfaces. Its moulded synthetic leather upper adapts to the shape of your foot and gives a cushioned feel when you touch the ball. The multi-surface plate supports stability and grip on natural and artificial grass.",
     "collection": "NIKE READY PACK",
     "key_benefits": [
-      "Comfortable control: The molded top provides a padded feel that favors contact with the ball.",
-      "Adaptable fit: The synthetic skin is molded to the shape of the foot to maintain a comfortable feeling during the match.",
-      "Stability in the supports: The configuration of the sole helps to maintain balance by braking and changing direction.",
-      "Versatile Traction: The multisurface plate allows you to play on natural and artificial grass."
+      "Comfortable control: The moulded upper gives a cushioned feel when you make contact with the ball.",
+      "Adaptive fit: The synthetic leather shapes to your foot for lasting comfort.",
+      "Stable footing: The stud layout supports balance when stopping and changing direction.",
+      "Versatile traction: The multi-surface plate is made for natural and artificial grass."
     ],
     "technical_details": {
       "range": "Tiempo Legend 10 Club FG/MG",
-      "sole_type": "FG",
-      "upper_material": "",
+      "sole_type": "FG/MG",
+      "upper_material": "Moulded synthetic leather",
       "adjustment": "Lace-up"
     }
   },

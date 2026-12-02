@@ -2,10 +2,10 @@
   "id": "108712-05",
   "slug": "puma-future-9-pro-fg-ag-pink",
   "name": "Puma Future 9 Pro FG/AG",
-  "model": "Future 9 Pro /AG",
+  "model": "",
   "brand": "Puma",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Pink",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Football boots with Puma FG/AG anklet for natural and artificial grass - roses",
-    "tagline": "Create the game. Break lines. Decide the game.",
-    "intro": "The Puma Future 9 Pro FG/AG football boots are designed for creative players who set the pace of the game. Their instep fits the foot like a second skin, offering fastening without limiting freedom of movement. The 3D grip areas improve the control of the ball, while the sole favors agile turns and explosive steering changes.",
+    "subtitle": "Pink Puma Future 9 Pro FG/AG football boots for natural and artificial grass.",
+    "tagline": "Create the game with freedom and control",
+    "intro": "The Puma Future 9 Pro FG/AG is made for creative players who want a flexible fit and precise ball control. Its textured knit upper wraps around your foot, while PWRTAPE adds midfoot support without restricting movement. Raised 3D grip zones help with close control, and the 360-degree stud layout supports quick turns on natural and artificial grass.",
     "collection": "THE SHOWTIME PACK",
     "key_benefits": [
-      "Adaptable fit: Knitted fabric with multiple textures that wrap the foot naturally.",
-      "Extra stability: PWRTAPE tape on the midfoot that holds without restricting movement.",
-      "Improved Control: 3D grip zones optimize touch and precision.",
-      "360º Agility: Stud design around the pivot point for quick direction changes.",
-      "FG/AG Versatility: Reliable performance on hard natural grass and artificial grass."
+      "Adaptable fit: The textured knit upper wraps around your foot for a natural feel.",
+      "Extra stability: PWRTAPE supports the midfoot without limiting movement.",
+      "Improved control: 3D grip zones help with touch and accuracy.",
+      "360-degree agility: The stud layout around the pivot point supports quick turns.",
+      "FG/AG versatility: Designed for firm natural grass and artificial grass."
     ],
     "technical_details": {
       "range": "Future 9 Pro FG/AG",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/AG",
+      "upper_material": "Synthetic knit with 3D grip zones",
+      "adjustment": "Lace-up with FUZIONFIT360 and PWRTAPE support"
     }
   },
   "traction": "FG",

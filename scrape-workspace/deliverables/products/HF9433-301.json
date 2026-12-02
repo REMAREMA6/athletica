@@ -2,10 +2,10 @@
   "id": "HF9433-301",
   "slug": "nike-mercurial-zoom-superfly-10-pro-fg-blue",
   "name": "Nike Mercurial Zoom Superfly 10 Pro FG",
-  "model": "Mercurial Zoom Superfly 10 Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -19,16 +19,16 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
-    "tagline": "",
-    "intro": "",
+    "subtitle": "Blue Nike Mercurial Zoom Superfly 10 Pro FG football boots for dry natural grass.",
+    "tagline": "Responsive speed for every run",
+    "intro": "The Nike Mercurial Zoom Superfly 10 Pro FG combines a responsive Zoom Air unit in the sole with arrow-shaped studs for multi-directional grip on dry natural grass. The Gripknit and Flyknit upper adapts to your foot and adds grip on the ball in different weather conditions. A Dynamic Fit collar wraps around the ankle for a close fit.",
     "collection": "",
     "key_benefits": [],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 10 Pro",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Gripknit and Flyknit",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "FG",

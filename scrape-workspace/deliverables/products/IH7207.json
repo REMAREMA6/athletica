@@ -2,10 +2,10 @@
   "id": "IH7207",
   "slug": "adidas-f50-hyperfast-elite-ll-ag-green",
   "name": "adidas F50 Hyperfast Elite LL AG",
-  "model": "F50 Hyperfast Elite LL",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Green",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas AG Laceless Football Boots for Artificial Grass - Light Green",
-    "tagline": "Speed ​​without laces on artificial grass",
-    "intro": "The adidas F50 Hyperfast Elite LL AG football boots are designed for footballers looking for maximum lightness, precision and laceless support on artificial grass. Its Haloskin+ upper combines a minimalist and adaptable construction with a precision grip coating, while Halocage+ provides support during explosive movements. The laceless design promotes clean contact with the ball and the AG sole incorporates a specific configuration for performance on artificial grass.",
+    "subtitle": "Light green adidas F50 Hyperfast Elite LL AG laceless football boots for artificial grass.",
+    "tagline": "Lightweight speed with a laceless fit",
+    "intro": "The adidas F50 Hyperfast Elite LL AG is made for players who want speed, a close fit and clean contact with the ball. Its laceless Haloskin+ upper has a grippy finish, while Halocage+ adds support during sharp changes of direction. The lightweight AG sole is designed for traction on artificial grass.",
     "collection": "adidas FINAL RUSH PACK",
     "key_benefits": [
-      "Clean contact without laces: The laceless construction frees up the striking zone to promote direct and precise contact with the ball.",
-      "Adaptive Support: The upper design conforms to the foot to maintain a firm feel during quick movements and high-intensity actions.",
-      "Greater precision: The cut surface favors grip on the ball to control and dribble with confidence.",
-      "Lightweight feel: Minimalist construction helps reduce weight for agile, explosive movements.",
-      "AG Specific Traction: The height and configuration of the studs are developed to provide grip and stability on artificial grass."
+      "Clean contact: The laceless design leaves a clear striking area for the ball.",
+      "Secure fit: The adaptable upper wraps around your foot during fast movement.",
+      "Precise control: The grippy surface helps you control and dribble the ball.",
+      "Lightweight feel: The minimal build supports agile, explosive movement.",
+      "AG traction: The stud layout is designed for grip and stability on artificial grass."
     ],
     "technical_details": {
       "range": "F50 Hyperfast Elite LL",
       "sole_type": "AG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic Haloskin+",
+      "adjustment": "Laceless"
     }
   },
   "traction": "AG",

@@ -1,11 +1,11 @@
 {
   "id": "HF9433-600",
-  "slug": "nike-mercurial-zoom-superfly-10-pro-fg-morado-rosa",
+  "slug": "nike-mercurial-zoom-superfly-10-pro-fg-purple-pink",
   "name": "Nike Mercurial Zoom Superfly 10 Pro FG",
-  "model": "Mercurial Zoom Superfly 10 Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Purple / Pink",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG ankle boots for natural or artificial grass of the latest generation - plum",
-    "tagline": "Power and fastening for controlled speed",
-    "intro": "The Nike Mercurial Zoom Superfly 10 Pro FG combines dynamic adjustment, explosive drive and precise control in a anklet design for total clamping. Its Zoom Air technology structure is optimized for players who seek to break lines and attack aggressively in firm fields.",
+    "subtitle": "Plum Nike Mercurial Zoom Superfly 10 Pro FG football boots for firm natural grass.",
+    "tagline": "Power and support for controlled speed",
+    "intro": "The Nike Mercurial Zoom Superfly 10 Pro FG combines a secure fit, explosive drive and precise control. Its Dynamic Fit collar supports the ankle without restricting movement, while Zoom Air cushioning gives a responsive feel during sprints and changes of pace. The FG sole is designed for grip and stability on dry natural grass.",
     "collection": "SCARY GOOD",
     "key_benefits": [
-      "Powerful Traction: FG sole that improves grip and stability on dry natural grass.",
-      "Fit with support: Dynamic Fit tobillera which stabilizes the ankle without limiting movement.",
-      "Responsive boost: Zoom Air technology that brings reactivity to sprints and rhythm changes.",
-      "Elite Control: Texturized upper part to improve touch at high speed.",
-      "Audacious aesthetics: Pink color and professional silhouette that inspire confidence and determination."
+      "Strong traction: The FG sole supports grip and stability on dry natural grass.",
+      "Supportive fit: The Dynamic Fit collar helps stabilise your ankle while allowing movement.",
+      "Responsive drive: Zoom Air cushioning adds a quick response during sprints and changes of pace.",
+      "Elite control: The textured upper helps improve your touch at speed.",
+      "Bold look: The plum colour and professional shape give the boot a distinctive style."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 10 Pro",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Textured synthetic",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "FG",

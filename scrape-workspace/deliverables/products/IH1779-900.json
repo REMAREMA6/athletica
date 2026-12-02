@@ -1,11 +1,11 @@
 {
   "id": "IH1779-900",
-  "slug": "nike-phantom-6-high-elite-fg-blanco-rosa",
+  "slug": "nike-phantom-6-high-elite-fg-white-pink",
   "name": "Nike Phantom 6 High Elite FG",
-  "model": "Phantom 6 High Elite",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Pink",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots with ankle support for natural or artificial grass of the latest generation - pink, white",
-    "tagline": "Total precision with elite fit",
-    "intro": "The Nike Phantom 6 High Elite FG football boots are designed for creative footballers looking for maximum precision, control and stability in every play. Its construction with Dynamic Fit ankle support provides a secure and enveloping fit, while cutting-edge technologies enhance contact with the ball and agility in explosive movements.",
+    "subtitle": "Pink and white Nike Phantom 6 High Elite FG football boots for firm natural grass.",
+    "tagline": "Elite precision with a secure fit",
+    "intro": "The Nike Phantom 6 High Elite FG is made for creative players who want precision, control and stability. Its Gripknit upper gives a grippy feel on the ball, while the Dynamic Fit collar wraps around the ankle for a secure fit. Cyclone 360 traction supports quick turns and acceleration.",
     "collection": "BREAKOUT PACK (WC26)",
     "key_benefits": [
-      "Nike Gripknit: Adhesive surface for a more precise and controlled touch.",
-      "Dynamic Fit Collar: Elastic Flyknit ankle collar for a secure fit.",
-      "Cyclone 360: Optimized traction for quick pivots and accelerations."
+      "Nike Gripknit: A grippy surface helps you make precise, controlled touches.",
+      "Dynamic Fit collar: The elastic Flyknit collar gives your ankle a secure fit.",
+      "Cyclone 360: The circular traction pattern supports quick turns and fast acceleration."
     ],
     "technical_details": {
       "range": "Phantom 6 High Elite",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Textured synthetic Gripknit",
+      "adjustment": "Hidden Ghost Lacing with Dynamic Fit collar"
     }
   },
   "traction": "FG",

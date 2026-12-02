@@ -2,10 +2,10 @@
   "id": "IF4098-084",
   "slug": "nike-tiempo-maestro-elite-fg-lv8-blue",
   "name": "Nike Tiempo Maestro Elite FG LV8",
-  "model": "Tiempo Maestro Elite LV8",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots for natural or artificial grass of the latest generation - light blue",
-    "tagline": "Absolute control with the Nike Tiempo Maestro Elite",
-    "intro": "The Nike Tiempo Maestro Elite FG football boots are designed for players who dominate the pace of the match. Its innovative Techleather material offers an ultra-soft feel in contact with the ball, providing total control when passing, driving and changing direction.",
+    "subtitle": "Light blue Nike Tiempo Maestro Elite FG football boots for firm natural grass.",
+    "tagline": "Full control with Nike Tiempo Maestro Elite",
+    "intro": "The Nike Tiempo Maestro Elite FG is made for players who control the pace of the game. Its soft Techleather upper gives you a smooth feel on the ball and helps with accurate passes, close control and changes of direction.",
     "collection": "SHOWTIME PACK",
     "key_benefits": [
-      "Upper Techleather: Advanced material softer than natural leather that improves touch and consistency in any condition.",
-      "Maestro360 Plate: Flexible structure that wraps the foot for stability and a glove-like fit.",
-      "Natural fit: The material adapts to the foot to provide maximum comfort throughout the match.",
-      "Optimized traction: combination of conical and laminated studs that improves stability and changes of direction."
+      "Techleather upper: Soft material helps keep your touch consistent in different conditions.",
+      "Maestro360 plate: Flexible structure wraps around your foot for a stable, glove-like fit.",
+      "Natural fit: The material adapts to your foot for comfort throughout the match.",
+      "Optimised traction: A mix of conical and bladed studs supports stability and quick turns."
     ],
     "technical_details": {
       "range": "Tiempo Maestro Elite FG LV8",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Techleather",
       "adjustment": "Lace-up"
     }
   },

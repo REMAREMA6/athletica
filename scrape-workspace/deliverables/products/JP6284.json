@@ -2,10 +2,10 @@
   "id": "JP6284",
   "slug": "adidas-predator-league-ll-fg-white",
   "name": "adidas Predator League LL FG",
-  "model": "Predator League LL",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas FG laceless football boots for natural or latest generation artificial grass - white",
-    "tagline": "Absolute control without distractions",
-    "intro": "The adidas Predator League LL FG offer a laceless fit that maximizes contact with the ball for clean, precise and safe hitting. Designed to dominate the game with comfort and stability in every action.",
+    "subtitle": "White adidas Predator League LL FG laceless football boots for dry natural grass and modern artificial grass.",
+    "tagline": "Full control, without distractions",
+    "intro": "The adidas Predator League LL FG has a laceless fit that creates a clean striking surface for accurate contact with the ball. Its NanoStrike upper uses textured zones to support control, while the lightweight StrikeFrame plate and PowerSpine reinforcement help with traction and stability. The FG sole is designed for dry natural grass and modern artificial grass.",
     "collection": "CHAOS VS CONTROL",
     "key_benefits": [
-      "Laceless Design: Laceless fit for a completely clean hitting surface.",
-      "NanoStrike: Technical upper with textured areas that improve control and precision.",
-      "StrikeFrame: Lightweight plate that provides excellent traction in explosive actions.",
-      "PowerSpine: Reinforcement in the midfoot that increases stability during striking.",
-      "FG Sole: Optimal performance on dry natural grass and latest generation artificial grass."
+      "Laceless design: Creates a clean striking surface with no laces in the way.",
+      "NanoStrike: Textured zones on the upper help improve control and accuracy.",
+      "StrikeFrame: A lightweight plate supports grip during explosive movement.",
+      "PowerSpine: Midfoot reinforcement adds stability when striking the ball.",
+      "FG sole: Designed for dry natural grass and modern artificial grass."
     ],
     "technical_details": {
       "range": "Predator League LL",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic NanoStrike",
+      "adjustment": "Laceless"
     }
   },
   "traction": "FG",

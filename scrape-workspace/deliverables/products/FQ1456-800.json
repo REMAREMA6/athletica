@@ -1,11 +1,11 @@
 {
   "id": "FQ1456-800",
-  "slug": "nike-mercurial-zoom-superfly-10-academy-fg-mg-rojo-naranja",
+  "slug": "nike-mercurial-zoom-superfly-10-academy-fg-mg-red-orange",
   "name": "Nike Mercurial Zoom Superfly 10 Academy FG/MG",
-  "model": "Mercurial Zoom Superfly 10 Academy /MG",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red / Orange",
@@ -19,16 +19,16 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
-    "tagline": "",
-    "intro": "",
+    "subtitle": "Red and orange Nike Mercurial Zoom Superfly 10 Academy FG/MG football boots for natural and artificial grass.",
+    "tagline": "Explosive speed on different surfaces",
+    "intro": "The Nike Mercurial Zoom Superfly 10 Academy FG/MG is made for players who use speed to get past opponents. Its lightweight synthetic upper and wraparound fit support quick movement, while Zoom Air cushioning helps with explosive push-offs. The FG/MG sole is designed for use on natural and artificial grass.",
     "collection": "",
     "key_benefits": [],
     "technical_details": {
       "range": "Mercurial  Zoom Superfly 10 Academy FG/MG",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/MG",
+      "upper_material": "Synthetic",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "FG",

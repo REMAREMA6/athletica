@@ -2,10 +2,10 @@
   "id": "IM5847-001",
   "slug": "nike-mercurial-vapor-17-academy-ag-black",
   "name": "Nike Mercurial Vapor 17 Academy AG",
-  "model": "Mercurial Vapor 17 Academy",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,19 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG football boots for artificial grass - black",
-    "tagline": "Velocidad para dominar el partido",
-    "intro": "The Nike Mercurial Vapor 17 Academy AG football boots are designed for players looking to accelerate, change pace and overcome opponents on artificial grass fields. Its NikeSkin upper provides excellent contact with the ball, while the lightweight plate and specific AG stud configuration offer optimal traction for quick and confident movements.",
+    "subtitle": "Black Nike Mercurial Vapor 17 Academy AG football boots for artificial grass.",
+    "tagline": "Speed to control the game",
+    "intro": "The Nike Mercurial Vapor 17 Academy AG is made for players who want to accelerate, change pace and get past opponents on artificial grass. Its NikeSkin upper helps keep your foot close to the ball for a natural touch. The lightweight plate and AG stud layout support fast, stable movement on synthetic pitches.",
     "collection": "BLACK PACK",
     "key_benefits": [
-      "NikeSkin: Improves contact with the ball for more natural control.",
-      "Light plate: Favors quick accelerations and explosive changes of direction.",
-      "AG Sole: Specific to offer stability and grip on artificial grass."
+      "NikeSkin: Helps improve contact with the ball for a natural feel.",
+      "Lightweight plate: Supports quick acceleration and sharp changes of direction.",
+      "AG sole: Designed for grip and stability on artificial grass."
     ],
     "technical_details": {
       "range": "Mercurial Vapor 17 Academy",
       "sole_type": "AG",
-      "upper_material": "",
+      "upper_material": "Synthetic NikeSkin",
       "adjustment": "Lace-up"
     }
   },

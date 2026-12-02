@@ -1,11 +1,11 @@
 {
   "id": "IO8219-900",
-  "slug": "nike-mercurial-zoom-superfly-11-elite-fg-blanco-rosa",
+  "slug": "nike-mercurial-zoom-superfly-11-elite-fg-pink-white",
   "name": "Nike Mercurial Zoom Superfly 11 Elite FG",
-  "model": "Mercurial Zoom Superfly 11 Elite",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Pink",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots for natural or artificial grass of the latest generation - pink, white",
-    "tagline": "Total explosiveness for faster players",
-    "intro": "Nike Mercurial Zoom Superfly 11 Elite FG football boots are designed for explosive footballers looking for maximum speed, instant acceleration and an ultra-fast response in each action. Its lightweight and aerodynamic construction incorporates Nike's most advanced technologies to provide a reactive feel and full connection to the pitch.",
+    "subtitle": "Pink and white Nike Mercurial Zoom Superfly 11 Elite FG football boots for natural grass and modern artificial grass.",
+    "tagline": "Explosive speed for fast players",
+    "intro": "The Nike Mercurial Zoom Superfly 11 Elite FG is made for players who want top speed, quick acceleration and a fast response. Its light build combines Nike technologies for a responsive feel and a close connection to the pitch. The Dynamic Fit collar gives a close fit around the ankle.",
     "collection": "BREAKOUT PACK (WC26)",
     "key_benefits": [
-      "Air Zoom: Reactive cushioning to accelerate explosively.",
-      "ZoomX: Ultralight foam with maximum energy return.",
-      "FlyWeave Ultra: Secure, adaptive fit for extreme speed."
+      "Air Zoom: Responsive cushioning helps you accelerate quickly.",
+      "ZoomX: Lightweight foam returns energy with every step.",
+      "FlyWeave Ultra: A secure, adaptable upper supports fast movement."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 11 Elite",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "FlyWeave Ultra",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "FG",

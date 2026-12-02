@@ -1,11 +1,11 @@
 {
   "id": "DV4337-800",
-  "slug": "nike-tiempo-legend-10-academy-fg-mg-naranja-rojo",
+  "slug": "nike-tiempo-legend-10-academy-fg-mg-red-orange",
   "name": "Nike Tiempo Legend 10 Academy FG/MG",
-  "model": "Tiempo Legend 10 Academy /MG",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Orange / Red",
@@ -19,15 +19,15 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
-    "tagline": "",
-    "intro": "",
+    "subtitle": "Red and orange Nike Tiempo Legend 10 Academy FG/MG football boots with a FlyTouch Lite upper for natural and artificial grass.",
+    "tagline": "Soft touch and lightweight comfort",
+    "intro": "The Nike Tiempo Legend 10 Academy FG/MG is made for players who want a soft feel and reliable ball control. Its FlyTouch Lite engineered leather adapts to your foot without overstretching. Small textured zones on the upper help improve touch when shooting, dribbling and passing, while the FG/MG sole is designed for natural and artificial grass.",
     "collection": "",
     "key_benefits": [],
     "technical_details": {
       "range": "Tiempo Legend 10 Academy FG/MG",
-      "sole_type": "FG",
-      "upper_material": "",
+      "sole_type": "FG/MG",
+      "upper_material": "Synthetic FlyTouch Lite engineered leather",
       "adjustment": "Lace-up"
     }
   },

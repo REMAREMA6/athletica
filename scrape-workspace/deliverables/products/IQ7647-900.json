@@ -2,10 +2,10 @@
   "id": "IQ7647-900",
   "slug": "nike-phantom-6-low-elite-fg-nu4-blue",
   "name": "Nike Phantom 6 Low Elite FG NU4",
-  "model": "Phantom 6 Low Elite NU4",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots for natural or artificial grass of the latest generation - light blue",
-    "tagline": "Absolute accuracy and control to make the difference",
-    "intro": "Nike Phantom 6 Low Elite FG NU4 football boots are designed for footballers who seek maximum precision, control and agility in each action. Their revolutionary Nike Gripknit technology provides an adherent surface that favors contact with the ball to run passes, bargains and shots with confidence, while the new structure offers a more natural fit and increased sensitivity in the hit area. Nike Cyclone 360 traction plate allows fast turns and precise direction changes to take advantage of every opportunity in front of the goal.",
+    "subtitle": "Light blue Nike Phantom 6 Low Elite FG NU4 football boots for firm natural grass and modern artificial grass.",
+    "tagline": "Precision and control in every action",
+    "intro": "The Nike Phantom 6 Low Elite FG NU4 is made for players who want precise control and quick movement. Its Gripknit upper creates a grippy surface for passing, dribbling and shooting in dry and wet conditions. The updated shape follows your foot, while Cyclone 360 traction supports quick turns and sharp changes of direction.",
     "collection": "NIKE UNITED 4 PACK",
     "key_benefits": [
-      "Accuracy in each hit: The upper's adherent surface favors a clean and controlled contact with the ball to execute shots and passes with greater confidence.",
-      "Control in any condition: The texture of the top maintains a reliable grip on the ball both in dry and wet conditions to respond safely during play.",
-      "More natural fit: The new structure adapts to the shape of the foot, especially on the toe, to provide a comfortable feel and improve contact with the ball.",
-      "Agility in the cuts: The traction configuration favors fast and stable turns to change direction accurately and outpace the defenders.",
-      "High-performance traction: The tacos distribution provides grip and stability during accelerations, braking and explosive movements on firm terrain."
+      "Precise striking: The grippy upper supports clean, controlled contact with the ball.",
+      "Control in all conditions: The textured surface keeps its grip in dry and wet weather.",
+      "Natural fit: The updated shape follows your foot, especially around the toes.",
+      "Agile turns: The traction layout supports quick, stable changes of direction.",
+      "High-performance grip: The stud layout supports acceleration, braking and explosive movement."
     ],
     "technical_details": {
       "range": "Phantom 6 Low Elite FG NU4",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Synthetic Gripknit",
       "adjustment": "Lace-up"
     }
   },

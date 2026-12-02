@@ -2,10 +2,10 @@
   "id": "KI0608",
   "slug": "adidas-copa-pure-4-elite-ll-fg-white",
   "name": "adidas Copa Pure 4 Elite LL FG",
-  "model": "Copa Pure 4 Elite LL",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas FG natural leather football boots for last generation natural or artificial grass - white",
-    "tagline": "The elegance of the purest touch",
-    "intro": "The adidas Copa Pure 4 Elite LL FG are designed for footballers who turn each control and pass into a precision work. Its new cordless construction combines the softness of the skin with state-of-the-art materials to offer a natural fit, exceptional touch and elite performance on dry natural grass.",
+    "subtitle": "White adidas Copa Pure 4 Elite LL FG laceless football boots with a natural leather upper.",
+    "tagline": "A pure touch for precise play",
+    "intro": "The adidas Copa Pure 4 Elite LL FG is made for players who value a soft touch and accurate passing. Its laceless design creates a smooth striking surface, while FUSIONSKIN combines leather with technical materials for a natural feel. 3D TouchPrint adds texture for ball control, and the lightweight Comfort Frame supports stability on firm ground.",
     "collection": "CHAOS VS CONTROL",
     "key_benefits": [
-      "FUSIONSKIN: A skin-melting beginning and technical materials for a smoother and more precise touch.",
-      "3D TouchPrint: Microtexture in the instep that improves the contact and control of the ball.",
-      "Comfort Frame: Lightweight sole with PEBAX structure that optimizes stability and pressure distribution.",
-      "Formfit+: Anatomical template that improves fit and comfort throughout the match."
+      "FUSIONSKIN: Combines leather and technical materials for a soft, precise touch.",
+      "3D TouchPrint: A raised texture helps improve contact and control of the ball.",
+      "Comfort Frame: A lightweight PEBAX sole supports stability and spreads pressure.",
+      "Formfit+: The anatomical insole improves fit and comfort throughout the match."
     ],
     "technical_details": {
       "range": "Copa Pure 4 Elite LL",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Natural leather with technical materials (FUSIONSKIN)",
+      "adjustment": "Laceless"
     }
   },
   "traction": "FG",

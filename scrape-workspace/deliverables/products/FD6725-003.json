@@ -2,10 +2,10 @@
   "id": "FD6725-003",
   "slug": "nike-phantom-luna-ii-academy-fg-mg-amarillo-plata",
   "name": "Nike Phantom Luna II Academy FG/MG",
-  "model": "Phantom Luna II Academy /MG",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Yellow / Silver",
@@ -19,16 +19,16 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
-    "tagline": "",
-    "intro": "",
+    "subtitle": "Yellow and silver Nike Phantom Luna II Academy FG/MG football boots for natural and artificial grass.",
+    "tagline": "Comfortable fit and reliable grip",
+    "intro": "The Nike Phantom Luna II Academy FG/MG has a soft synthetic leather upper that gives a comfortable feel on the ball. A small sock-like collar helps the boot fit securely around your foot, while the laminated studs provide grip on natural and artificial grass. This colourway is part of Nike's 2024 Mad Voltage collection.",
     "collection": "",
     "key_benefits": [],
     "technical_details": {
       "range": "Phantom Luna II Academy FG/MG",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/MG",
+      "upper_material": "Soft synthetic leather",
+      "adjustment": "Lace-up with sock-like collar"
     }
   },
   "traction": "FG",

@@ -2,10 +2,10 @@
   "id": "IO4252-102",
   "slug": "nike-mercurial-vapor-17-elite-ag-pro-white",
   "name": "Nike Mercurial Vapor 17 Elite AG-PRO",
-  "model": "Mercurial Vapor 17 Elite",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG-PRO football boots for artificial grass - white",
-    "tagline": "Velocidad explosiva para marcar la diferencia",
-    "intro": "Nike Mercurial Vapor 17 Elite AG-PRO football boots are designed for fast-paced footballers. Their innovative Atomknit fabric wraps the foot with an ultra-light and secure fit, while the FlyLite plate maximizes acceleration and agility at every pace change. Thanks to its construction 20% lighter than the previous generation, they offer a constant sense of speed to overcome any rival.",
+    "subtitle": "White Nike Mercurial Vapor 17 Elite AG-PRO football boots for artificial grass.",
+    "tagline": "Explosive speed to make the difference",
+    "intro": "The Nike Mercurial Vapor 17 Elite AG-PRO is made for players who rely on speed. The Atomknit upper gives a very light, secure fit, while the FlyLite plate supports acceleration and quick changes of pace. Its construction is 20% lighter than the previous generation, helping you move quickly on artificial grass.",
     "collection": "NIKE BRIGHT LIGHTS PACK",
     "key_benefits": [
-      "Atomknit: Lightweight fabric that provides accurate fit and excellent contact with the ball.",
-      "FlyLite Plate: Reduces boot weight and improves acceleration capacity.",
-      "Chevron Tacos: Promote explosive start-ups and rapid directional changes.",
-      "AG-PRO sole: Designed to maximize traction on artificial grass."
+      "Atomknit: Lightweight fabric gives a close fit and clear ball feel.",
+      "FlyLite plate: Reduces boot weight and supports acceleration.",
+      "Chevron studs: Help with explosive starts and quick changes of direction.",
+      "AG-PRO sole: Designed for grip on artificial grass."
     ],
     "technical_details": {
       "range": "Mercurial Vapor 17 Elite",
       "sole_type": "AG-PRO",
-      "upper_material": "",
+      "upper_material": "Synthetic Atomknit",
       "adjustment": "Lace-up"
     }
   },

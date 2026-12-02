@@ -1,11 +1,11 @@
 {
   "id": "IO9810-200",
-  "slug": "nike-mercurial-zoom-superfly-10-pro-km-fg-marron",
+  "slug": "nike-mercurial-zoom-superfly-10-pro-km-fg-brown",
   "name": "Nike Mercurial Zoom Superfly 10 Pro KM FG",
-  "model": "Mercurial Zoom Superfly 10 Pro KM",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Brown",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG anklet football boots for natural or artificial grass of the latest generation from Kylian Mbappé - brown",
-    "tagline": "Velocidad profesional para marcar diferencias",
-    "intro": "The Nike Mercurial Zoom Superfly 10 Pro KM FG are designed for footballers who seek to accelerate and maintain a high pace throughout the game. Inspired by Kylian Mbappé, they incorporate Air Zoom cushioning on the heel that favors propulsion on each stride. Their Dynamic Fit Collar ankle strap wraps around to offer a firm hold and a full connection to the ball.",
+    "subtitle": "Brown Nike Mercurial Zoom Superfly 10 Pro KM FG football boots for firm natural grass, inspired by Kylian Mbappé.",
+    "tagline": "Professional speed to make the difference",
+    "intro": "The Nike Mercurial Zoom Superfly 10 Pro KM FG is made for players who want to accelerate and maintain a high pace. Inspired by Kylian Mbappé, it has Air Zoom cushioning in the heel for a propulsive feel with every stride. The Flyknit upper gives a light, close fit, while the Dynamic Fit collar wraps around the ankle for support.",
     "collection": "KYLIAN MBAPPÉ PACK",
     "key_benefits": [
-      "Reactive drive: Air Zoom unit that improves the explosiveness in start and direction changes.",
-      "High speed control: Adherent finish that optimizes touch in fast driving.",
-      "Safe fit: Upper Flyknit lightweight with Dynamic Fit collar that wraps the ankle.",
-      "Dynamic traction: FG plate with wavy pattern and Chevron type tacos for braking and fast turns.",
-      "Inspired by Mbappé: Ideal for extremes and fronts that live off the mark."
+      "Responsive drive: Air Zoom cushioning helps power explosive starts and changes of direction.",
+      "Control at speed: The grippy finish helps you keep control while dribbling quickly.",
+      "Secure fit: The lightweight Flyknit upper and Dynamic Fit collar wrap around your foot and ankle.",
+      "Dynamic traction: The FG plate combines a wave pattern and Chevron studs for quick stops and turns.",
+      "Mbappé-inspired design: Made for wide players and forwards who attack open space."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 10 Pro KM",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic Flyknit",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "FG",

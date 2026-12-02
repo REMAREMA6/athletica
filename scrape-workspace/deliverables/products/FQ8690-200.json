@@ -1,11 +1,11 @@
 {
   "id": "FQ8690-200",
-  "slug": "nike-mercurial-zoom-vapor-16-pro-km-ag-pro-marron",
+  "slug": "nike-mercurial-zoom-vapor-16-pro-km-ag-pro-brown",
   "name": "Nike Mercurial Zoom Vapor 16 Pro KM AG-PRO",
-  "model": "Mercurial Zoom Vapor 16 Pro KM",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Brown",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG-PRO football boots for artificial grass from Kylian Mbappé - brown",
-    "tagline": "Mbappé-style explosive speed",
-    "intro": "The Nike Mercurial Zoom Vapor 16 Pro KM AG-PRO are designed for players who are looking to keep a high pace throughout the game on artificial grass fields. Inspired by Kylian Mbappé, they incorporate a reactive Air Zoom unit that provides a boost sensation at every acceleration. Its lightweight construction with upper Flyknit favors tight fit and precise contact.",
+    "subtitle": "Brown Nike Mercurial Zoom Vapor 16 Pro KM AG-PRO football boots for artificial grass, inspired by Kylian Mbappé.",
+    "tagline": "Explosive speed on artificial grass",
+    "intro": "The Nike Mercurial Zoom Vapor 16 Pro KM AG-PRO is made for players who want to maintain a high pace on artificial grass. Inspired by Kylian Mbappé, it combines responsive Air Zoom cushioning with a lightweight Flyknit upper for a close fit and precise ball contact. The AG-PRO plate is designed to spread pressure and improve stability on synthetic pitches.",
     "collection": "KYLIAN MBAPPÉ PACK",
     "key_benefits": [
-      "Constant drive: Air Zoom unit that improves the explosiveness in start and rhythm changes.",
-      "Control en carrera: Acabado adherente que optimiza el toque al regatear a gran velocidad.",
-      "Light and safe fit: Upper part with Flyknit construction that wraps the foot.",
-      "Specific Traction AG-PRO: Plate designed for artificial turf that better distributes pressure and improves stability.",
-      "Mbappé Inspiration: Ideal for offensive players who constantly attack spaces."
+      "Air Zoom drive: Responsive cushioning helps power explosive starts and changes of pace.",
+      "Control at speed: The grippy finish helps you keep control while dribbling quickly.",
+      "Light, secure fit: The Flyknit upper wraps around your foot.",
+      "AG-PRO traction: The plate spreads pressure and supports grip and stability on artificial grass.",
+      "Mbappé-inspired design: Made for attacking players who look to move into open space."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Vapor 16 Pro KM",
       "sole_type": "AG-PRO",
-      "upper_material": "",
+      "upper_material": "Synthetic Flyknit",
       "adjustment": "Lace-up"
     }
   },

@@ -2,10 +2,10 @@
   "id": "LA1551",
   "slug": "adidas-f50-hyperfast-league-ll-ag-green",
   "name": "adidas F50 Hyperfast League LL AG",
-  "model": "F50 Hyperfast League LL",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Green",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas AG laceless football boots for artificial grass - light green",
-    "tagline": "Cordless agility on artificial grass",
-    "intro": "The adidas F50 Hyperfast League LL AG football boots are designed for footballers looking for lightness, control and comfortable fit on artificial grass. Its upper Haloskin offers a flexible and minimalist construction to favor contact with the ball, while the Haloshell+ technical mesh helps reduce weight. The cordless design leaves a clean surface on the instep and facilitates footwear to quickly enter action.",
+    "subtitle": "Light green adidas F50 Hyperfast League LL AG laceless football boots for artificial grass.",
+    "tagline": "Agile movement without laces",
+    "intro": "The adidas F50 Hyperfast League LL AG is made for players who want a light, comfortable fit on artificial grass. The flexible Haloskin upper supports close contact with the ball, while the Haloshell+ mesh helps reduce weight. Its laceless design leaves a smooth striking area and makes the boots easy to put on.",
     "collection": "adidas FINAL RUSH PACK",
     "key_benefits": [
-      "Clean contact with the ball: The cordless design releases the instep area to favor controls, conductions and bumps without interference.",
-      "Lightness on the move: Minimalistic construction helps maintain a agile feeling during play actions.",
-      "Comfortable fit: The fabric neck fits around the foot to provide a stable hold during movement.",
-      "Easy to fit: The silhouette without laces allows you to put on and remove your boots easily.",
-      "Trust on artificial grass: The sole configuration favors grip and stability during accelerations, braking and steering changes."
+      "Clean ball contact: The laceless design leaves a smooth area across the instep.",
+      "Lightweight feel: The minimal build supports quick movement.",
+      "Comfortable fit: The fabric collar wraps around the foot for secure support.",
+      "Easy to put on: The laceless shape makes the boots simple to put on and take off.",
+      "Artificial grass grip: The sole is designed to support grip and stability when accelerating, stopping and turning."
     ],
     "technical_details": {
       "range": "F50 Hyperfast League LL",
       "sole_type": "AG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Haloskin",
+      "adjustment": "Laceless"
     }
   },
   "traction": "AG",

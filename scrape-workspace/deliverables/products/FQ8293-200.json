@@ -1,11 +1,11 @@
 {
   "id": "FQ8293-200",
-  "slug": "nike-mercurial-zoom-superfly-10-academy-km-fg-mg-marron",
+  "slug": "nike-mercurial-zoom-superfly-10-academy-km-fg-mg-brown",
   "name": "Nike Mercurial Zoom Superfly 10 Academy KM FG/MG",
-  "model": "Mercurial Zoom Superfly 10 Academy KM /MG",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Brown",
@@ -19,22 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG/MG anklet football boots for artificial grass from Kylian Mbappé - brown",
-    "tagline": "Total explosiveness with Dynamic Fit adjustment",
-    "intro": "The Nike Mercurial Zoom Superfly 10 Academy KM FG/MG are designed for players who want to impose their speed from the first minute. Inspired by Kylian Mbappé, they incorporate an improved Air Zoom drive on the heel that provides a constant drive feeling. Their Dynamic Fit anklet wraps the ankle to provide a safer fit and a full connection to the ball.",
+    "subtitle": "Brown Nike Mercurial Zoom Superfly 10 Academy KM FG/MG football boots for natural and artificial grass, inspired by Kylian Mbappé.",
+    "tagline": "Explosive speed with a Dynamic Fit",
+    "intro": "The Nike Mercurial Zoom Superfly 10 Academy KM FG/MG is made for players who want to set the pace from the first minute. Inspired by Kylian Mbappé, it has an improved Air Zoom unit in the heel for a propulsive feel during acceleration. The Dynamic Fit collar wraps around the ankle for a secure fit and close connection to the ball.",
     "collection": "KYLIAN MBAPPÉ PACK",
     "key_benefits": [
-      "Reactive drive: Air Zoom unit that favors accelerations and changes in explosive rhythm.",
-      "Precise control: Upper with NikeSkin technology and Chevron pattern that improves contact with the ball.",
-      "Enveloping fit: Dynamic Fit collar that provides support and stability to the ankle.",
-      "Versatile Traction: FG/MG plate with cascade tacos design for natural and artificial grass.",
-      "Mbappé Inspiration: Design created for fast and decisive players in the last third."
+      "Responsive drive: Air Zoom helps power acceleration and explosive changes of pace.",
+      "Precise control: The NikeSkin upper and Chevron pattern support close contact with the ball.",
+      "Secure ankle fit: The Dynamic Fit collar adds support and stability around the ankle.",
+      "Versatile traction: The FG/MG plate is designed for natural and artificial grass.",
+      "Mbappé-inspired design: Made for fast, decisive players who attack space."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 10 Academy KM FG/MG",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/MG",
+      "upper_material": "Textured synthetic NikeSkin",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "FG",

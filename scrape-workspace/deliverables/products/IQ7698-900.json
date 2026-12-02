@@ -2,10 +2,10 @@
   "id": "IQ7698-900",
   "slug": "nike-mercurial-vapor-17-elite-fg-nu4-blue",
   "name": "Nike Mercurial Vapor 17 Elite FG NU4",
-  "model": "Mercurial Vapor 17 Elite NU4",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots for natural or artificial grass of the latest generation - light blue",
-    "tagline": "Explosive speed and lightness to exceed each limit",
-    "intro": "Nike Mercurial Vapor 17 Elite FG NU4 football boots are designed for footballers who are looking for maximum speed, lightness and agility in each movement. Their construction combines the innovative FlyLite plate with the ultralight Atomknit material to provide a close touch with the ball and to favor rapid and explosive movements. The chevron-shaped tacos configuration offers the traction needed to perform accelerations, braking and sudden steering changes, especially in reduced spaces.",
+    "subtitle": "Light blue Nike Mercurial Vapor 17 Elite FG NU4 football boots for firm natural grass and modern artificial grass.",
+    "tagline": "Explosive speed and lightweight movement",
+    "intro": "The Nike Mercurial Vapor 17 Elite FG NU4 is made for players who want maximum speed, lightness and agility. Its Atomknit upper keeps your foot close to the ball, while the thin FlyLite plate supports quick acceleration. Chevron studs provide traction for fast starts, stops and sharp changes of direction on firm pitches.",
     "collection": "NIKE UNITED 4 PACK",
     "key_benefits": [
-      "Maximum lightness: Ultralight construction reduces the weight of the boot to favor rapid movements and greater freedom during actions at maximum speed.",
-      "Explosive acceleration: The structure of the sole favors rapid start-ups and dynamic movements to overcome defenders and attack free spaces.",
-      "Close contact with the ball: The light upper part brings the foot closer to the ball to provide greater sensitivity during driving, bargaining and fast action.",
-      "Agility in reduced spaces: The traction configuration facilitates sudden braking and steering changes to respond quickly when the game requires explosive movements.",
-      "High-performance traction: The tacos distribution provides grip and stability during accelerations, supports and cuts on firm terrain."
+      "Ultra-light build: Reduces weight to support fast movement and freedom at top speed.",
+      "Explosive acceleration: The sole structure supports quick starts and runs into open space.",
+      "Close ball feel: The lightweight upper brings your foot closer to the ball for sensitive touches.",
+      "Agility in tight spaces: The traction layout supports sharp stops and quick changes of direction.",
+      "High-performance grip: Studs provide traction and stability during acceleration and fast turns."
     ],
     "technical_details": {
       "range": "Mercurial Vapor 17 Elite FG NU4",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Synthetic Atomknit",
       "adjustment": "Lace-up"
     }
   },

@@ -1,11 +1,11 @@
 {
   "id": "IH1778-900",
-  "slug": "nike-phantom-6-low-elite-fg-blanco-rosa",
+  "slug": "nike-phantom-6-low-elite-fg-pink-white",
   "name": "Nike Phantom 6 Low Elite FG",
-  "model": "Phantom 6 Low Elite",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Pink",
@@ -19,19 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots for natural or artificial grass of the latest generation - pink, white",
-    "tagline": "Lethal precision to decide each match",
-    "intro": "The Nike Phantom 6 Low Elite FG football boots are designed for creative and decisive footballers looking for maximum precision, control and agility on the pitch. Its low-profile construction combines advanced grip and traction technologies to offer cleaner ball contact and explosive movements in tight spaces.",
+    "subtitle": "Pink and white Nike Phantom 6 Low Elite FG football boots for firm natural grass.",
+    "tagline": "Sharp precision for decisive plays",
+    "intro": "The Nike Phantom 6 Low Elite FG is made for creative players who want precision, control and agility. Its low-cut build combines Gripknit for close ball control with Cyclone 360 traction to support quick turns and fast movement in tight spaces.",
     "collection": "BREAKOUT PACK (WC26)",
     "key_benefits": [
-      "Nike Gripknit: Adhesive texture for precise ball control.",
-      "Cyclone 360: Circular traction optimized for quick pivots and shifts.",
-      "Anatomical fit: Adaptive last that brings the foot closer to the ball."
+      "Nike Gripknit: A grippy texture helps you control the ball precisely.",
+      "Cyclone 360: Circular traction supports quick turns and sharp changes of direction.",
+      "Anatomical fit: The shape adapts to your foot and keeps you close to the ball."
     ],
     "technical_details": {
       "range": "Phantom 6 Low Elite",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Synthetic Gripknit",
       "adjustment": "Lace-up"
     }
   },

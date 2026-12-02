@@ -1,11 +1,11 @@
 {
   "id": "109212-01",
-  "slug": "puma-future-9-match-brilliance-fg-ag-wn-s-white",
+  "slug": "puma-future-9-match-brilliance-fg-ag-womens-white",
   "name": "Puma Future 9 Match Brilliance FG/AG Wn's",
-  "model": "Future 9 Match Brilliance /AG Wn's",
+  "model": "",
   "brand": "Puma",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Puma FG/AG Women's Football Boots with Ankle Support for Natural and Artificial Grass - White",
-    "tagline": "Creativity and confidence with a fit designed for women",
-    "intro": "The Puma Future 9 Match Brilliance FG/AG Wn's are created for footballers who want to receive, turn and play with confidence. Its mid-range construction balances control, comfort and durability for frequent training and matches. The female-specific fit features a lower vamp and increased arch support for a comfortable, stable feel.",
+    "subtitle": "White Puma Future 9 Match Brilliance FG/AG women's football boots for natural and artificial grass.",
+    "tagline": "Creative play with a women's fit",
+    "intro": "The Puma Future 9 Match Brilliance FG/AG is made for women who want a secure fit, close control and freedom to move. Its shape is designed for the female foot, with a lower instep and added arch support. Raised grip zones help with passing, dribbling and shooting, while the 360-degree stud layout supports quick turns on natural and artificial grass.",
     "collection": "BRILLIANCE PACK",
     "key_benefits": [
-      "Women's specific fit: The last with lower instep and greater arch support adapts to the anatomy of the female foot.",
-      "Control with confidence: 3D grip zones promote precision during passing, dribbling and finishing.",
-      "Agility in all directions: The sole facilitates quick turns, pivots and changes of direction.",
-      "Design with recycled materials: The upper is made with at least 20% recycled materials."
+      "Women's fit: The lower instep and added arch support are designed for the shape of the female foot.",
+      "Confident control: Raised grip zones help improve accuracy when passing, dribbling and shooting.",
+      "Multi-directional agility: The sole supports quick turns, pivots and changes of direction.",
+      "Recycled materials: The upper contains at least 20% recycled materials."
     ],
     "technical_details": {
       "range": "Future 9 Match Brilliance FG/AG Wn's",
-      "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "sole_type": "FG/AG",
+      "upper_material": "Synthetic with raised grip zones",
+      "adjustment": "Lace-up with knitted ankle collar and midfoot support tape"
     }
   },
   "traction": "FG",

@@ -1,11 +1,11 @@
 {
   "id": "IO8225-900",
-  "slug": "nike-mercurial-vapor-17-pro-fg-blanco-rosa",
+  "slug": "nike-mercurial-vapor-17-pro-fg-pink-white",
   "name": "Nike Mercurial Vapor 17 Pro FG",
-  "model": "Mercurial Vapor 17 Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Pink",
@@ -19,19 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG football boots for natural or artificial grass of the latest generation - pink, white",
-    "tagline": "Velocidad explosiva para marcar diferencias",
-    "intro": "The Nike Mercurial Vapor 17 Pro FG football boots are created for fast and unbalanced players looking for maximum acceleration, explosive changes of pace and total control of the ball. Its lightweight and aerodynamic design promotes agile and natural movements to overcome defenders with ease.",
+    "subtitle": "Pink and white Nike Mercurial Vapor 17 Pro FG football boots for natural grass and modern artificial grass.",
+    "tagline": "Explosive speed to make the difference",
+    "intro": "The Nike Mercurial Vapor 17 Pro FG is made for fast, attacking players who want quick acceleration, sharp changes of pace and good ball control. Its light, streamlined design supports quick and natural movement to help you get past defenders.",
     "collection": "BREAKOUT PACK (WC26)",
     "key_benefits": [
-      "Flyknit: Lightweight, adaptive fit for comfort and precision.",
-      "Reactive plate: Promotes rapid acceleration and changes of direction.",
-      "Chevron Studs: Traction optimized for maximum speed."
+      "Flyknit: A light, flexible upper gives a comfortable and precise fit.",
+      "Responsive plate: Supports quick acceleration and changes of direction.",
+      "Chevron studs: Designed to provide grip for fast movement."
     ],
     "technical_details": {
       "range": "Mercurial Vapor 17 Pro",
       "sole_type": "FG",
-      "upper_material": "",
+      "upper_material": "Synthetic Flyknit",
       "adjustment": "Lace-up"
     }
   },

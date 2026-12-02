@@ -2,10 +2,10 @@
   "id": "IM2513-102",
   "slug": "nike-mercurial-zoom-superfly-11-elite-ag-pro-white",
   "name": "Nike Mercurial Zoom Superfly 11 Elite AG-PRO",
-  "model": "Mercurial Zoom Superfly 11 Elite",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG-PRO football boots for artificial grass - white",
-    "tagline": "Explosive speed to dominate",
-    "intro": "The Nike Mercurial Zoom Superfly 11 Elite AG-PRO football boots are designed for the fastest and most unbalanced players. They incorporate the Air Zoom unit in the forefoot and the ZoomX reactive foam, which provide an explosive response with every acceleration. FlyWeave Ultra fabric wraps your foot in a supportive, lightweight fit, while the AG-PRO outsole optimizes traction on state-of-the-art artificial grass fields so you can squeeze out all your speed.",
+    "subtitle": "Nike football boots for artificial grass, with AG-PRO studs - white.",
+    "tagline": "Explosive speed for every run",
+    "intro": "The Nike Mercurial Zoom Superfly 11 Elite AG-PRO is built for fast play on artificial grass. The Air Zoom unit in the forefoot and responsive ZoomX foam help power each step. The FlyWeave Ultra upper gives your foot a light, close fit, while the AG-PRO sole is made for grip on modern artificial grass pitches.",
     "collection": "NIKE BRIGHT LIGHTS PACK",
     "key_benefits": [
-      "Air Zoom: Reactive unit that improves acceleration and response in the race.",
-      "ZoomX: High energy return foam that powers each stride.",
-      "FlyWeave Ultra: Lightweight, tight fit for excellent ball contact.",
-      "AG-PRO Sole: Specific configuration to maximize traction on artificial grass."
+      "Air Zoom: A responsive unit in the forefoot helps you accelerate quickly.",
+      "ZoomX: Responsive foam returns energy with every step.",
+      "FlyWeave Ultra: A lightweight upper wraps the foot for a close fit and good ball feel.",
+      "AG-PRO sole: A stud pattern designed for grip on artificial grass pitches."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 11 Elite",
       "sole_type": "AG-PRO",
-      "upper_material": "",
+      "upper_material": "Synthetic FlyWeave Ultra",
       "adjustment": "Lace-up"
     }
   },

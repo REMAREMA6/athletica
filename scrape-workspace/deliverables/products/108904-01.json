@@ -2,10 +2,10 @@
   "id": "108904-01",
   "slug": "puma-future-9-match-mg-red",
   "name": "Puma Future 9 Match MG",
-  "model": "Future 9 Match",
+  "model": "",
   "brand": "Puma",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Puma MG Ankle Football Boots for Artificial Grass - Red",
-    "tagline": "Versatilidad y estabilidad para MG",
-    "intro": "The Puma Future 9 Match MG offers a secure fit and stable performance on multi-density artificial grass.",
+    "subtitle": "Red Puma Future 9 Match MG football boots for artificial grass.",
+    "tagline": "Versatile grip and a secure fit",
+    "intro": "The Puma Future 9 Match MG is made for players who want a secure fit and reliable grip on artificial grass. Its synthetic upper wraps around the foot for a firm feel, while raised GripControl zones help with ball contact. The MG sole is designed for artificial pitches with different levels of firmness.",
     "collection": "THE UNLEASHED PACK",
     "key_benefits": [
-      "Versatile traction: Designed to offer grip on artificial surfaces.",
-      "Secure Comfort: Construction that wraps the foot firmly.",
-      "Modern style: Eye-catching design to stand out on the field."
+      "Versatile traction: Designed to provide grip on artificial playing surfaces.",
+      "Secure comfort: The construction wraps around your foot for a firm fit.",
+      "Modern style: A bold design that stands out on the pitch."
     ],
     "technical_details": {
       "range": "Future 9 Match",
       "sole_type": "MG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic",
+      "adjustment": "Lace-up with ankle collar"
     }
   },
   "traction": "MG",

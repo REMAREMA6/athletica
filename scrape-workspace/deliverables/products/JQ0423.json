@@ -2,10 +2,10 @@
   "id": "JQ0423",
   "slug": "adidas-copa-pure-4-pro-fg-silver",
   "name": "adidas Copa Pure 4 Pro FG",
-  "model": "Copa Pure 4 Pro",
+  "model": "",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Silver",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Adidas FG fur football boots for natural or artificial grass of the latest generation - silver",
-    "tagline": "Premium precision and touch for natural grass",
-    "intro": "The adidas Copa Pure 4 Pro FG are designed for footballers who prioritize control, accuracy and sensitivity in each contact with the ball. A high performance model designed for players who dominate the game rhythm from technique, game reading and safety in every action on dry natural grass.",
+    "subtitle": "Silver adidas Copa Pure 4 Pro FG football boots with an improved leather upper.",
+    "tagline": "Precise touch on natural grass",
+    "intro": "The adidas Copa Pure 4 Pro FG is made for players who value control, accuracy and a natural feel on the ball. Its improved leather upper gives a soft touch, while the textured surface helps with clean contact. The FG plate is designed for stable grip and secure turns on dry natural grass.",
     "collection": "ICE COLD PRECISION PACK",
     "key_benefits": [
-      "Top touch: Improved skin spline that offers a natural feel and greater accuracy in control.",
-      "More precise punching: Strategic texture in the instep that optimizes contact with the ball.",
-      "Stable Traction: FG plate with taco distribution designed for safe spins and maximum stability.",
-      "Comfortable and adaptable fit: Floating tongue and classic lace that provide personalized grip."
+      "Natural touch: The improved leather upper gives a soft feel and helps with control.",
+      "Accurate strikes: The textured upper supports clean contact with the ball.",
+      "Stable grip: The FG plate is designed for secure turns and stability.",
+      "Comfortable fit: The floating tongue and classic lacing help create a secure fit."
     ],
     "technical_details": {
       "range": "Copa Pure 4 Pro",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "FUSIONFEEL 2.0 improved leather",
+      "adjustment": "Lace-up with floating tongue"
     }
   },
   "traction": "FG",

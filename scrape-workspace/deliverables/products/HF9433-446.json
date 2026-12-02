@@ -2,10 +2,10 @@
   "id": "HF9433-446",
   "slug": "nike-mercurial-zoom-superfly-10-pro-fg-blue",
   "name": "Nike Mercurial Zoom Superfly 10 Pro FG",
-  "model": "Mercurial Zoom Superfly 10 Pro",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -19,20 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike FG anklet boots for natural or artificial grass of the latest generation - blue",
-    "tagline": "Control and agility with wrap-around adjustment",
-    "intro": "Nike Mercurial Zoom Superfly 10 Pro FG offers accurate fit, immediate drive and technical materials designed for maximum performance on each play.",
+    "subtitle": "Blue Nike Mercurial Zoom Superfly 10 Pro FG football boots for firm natural grass.",
+    "tagline": "Control and agility with a secure fit",
+    "intro": "The Nike Mercurial Zoom Superfly 10 Pro FG is made for fast players who want a secure fit and a quick response. Its high-cut collar supports the ankle without limiting movement, while the technical upper helps you control the ball at speed. Zoom Air cushioning adds a responsive feel during acceleration.",
     "collection": "ATTACK PACK",
     "key_benefits": [
-      "Safe fit: High cut that stabilizes the ankle without limiting mobility",
-      "Fast tap: Topper technical to control the ball at maximum speed",
-      "Impulso eficaz: Zoom Air que mejora la salida en carrera"
+      "Secure fit: The high-cut upper supports your ankle while allowing you to move freely.",
+      "Touch at speed: The technical upper helps you control the ball when moving quickly.",
+      "Effective drive: Zoom Air cushioning helps power your first steps and acceleration."
     ],
     "technical_details": {
       "range": "Mercurial Zoom Superfly 10 Pro",
       "sole_type": "FG",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic",
+      "adjustment": "Lace-up with Dynamic Fit collar"
     }
   },
   "traction": "FG",

@@ -2,10 +2,10 @@
   "id": "HQ2329-102",
   "slug": "nike-phantom-6-high-elite-ag-pro-white",
   "name": "Nike Phantom 6 High Elite AG-PRO",
-  "model": "Phantom 6 High Elite",
+  "model": "",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -19,21 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike AG-PRO anklet boots for artificial grass - white",
-    "tagline": "Professional accuracy with total adjustment",
-    "intro": "Nike Phantom 6 High Elite AG-PRO football boots are developed for players looking for the highest level of precision in each action. The innovative Gripknit material provides a sticker contact with the ball to improve controls, passes and auctions in any condition. The combination of Dynamic Fit elastic collar, Flyknit construction and hidden cord system offers a safe and natural fit. AG-PRO sole ensures optimal traction on state-of-the-art artificial grass.",
+    "subtitle": "White Nike Phantom 6 High Elite AG-PRO football boots for artificial grass.",
+    "tagline": "Professional precision and a secure fit",
+    "intro": "The Nike Phantom 6 High Elite AG-PRO is made for players who want precise control on artificial grass. Its Gripknit upper helps with touches, passes and shots, while the Flyknit Dynamic Fit collar wraps around the ankle for a secure feel. Hidden laces create a smooth striking surface, and the AG-PRO sole is designed for grip on synthetic pitches.",
     "collection": "NIKE BRIGHT LIGHTS PACK",
     "key_benefits": [
-      "Gripknit: High performance adhesive material that improves ball accuracy and control.",
-      "Dynamic Fit Necklace: Elastic tobillera that provides stability and safe fit.",
-      "Flyknit: Flexible material that provides a comfortable and natural fit.",
-      "AG-PRO sole: Optimized to offer maximum traction on artificial grass."
+      "Gripknit: A grippy surface helps improve ball control and accuracy.",
+      "Dynamic Fit collar: The elastic collar supports your ankle and gives a secure fit.",
+      "Flyknit: Flexible material adapts to your foot for natural comfort.",
+      "AG-PRO sole: Designed to provide grip on artificial grass."
     ],
     "technical_details": {
       "range": "Phantom 6 High Elite",
       "sole_type": "AG-PRO",
-      "upper_material": "",
-      "adjustment": "Lace-up"
+      "upper_material": "Synthetic Gripknit with Flyknit collar",
+      "adjustment": "Hidden laces with Dynamic Fit collar"
     }
   },
   "traction": "AG-PRO",

@@ -19,16 +19,16 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Short sleeve shirt for women training Nike from Atlético Madrid 2025 2026 – purple",
-    "tagline": "Entrena con potencia y elegancia",
-    "intro": "This Nike Strike shirt for women accompanies you in each training with a fit and fabric that improves your performance. With an official design of the Atlético de Madrid and technology that controls humidity, it is ideal to keep up with your rhythm in style.",
+    "subtitle": "Nike Atlético de Madrid 2025 2026 Women's Training Jersey - Purple",
+    "tagline": "Train with power and elegance",
+    "intro": "This Nike Strike shirt for women accompanies you in every training session with a fit and fabric that boost your performance. With an official Atlético de Madrid design and moisture-control technology, it is ideal for keeping up with your rhythm in style.",
     "collection": "",
     "key_benefits": [
-      "Designed to move with you: Elastic fabric and female cut for maximum freedom.",
+      "Designed to move with you: Elastic fabric and a women's cut for maximum freedom.",
       "Sweat control: Dri-FIT technology that keeps the skin dry.",
-      "Aesthetic Mattress: Official look of Atleti with a modern purple tone.",
-      "Comodidad ligera: Perfecta para sesiones intensas sin perder frescura.",
-      "Versatilidad: Ideal tanto para entrenar como para uso deportivo diario."
+      "Atleti style: Official look with a modern purple tone.",
+      "Light comfort: Perfect for intense sessions without losing freshness.",
+      "Versatility: Ideal for training or daily sport use."
     ],
     "technical_details": {
       "range": "Nike Atlético mujer entrenamiento Dri-Fit Strike",
@@ -96,9 +96,9 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains training",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic woman training Dri-Fit Strike",
+    "product_model": "Atlético Women Training Dri-Fit Strike",
     "sole_type": ""
   }
 }

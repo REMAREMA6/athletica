@@ -12,20 +12,20 @@ jobs:
     env:
       GH_TOKEN: ${{ secrets.CHATGPT }}
     steps:
-      - name: Find an existing Athletica Codespace
+      - name: Select an available existing Codespace
         id: cs
         shell: bash
         run: |
           set -euo pipefail
           gh codespace list --json name,repository,state,displayName
-          CS_NAME="$(gh codespace list --json name,repository,state --jq '[.[] | select(.repository == "REMAREMA6/athletica" and .state == "Available")][0].name // empty')"
+          CS_NAME="$(gh codespace list --json name,state --jq '[.[] | select(.state == "Available")][0].name // empty')"
           if [ -z "$CS_NAME" ]; then
-            echo "No available existing Athletica Codespace found."
+            echo "No available existing Codespace found."
             exit 2
           fi
           echo "name=$CS_NAME" >> "$GITHUB_OUTPUT"
-      - name: Inspect existing Codespace without changing files
+      - name: Inspect Codespace GitHub access and tools
         shell: bash
         run: |
           set -euo pipefail
-          gh codespace ssh --codespace "${{ steps.cs.outputs.name }}" -- 'set -e; echo "HOST:"; hostname; echo "PWD:"; pwd; echo "REPO:"; git -C /workspaces/athletica rev-parse --show-toplevel 2>/dev/null || true; echo "STATUS:"; git -C /workspaces/athletica status --short 2>/dev/null || true; echo "TOOLS:"; command -v opencode || true; command -v gh || true; echo "PRODUCT WORKSPACE:"; ls -ld /workspaces/athletica/scrape-workspace/deliverables/products 2>/dev/null || true'
+          gh codespace ssh --codespace "${{ steps.cs.outputs.name }}" -- 'set -e; echo "HOST:"; hostname; echo "PWD:"; pwd; echo "GH AUTH:"; gh auth status 2>&1 | sed -E "s/(gh[pousr]_[A-Za-z0-9_]+)/[REDACTED]/g" || true; echo "ATHLETICA ACCESS:"; gh repo view REMAREMA6/athletica --json name,visibility 2>&1 || true; echo "TOOLS:"; command -v opencode || true; command -v claude || true; command -v codex || true; echo "WORKSPACES:"; ls -la /workspaces'

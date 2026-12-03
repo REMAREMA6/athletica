@@ -1,7 +1,7 @@
 {
   "id": "090243-01",
-  "slug": "zapatillero-puma-teamgoal-black",
-  "name": "Zapatillero Puma TeamGoal",
+  "slug": "puma-teamgoal-boot-bag-black",
+  "name": "Puma TeamGoal Boot Bag",
   "model": "Zapatillero Puma TeamGoal",
   "brand": "Puma",
   "category": "Accessories",
@@ -19,11 +19,15 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
-    "tagline": "",
-    "intro": "",
+    "subtitle": "Puma TeamGoal boot bag — black",
+    "tagline": "Keep your boots separate",
+    "intro": "The Puma TeamGoal boot bag has a black design with a white Puma logo. Its main compartment closes with a top zipper. The durable 100% polyester fabric is made to resist wear from everyday use.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Boot storage: A main compartment keeps your footwear together.",
+      "Top zip: Opens and closes the main compartment.",
+      "Durable fabric: 100% polyester made to resist everyday wear."
+    ],
     "technical_details": {
       "range": "Puma TeamGoal",
       "sole_type": "",

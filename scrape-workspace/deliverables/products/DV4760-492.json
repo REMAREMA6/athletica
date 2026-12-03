@@ -80,7 +80,7 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'sudadera'",
-    "root_model": "con",
+    "root_model": "Hoodie",
     "submodel": "",
     "product_model": "Nike Atlético Women DF Fleece Hoodie",
     "sole_type": ""

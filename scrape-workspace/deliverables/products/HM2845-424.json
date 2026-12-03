@@ -19,14 +19,14 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike Hoodie from Atlético de Madrid - navy blue",
-    "tagline": "White reddish style with maximum comfort",
-    "intro": "Perfect for the time, this hoodie of Atlético combines urban style and mattress spirit. Its soft fabric and modern design make it the ideal choice to wear the Atleti colors inside and outside the stadium.",
+    "subtitle": "Nike Atlético de Madrid Hoodie - Navy Blue",
+    "tagline": "Red-and-white style with maximum comfort",
+    "intro": "Perfect for mid-season, this Atlético hoodie combines urban style and Atleti spirit. Its soft fabric and modern design make it the ideal choice to wear the Atleti colours on and off the pitch.",
     "collection": "",
     "key_benefits": [
       "Urban and sports look: Ideal for day to day or to take to the stadium.",
-      "Comodidad envolvente: Interior afelpado que mantiene el calor corporal.",
-      "Identidad rojiblanca: Escudo del Atleti y detalles exclusivos de la temporada 24/25.",
+      "Wrap-around comfort: Fleece interior that keeps body heat in.",
+      "Red-and-white identity: Atleti crest and exclusive 24/25 season details.",
       "Adjustable Hoodie: Extra protection on cold or rainy days."
     ],
     "technical_details": {
@@ -86,7 +86,7 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'sudadera'",
-    "root_model": "con",
+    "root_model": "Hoodie",
     "submodel": "",
     "product_model": "Nike Atlético Sportswear Club Hoodie",
     "sole_type": ""

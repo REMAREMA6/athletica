@@ -19,9 +19,9 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike Training Hoodie of Atlético Madrid 2025 2026 – Purple",
-    "tagline": "Trains stylish even on cold days",
-    "intro": "Designed to withstand the cold without compromising your performance, this Nike sweatshirt from Atlético de Madrid is perfect for your training sessions. Thanks to its tight fit and technical fabric, it keeps you warm and dry while proudly wearing the colors of the club.",
+    "subtitle": "Nike Atlético de Madrid 2025 2026 Training Hoodie - Purple",
+    "tagline": "Train in style even on cold days",
+    "intro": "Designed to withstand the cold without compromising your performance, this Nike hoodie from Atlético de Madrid is perfect for your training sessions. Thanks to its snug fit and technical fabric, it keeps you warm and dry while you proudly wear the club's colours.",
     "collection": "",
     "key_benefits": [
       "Thermal protection: Technical fabric that warms without overheating.",
@@ -92,9 +92,9 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains training",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic Dri-Fit Strike Training",
+    "product_model": "Atlético Training Dri-Fit Strike",
     "sole_type": ""
   }
 }

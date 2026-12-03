@@ -1,11 +1,11 @@
 {
   "id": "050.5532-A",
-  "slug": "mallas-de-portero-ho-soccer-raven-black",
-  "name": "Mallas de Goalkeeper HO Soccer Raven",
-  "model": "Mallas de Goalkeeper HO Soccer Raven",
+  "slug": "ho-soccer-raven-goalkeeper-tights-black",
+  "name": "HO Soccer Raven Goalkeeper Tights",
+  "model": "",
   "brand": "Ho Soccer",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,15 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Black goalkeeper tights with padded hips and knees",
     "tagline": "",
-    "intro": "",
+    "intro": "These goalkeeper tights have an elastic waist and padded zones at the hips and knees to help protect against impact.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Black design with the HO Soccer name and logo in white.",
+      "Elastic waistband for a comfortable fit.",
+      "Durable polyester fabric with padded zones at the hips and knees to help protect against impact."
+    ],
     "technical_details": {
-      "range": "de portero HO Soccer Raven",
+      "range": "HO Soccer Raven",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "100% PES (polyester)",
       "adjustment": ""
     }
   },
@@ -80,7 +84,11 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Mallas en completo color negro con el nombre de la marca y su logo en color blanco.",
+      "Cintura elástica para un ajuste cómodo.",
+      "Fabricado en un resistente tejido de poliéster. Incorpora zonas acolchadas en las caderas y rodillas que ofrecen una gran protección contra los impactos."
+    ],
     "menu": [
       {
         "audience": "adult",

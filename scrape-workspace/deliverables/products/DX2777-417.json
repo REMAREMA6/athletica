@@ -80,9 +80,9 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'short'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic child 2023 2024 Dri-Fit Stadium",
+    "product_model": "Atlético Kids 2023 2024 Dri-Fit Stadium",
     "sole_type": ""
   }
 }

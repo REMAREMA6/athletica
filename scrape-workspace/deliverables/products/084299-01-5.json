@@ -1,11 +1,11 @@
 {
   "id": "084299-01-5",
-  "slug": "balon-puma-orbita-serie-a-2024-2025-hybrid-talla-5-white",
-  "name": "Puma Orbita Serie A 2024 2025 Hybrid talla 5",
-  "model": "Orbita Serie A 2024 2025 Hybrid talla 5",
+  "slug": "puma-orbita-serie-a-2024-2025-hybrid-football-size-5-white",
+  "name": "Puma Orbita Serie A 2024/25 Hybrid Football — Size 5",
+  "model": "",
   "brand": "Puma",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "White",
@@ -19,13 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "White Puma Orbita Serie A Hybrid football — Size 5",
     "tagline": "",
-    "intro": "",
+    "intro": "This size 5 football has machine-stitched panels for durability. Its micro-textured cover helps it grip your boot for better control and striking.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "White design with blue, orange and yellow details.",
+      "Puma logo printed in red.",
+      "Machine-stitched panels for durability.",
+      "Micro-textured cover helps the ball grip your boot for better control and striking.",
+      "Size 5 football with the required diameter and weight for eleven-a-side football."
+    ],
     "technical_details": {
-      "range": "Puma Orbita Serie A 2024 2025 Hybrid talla 5",
+      "range": "Puma Orbita Serie A 2024/2025 Hybrid",
       "sole_type": "",
       "upper_material": "",
       "adjustment": ""
@@ -68,7 +74,13 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño en color blanco con estampado en color azul, naranja y amarillo.",
+      "Logo de Puma estampado en color rojo.",
+      "Los paneles están cosidos a máquina para garantizar su durabilidad.",
+      "Cubierta del balón con micro rugosidades que ofrecen un contacto con la bota con una gran adherencia para un mayor manejo y golpeo de balón.",
+      "Balón de fútbol 11 con el diámetro y peso requerido a un balón de talla 5."
+    ],
     "menu": [
       {
         "audience": "kids",

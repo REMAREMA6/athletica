@@ -1,11 +1,11 @@
 {
   "id": "084289-02",
-  "slug": "balon-puma-orbita-la-liga-1-2024-2025-mini-yellow",
-  "name": "Puma Orbita La Liga 1 2024 2025 Mini",
-  "model": "Orbita La Liga 1 2024 2025 Mini",
+  "slug": "puma-orbita-la-liga-1-2024-2025-mini-football-yellow",
+  "name": "Puma Orbita La Liga 1 2024/25 Mini Football",
+  "model": "",
   "brand": "Puma",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Yellow",
@@ -19,15 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "High-visibility yellow Puma Orbita La Liga 1 mini football",
     "tagline": "",
-    "intro": "",
+    "intro": "This mini football has a high-visibility yellow design for winter days. Machine-stitched panels and a polyurethane cover help improve durability.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Yellow design with lilac and black details.",
+      "Puma logo printed in light blue.",
+      "High-visibility design for winter days.",
+      "Machine-stitched panels for durability.",
+      "Polyurethane cover helps improve the ball's durability.",
+      "Mini football with a weight suited to recreational use."
+    ],
     "technical_details": {
-      "range": "Puma Orbita La Liga 1 2024 2025 Mini",
+      "range": "Puma Orbita La Liga 1 2024/2025 Mini",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "10% TPU, 16% EVA, 10% PES, 64% SRB",
       "adjustment": ""
     }
   },
@@ -68,7 +75,14 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño en color amarillo con detalles en lila y negro.",
+      "Logo de Puma estampado en azul claro.",
+      "Balón de alta visibilidad para los días de invierno.",
+      "Los paneles están cosidos a máquina para garantizar su durabilidad.",
+      "La cubierta, fabricada en poliuretano, mejora la durabilidad el balón.",
+      "Balón mini con peso ideal para un uso recreacional."
+    ],
     "menu": [
       {
         "audience": "kids",

@@ -12,10 +12,10 @@ jobs:
     env:
       GH_TOKEN: ${{ secrets.CHATGPT }}
     steps:
-      - name: Inspect the token
+      - name: List codespaces the token can see
         run: |
-          echo "length ${#GH_TOKEN}"
-          echo "--- scopes ---"
-          gh api -i user 2>/dev/null | grep -i "x-oauth-scopes" || echo "no scope header"
-          echo "--- user ---"
-          gh api user --jq '.login' 2>&1 || true
+          gh codespace list --json name,repository,state,displayName --jq '.[] | "\(.name) | \(.repository) | \(.state)"' 2>&1 || true
+
+      - name: Try to create one without repo scope
+        run: |
+          gh codespace create --repo "$GITHUB_REPOSITORY" --branch main --machine basicLinux32 --idle-timeout 10m 2>&1 || true

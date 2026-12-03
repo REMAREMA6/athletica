@@ -1,11 +1,11 @@
 {
   "id": "084294-01-5",
-  "slug": "balon-puma-orbita-liga-f-fifa-quality-pro-talla-5-white",
-  "name": "Puma Orbita Liga F FIFA Quality Pro talla 5",
-  "model": "Orbita Liga F FIFA Quality Pro talla 5",
+  "slug": "puma-orbita-liga-f-fifa-quality-pro-football-size-5-white",
+  "name": "Puma Orbita Liga F FIFA Quality Pro Football — Size 5",
+  "model": "",
   "brand": "Puma",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "White",
@@ -19,13 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "White Puma Orbita Liga F FIFA Quality Pro football — Size 5",
     "tagline": "",
-    "intro": "",
+    "intro": "This FIFA-approved size 5 football is made for natural grass and modern artificial grass. Its heat-sealed seams help limit water absorption and support a precise flight.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "White design with a multi-colour print.",
+      "Puma logo printed in orange.",
+      "Heat-sealed seams help limit water absorption and support a precise, aerodynamic flight.",
+      "Micro-textured cover helps the ball grip your boot for better control and striking.",
+      "FIFA-approved size 5 football for natural grass and modern artificial grass."
+    ],
     "technical_details": {
-      "range": "Puma Orbita Liga F FIFA Quality Pro talla 5",
+      "range": "Puma Orbita Liga F FIFA Quality Pro",
       "sole_type": "",
       "upper_material": "",
       "adjustment": ""
@@ -74,7 +80,13 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño en color blanco con estampado en varios colores.",
+      "Logo de Puma estampado en color naranja.",
+      "Las juntas termoselladas de este balón hacen que la absorción del agua sea mínima y que la trayectoria del vuelo sea muy precisa y aerodinámica.",
+      "Cubierta del balón con micro rugosidades que ofrecen un contacto con la bota con una gran adherencia para un mayor manejo y golpeo de balón.",
+      "Balón de fútbol 11 de talla 5 homologado por la FIFA, pasando la pruebas más exigentes, para su uso en hierba natural o artificial de última generación, ofreciendo un rendimiento óptimo."
+    ],
     "menu": [
       {
         "audience": "kids",

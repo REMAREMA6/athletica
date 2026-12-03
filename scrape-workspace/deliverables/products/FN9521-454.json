@@ -80,9 +80,9 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains training",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic woman training Dri-Fit Strike",
+    "product_model": "Atlético Women Training Dri-Fit Strike",
     "sole_type": ""
   }
 }

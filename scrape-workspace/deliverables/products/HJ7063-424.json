@@ -19,15 +19,15 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Short trousers for women training Nike from Atlético de Madrid - navy blue",
-    "tagline": "Comodidad y rendimiento en cada movimiento",
-    "intro": "The Short Nike Athletic Women Training Dri-Fit Strike is designed to offer freedom of movement and breathability in every move. Ideal for workouts or intense matches, its technical fabric keeps the skin dry and comfortable fit guarantees optimal performance.",
+    "subtitle": "Nike Atlético de Madrid Women's Training Shorts - Navy Blue",
+    "tagline": "Comfort and performance in every movement",
+    "intro": "The Nike Atlético de Madrid Women's Training Shorts Dri-Fit Strike are designed to offer freedom of movement and breathability in every move. Ideal for training sessions or intense matches, the technical fabric keeps the skin dry and the comfortable fit guarantees optimal performance.",
     "collection": "",
     "key_benefits": [
       "Active Performance: Designed to offer freedom in every move.",
       "Moisture control: Dri-FIT technology that keeps the skin dry.",
       "Superior comfort: Elastic waist with adjustable fit.",
-      "Identidad de equipo: Lleva el escudo con orgullo.",
+      "Team identity: Wear the crest with pride.",
       "Versatile use: Perfect for training or dressing in sports style."
     ],
     "technical_details": {
@@ -92,9 +92,9 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains training",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic woman training Dri-Fit Strike",
+    "product_model": "Atlético Women Training Dri-Fit Strike",
     "sole_type": ""
   }
 }

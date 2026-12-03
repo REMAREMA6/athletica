@@ -1,7 +1,7 @@
 {
   "id": "786478-42",
   "slug": "camiseta-manga-larga-puma-olympique-marsella-king-azul-blanco",
-  "name": "Long Sleeve Puma Olympique Marsella King",
+  "name": "Long Sleeve Puma Olympique Marseille King",
   "model": "Long Sleeve Puma Olympique Marsella King",
   "brand": "Puma",
   "category": "Boots",
@@ -19,15 +19,15 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Marseille Olympian Long Sleeve T-Shirt - white, turquoise",
-    "tagline": "El legado de King se une al Olympique de Marsella",
-    "intro": "The Puma Olympiak Marseille King long sleeve shirt combines the identity of the French ensemble with the legacy of one of Puma’s most iconic lines. Its white and turquoise vertical strip design incorporates the Marseille Olympiak shield, the 10th dorsal and graphic details on the sleeves that reinforce its distinctive character. Made of recycled polyester with double piqué fabric, it features a relaxed fit and long sleeve to provide a comfortable and unfated feel.",
+    "subtitle": "Puma Olympique Marseille King Long Sleeve Jersey - White, Turquoise",
+    "tagline": "King's legacy joins Olympique de Marseille",
+    "intro": "The Puma Olympique Marseille King long sleeve shirt combines the identity of the French club with the legacy of one of Puma's most iconic lines. Its white and turquoise vertical stripe design incorporates the Olympique Marseille crest, the number 10 and graphic details on the sleeves that reinforce its distinctive character. Made of recycled polyester with double piqué fabric, it features a relaxed fit and long sleeves for a comfortable, relaxed feel.",
     "collection": "",
     "key_benefits": [
-      "Comodidad: Su corte relajado proporciona una silueta amplia y confortable para el uso diario.",
+      "Comfort: Its relaxed cut provides a wide, comfortable silhouette for everyday use.",
       "Double piqué fabric: Provides a nice touch construction.",
-      "Retro football style: Vertical stripes, dorsal 10 and sleeve graphics create an aesthetic inspired by classical football.",
-      "Identity of the Marseille Olympian: It shows the passion for the Marseilles ensemble."
+      "Retro football style: Vertical stripes, the number 10 and sleeve graphics create an aesthetic inspired by classic football.",
+      "Olympique Marseille identity: Shows your passion for the Marseille club."
     ],
     "technical_details": {
       "range": "manga larga Puma Olympique Marsella King",
@@ -82,9 +82,9 @@
     "category": "boots",
     "confidence": "high",
     "rule": "boot model",
-    "root_model": "manga",
-    "submodel": "larga Puma Olympique Marsella King",
-    "product_model": "Long Sleeve Puma Olympique Marsella King",
+    "root_model": "Long Sleeve",
+    "submodel": "Puma Olympique Marseille King",
+    "product_model": "Long Sleeve Puma Olympique Marseille King",
     "sole_type": ""
   }
 }

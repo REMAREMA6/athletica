@@ -1,11 +1,11 @@
 {
   "id": "050.5533-Y",
-  "slug": "mallas-de-portero-ho-soccer-resistance-jr-black",
-  "name": "Mallas de Goalkeeper HO Soccer Resistance Jr",
-  "model": "Mallas de Goalkeeper HO Soccer Resistance Jr",
+  "slug": "ho-soccer-resistance-jr-goalkeeper-shorts-black",
+  "name": "HO Soccer Resistance Jr Goalkeeper Shorts",
+  "model": "",
   "brand": "Ho Soccer",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -19,15 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Black youth goalkeeper shorts",
     "tagline": "",
-    "intro": "",
+    "intro": "These shorts have an elastic drawcord waist and flexible fabric for a close, comfortable fit.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Black design with the HO Soccer logo in white.",
+      "Elastic waistband with an adjustable drawcord for a personalised fit.",
+      "Polyamide and elastane fabric offers a flexible, close fit."
+    ],
     "technical_details": {
-      "range": "de portero HO Soccer Resistance Jr",
+      "range": "HO Soccer Resistance Jr",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "Page also lists composition as 100% neoprene",
       "adjustment": ""
     }
   },
@@ -53,7 +57,11 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño en completo color negro con el logotipo de HO Soccer en color blanco.",
+      "Cintura elástica con cordón regulable para un ajuste personalizado.",
+      "Fabricadas en tejido de poliamida y elastano muy resistente y flexible para un mayor ajuste y comodidad de la prenda."
+    ],
     "menu": [
       {
         "audience": "kids",

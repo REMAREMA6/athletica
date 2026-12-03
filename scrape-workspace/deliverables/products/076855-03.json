@@ -1,11 +1,11 @@
 {
   "id": "076855-03",
-  "slug": "mochila-puma-teamgoal-23-core-black",
-  "name": "Backpack Puma TeamGoal 23 Core",
-  "model": "Backpack Puma TeamGoal 23 Core",
+  "slug": "puma-teamgoal-23-core-backpack-black",
+  "name": "Puma TeamGoal 23 Core Backpack",
+  "model": "",
   "brand": "Puma",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -19,15 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Black Puma TeamGoal 23 Core sports backpack — 44 x 29 x 14 cm",
     "tagline": "",
-    "intro": "",
+    "intro": "This backpack has a two-way zip on the main compartment, a small front zip pocket and mesh side pockets. Padded shoulder straps add comfort.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Main compartment with a two-way zip.",
+      "Small front pocket with a zip closure.",
+      "Small mesh pockets on the sides.",
+      "Padded shoulder straps for comfort.",
+      "Measures 44 x 29 x 14 cm.",
+      "Durable polyester fabric resists abrasion from daily use."
+    ],
     "technical_details": {
       "range": "Puma TeamGoal 23 Core",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "100% polyester",
       "adjustment": ""
     }
   },
@@ -68,7 +75,14 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Compartimento principal con cremallera bidireccional.",
+      "Bolsillo frontal pequeño con cierre de cremallera.",
+      "Pequeños bolsillos de malla en los laterales.",
+      "Acolchado en las asas para mayor comodidad.",
+      "Dimensiones: 44 x 29 x 14 cm.",
+      "Fabricado en tejido de poliéster muy resistente a la abrasión ocasionada por el uso diario."
+    ],
     "menu": [
       {
         "audience": "kids",

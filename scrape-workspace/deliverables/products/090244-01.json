@@ -1,7 +1,7 @@
 {
   "id": "090244-01",
-  "slug": "neceser-puma-teamgoal-black",
-  "name": "Neceser Puma TeamGoal",
+  "slug": "puma-teamgoal-wash-bag-black",
+  "name": "Puma TeamGoal Wash Bag",
   "model": "Neceser Puma TeamGoal",
   "brand": "Puma",
   "category": "Accessories",
@@ -19,11 +19,16 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
-    "tagline": "",
-    "intro": "",
+    "subtitle": "Puma TeamGoal wash bag, 30 × 20 × 2.5 cm — black",
+    "tagline": "Keep your essentials together",
+    "intro": "The Puma TeamGoal wash bag has a simple black design and a main compartment with a zip closure. It is made from durable, abrasion-resistant recycled polyester for everyday use.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Main compartment: Keeps your essentials together.",
+      "Zip closure: Opens and closes the main compartment.",
+      "Compact size: Measures 30 × 20 × 2.5 cm.",
+      "Recycled fabric: Made from 100% recycled polyester that resists everyday wear."
+    ],
     "technical_details": {
       "range": "Puma TeamGoal",
       "sole_type": "",

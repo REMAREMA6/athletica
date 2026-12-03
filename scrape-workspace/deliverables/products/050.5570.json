@@ -1,11 +1,11 @@
 {
   "id": "050.5570",
-  "slug": "pantalon-ho-soccer-icon-jr-black",
-  "name": "HO Soccer Icon Jr",
-  "model": "Icon Jr",
+  "slug": "ho-soccer-icon-jr-goalkeeper-pants-black",
+  "name": "HO Soccer Icon Jr Goalkeeper Pants",
+  "model": "",
   "brand": "Ho Soccer",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -19,15 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Black youth goalkeeper pants with white side details",
     "tagline": "",
-    "intro": "",
+    "intro": "These goalkeeper pants have an adjustable drawcord waist and elastic cuffs at the feet. Padded zones at the hips and knees help protect against impact.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Black design with white details on the sides.",
+      "Elastic waistband with an adjustable drawcord for a personalised fit.",
+      "Elastic cuffs at the feet help keep the pants in place.",
+      "Durable polyester fabric with padded zones at the hips and knees to help protect against impact."
+    ],
     "technical_details": {
       "range": "HO Soccer Icon Jr",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "100% polyester",
       "adjustment": ""
     }
   },
@@ -53,7 +58,12 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño en color negro con detalles en los laterales en color blanco.",
+      "Cintura elástica con cordón regulable para un ajuste personalizado.",
+      "Cinta elástica en los pies que evita que se mueva del sitio.",
+      "Fabricado en un resistente tejido de poliéster. Incorpora zonas acolchadas en las caderas y rodillas que ofrecen una gran protección contra los impactos."
+    ],
     "menu": [
       {
         "audience": "kids",

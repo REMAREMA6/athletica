@@ -19,9 +19,9 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike pre-party children's t-shirt from Atlético de Madrid 2025 2026 – red",
-    "tagline": "El inicio perfecto para cada partido",
-    "intro": "Designed for small footballers to enter the field like their idols, this Atlético pre-partitioned shirt combines striking style and technical fabric. Ideal to warm up before the game with the confidence to dress like professionals.",
+    "subtitle": "Nike Atlético de Madrid 2025 2026 Kids' Pre-Match Jersey - Red",
+    "tagline": "The perfect start to every match",
+    "intro": "Designed for young footballers to step onto the pitch like their idols, this Atlético pre-match shirt combines striking style and technical fabric. Ideal for warming up before the game with the confidence of dressing like the professionals.",
     "collection": "",
     "key_benefits": [
       "Professional Inspiration: Design used by players before matches.",
@@ -96,9 +96,9 @@
     "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'camiseta'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic child Pre-Match Dri-Fit Academy Pro",
+    "product_model": "Atlético Kids Pre-Match Dri-Fit Academy Pro",
     "sole_type": ""
   }
 }

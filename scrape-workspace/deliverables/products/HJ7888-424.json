@@ -19,14 +19,14 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike long training trousers from Atlético de Madrid - navy blue",
-    "tagline": "He's doing the best he can as a professional.",
-    "intro": "The Nike Strike training pants from the Atlético de Madrid are designed to offer comfort and performance in each session. Their fit and technical fabric keep the skin dry even in the most intense workouts. Ideal for young footballers who train with passion and style.",
+    "subtitle": "Nike Atlético de Madrid Kids' Training Trousers - Navy Blue",
+    "tagline": "Performs like a professional",
+    "intro": "The Nike Strike training trousers from Atlético de Madrid are designed to offer comfort and performance in every session. Their fit and technical fabric keep the skin dry even in the most intense workouts. Ideal for young footballers who train with passion and style.",
     "collection": "",
     "key_benefits": [
       "Superior Comfort: Dri-FIT fabric that removes sweat and keeps the skin dry.",
       "Freedom of movement: Slim cut and detailed design to move with agility.",
-      "Practical details: Zippers on the bass for easy fit on boots.",
+      "Practical details: Zips at the hem for an easy fit over boots.",
       "Versatile use: Perfect for workouts, matches or daily use."
     ],
     "technical_details": {
@@ -90,9 +90,9 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains training",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic Kid Dri-Fit Strike Training",
+    "product_model": "Atlético Kids Training Dri-Fit Strike",
     "sole_type": ""
   }
 }

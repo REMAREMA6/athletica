@@ -19,15 +19,15 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike Children's Long Pant of Atlético de Madrid - black",
+    "subtitle": "Nike Atlético de Madrid Kids' Trousers - Black",
     "tagline": "Red-white comfort for the little ones",
-    "intro": "The Nike Sportswear Club at the Atlético de Madrid for children is ideal for training, playing or enjoying the day-to-day style of mattress. Its soft fabric and Dri-FIT technology make it perfect for keeping dry and comfortable.",
+    "intro": "Nike Sportswear Club trousers from Atlético de Madrid are ideal for training, playing or enjoying day-to-day Atleti style. Their soft fabric and Dri-FIT technology keep kids dry and comfortable.",
     "collection": "",
     "key_benefits": [
       "Child performance: Designed to accompany each movement.",
       "Technical fabric: Dri-FIT technology that eliminates sweat.",
-      "Orgullo rojiblanco: Escudo del Atleti visible y elegante.",
-      "Versatilidad: Para entrenar, ir al cole o animar desde casa."
+      "Red-and-white pride: Visible and elegant Atleti crest.",
+      "Versatility: For training, school or cheering from home."
     ],
     "technical_details": {
       "range": "Nike Atlético niño Sportswear Club",
@@ -92,9 +92,9 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'pantalon'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic boy Sportswear Club",
+    "product_model": "Atlético Kids Sportswear Club",
     "sole_type": ""
   }
 }

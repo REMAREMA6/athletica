@@ -1,7 +1,7 @@
 {
   "id": "783318-02-10B",
   "slug": "camiseta-puma-2a-marruecos-brahim-26-white",
-  "name": "Puma 2nd Marruecos Brahim 26",
+  "name": "Puma 2nd Morocco Brahim 26",
   "model": "2a Marruecos Brahim 26",
   "brand": "Puma",
   "category": "Jerseys",
@@ -19,9 +19,9 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "T-shirt of the second Brahim Díaz team of the Moroccan selection 2026 - white",
-    "tagline": "Morocco's second team for 2026",
-    "intro": "The visitor Puma Morocco 2026 T-shirt features an elegant white design with golden details that reflect the country’s cultural richness. Its central graphic is inspired by traditional Moroccan patterns, providing a distinctive and sophisticated style.",
+    "subtitle": "Puma Morocco 2026 Brahim Díaz 2nd Jersey - White",
+    "tagline": "Morocco's away kit for 2026",
+    "intro": "The Puma Morocco 2026 away jersey features an elegant white design with golden details that reflect the country's cultural richness. Its central graphic is inspired by traditional Moroccan patterns, providing a distinctive and sophisticated style.",
     "collection": "",
     "key_benefits": [
       "Cultural inspiration: Design based on traditional Moroccan patterns.",
@@ -96,7 +96,7 @@
     "rule": "name contains 'camiseta'",
     "root_model": "2nd",
     "submodel": "",
-    "product_model": "2nd Marruecos Brahim 26",
+    "product_model": "2nd Morocco Brahim 26",
     "sole_type": ""
   }
 }

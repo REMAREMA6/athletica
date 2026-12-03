@@ -19,15 +19,15 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike pre-partitioned heating shirt from Atlético de Madrid 2025 2026 – red",
+    "subtitle": "Nike Atlético de Madrid 2025 2026 Pre-Match Jersey - Red",
     "tagline": "Warm up with the style of your idols",
-    "intro": "This Nike Pre-Match shirt from Atlético Madrid is designed to warm up with maximum comfort and a overwhelming look. Ideal for pre-game heating, it combines vibrant design with professional functionality.",
+    "intro": "This Nike Pre-Match shirt from Atlético de Madrid is designed to warm up with maximum comfort and an overwhelming look. Ideal for the pre-match warm-up, it combines a vibrant design with professional functionality.",
     "collection": "",
     "key_benefits": [
       "Ready to compete: Technical fabric that helps to get into rhythm.",
       "Fast drying: Dri-FIT technology that controls sweat.",
       "Official look: Design used by Atlético players before the matches.",
-      "Athletic adjustment: Clamped cut for better performance.",
+      "Sporty fit: Slim cut for better performance.",
       "Vibrant Style: Red color with contrast details."
     ],
     "technical_details": {
@@ -92,9 +92,9 @@
     "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'camiseta'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic Pre-Match Dri-Fit Academy Pro",
+    "product_model": "Atlético Pre-Match Dri-Fit Academy Pro",
     "sole_type": ""
   }
 }

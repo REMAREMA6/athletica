@@ -19,13 +19,13 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike Midtime Jacket from Atlético de Madrid - grey",
-    "tagline": "City style mattress for the little ones",
-    "intro": "This Atlético de Madrid jacket for kids is ideal for the time. It combines a modern design in grey and blue with the reddish-white pride, perfect for taking to school or dating friends.",
+    "subtitle": "Nike Atlético de Madrid Mid-Season Jacket - Grey",
+    "tagline": "Atleti city style for the little ones",
+    "intro": "This Atlético de Madrid jacket for kids is ideal for mid-season. It combines a modern grey and blue design with red-and-white pride, perfect for school or meeting up with friends.",
     "collection": "",
     "key_benefits": [
-      "Athletic identity: Shield of visible Athletic and representative colors.",
-      "Daily use: Ideal for betweentime or cool days.",
+      "Atleti identity: Visible crest and representative colours.",
+      "Daily use: Ideal for mid-season or cool days.",
       "Comfortable and functional: Full zip and side pockets.",
       "Youth fit: Thought for comfort in motion."
     ],
@@ -92,9 +92,9 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'chaqueta'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic boy Sportswear Club",
+    "product_model": "Atlético Kids Sportswear Club",
     "sole_type": ""
   }
 }

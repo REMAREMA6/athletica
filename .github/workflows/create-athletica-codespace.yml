@@ -55,22 +55,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          RESULT="$(gh codespace ssh --codespace "$CS" -- 'cd /workspaces/athletica && python3 - <<'"'"'PY'"'"'
-          import glob
-          from pathlib import Path
-          root = Path("scrape-workspace")
-          product_files = sorted(glob.glob("scrape-workspace/deliverables/products/*.json"))
-          done_path = root / "plans/product-rewrite-done.txt"
-          done = set(done_path.read_text(encoding="utf-8").split()) if done_path.exists() else set()
-          queue = [p for p in product_files if Path(p).name not in done][:100]
-          (root / "plans/boots-queue.txt").write_text("".join(Path(p).name + "\\n" for p in queue), encoding="utf-8")
-          print(f"PRODUCT_FILES={len(product_files)}")
-          print(f"DONE_ENTRIES={len(done)}")
-          print(f"LEFT={len(product_files)-len(done)}")
-          print("QUEUE_BEGIN")
-          print("\\n".join(Path(p).name for p in queue))
-          print("QUEUE_END")
-          PY')
+          RESULT="$(gh codespace ssh --codespace "$CS" -- 'cd /workspaces/athletica && total=$(find scrape-workspace/deliverables/products -maxdepth 1 -name "*.json" | wc -l) && done=$(wc -l < scrape-workspace/plans/product-rewrite-done.txt) && find scrape-workspace/deliverables/products -maxdepth 1 -name "*.json" -printf "%f\\n" | sort > /tmp/all-products && sort scrape-workspace/plans/product-rewrite-done.txt > /tmp/done-products && comm -23 /tmp/all-products /tmp/done-products | head -100 > scrape-workspace/plans/boots-queue.txt && printf "PRODUCT_FILES=%s\\nDONE_ENTRIES=%s\\nLEFT=%s\\nQUEUE_BEGIN\\n" "$total" "$done" "$((total-done))" && cat scrape-workspace/plans/boots-queue.txt && echo QUEUE_END && git add scrape-workspace/plans/boots-queue.txt && git -c user.name="ChatGPT" -c user.email="chatgpt@users.noreply.github.com" commit -m "Prepare next product rewrite batch" && git push origin main')"
           printf '%s\\n' "$RESULT"
           {
             echo "summary<<EOF"

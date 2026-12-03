@@ -28,9 +28,10 @@ Every product should read like a normal shop wrote it, without changing its stru
 
 ## Push rule
 
-- Commit and push to GitHub every 20 rewritten products, without being asked.
-- The done list (`product-rewrite-done.txt`) is the count that decides when 20 are reached.
-- Update the tracker in this file at the same time as each push.
+- Work in batches of 100 products, then commit and push without being asked.
+- The done list (`product-rewrite-done.txt`) is the count that decides when a batch is full.
+- Never hard-code how many products exist or how many are left. Count them from the files.
+- The batch method lives in the `athletica-product-translation` skill.
 
 ## Structure rule
 
@@ -121,27 +122,36 @@ The old `scrape-workspace/deliverables/translation/translation-done.txt` list tr
 
 Every product starts as not done. Update the canonical tracker and this table after each product.
 
-| Category | Total | Done | Left |
-|---|---:|---:|---:|
-| Boots | 2,903 | 367 | 2,536 |
-| Jerseys | 2,341 | 0 | 2,341 |
-| Apparel | 1,634 | 0 | 1,634 |
-| Accessories | 1,389 | 0 | 1,389 |
-| Socks | 375 | 0 | 375 |
-| Balls | 323 | 0 | 323 |
-| Goalkeeper Gloves | 322 | 0 | 322 |
-| Kits | 145 | 0 | 145 |
-| Clothing | 132 | 0 | 132 |
-| Shin Guards | 114 | 0 | 114 |
-| Indoor Shoes | 108 | 1 | 107 |
-| **Total** | **9,786** | **468** | **9,318** |
+| Category | Total |
+|---|---:|
+| Boots | 2,903 |
+| Jerseys | 2,341 |
+| Apparel | 1,634 |
+| Accessories | 1,389 |
+| Socks | 375 |
+| Balls | 323 |
+| Goalkeeper Gloves | 322 |
+| Kits | 145 |
+| Clothing | 132 |
+| Shin Guards | 114 |
+| Indoor Shoes | 108 |
+
+These totals describe the catalogue. They do not change.
+
+Done and Left are never typed in. Count them:
+
+- Total = number of files in `scrape-workspace/deliverables/products/`
+- Done = number of lines in `scrape-workspace/plans/product-rewrite-done.txt`
+- Left = Total - Done
+
+Last counted (3 Dec 2026): 635 done, 9,151 left. Recount before quoting a number.
 
 Done-list: `scrape-workspace/plans/product-rewrite-done.txt` — one product file per line.
 
 ## Progress and stopping
 
 - A product is done only when its file is saved and marked done.
-- Add the file name to the done-list and add 1 to the tracker.
+- Add the file name to the done-list. The tracker is counted from that list, not incremented by hand.
 - If the PC shuts down, we restart from the done-list.
 - Report counts: how many done, how many left.
 

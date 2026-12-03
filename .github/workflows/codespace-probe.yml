@@ -1,0 +1,37 @@
+name: codespace-probe
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repo id via GITHUB_TOKEN
+        id: repo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ID=$(gh api "repos/$GITHUB_REPOSITORY" --jq .id)
+          echo "id=$ID" >> "$GITHUB_OUTPUT"
+          echo "repo id: $ID"
+
+      - name: Try create with GITHUB_TOKEN
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh codespace create --repo "$GITHUB_REPOSITORY" --machine basicLinux32 2>&1 || true
+
+      - name: Try create with CHATGPT by repository_id
+        env:
+          GH_TOKEN: ${{ secrets.CHATGPT }}
+        run: |
+          gh api -X POST user/codespaces \
+            -f repository_id=${{ steps.repo.outputs.id }} \
+            -f branch=main \
+            -f machine=basicLinux32 \
+            -f idle_timeout_minutes=10 \
+            -f retention_period_minutes=60 2>&1 || true

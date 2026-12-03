@@ -82,9 +82,9 @@
     "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'camiseta'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic child Pre-Match Academy Pro Dri-Fit",
+    "product_model": "Atlético Kids Pre-Match Academy Pro Dri-Fit",
     "sole_type": ""
   }
 }

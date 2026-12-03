@@ -80,9 +80,9 @@
     "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'camiseta'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic woman Pre-Match Academy Pro Dri-Fit",
+    "product_model": "Atlético Women Pre-Match Academy Pro Dri-Fit",
     "sole_type": ""
   }
 }

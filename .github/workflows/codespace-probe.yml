@@ -9,11 +9,23 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.CHATGPT }}
+      CS: bookish-engine-69pr4q969jgwc45g
     steps:
-      - name: Create with CHATGPT, default machine
-        env:
-          GH_TOKEN: ${{ secrets.CHATGPT }}
+      - name: Wait until available
         run: |
-          gh api -X POST user/codespaces --input - <<JSON
-          {"repository_id":1474177739,"branch":"main","idle_timeout_minutes":10,"retention_period_minutes":60}
-          JSON
+          for i in $(seq 1 40); do
+            S=$(gh api "user/codespaces/$CS" --jq .state 2>/dev/null || echo unknown)
+            echo "state: $S"
+            [ "$S" = "Available" ] && break
+            sleep 10
+          done
+
+      - name: Run a command inside it
+        run: |
+          gh codespace ssh --codespace "$CS" -- 'echo HELLO_FROM_CODESPACE; whoami; uname -sr; df -h /workspaces | tail -1'
+
+      - name: Delete it
+        if: always()
+        run: gh codespace delete --codespace "$CS" --force && echo deleted

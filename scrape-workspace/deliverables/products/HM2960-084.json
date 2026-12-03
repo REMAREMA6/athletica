@@ -19,13 +19,13 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Tracksuit Nike del Atlético de Madrid 2025 2026 - grey",
-    "tagline": "Integral design with a reddish-white soul",
-    "intro": "This Nike sweatshirt combines style and functionality for authentic Atlético fans. With Hoodie and technical fabric, it is perfect for your routines or your day-to-day.",
+    "subtitle": "Nike Atlético de Madrid 2025 2026 Woven Tracksuit - Grey",
+    "tagline": "Complete design with a red-and-white soul",
+    "intro": "This Nike set combines style and functionality for authentic Atlético fans. With a hooded jacket and technical fabric, it is perfect for your routines or your day-to-day.",
     "collection": "",
     "key_benefits": [
-      "Complete set: Jacket with Hoodie and matching pants.",
-      "Sport Inspiration: Club details and shield embroidered.",
+      "Complete set: Hooded jacket and matching trousers.",
+      "Sporty inspiration: Embroidered club details and crest.",
       "Technical fabric: Light protection against wind."
     ],
     "technical_details": {
@@ -92,7 +92,7 @@
     "category": "accessories",
     "confidence": "medium",
     "rule": "source fallback 'equipos'",
-    "root_model": "Snail",
+    "root_model": "Tracksuit",
     "submodel": "",
     "product_model": "Nike Atlético Woven",
     "sole_type": ""

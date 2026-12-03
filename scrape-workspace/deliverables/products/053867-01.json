@@ -1,11 +1,11 @@
 {
   "id": "053867-01",
-  "slug": "munequeras-puma-training-essential-black",
-  "name": "Dolls Puma Training Essential",
-  "model": "Muñequeras Puma Training Essential",
+  "slug": "puma-training-essential-wristbands-black",
+  "name": "Puma Training Essential Wristbands",
+  "model": "",
   "brand": "Puma",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -19,15 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Black Puma Training Essential wristbands",
     "tagline": "",
-    "intro": "",
+    "intro": "These soft terry wristbands absorb water and sweat during training. The black design has a white Puma logo.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Black design.",
+      "White Puma logo.",
+      "Soft cotton and polyester terry fabric absorbs water and sweat."
+    ],
     "technical_details": {
       "range": "Puma Training Essential",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "68% cotton, 19% polyamide, 8% polyester, 5% elastane",
       "adjustment": ""
     }
   },
@@ -55,7 +59,11 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño en color negro.",
+      "Logo de marca en color blanco.",
+      "Confeccionados en una mezcla de algodón y poliéster que forman un material de rizo con gran suavidad y absorción de agua y sudor."
+    ],
     "menu": [
       {
         "audience": "kids",

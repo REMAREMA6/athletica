@@ -1,11 +1,11 @@
 {
   "id": "054618-02",
-  "slug": "toalla-puma-training-grande-purple",
-  "name": "Toalla Puma Training grande",
-  "model": "Toalla Puma Training grande",
+  "slug": "puma-training-large-towel-lilac",
+  "name": "Puma Training Large Towel",
+  "model": "",
   "brand": "Puma",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Purple",
@@ -19,15 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Lilac and white Puma sports towel — 70 x 140 cm",
     "tagline": "",
-    "intro": "",
+    "intro": "This two-sided towel has a lilac side and a reverse side with the colours switched. Its light, durable cotton fabric dries quickly.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Two-sided design: one side is lilac and the reverse uses the opposite colours.",
+      "Measures 70 x 140 cm.",
+      "Light, durable cotton fabric helps the towel dry quickly."
+    ],
     "technical_details": {
-      "range": "Puma Training grande",
+      "range": "Puma Training",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "67% cotton, 33% recycled polyester",
       "adjustment": ""
     }
   },
@@ -74,7 +78,11 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño de dos caras, por una en color lila y la otra con los colores invertidos.",
+      "Dimensiones en centímetros 70 x 140.",
+      "Tejido de algodón ligero y resistente que permite un secado rápido."
+    ],
     "menu": [
       {
         "audience": "kids",

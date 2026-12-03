@@ -10,10 +10,10 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - name: Create with CHATGPT by repository_id (JSON body)
+      - name: Create with CHATGPT, default machine
         env:
           GH_TOKEN: ${{ secrets.CHATGPT }}
         run: |
           gh api -X POST user/codespaces --input - <<JSON
-          {"repository_id":1474177739,"branch":"main","machine":"basicLinux32","idle_timeout_minutes":10,"retention_period_minutes":60}
+          {"repository_id":1474177739,"branch":"main","idle_timeout_minutes":10,"retention_period_minutes":60}
           JSON

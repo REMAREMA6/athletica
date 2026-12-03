@@ -1,11 +1,11 @@
 {
   "id": "050.6052.02",
-  "slug": "coderas-ho-soccer-strange-black",
-  "name": "Coderas HO Soccer Strange",
-  "model": "Coderas HO Soccer Strange",
+  "slug": "ho-soccer-strange-goalkeeper-elbow-pads-black",
+  "name": "HO Soccer Strange Goalkeeper Elbow Pads",
+  "model": "",
   "brand": "Ho Soccer",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -19,15 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Padded black goalkeeper elbow pads",
     "tagline": "",
-    "intro": "",
+    "intro": "These long elbow pads provide a secure fit around the elbow. Their cotton and spandex fabric cushions impacts and feels comfortable.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Black design.",
+      "Long shape helps hold the pads around the elbow and provides extra impact protection on hard surfaces.",
+      "Cotton and spandex fabric cushions impacts and provides a comfortable fit."
+    ],
     "technical_details": {
       "range": "HO Soccer Strange",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "Cotton and spandex",
       "adjustment": ""
     }
   },
@@ -74,7 +78,11 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Coderas en completo color negro.",
+      "Presenta un diseño largo que ofrece un gran sujeción en el codo, ideal para usarse en superficies firmes que requieran una gran protección contra los impactos.",
+      "Tejido fabricado en algodón y spandex que ofrece una gran amortiguación contra los impactos y un ajuste cómodo."
+    ],
     "menu": [
       {
         "audience": "kids",

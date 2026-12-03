@@ -1,11 +1,11 @@
 {
   "id": "025961-02",
-  "slug": "gorra-puma-borussia-dortmund-ftblarchive-black",
-  "name": "Puma Borussia Dortmund FtblArchive",
-  "model": "Borussia Dortmund FtblArchive",
+  "slug": "puma-borussia-dortmund-ftblarchive-cap-black",
+  "name": "Puma Borussia Dortmund FtblArchive Cap",
+  "model": "",
   "brand": "Puma",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,15 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Black Puma Borussia Dortmund cap with yellow details",
     "tagline": "",
-    "intro": "",
+    "intro": "This cap features the Borussia Dortmund crest and Puma logo, both embroidered on the front.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Black design with yellow details.",
+      "Embroidered Puma logo and Borussia Dortmund crest.",
+      "Curved brim.",
+      "Adjustable strap at the back.",
+      "Soft cotton fabric for comfortable wear."
+    ],
     "technical_details": {
-      "range": "Puma Borussia Dortmund FtblArchive",
+      "range": "Borussia Dortmund FtblArchive",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "100% cotton",
       "adjustment": ""
     }
   },
@@ -74,7 +80,13 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño en color negro con detalles en amarillo.",
+      "Logo de marca y escudo del club bordados.",
+      "Visera curvada.",
+      "Cinta ajustable en la parte trasera.",
+      "Tejido de algodón que ofrece una gran suavidad y comodidad de la prenda."
+    ],
     "menu": [
       {
         "audience": "adult",

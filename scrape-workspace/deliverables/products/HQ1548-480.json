@@ -19,13 +19,13 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike Long Pant of Atlético de Madrid - blue",
-    "tagline": "Comfort and mattress style for your day to day",
-    "intro": "This Nike long trousers from the Atlético de Madrid combines sporty performance and casual design. With soft fabric and Dri-FIT technology, it offers comfort and freshness both in motion and in rest.",
+    "subtitle": "Nike Atlético de Madrid Trousers - Blue",
+    "tagline": "Comfort and Atleti style for your day to day",
+    "intro": "These Nike trousers from Atlético de Madrid combine sporty performance and casual design. With soft fabric and Dri-FIT technology, they offer comfort and freshness both in motion and at rest.",
     "collection": "",
     "key_benefits": [
-      "Athletic and modern design: Inspired by Atleti's professional training clothing.",
-      "Dri-FIT technology fabric: Expel sweat to keep you dry at any time.",
+      "Sporty and modern design: Inspired by Atleti's professional training wear.",
+      "Dri-FIT technology fabric: Expels sweat to keep you dry at any time.",
       "Total comfort: Regular fit with elastic waistband and internal cord.",
       "Practical functionality: Side pockets for your essential objects.",
       "Versatile style: Ideal for training, travel or urban looks."
@@ -88,9 +88,9 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'pantalon'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic Dri-Fit",
+    "product_model": "Atlético Dri-Fit",
     "sole_type": ""
   }
 }

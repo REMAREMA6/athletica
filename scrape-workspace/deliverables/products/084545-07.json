@@ -1,11 +1,11 @@
 {
   "id": "084545-07",
-  "slug": "balon-puma-milan-pre-match-talla-mini-black",
-  "name": "Puma Milan Pre-Match talla mini",
-  "model": "Milan Pre-Match talla mini",
+  "slug": "puma-milan-pre-match-mini-football-black",
+  "name": "Puma Milan Pre-Match Mini Football",
+  "model": "",
   "brand": "Puma",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -19,15 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Black Puma AC Milan pre-match mini football",
     "tagline": "",
-    "intro": "",
+    "intro": "This mini football features the AC Milan crest and Puma logo. Machine-stitched panels and a polyurethane cover help improve durability.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Black design with red details.",
+      "Puma logo and AC Milan crest printed on the ball.",
+      "Machine-stitched panels for durability.",
+      "Polyurethane cover helps improve the ball's durability.",
+      "Size 1 football with the required diameter and weight."
+    ],
     "technical_details": {
-      "range": "Puma Milan Pre-Match talla mini",
+      "range": "Puma Milan Pre-Match",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "10% TPU, 65% EVA, 15% TEX, 10% SRB",
       "adjustment": ""
     }
   },
@@ -68,7 +74,13 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño en color negro con detalles en rojo.",
+      "Incorpora logo de marca y escudo del club estampados.",
+      "Los paneles están cosidos a máquina para garantizar su durabilidad.",
+      "La cubierta, fabricada en poliuretano, mejora la durabilidad el balón.",
+      "Balón de fútbol con el diámetro y peso requerido a un balón de talla 1."
+    ],
     "menu": [
       {
         "audience": "kids",

@@ -19,16 +19,16 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike short sleeve training shirt from Atlético de Madrid 2025 2026 – purple",
-    "tagline": "For young promises with a mat spirit",
-    "intro": "This Atlético de Madrid kids training shirt is designed for the little ones who dream big. Light, breathable and comfortable, helps to improve performance in each session while showing the colors of the club with pride.",
+    "subtitle": "Nike Atlético de Madrid 2025 2026 Kids' Training Jersey - Purple",
+    "tagline": "For young talents with Atleti spirit",
+    "intro": "This Atlético de Madrid kids' training shirt is designed for the little ones who dream big. Light, breathable and comfortable, it helps improve performance in every session while showing the club's colours with pride.",
     "collection": "",
     "key_benefits": [
       "Comfort for the game: Light fabric that does not limit movement.",
       "Insured breathability: Dri-FIT technology that keeps the skin dry.",
       "Athletic Style: Inspired by the official training equipment.",
       "Perfect fit: Slim fit that fits the body without tightening.",
-      "Versatilidad: Ideal para deporte, juego o tiempo libre."
+      "Versatility: Ideal for sport, play or free time."
     ],
     "technical_details": {
       "range": "Nike Atlético niño entrenamiento Dri-Fit Strike",
@@ -96,9 +96,9 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains training",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic Kid Dri-Fit Strike Training",
+    "product_model": "Atlético Kids Training Dri-Fit Strike",
     "sole_type": ""
   }
 }

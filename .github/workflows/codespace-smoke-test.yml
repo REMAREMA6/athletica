@@ -12,10 +12,7 @@ jobs:
     env:
       GH_TOKEN: ${{ secrets.CHATGPT }}
     steps:
-      - name: List codespaces the token can see
+      - name: Run a command inside an existing codespace
         run: |
-          gh codespace list --json name,repository,state,displayName --jq '.[] | "\(.name) | \(.repository) | \(.state)"' 2>&1 || true
-
-      - name: Try to create one without repo scope
-        run: |
-          gh codespace create --repo "$GITHUB_REPOSITORY" --branch main --machine basicLinux32 --idle-timeout 10m 2>&1 || true
+          gh codespace ssh --codespace refactored-space-garbanzo-v65gq9646jxj3wp74 -- \
+            'echo HELLO_FROM_CODESPACE; whoami; uname -sr; pwd; df -h /workspaces | tail -1' 2>&1

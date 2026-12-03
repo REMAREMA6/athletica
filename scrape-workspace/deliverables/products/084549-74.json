@@ -1,11 +1,11 @@
 {
   "id": "084549-74",
-  "slug": "balon-puma-manchester-city-pre-match-talla-mini-blue",
-  "name": "Puma Manchester City Pre-Match talla mini",
-  "model": "Manchester City Pre-Match talla mini",
+  "slug": "puma-manchester-city-pre-match-mini-football-blue",
+  "name": "Puma Manchester City Pre-Match Mini Football",
+  "model": "",
   "brand": "Puma",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -19,15 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Blue Puma Manchester City pre-match mini football",
     "tagline": "",
-    "intro": "",
+    "intro": "This mini football features the Manchester City crest and Puma logo. Machine-stitched panels and a polyurethane cover help improve durability.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Blue design with Manchester City details.",
+      "Puma logo and Manchester City crest printed on the ball.",
+      "Machine-stitched panels for durability.",
+      "Polyurethane cover helps improve the ball's durability.",
+      "Size 1 football with the required diameter and weight."
+    ],
     "technical_details": {
-      "range": "Puma Manchester City Pre-Match talla mini",
+      "range": "Puma Manchester City Pre-Match",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "10% TPU, 65% EVA, 15% TEX, 10% SRB",
       "adjustment": ""
     }
   },
@@ -68,7 +74,13 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño en color azul con detalles del Manchester City.",
+      "Incorpora logo de marca y escudo del club estampados.",
+      "Los paneles están cosidos a máquina para garantizar su durabilidad.",
+      "La cubierta, fabricada en poliuretano, mejora la durabilidad el balón.",
+      "Balón de fútbol con el diámetro y peso requerido a un balón de talla 1."
+    ],
     "menu": [
       {
         "audience": "kids",

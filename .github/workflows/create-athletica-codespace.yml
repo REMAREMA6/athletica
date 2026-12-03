@@ -1,4 +1,4 @@
-name: athletica-codespace-actions
+name: athletica-product-batch
 
 on:
   push:
@@ -10,15 +10,14 @@ permissions:
   contents: read
 
 jobs:
-  create-and-test:
+  prepare-batch:
     runs-on: ubuntu-latest
     steps:
       - name: Get repository ID
         id: repo
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          echo "id=$(gh api "repos/$GITHUB_REPOSITORY" --jq .id)" >> "$GITHUB_OUTPUT"
+        run: echo "id=$(gh api "repos/$GITHUB_REPOSITORY" --jq .id)" >> "$GITHUB_OUTPUT"
 
       - name: Create Codespace
         id: create
@@ -31,18 +30,14 @@ jobs:
           {"repository_id":${{ steps.repo.outputs.id }},"branch":"main","idle_timeout_minutes":10,"retention_period_minutes":60}
           JSON
           )"
-          echo "$RESPONSE"
           CS="$(printf '%s' "$RESPONSE" | jq -r .name)"
-          if [ -z "$CS" ] || [ "$CS" = "null" ]; then
-            echo "Codespace creation did not return a name."
-            exit 1
-          fi
+          test -n "$CS" && test "$CS" != "null"
           echo "CS=$CS" >> "$GITHUB_ENV"
+          echo "Created Codespace: $CS"
 
       - name: Wait until Codespace is available
         env:
           GH_TOKEN: ${{ secrets.CHATGPT }}
-        shell: bash
         run: |
           set -euo pipefail
           for i in $(seq 1 40); do
@@ -51,18 +46,40 @@ jobs:
             [ "$STATE" = "Available" ] && exit 0
             sleep 10
           done
-          echo "Codespace did not become available before timeout."
           exit 1
 
-      - name: Verify SSH access
+      - name: Count products and prepare next queue
+        id: batch
         env:
           GH_TOKEN: ${{ secrets.CHATGPT }}
+        shell: bash
         run: |
-          gh codespace ssh --codespace "$CS" -- 'echo ATHLETICA_CODESPACE_READY; uname -sr'
+          set -euo pipefail
+          RESULT="$(gh codespace ssh --codespace "$CS" -- 'cd /workspaces/athletica && python3 - <<'"'"'PY'"'"'
+          import glob
+          from pathlib import Path
+          root = Path("scrape-workspace")
+          product_files = sorted(glob.glob("scrape-workspace/deliverables/products/*.json"))
+          done_path = root / "plans/product-rewrite-done.txt"
+          done = set(done_path.read_text(encoding="utf-8").split()) if done_path.exists() else set()
+          queue = [p for p in product_files if Path(p).name not in done][:100]
+          (root / "plans/boots-queue.txt").write_text("".join(Path(p).name + "\\n" for p in queue), encoding="utf-8")
+          print(f"PRODUCT_FILES={len(product_files)}")
+          print(f"DONE_ENTRIES={len(done)}")
+          print(f"LEFT={len(product_files)-len(done)}")
+          print("QUEUE_BEGIN")
+          print("\\n".join(Path(p).name for p in queue))
+          print("QUEUE_END")
+          PY')
+          printf '%s\\n' "$RESULT"
+          {
+            echo "summary<<EOF"
+            printf '%s\\n' "$RESULT"
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
 
       - name: Delete temporary Codespace
         if: always() && env.CS != ''
         env:
           GH_TOKEN: ${{ secrets.CHATGPT }}
-        run: |
-          gh codespace delete --codespace "$CS" --force
+        run: gh codespace delete --codespace "$CS" --force

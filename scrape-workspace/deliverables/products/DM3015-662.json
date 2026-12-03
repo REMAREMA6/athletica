@@ -78,9 +78,9 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'pantalon'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic female Dri-Fit Travel",
+    "product_model": "Atlético Women Dri-Fit Travel",
     "sole_type": ""
   }
 }

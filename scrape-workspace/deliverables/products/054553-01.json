@@ -1,11 +1,11 @@
 {
   "id": "054553-01",
-  "slug": "toalla-puma-team-pequena-black",
-  "name": "Small Puma Team Towel",
-  "model": "Toalla Puma Team pequeña",
+  "slug": "puma-team-small-towel-black",
+  "name": "Puma Team Small Towel",
+  "model": "",
   "brand": "Puma",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -19,15 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Black Puma sports towel — 50 x 100 cm",
     "tagline": "",
-    "intro": "",
+    "intro": "This two-sided towel has a black side with a white Puma logo and a reverse side with the colours switched. Its light, durable cotton fabric dries quickly.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Two-sided design: one side is black with a white Puma logo; the reverse uses the opposite colours.",
+      "Measures 50 x 100 cm.",
+      "Light, durable cotton fabric helps the towel dry quickly."
+    ],
     "technical_details": {
-      "range": "Puma Team pequeña",
+      "range": "Puma Team Towel Small",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "67% cotton, 33% recycled polyester",
       "adjustment": ""
     }
   },
@@ -62,7 +66,11 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño de dos caras, por una en color negro con el logo de Puma en color blanco y la otra con los colores invertidos.",
+      "Dimensiones en centímetros 50 x 100.",
+      "Tejido de algodón ligero y resistente que permite un secado rápido."
+    ],
     "menu": [
       {
         "audience": "kids",

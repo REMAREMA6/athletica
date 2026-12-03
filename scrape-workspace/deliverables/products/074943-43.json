@@ -1,11 +1,11 @@
 {
   "id": "074943-43",
-  "slug": "mochila-de-cuerdas-puma-phase-blue",
-  "name": "Backpack de cuerdas Puma Phase",
-  "model": "Backpack de cuerdas Puma Phase",
+  "slug": "puma-phase-drawstring-backpack-blue",
+  "name": "Puma Phase Drawstring Backpack",
+  "model": "",
   "brand": "Puma",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -19,15 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Blue Puma Phase drawstring backpack",
     "tagline": "",
-    "intro": "",
+    "intro": "This drawstring bag has a white Puma logo on the front and straps for carrying it. Its polyester fabric resists wear from daily use.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Blue design with a white Puma logo printed on the front.",
+      "Straps make the bag easy to carry.",
+      "Polyester fabric resists abrasion from daily use."
+    ],
     "technical_details": {
-      "range": "de cuerdas Puma Phase",
+      "range": "Puma Phase",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "100% polyester",
       "adjustment": ""
     }
   },
@@ -62,7 +66,11 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño en color azul con un estampado en color blanco del logotipo de Puma en la parte frontal.",
+      "Incorpora unas cintas para poder llevarla cómodamente.",
+      "Fabricado en tejido de poliéster muy resistente a la abrasión ocasionada por el uso diario."
+    ],
     "menu": [
       {
         "audience": "kids",

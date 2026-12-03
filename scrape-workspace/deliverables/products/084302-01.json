@@ -1,11 +1,11 @@
 {
   "id": "084302-01",
-  "slug": "balon-puma-orbita-serie-a-2024-2025-hybrid-mini-white",
-  "name": "Puma Orbita Serie A 2024 2025 Hybrid mini",
-  "model": "Orbita Serie A 2024 2025 Hybrid mini",
+  "slug": "puma-orbita-serie-a-2024-2025-hybrid-mini-football-white",
+  "name": "Puma Orbita Serie A 2024/25 Hybrid Mini Football",
+  "model": "",
   "brand": "Puma",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "White",
@@ -19,15 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "White Puma Orbita Serie A Hybrid mini football",
     "tagline": "",
-    "intro": "",
+    "intro": "This mini football has machine-stitched panels and a polyurethane cover to help improve durability. Its weight is suited to recreational play.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "White design with blue, orange and yellow details.",
+      "Puma logo printed in red.",
+      "Machine-stitched panels for durability.",
+      "Polyurethane cover helps improve the ball's durability.",
+      "Mini football with a weight suited to recreational use."
+    ],
     "technical_details": {
-      "range": "Puma Orbita Serie A 2024 2025 Hybrid mini",
+      "range": "Puma Orbita Serie A 2024/2025 Hybrid Mini",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "10% TPU, 16% EVA, 10% PES, 64% SRB",
       "adjustment": ""
     }
   },
@@ -68,7 +74,13 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño en color blanco con estampado en color azul, naranja y amarillo.",
+      "Logo de Puma estampado en color rojo.",
+      "Los paneles están cosidos a máquina para garantizar su durabilidad.",
+      "La cubierta, fabricada en poliuretano, mejora la durabilidad el balón.",
+      "Balón mini con peso ideal para un uso recreacional."
+    ],
     "menu": [
       {
         "audience": "kids",

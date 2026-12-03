@@ -1,11 +1,11 @@
 {
   "id": "050.5563.02",
-  "slug": "short-ho-soccer-logo-jr-black",
-  "name": "HO Soccer Logo Jr",
-  "model": "Logo Jr",
+  "slug": "ho-soccer-logo-jr-goalkeeper-shorts-black",
+  "name": "HO Soccer Logo Jr Goalkeeper Shorts",
+  "model": "",
   "brand": "Ho Soccer",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -19,15 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Black goalkeeper shorts for youth players",
     "tagline": "",
-    "intro": "",
+    "intro": "These goalkeeper shorts have an adjustable drawcord waist and padded zones at the hips and knees to help protect against impact.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Black design with the HO Soccer logo in white.",
+      "Elastic waistband with an adjustable drawcord for a personalised fit.",
+      "Durable polyester fabric with padded zones at the hips and knees to help protect against impact."
+    ],
     "technical_details": {
       "range": "HO Soccer Logo Jr",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "100% polyester",
       "adjustment": ""
     }
   },
@@ -57,7 +61,11 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño en completo color negro con el logo de la marca en color blanco.",
+      "Cintura elástica con cordón regulable para un ajuste personalizado.",
+      "Fabricado en un resistente tejido de poliéster. Incorpora zonas acolchadas en las caderas y rodillas que ofrecen una gran protección contra los impactos."
+    ],
     "menu": [
       {
         "audience": "kids",

@@ -19,15 +19,15 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike training track from Atlético Madrid 2025 2025 - grey",
-    "tagline": "Entrena como el equipo rojiblanco",
-    "intro": "The Nike Athletic Dri-Fit Strike training is part of the Strike line of Athletics. With Dri-FIT technology and sports cut, it is ideal to take your training to the next level.",
+    "subtitle": "Nike Atlético de Madrid 2025 2026 Training Tracksuit - Grey",
+    "tagline": "Train like the red-and-white team",
+    "intro": "The Nike Atlético de Madrid Dri-Fit Strike training tracksuit is part of the Strike line. With Dri-FIT technology and a sporty cut, it is ideal to take your training to the next level.",
     "collection": "",
     "key_benefits": [
       "Technical design: Inspired by the team's training sessions.",
-      "Transpirabilidad superior: Te mantiene seco incluso en entrenos intensos.",
+      "Superior breathability: Keeps you dry even in intense sessions.",
       "Freedom of movement: Dynamic adjustment and flexible materials.",
-      "Identidad del club: Escudo y logo Nike en el pecho."
+      "Club identity: Crest and Nike logo on the chest."
     ],
     "technical_details": {
       "range": "Nike Atlético entrenamiento Dri-Fit Strike",
@@ -96,7 +96,7 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains training",
-    "root_model": "Snail",
+    "root_model": "Tracksuit",
     "submodel": "",
     "product_model": "Nike Atlético Training Dri-Fit Strike",
     "sole_type": ""

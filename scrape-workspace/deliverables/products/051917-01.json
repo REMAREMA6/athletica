@@ -1,11 +1,11 @@
 {
   "id": "051917-01",
-  "slug": "munequeras-puma-team-long-black",
-  "name": "Puma Team Long wristbands",
-  "model": "Muñequeras Puma Team Long",
+  "slug": "puma-team-long-wristbands-black",
+  "name": "Puma Team Long Wristbands",
+  "model": "",
   "brand": "Puma",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -19,15 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Long black Puma wristbands",
     "tagline": "",
-    "intro": "",
+    "intro": "These soft terry wristbands absorb water and sweat during training or matches. The pair features a Puma logo.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Black design.",
+      "Puma logo in white.",
+      "Soft cotton-blend terry fabric absorbs water and sweat."
+    ],
     "technical_details": {
       "range": "Puma Team Long",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "80% cotton, 10% nylon, 10% rubber",
       "adjustment": ""
     }
   },
@@ -55,7 +59,11 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño en color negro.",
+      "Logo de marca en color blanco.",
+      "Confeccionados en una mezcla de algodón y poliéster que forman un material de rizo con gran suavidad y absorción de agua y sudor."
+    ],
     "menu": [
       {
         "audience": "kids",

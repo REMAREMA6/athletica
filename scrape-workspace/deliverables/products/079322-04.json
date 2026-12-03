@@ -1,11 +1,11 @@
 {
   "id": "079322-04",
-  "slug": "mochila-puma-individual-rise-yellow",
-  "name": "Backpack Puma individual Rise",
-  "model": "Backpack Puma individual Rise",
+  "slug": "puma-individual-rise-backpack-yellow-black",
+  "name": "Puma Individual Rise Backpack",
+  "model": "",
   "brand": "Puma",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Yellow",
@@ -19,15 +19,22 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Yellow and black Puma Individual Rise backpack — 39 x 52 x 14 cm",
     "tagline": "",
-    "intro": "",
+    "intro": "This backpack has a two-way zip on the main compartment, a small front zip pocket and a mesh side pocket. Padded shoulder straps add comfort.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Main compartment with a two-way zip.",
+      "Small front pocket with a zip closure.",
+      "Small mesh pocket on the side.",
+      "Padded shoulder straps for comfort.",
+      "Measures 39 x 52 x 14 cm.",
+      "Durable polyester fabric resists abrasion from daily use."
+    ],
     "technical_details": {
-      "range": "Puma individual Rise",
+      "range": "Puma Individual Rise",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "Polyester",
       "adjustment": ""
     }
   },
@@ -62,7 +69,14 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Compartimento principal con cremallera bidireccional.",
+      "Pequeño bolsillo frontal con cremallera.",
+      "Pequeños bolsillo de malla en el lateral.",
+      "Acolchado en las asas para mayor comodidad.",
+      "Dimensiones: 39 x 52 x 14 cm.",
+      "Fabricado en tejido de poliéster muy resistente a la abrasión ocasionada por el uso diario."
+    ],
     "menu": [
       {
         "audience": "kids",

@@ -19,16 +19,16 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Children's T-shirt of the first Nike team by Julián Álvarez of the Atlético de Madrid for the Champions 2025 2025 - red, white",
+    "subtitle": "Nike Atlético de Madrid 2025 2026 Julián Álvarez UCL Kids' Home Jersey - Red, White",
     "tagline": "Red-white style for every occasion",
-    "intro": "Light the Atleti colors with the Nike Athletic Kid T-Shirt 25 26 Dri-Fit Stadium. Designed for faithful followers, this T-shirt combines comfort, breathability and authentic design. Ideal for training or cheering your team with pride.",
+    "intro": "Wear the Atleti colours with the Nike Atlético Kids 25 26 Dri-Fit Stadium shirt. Designed for faithful fans, this shirt combines comfort, breathability and authentic design. Ideal for training or cheering your team with pride.",
     "collection": "",
     "key_benefits": [
-      "Authentic design: Inspired by the classical equipment of Atlético.",
+      "Authentic design: Inspired by Atlético's classic kit.",
       "Total comfort: Soft fabric and cut adapted to the body.",
-      "Transpirabilidad activa: Mantiene tu piel seca en todo momento.",
-      "Red-white Passion: Includes shield and club details.",
-      "Versatilidad: Perfecta para entrenar, jugar o animar."
+      "Active breathability: Keeps your skin dry at all times.",
+      "Red-and-white passion: Includes crest and club details.",
+      "Versatility: Perfect for training, playing or cheering."
     ],
     "technical_details": {
       "range": "Nike Atlético J.Álvarez niño 25 26 DF Stadium UCL",
@@ -98,9 +98,9 @@
     "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'camiseta'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Atlético J.Álvarez child 25 26 DF Stadium UCL",
+    "product_model": "Atlético J.Álvarez Kids 25 26 DF Stadium UCL",
     "sole_type": ""
   }
 }

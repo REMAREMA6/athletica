@@ -113,9 +113,13 @@ Work by category, one product at a time:
 
 Start with 10 products from different categories. Agree on the style. Then continue through all 9,786.
 
-## Progress tracker
+## Progress tracker — single source of truth
 
-Every product starts as not done. Update this table after each product.
+There is exactly one progress tracker for product rewriting: `scrape-workspace/plans/product-rewrite-done.txt`. It is the only file used to decide which products are rewritten, calculate completed/remaining counts, and trigger the every-20-products push rule. Each line must contain one completed product filename. Do not create, maintain or consult a second completion list.
+
+The old `scrape-workspace/deliverables/translation/translation-done.txt` list tracked a different/legacy translation step and is not a product-rewrite progress tracker. It has been removed to prevent confusion. The local English translation of the dataset is separate from this manual product-rewrite task.
+
+Every product starts as not done. Update the canonical tracker and this table after each product.
 
 | Category | Total | Done | Left |
 |---|---:|---:|---:|

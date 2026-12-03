@@ -19,16 +19,16 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Women's T-shirt of the first Nike equipment of the Atlético de Madrid 2025 2025 - white, red",
+    "subtitle": "Nike Atlético de Madrid 2025 2026 Women's Home Jersey - White, Red",
     "tagline": "Red-white style for every occasion",
-    "intro": "Light the Atleti colors with the Nike Athletic Women's T-Shirt 25 26 Dri-Fit Stadium. Designed for faithful followers, this T-shirt combines comfort, breathability and authentic design. Ideal for training or cheering your team with pride.",
+    "intro": "Wear the Atleti colours with the Nike Atlético Women 25 26 Dri-Fit Stadium shirt. Designed for faithful fans, this shirt combines comfort, breathability and authentic design. Ideal for training or cheering your team with pride.",
     "collection": "",
     "key_benefits": [
-      "Authentic design: Inspired by the classic Atlético equipment",
+      "Authentic design: Inspired by Atlético's classic kit",
       "Total comfort: Soft fabric and cut adapted to the body.",
-      "Transpirabilidad activa: Mantiene tu piel seca en todo momento.",
-      "Red-white Passion: Includes shield and club details.",
-      "Versatilidad: Perfecta para entrenar, jugar o animar."
+      "Active breathability: Keeps your skin dry at all times.",
+      "Red-and-white passion: Includes crest and club details.",
+      "Versatility: Perfect for training, playing or cheering."
     ],
     "technical_details": {
       "range": "Nike Atlético mujer 25 26 Dri-Fit Stadium",
@@ -100,9 +100,9 @@
     "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'camiseta'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic woman 25 26 Dri-Fit Stadium",
+    "product_model": "Atlético Women 25 26 Dri-Fit Stadium",
     "sole_type": ""
   }
 }

@@ -1,11 +1,11 @@
 {
   "id": "079768-01",
-  "slug": "mochila-de-cuerdas-puma-manchester-city-fan-blue",
-  "name": "Backpack de cuerdas Puma Manchester City Fan",
-  "model": "Backpack de cuerdas Puma Manchester City Fan",
+  "slug": "puma-manchester-city-fan-drawstring-backpack-blue",
+  "name": "Puma Manchester City Fan Drawstring Backpack",
+  "model": "",
   "brand": "Puma",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -19,15 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Blue Puma Manchester City drawstring backpack",
     "tagline": "",
-    "intro": "",
+    "intro": "This drawstring backpack has the Manchester City crest printed on the front. Its polyester fabric resists wear from daily use.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Blue design.",
+      "Manchester City crest printed on the bag.",
+      "Polyester fabric resists abrasion from daily use."
+    ],
     "technical_details": {
-      "range": "de cuerdas Puma Manchester City Fan",
+      "range": "Puma Manchester City Fan",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "Polyester",
       "adjustment": ""
     }
   },
@@ -68,7 +72,11 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño en color azul.",
+      "Escudo del club estampado.",
+      "Fabricado en tejido de poliéster muy resistente a la abrasión ocasionada por el uso diario."
+    ],
     "menu": [
       {
         "audience": "kids",

@@ -1,11 +1,11 @@
 {
   "id": "100177801",
-  "slug": "balon-uhlsport-reflex-ball-yellow",
+  "slug": "uhlsport-reflex-ball-yellow",
   "name": "Uhlsport Reflex Ball",
-  "model": "Reflex Ball",
+  "model": "",
   "brand": "Uhlsport",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Yellow",
@@ -19,9 +19,9 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
-    "tagline": "",
-    "intro": "",
+    "subtitle": "Yellow Uhlsport Reflex Ball",
+    "tagline": "A reflex ball for football practice",
+    "intro": "This Uhlsport Reflex Ball is yellow and designed for football practice.",
     "collection": "",
     "key_benefits": [],
     "technical_details": {

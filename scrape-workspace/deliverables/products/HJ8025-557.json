@@ -19,15 +19,15 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike Children's Training Track from Atlético Madrid - Purple",
+    "subtitle": "Nike Atlético de Madrid Kids' Training Tracksuit - Purple",
     "tagline": "Give as much as your idols",
-    "intro": "The Nike Strike children's sweatshirt from Atlético de Madrid is designed for the youngest who train with passion. With Dri-FIT technology and sporty fit, it maintains freshness and freedom of movement in each session.",
+    "intro": "The Nike Strike kids' sweatshirt from Atlético de Madrid is designed for the youngest fans who train with passion. With Dri-FIT technology and a sporty fit, it maintains freshness and freedom of movement in every session.",
     "collection": "",
     "key_benefits": [
       "Professional Style: Inspired by the Atlético players training model.",
       "Comfort in action: Breathable fabric with Dri-FIT technology that regulates moisture.",
       "Freedom of movement: Slim cut for unrestricted tight fit.",
-      "Functional details: Trousers with zippers and jacket with useful pockets.",
+      "Functional details: Trousers with zips and a jacket with useful pockets.",
       "Complete set: Includes jacket and pants for a coordinated look."
     ],
     "technical_details": {
@@ -100,7 +100,7 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains training",
-    "root_model": "Snail",
+    "root_model": "Tracksuit",
     "submodel": "",
     "product_model": "Nike Atlético Kids Training Dri-Fit Strike",
     "sole_type": ""

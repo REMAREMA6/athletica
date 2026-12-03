@@ -1,11 +1,11 @@
 {
   "id": "084777-04",
-  "slug": "balon-puma-manchester-city-culture-talla-mini-blue",
-  "name": "Puma Manchester City Culture talla mini",
-  "model": "Manchester City Culture talla mini",
+  "slug": "puma-manchester-city-culture-mini-football-navy",
+  "name": "Puma Manchester City Culture Mini Football",
+  "model": "",
   "brand": "Puma",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -19,15 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Navy Puma Manchester City Culture mini football",
     "tagline": "",
-    "intro": "",
+    "intro": "This mini football features the Manchester City crest and Puma logo. Machine-stitched panels and a polyurethane cover help improve durability.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Navy design with light blue and white details.",
+      "Puma logo and Manchester City crest printed on the ball.",
+      "Machine-stitched panels for durability.",
+      "Polyurethane cover helps improve the ball's durability.",
+      "Size 1 football with the required diameter and weight."
+    ],
     "technical_details": {
-      "range": "Puma Manchester City Culture talla mini",
+      "range": "Puma Manchester City Culture",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "10% TPU, 65% EVA, 15% TEX, 10% SRB",
       "adjustment": ""
     }
   },
@@ -68,7 +74,13 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño en color azul marino con detalles en azul celeste y blanco.",
+      "Incorpora logo de marca y escudo del club estampados.",
+      "Los paneles están cosidos a máquina para garantizar su durabilidad.",
+      "La cubierta, fabricada en poliuretano, mejora la durabilidad el balón.",
+      "Balón de fútbol con el diámetro y peso requerido a un balón de talla 1."
+    ],
     "menu": [
       {
         "audience": "kids",

@@ -19,12 +19,12 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Long sleeve shirt of the first Nike equipment of FC Barcelona 2025 2025 - bluegrana",
+    "subtitle": "Nike FC Barcelona 2025 2026 Long Sleeve Home Jersey - Blue, Red",
     "tagline": "Iconic style and additional protection",
-    "intro": "The Nike Barcelona Stadium 25/26 long sleeve shirt allows you to enjoy the official design of the Barça with extra coverage for the cool days. Made of breathable fabric and comfortable fit, it is perfect to proudly show off your passion culéé on any occasion.",
+    "intro": "The Nike Barcelona Stadium 25/26 long sleeve shirt lets you enjoy the official Barça design with extra coverage for cool days. Made of breathable fabric with a comfortable fit, it is perfect for proudly showing off your Barça passion on any occasion.",
     "collection": "",
     "key_benefits": [
-      "Official design: Same style as equipment.",
+      "Official design: Same style as the team's kit.",
       "Long sleeve: Light protection in cooler climates.",
       "Secure comfort: Soft and breathable fabric that cares for the skin.",
       "Professional aesthetics: Colours and shield of the Barça season 25/26.",
@@ -98,7 +98,7 @@
     "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'camiseta'",
-    "root_model": "manga",
+    "root_model": "Long Sleeve",
     "submodel": "",
     "product_model": "Long Sleeve Nike Barcelona 25 26 Dri-Fit Stadium",
     "sole_type": ""

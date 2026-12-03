@@ -1,11 +1,11 @@
 {
   "id": "084818-01-5",
-  "slug": "balon-puma-girona-essentials-talla-5-blanco-rojo",
-  "name": "Puma Girona Essentials talla 5",
-  "model": "Girona Essentials talla 5",
+  "slug": "puma-girona-essentials-football-size-5-white-red",
+  "name": "Puma Girona Essentials Football — Size 5",
+  "model": "",
   "brand": "Puma",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "White / Red",
@@ -19,15 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "White and red Puma Girona Essentials football — Size 5",
     "tagline": "",
-    "intro": "",
+    "intro": "This size 5 football features the Girona crest and Puma logo. Machine-stitched panels and a polyurethane cover help improve durability.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "White and red design.",
+      "Puma logo and Girona crest on the ball.",
+      "Machine-stitched panels for durability.",
+      "Polyurethane cover helps improve the ball's durability.",
+      "Size 5 football with the required diameter and weight."
+    ],
     "technical_details": {
-      "range": "Puma Girona Essentials talla 5",
+      "range": "Puma Girona Essentials",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "Polyurethane cover",
       "adjustment": ""
     }
   },
@@ -62,7 +68,13 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño en color blanco y rojo.",
+      "Incorpora logo de marca y escudo del club.",
+      "Los paneles están cosidos a máquina para garantizar su durabilidad.",
+      "La cubierta, fabricada en poliuretano, mejora la durabilidad el balón.",
+      "Balón de fútbol con el diámetro y peso requerido a un balón de talla 5."
+    ],
     "menu": [
       {
         "audience": "kids",

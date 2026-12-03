@@ -1,11 +1,11 @@
 {
   "id": "079250-01",
-  "slug": "mochila-de-cuerdas-puma-valencia-mestalla-footballcore-black",
-  "name": "Backpack de cuerdas Puma Valencia Mestalla Footballcore",
-  "model": "Backpack de cuerdas Puma Valencia Mestalla Footballcore",
+  "slug": "puma-valencia-mestalla-footballcore-drawstring-backpack-black",
+  "name": "Puma Valencia Mestalla Footballcore Drawstring Backpack",
+  "model": "",
   "brand": "Puma",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -19,15 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Black Puma Valencia CF drawstring backpack — 37 x 47 x 1 cm",
     "tagline": "",
-    "intro": "",
+    "intro": "This drawstring backpack features the Valencia CF crest and an illustration of Mestalla. Two cord straps make it easy to carry.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Black design with the Valencia CF crest and a Mestalla illustration printed on it.",
+      "Two cord straps for carrying the bag.",
+      "Measures 37 x 47 x 1 cm.",
+      "Durable polyester fabric resists abrasion from daily use."
+    ],
     "technical_details": {
-      "range": "de cuerdas Puma Valencia Mestalla Footballcore",
+      "range": "Puma Valencia Mestalla Footballcore",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "Polyester",
       "adjustment": ""
     }
   },
@@ -74,7 +79,12 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño en color negro con escudo del club e ilustración de mestalla estampados.",
+      "Incorpora dos asas de cuerda para transportarla cómodamente.",
+      "Dimensiones: 37 x 47 x 1 cm.",
+      "Fabricado en tejido de poliéster muy resistente a la abrasión ocasionada por el uso diario."
+    ],
     "menu": [
       {
         "audience": "kids",

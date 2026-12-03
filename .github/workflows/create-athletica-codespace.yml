@@ -1,45 +1,68 @@
-name: create-athletica-codespace
+name: athletica-codespace-actions
+
 on:
   push:
     paths:
       - .github/workflows/create-athletica-codespace.yml
   workflow_dispatch:
+
 permissions:
   contents: read
+
 jobs:
-  create:
+  create-and-test:
     runs-on: ubuntu-latest
-    env:
-      GH_TOKEN: ${{ secrets.CHATGPT }}
     steps:
+      - name: Get repository ID
+        id: repo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "id=$(gh api "repos/$GITHUB_REPOSITORY" --jq .id)" >> "$GITHUB_OUTPUT"
+
       - name: Create Codespace
         id: create
+        env:
+          GH_TOKEN: ${{ secrets.CHATGPT }}
         shell: bash
         run: |
           set -euo pipefail
-          OUT="$(gh codespace create --repo "$GITHUB_REPOSITORY" --branch main --machine basicLinux32 --idle-timeout 10m --retention-period 1h)"
-          printf '%s\n' "$OUT"
-          CS_NAME="$(printf '%s\n' "$OUT" | tail -n1 | tr -d '\r')"
-          if [ -z "$CS_NAME" ]; then
-            echo "Could not read the created Codespace name from gh output."
+          RESPONSE="$(gh api -X POST user/codespaces --input - <<JSON
+          {"repository_id":${{ steps.repo.outputs.id }},"branch":"main","idle_timeout_minutes":10,"retention_period_minutes":60}
+          JSON
+          )"
+          echo "$RESPONSE"
+          CS="$(printf '%s' "$RESPONSE" | jq -r .name)"
+          if [ -z "$CS" ] || [ "$CS" = "null" ]; then
+            echo "Codespace creation did not return a name."
             exit 1
           fi
-          echo "name=$CS_NAME" >> "$GITHUB_OUTPUT"
-      - name: Wait until Codespace is ready
+          echo "CS=$CS" >> "$GITHUB_ENV"
+
+      - name: Wait until Codespace is available
+        env:
+          GH_TOKEN: ${{ secrets.CHATGPT }}
         shell: bash
         run: |
           set -euo pipefail
-          CS_NAME="${{ steps.create.outputs.name }}"
-          for i in $(seq 1 36); do
-            STATE="$(gh codespace view --codespace "$CS_NAME" --json state --jq .state)"
+          for i in $(seq 1 40); do
+            STATE="$(gh api "user/codespaces/$CS" --jq .state)"
             echo "Codespace state: $STATE"
             [ "$STATE" = "Available" ] && exit 0
             sleep 10
           done
-          echo "Codespace did not become Available before timeout."
+          echo "Codespace did not become available before timeout."
           exit 1
-      - name: Confirm created Codespace
-        shell: bash
+
+      - name: Verify SSH access
+        env:
+          GH_TOKEN: ${{ secrets.CHATGPT }}
         run: |
-          gh codespace list --json name,repository,state,displayName
-          echo "Created Codespace: ${{ steps.create.outputs.name }}"
+          gh codespace ssh --codespace "$CS" -- 'echo ATHLETICA_CODESPACE_READY; uname -sr'
+
+      - name: Delete temporary Codespace
+        if: always() && env.CS != ''
+        env:
+          GH_TOKEN: ${{ secrets.CHATGPT }}
+        run: |
+          gh codespace delete --codespace "$CS" --force

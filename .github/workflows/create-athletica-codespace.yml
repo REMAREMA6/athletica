@@ -1,16 +1,13 @@
-name: athletica-product-batch
+name: athletica-codespace-actions
 
 on:
-  push:
-    paths:
-      - .github/workflows/create-athletica-codespace.yml
   workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
-  prepare-batch:
+  create-and-test:
     runs-on: ubuntu-latest
     steps:
       - name: Get repository ID
@@ -30,14 +27,18 @@ jobs:
           {"repository_id":${{ steps.repo.outputs.id }},"branch":"main","idle_timeout_minutes":10,"retention_period_minutes":60}
           JSON
           )"
+          echo "$RESPONSE"
           CS="$(printf '%s' "$RESPONSE" | jq -r .name)"
-          test -n "$CS" && test "$CS" != "null"
+          if [ -z "$CS" ] || [ "$CS" = "null" ]; then
+            echo "Codespace creation did not return a name."
+            exit 1
+          fi
           echo "CS=$CS" >> "$GITHUB_ENV"
-          echo "Created Codespace: $CS"
 
       - name: Wait until Codespace is available
         env:
           GH_TOKEN: ${{ secrets.CHATGPT }}
+        shell: bash
         run: |
           set -euo pipefail
           for i in $(seq 1 40); do
@@ -46,25 +47,18 @@ jobs:
             [ "$STATE" = "Available" ] && exit 0
             sleep 10
           done
+          echo "Codespace did not become available before timeout."
           exit 1
 
-      - name: Count products and prepare next queue
-        id: batch
+      - name: Verify SSH access
         env:
           GH_TOKEN: ${{ secrets.CHATGPT }}
-        shell: bash
         run: |
-          set -euo pipefail
-          RESULT="$(gh codespace ssh --codespace "$CS" -- 'cd /workspaces/athletica && total=$(find scrape-workspace/deliverables/products -maxdepth 1 -name "*.json" | wc -l) && done=$(wc -l < scrape-workspace/plans/product-rewrite-done.txt) && find scrape-workspace/deliverables/products -maxdepth 1 -name "*.json" -printf "%f\\n" | sort > /tmp/all-products && sort scrape-workspace/plans/product-rewrite-done.txt > /tmp/done-products && comm -23 /tmp/all-products /tmp/done-products | head -100 > scrape-workspace/plans/boots-queue.txt && printf "PRODUCT_FILES=%s\\nDONE_ENTRIES=%s\\nLEFT=%s\\nQUEUE_BEGIN\\n" "$total" "$done" "$((total-done))" && cat scrape-workspace/plans/boots-queue.txt && echo QUEUE_END')"
-          printf '%s\\n' "$RESULT"
-          {
-            echo "summary<<EOF"
-            printf '%s\\n' "$RESULT"
-            echo "EOF"
-          } >> "$GITHUB_OUTPUT"
+          gh codespace ssh --codespace "$CS" -- 'echo ATHLETICA_CODESPACE_READY; uname -sr'
 
       - name: Delete temporary Codespace
         if: always() && env.CS != ''
         env:
           GH_TOKEN: ${{ secrets.CHATGPT }}
-        run: gh codespace delete --codespace "$CS" --force
+        run: |
+          gh codespace delete --codespace "$CS" --force

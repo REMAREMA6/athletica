@@ -1,11 +1,11 @@
 {
   "id": "050.5571",
-  "slug": "pantalon-ho-soccer-icon-black",
-  "name": "HO Soccer Icon",
-  "model": "Icon",
+  "slug": "ho-soccer-icon-long-goalkeeper-pants-black-grey",
+  "name": "HO Soccer Icon Long Goalkeeper Pants",
+  "model": "",
   "brand": "Ho Soccer",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,15 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Black and grey HO Soccer Icon Long goalkeeper pants",
     "tagline": "",
-    "intro": "",
+    "intro": "These slim-fit goalkeeper pants are made from durable polyester. Padding across the hips, sides and knees helps absorb impact, especially on hard ground and artificial turf.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Padded areas on the hips, sides and knees help protect against impact.",
+      "Slim fit supports movement while keeping the pants comfortable.",
+      "Lightweight, durable polyester fabric is made for regular use."
+    ],
     "technical_details": {
-      "range": "HO Soccer Icon",
+      "range": "HO Soccer Icon Long",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "100% polyester",
       "adjustment": ""
     }
   },
@@ -62,7 +66,12 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Los pantalones de portero Ho Soccer Icon Long están diseñados para ofrecer comodidad, protección y movilidad a arqueros durante entrenamientos y partidos. Confeccionados en 100% poliéster resistente, incorporan amplio acolchado en caderas, laterales y rodillas para ayudar a amortiguar impactos al lanzarte por el balón, especialmente en terrenos duros o césped artificial.",
+      "Protección acolchada en zonas de impacto para mayor seguridad.",
+      "Corte Slim Fit que favorece la movilidad sin restar confort.",
+      "Material duradero y ligero perfecto para uso frecuente."
+    ],
     "menu": [
       {
         "audience": "adult",

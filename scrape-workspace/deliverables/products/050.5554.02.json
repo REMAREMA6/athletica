@@ -1,11 +1,11 @@
 {
   "id": "050.5554.02",
-  "slug": "pantalon-ho-soccer-icon-jr-black",
-  "name": "HO Soccer Icon Jr",
-  "model": "Icon Jr",
+  "slug": "ho-soccer-logo-jr-goalkeeper-pants-black",
+  "name": "HO Soccer Logo Jr Goalkeeper Pants",
+  "model": "",
   "brand": "Ho Soccer",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -19,15 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Black junior goalkeeper pants with side and knee padding",
     "tagline": "",
-    "intro": "",
+    "intro": "These long goalkeeper pants are made for young players. They have padding on the sides and knees, elastic zones for movement and an adjustable drawcord waist.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Long goalkeeper pants for youth training.",
+      "Padding on the sides and knees helps protect against impact.",
+      "Lightweight design with elastic zones for movement and comfort, plus an adjustable drawcord waist."
+    ],
     "technical_details": {
-      "range": "HO Soccer Icon Jr",
+      "range": "HO Soccer Logo Jr",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "100% polyester",
       "adjustment": ""
     }
   },
@@ -59,7 +63,11 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Pantalón de portero largo en tallas de niño. Modelo ideal para el entrenamiento de portero, con protecciones en los laterales y en las rodillas. También disponible en tallas de adulto.",
+      "Pantalón más ligero y desarrollado con diferentes zonas elásticas para una mayor movilidad / comodidad.",
+      "Acolchado en caderas y más amplio y envolvente en las rodillas para una protección superior en campos sintéticos y de gran abrasión. Incluye cordón de ajuste en cintura."
+    ],
     "menu": [
       {
         "audience": "kids",

@@ -80,7 +80,7 @@
     "category": "clothing",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
-    "root_model": "Cortavientos",
+    "root_model": "Windbreaker",
     "submodel": "",
     "product_model": "Windbreaker Nike Atlético Women Windrunner",
     "sole_type": ""

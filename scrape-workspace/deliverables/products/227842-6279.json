@@ -1,7 +1,7 @@
 {
   "id": "227842-6279",
   "slug": "camiseta-hummel-real-betis-balompie-travel-green",
-  "name": "Hummel Real Betis Balopí Travel",
+  "name": "Hummel Real Betis Balompié Travel",
   "model": "Real Betis Balompié Travel",
   "brand": "Hummel",
   "category": "Jerseys",
@@ -82,7 +82,7 @@
     "rule": "name contains 'camiseta'",
     "root_model": "Real Betis",
     "submodel": "",
-    "product_model": "Real Betis Balopí Travel",
+    "product_model": "Real Betis Balompié Travel",
     "sole_type": ""
   }
 }

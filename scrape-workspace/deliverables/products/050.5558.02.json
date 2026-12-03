@@ -1,11 +1,11 @@
 {
   "id": "050.5558.02",
-  "slug": "mallas-de-portero-ho-soccer-3-4-logo-jr-black",
-  "name": "Mallas de Goalkeeper HO Soccer 3/4 Logo Jr",
-  "model": "Mallas de Goalkeeper HO Soccer 3/4 Logo Jr",
+  "slug": "ho-soccer-3-4-logo-jr-goalkeeper-pants-black",
+  "name": "HO Soccer 3/4 Logo Jr Goalkeeper Pants",
+  "model": "",
   "brand": "Ho Soccer",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -19,15 +19,20 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Black three-quarter goalkeeper pants for youth players",
     "tagline": "",
-    "intro": "",
+    "intro": "These three-quarter pants have an adjustable drawcord waist and elastic cuffs at the feet to help keep them in place. Padded zones at the hips and knees help protect against impact.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Black design with the HO Soccer logo in white.",
+      "Elastic waistband with an adjustable drawcord for a personalised fit.",
+      "Elastic cuffs at the feet help keep the pants in place.",
+      "Durable polyester fabric with padded zones at the hips and knees to help protect against impact."
+    ],
     "technical_details": {
-      "range": "de portero HO Soccer 3/4 Logo Jr",
+      "range": "HO Soccer 3/4 Logo Jr",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "100% polyester",
       "adjustment": ""
     }
   },
@@ -59,7 +64,12 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño en completo color negro con el logo de la marca en color blanco.",
+      "Cintura elástica con cordón regulable para un ajuste personalizado.",
+      "Cinta elástica en los pies que evita que se mueva del sitio.",
+      "Fabricado en un resistente tejido de poliéster. Incorpora zonas acolchadas en las caderas y rodillas que ofrecen una gran protección contra los impactos."
+    ],
     "menu": [
       {
         "audience": "kids",

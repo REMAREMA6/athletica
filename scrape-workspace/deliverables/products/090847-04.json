@@ -1,7 +1,7 @@
 {
   "id": "090847-04",
-  "slug": "mochila-de-cuerdas-puma-milan-black",
-  "name": "Backpack de cuerdas Puma Milan",
+  "slug": "puma-milan-drawstring-bag-black-red",
+  "name": "Puma Milan Drawstring Bag",
   "model": "Backpack de cuerdas Puma Milan",
   "brand": "Puma",
   "category": "Accessories",
@@ -19,11 +19,15 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
-    "tagline": "",
-    "intro": "",
+    "subtitle": "Puma Milan drawstring bag — black and red",
+    "tagline": "Carry your Milan colors",
+    "intro": "This Puma Milan drawstring bag has a black design with red details. It is made from 100% polyester fabric that resists wear from everyday use.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Milan design: Black with red details.",
+      "Drawstring bag: A simple way to carry your essentials.",
+      "Durable fabric: 100% polyester that resists everyday wear."
+    ],
     "technical_details": {
       "range": "de cuerdas Puma Milan",
       "sole_type": "",

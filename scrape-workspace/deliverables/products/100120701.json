@@ -1,7 +1,7 @@
 {
   "id": "100120701",
-  "slug": "inflador-uhlsport-2-way-black",
-  "name": "Inflador Uhlsport 2 way",
+  "slug": "uhlsport-two-way-ball-pump-black",
+  "name": "Uhlsport Two-Way Ball Pump",
   "model": "Inflador Uhlsport 2 way",
   "brand": "Uhlsport",
   "category": "Accessories",
@@ -19,11 +19,15 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
-    "tagline": "",
-    "intro": "",
+    "subtitle": "Black Uhlsport two-way ball pump",
+    "tagline": "Inflate balls on both strokes",
+    "intro": "This rigid Uhlsport pump is made for inflating balls quickly. It pumps air in both directions and includes a needle.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Two-way pumping: Inflates the ball on both push and pull strokes.",
+      "Needle included: Ready to use with the included needle.",
+      "Rigid build: Made from polypropylene."
+    ],
     "technical_details": {
       "range": "Uhlsport 2 way",
       "sole_type": "",

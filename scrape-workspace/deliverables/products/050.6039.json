@@ -1,11 +1,11 @@
 {
   "id": "050.6039",
-  "slug": "rodilleras-ho-soccer-indoor-pro-black",
-  "name": "Rodilleras HO Soccer Indoor Pro",
-  "model": "Rodilleras HO Soccer Indoor Pro",
+  "slug": "ho-soccer-indoor-pro-goalkeeper-knee-pads-black",
+  "name": "HO Soccer Indoor Pro Goalkeeper Knee Pads",
+  "model": "",
   "brand": "Ho Soccer",
-  "category": "Indoor Shoes",
-  "category_slug": "indoor-shoes",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -19,15 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Black padded HO Soccer Indoor Pro goalkeeper knee pads",
     "tagline": "",
-    "intro": "",
+    "intro": "These knee pads have elastic panels at the back for a secure fit. Their polyamide and polyester fabric cushions impacts and feels comfortable.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Black design with the HO Soccer logo in white.",
+      "Elastic panels at the back help provide a secure fit.",
+      "Polyamide and polyester fabric cushions impacts and provides a comfortable fit."
+    ],
     "technical_details": {
       "range": "HO Soccer Indoor Pro",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "Polyamide and polyester",
       "adjustment": ""
     }
   },
@@ -74,7 +78,11 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Rodilleras en completo color negro con el logotipo de HO Soccer en color blanco.",
+      "Incorpora zonas elásticas en la parte posterior para un perfecto ajuste.",
+      "Tejido fabricado en poliamida y poliéster que ofrece una gran amortiguación contra los impactos y un ajuste cómodo."
+    ],
     "menu": [
       {
         "audience": "kids",

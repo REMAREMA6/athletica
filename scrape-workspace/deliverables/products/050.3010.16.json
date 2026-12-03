@@ -1,11 +1,11 @@
 {
   "id": "050.3010.16",
-  "slug": "medias-portero-ho-soccer-pro-keeper-yellow",
-  "name": "Goalkeeper HO Soccer Pro Keeper",
-  "model": "Goalkeeper HO Soccer Pro Keeper",
+  "slug": "ho-soccer-pro-keeper-goalkeeper-socks-yellow",
+  "name": "HO Soccer Pro Keeper Goalkeeper Socks",
+  "model": "",
   "brand": "Ho Soccer",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Yellow",
@@ -19,15 +19,18 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Extra-long yellow goalkeeper socks",
     "tagline": "",
-    "intro": "",
+    "intro": "These socks reach above the knee. Ribbed fabric at the ankle and top helps keep them in place.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Extra-long design reaches above the knee, with ribbed fabric at the ankle and top for a better fit.",
+      "Nylon and polyester fabric resists abrasion from contact with the playing surface."
+    ],
     "technical_details": {
-      "range": "portero HO Soccer Pro Keeper",
+      "range": "HO Soccer Pro Keeper",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "Nylon and polyester",
       "adjustment": ""
     }
   },
@@ -80,7 +83,10 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Medida extra larga para que lleguen por encima de la rodilla. Tienen tejido en canalé en la zona del tobillo y en el borde superior para dar mejor ajuste.",
+      "Fabricadas en tejido de nylon y poliéster muy resistente a la abrasión ocasionada por el roce contra el terreno de juego."
+    ],
     "menu": [
       {
         "audience": "adult",

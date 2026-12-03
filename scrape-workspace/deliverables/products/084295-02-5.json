@@ -1,11 +1,11 @@
 {
   "id": "084295-02-5",
-  "slug": "balon-puma-orbita-liga-f-hybrid-2024-2025-talla-5-yellow",
-  "name": "Puma Orbita Liga F Hybrid 2024 2025 talla 5",
-  "model": "Orbita Liga F Hybrid 2024 2025 talla 5",
+  "slug": "puma-orbita-liga-f-2024-2025-hybrid-football-size-5-yellow",
+  "name": "Puma Orbita Liga F 2024/25 Hybrid Football — Size 5",
+  "model": "",
   "brand": "Puma",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Yellow",
@@ -19,13 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Yellow Puma Orbita Liga F Hybrid football — Size 5",
     "tagline": "",
-    "intro": "",
+    "intro": "This size 5 football has heat-sealed seams that help limit water absorption and support a precise, aerodynamic flight. Its micro-textured cover helps it grip your boot for better control and striking.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Yellow design with blue and orange details.",
+      "Puma logo printed in turquoise.",
+      "Heat-sealed seams help limit water absorption and support a precise, aerodynamic flight.",
+      "Micro-textured cover helps the ball grip your boot for better control and striking.",
+      "Size 5 football with the required diameter and weight for eleven-a-side football."
+    ],
     "technical_details": {
-      "range": "Puma Orbita Liga F Hybrid 2024 2025 talla 5",
+      "range": "Puma Orbita Liga F 2024/2025 Hybrid",
       "sole_type": "",
       "upper_material": "",
       "adjustment": ""
@@ -74,7 +80,13 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño en color amarillo con detalles en azul y naranja.",
+      "Logo de Puma estampado en azul turquesa.",
+      "Las juntas termoselladas de este balón hacen que la absorción del agua sea mínima y que la trayectoria del vuelo sea muy precisa y aerodinámica.",
+      "Cubierta del balón con micro rugosidades que ofrecen un contacto con la bota con una gran adherencia para un mayor manejo y golpeo de balón.",
+      "Balón de fútbol 11 con el diámetro y peso requerido a un balón de talla 5."
+    ],
     "menu": [
       {
         "audience": "kids",

@@ -11,44 +11,11 @@ jobs:
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ secrets.CHATGPT }}
-      CS_NAME: ""
     steps:
-      - name: Check the secret is present
+      - name: Inspect the token
         run: |
-          if [ -z "$GH_TOKEN" ]; then
-            echo "CHATGPT secret is empty"
-            exit 1
-          fi
-          echo "secret present, length ${#GH_TOKEN}"
-
-      - name: Create a codespace
-        run: |
-          OUT=$(gh codespace create \
-            --repo "$GITHUB_REPOSITORY" \
-            --branch main \
-            --machine basicLinux32 \
-            --idle-timeout 10m \
-            --retention-period 1h)
-          echo "$OUT"
-          CS_NAME=$(echo "$OUT" | tail -n1 | tr -d '\r')
-          echo "CS_NAME=$CS_NAME" >> "$GITHUB_ENV"
-          echo "created: $CS_NAME"
-
-      - name: Wait until it is running
-        run: |
-          for i in $(seq 1 30); do
-            STATE=$(gh codespace view --codespace "$CS_NAME" --json state --jq .state 2>/dev/null || echo "unknown")
-            echo "state: $STATE"
-            [ "$STATE" = "Available" ] && break
-            sleep 10
-          done
-
-      - name: Run a command inside the codespace
-        run: |
-          gh codespace ssh --codespace "$CS_NAME" -- \
-            'echo HELLO_FROM_CODESPACE; uname -sr; node -v 2>/dev/null; python3 -V 2>/dev/null; df -h /workspaces | tail -1'
-
-      - name: Delete the codespace
-        if: always()
-        run: |
-          gh codespace delete --codespace "$CS_NAME" --force || echo "delete failed"
+          echo "length ${#GH_TOKEN}"
+          echo "--- scopes ---"
+          gh api -i user 2>/dev/null | grep -i "x-oauth-scopes" || echo "no scope header"
+          echo "--- user ---"
+          gh api user --jq '.login' 2>&1 || true

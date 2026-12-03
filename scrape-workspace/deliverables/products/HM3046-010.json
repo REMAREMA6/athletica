@@ -19,9 +19,9 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike Hooded Cotton Child Sweatshirt from Atlético Madrid 2025 2025 - black",
+    "subtitle": "Nike Atlético de Madrid 2025 2026 Kids' Hooded Cotton Sweatshirt - Black",
     "tagline": "Style and comfort for the little ones",
-    "intro": "The Nike Sportswear sweatshirt from Atlético is perfect for children who want to dress like their idols. Ideal for day to day, with Hoodie and soft fabric.",
+    "intro": "The Nike Sportswear sweatshirt from Atlético is perfect for kids who want to dress like their idols. Ideal for day to day, with a hood and soft fabric.",
     "collection": "",
     "key_benefits": [
       "Youthful design: Comfortable and current cut for the younger ones.",
@@ -90,7 +90,7 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'sudadera'",
-    "root_model": "con",
+    "root_model": "Hoodie",
     "submodel": "",
     "product_model": "Nike Atlético Kids Sportswear Club Hoodie",
     "sole_type": ""

@@ -19,15 +19,15 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike Children's Training Hoodie from Atlético Madrid 2025 2026 – Purple",
-    "tagline": "Rendimiento juvenil con estilo profesional",
-    "intro": "The Atlético de Madrid's children's training hoodie offers shelter, comfort and style for the little ones. Its Dri-FIT technical fabric protects them from the cold and allows them to move freely while training or playing.",
+    "subtitle": "Nike Atlético de Madrid 2025 2026 Kids' Training Hoodie - Purple",
+    "tagline": "Youthful performance with professional style",
+    "intro": "Atlético de Madrid's kids' training hoodie offers shelter, comfort and style for the little ones. Its Dri-FIT technical fabric protects them from the cold and lets them move freely while training or playing.",
     "collection": "",
     "key_benefits": [
-      "Coat and light: Ideal for cool days without overheating.",
+      "Warmth and lightness: Ideal for cool days without overheating.",
       "Fast drying technology: The sweat will not be a problem.",
       "Mattress design: Inspired by the official equipment 2025/26.",
-      "Libertad de movimiento: Corte ajustado que se adapta al cuerpo infantil.",
+      "Freedom of movement: Slim cut adapted to children's bodies.",
       "Versatile use: Perfect for sport or for everyday use."
     ],
     "technical_details": {
@@ -96,9 +96,9 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains training",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic Kid Dri-Fit Strike Training",
+    "product_model": "Atlético Kids Training Dri-Fit Strike",
     "sole_type": ""
   }
 }

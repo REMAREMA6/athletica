@@ -1,11 +1,11 @@
 {
   "id": "084108-01-3",
-  "slug": "balon-puma-orbita-la-liga-1-2023-2024-hybrid-talla-3-white",
-  "name": "Puma Orbita La Liga 1 2023 2024 Hybrid talla 3",
-  "model": "Orbita La Liga 1 2023 2024 Hybrid talla 3",
+  "slug": "puma-orbita-la-liga-1-2023-2024-hybrid-football-size-3-white",
+  "name": "Puma Orbita La Liga 1 2023/24 Hybrid Football — Size 3",
+  "model": "",
   "brand": "Puma",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "White",
@@ -19,13 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "White Puma Orbita La Liga 1 Hybrid football — Size 3",
     "tagline": "",
-    "intro": "",
+    "intro": "This size 3 football has machine-stitched panels for durability. Its micro-textured cover helps it grip your boot for better control and striking.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "White design with pink, yellow and blue details.",
+      "Puma logo printed in blue.",
+      "Machine-stitched panels for durability.",
+      "Micro-textured cover helps the ball grip your boot for better control and striking.",
+      "Size 3 ball with the required size 3 diameter and weight."
+    ],
     "technical_details": {
-      "range": "Puma Orbita La Liga 1 2023 2024 Hybrid talla 3",
+      "range": "Puma Orbita La Liga 1 2023/2024 Hybrid",
       "sole_type": "",
       "upper_material": "",
       "adjustment": ""
@@ -55,7 +61,13 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño en color blanco con estampado en color rosa, amarillo y azul.",
+      "Logo de Puma estampado en color azul.",
+      "Los paneles están cosidos a máquina para garantizar su durabilidad.",
+      "Cubierta del balón con micro rugosidades que ofrecen un contacto con la bota con una gran adherencia para un mayor manejo y golpeo de balón.",
+      "Balón de fútbol con el diámetro y peso requerido a un balón de talla 3."
+    ],
     "menu": [
       {
         "audience": "kids",

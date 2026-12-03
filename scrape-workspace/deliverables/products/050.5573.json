@@ -1,11 +1,11 @@
 {
   "id": "050.5573",
-  "slug": "pantalon-3-4-ho-soccer-icon-black",
-  "name": "3/4 HO Soccer Icon",
-  "model": "3/4 HO Soccer Icon",
+  "slug": "ho-soccer-icon-3-4-goalkeeper-pants-black",
+  "name": "HO Soccer Icon 3/4 Goalkeeper Pants",
+  "model": "",
   "brand": "Ho Soccer",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,15 +19,19 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Black three-quarter goalkeeper pants",
     "tagline": "",
-    "intro": "",
+    "intro": "These three-quarter goalkeeper pants have an adjustable drawcord waist and padded zones at the hips and knees to help protect against impact.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Black design with the HO Soccer logo in white.",
+      "Elastic waistband with an adjustable drawcord for a personalised fit.",
+      "Durable polyester fabric with padded zones at the hips and knees to help protect against impact."
+    ],
     "technical_details": {
-      "range": "3/4 HO Soccer Icon",
+      "range": "HO Soccer Icon",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "100% polyester",
       "adjustment": ""
     }
   },
@@ -55,7 +59,11 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño en completo color negro con el logo de la marca en color blanco.",
+      "Cintura elástica con cordón regulable para un ajuste personalizado.",
+      "Fabricado en un resistente tejido de poliéster. Incorpora zonas acolchadas en las caderas y rodillas que ofrecen una gran protección contra los impactos."
+    ],
     "menu": [
       {
         "audience": "adult",

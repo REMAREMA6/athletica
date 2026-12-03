@@ -1,11 +1,11 @@
 {
   "id": "084551-02-5",
-  "slug": "balon-puma-borussia-dortmund-pre-match-talla-5-black",
-  "name": "Puma Borussia Dortmund Pre-Match talla 5",
-  "model": "Borussia Dortmund Pre-Match talla 5",
+  "slug": "puma-borussia-dortmund-pre-match-football-size-5-black",
+  "name": "Puma Borussia Dortmund Pre-Match Football — Size 5",
+  "model": "",
   "brand": "Puma",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -19,15 +19,21 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
+    "subtitle": "Black Puma Borussia Dortmund Pre-Match football — Size 5",
     "tagline": "",
-    "intro": "",
+    "intro": "This size 5 football features the Borussia Dortmund crest and Puma logo. Machine-stitched panels and a polyurethane cover help improve durability.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Black design with yellow details.",
+      "Puma logo and Borussia Dortmund crest printed on the ball.",
+      "Machine-stitched panels for durability.",
+      "Polyurethane cover helps improve the ball's durability.",
+      "Size 5 football with the required diameter and weight."
+    ],
     "technical_details": {
-      "range": "Puma Borussia Dortmund Pre-Match talla 5",
+      "range": "Puma Borussia Dortmund Pre-Match",
       "sole_type": "",
-      "upper_material": "",
+      "upper_material": "Polyurethane cover",
       "adjustment": ""
     }
   },
@@ -68,7 +74,13 @@
     "tagline": "",
     "intro": "",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Diseño en color negro con detalles en amarillo.",
+      "Incorpora logo de marca y escudo del club estampados.",
+      "Los paneles están cosidos a máquina para garantizar su durabilidad.",
+      "La cubierta, fabricada en poliuretano, mejora la durabilidad el balón.",
+      "Balón de fútbol con el diámetro y peso requerido a un balón de talla 5."
+    ],
     "menu": [
       {
         "audience": "kids",

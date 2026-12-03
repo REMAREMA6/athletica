@@ -19,15 +19,15 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike Training Track of Atlético de Madrid - Purple",
-    "tagline": "Entrena con intensidad, luce como un profesional",
-    "intro": "The Nike Strike Track from Atlético Madrid is designed for those who train with the same delivery as the big ones. Its Dri-FIT technical fabric keeps the body dry while you perfect your game.",
+    "subtitle": "Nike Atlético de Madrid Training Tracksuit - Purple",
+    "tagline": "Train with intensity, look like a professional",
+    "intro": "The Nike Strike tracksuit from Atlético de Madrid is designed for those who train with the same commitment as the pros. Its Dri-FIT technical fabric keeps the body dry while you perfect your game.",
     "collection": "",
     "key_benefits": [
-      "Professional Inspiration: Same design as used by players in official trainings.",
+      "Professional inspiration: Same design as used by players in official training.",
       "Thermal regulation: Dri-FIT technology that evacuates sweat for freshness.",
       "Sport fit: Stylized cut for total freedom of movement.",
-      "Detalles funcionales: Cremalleras en bajos y bolsillos con cierre.",
+      "Functional details: Zips at the hem and zip pockets.",
       "Full look: Includes zip jacket and matching pants."
     ],
     "technical_details": {
@@ -96,7 +96,7 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains training",
-    "root_model": "Snail",
+    "root_model": "Tracksuit",
     "submodel": "",
     "product_model": "Nike Atlético Training Dri-Fit Strike",
     "sole_type": ""

@@ -1,11 +1,11 @@
 {
   "id": "711/101-A",
-  "slug": "short-portero-joma-black",
-  "name": "Goalkeeper Joma",
-  "model": "Goalkeeper Joma",
+  "slug": "joma-padded-goalkeeper-shorts-black",
+  "name": "Joma Padded Goalkeeper Shorts",
+  "model": "",
   "brand": "Joma",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,18 +19,18 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Short goalkeeper pants with Reusch protections - black",
-    "tagline": "Agility, protection and freshness",
-    "intro": "This short Reusch is designed for maximum mobility without giving up essential protection. Perfect for doorkeepers in high intensity sessions.",
+    "subtitle": "Black padded Joma goalkeeper shorts",
+    "tagline": "Protection and freedom to move",
+    "intro": "These black Joma goalkeeper shorts have padded sections for protection during dives and falls. Their technical polyester fabric is designed to be breathable and resistant to rubbing, with an elastic waistband for a secure fit.",
     "collection": "",
     "key_benefits": [
-      "Specific protection: Reinforcements in key impact areas.",
-      "Technical design: Adapted to the needs of the modern doorman.",
-      "Comodidad total: Materiales ligeros y transpirables.",
-      "Libertad de movimiento: Corte pensado para estiradas y reflejos."
+      "Targeted padding: Reinforced areas help protect against impact.",
+      "Goalkeeper-specific design: Made for the demands of modern goalkeeping.",
+      "Lightweight comfort: Breathable materials support comfortable wear.",
+      "Freedom of movement: A cut designed for dives and quick reactions."
     ],
     "technical_details": {
-      "range": "portero Joma",
+      "range": "Joma padded goalkeeper shorts",
       "sole_type": "",
       "upper_material": "",
       "adjustment": ""

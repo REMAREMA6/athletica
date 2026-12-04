@@ -1,11 +1,11 @@
 {
   "id": "4260",
-  "slug": "bolsa-frio-zastor-intantaneo-icy-azul-blanco",
-  "name": "Cold bag Intantaneous Zastor ICY",
-  "model": "Bolsa frío Zastor intantáneo ICY",
+  "slug": "zastor-instant-cold-pack-white-blue",
+  "name": "Zastor Instant Cold Pack",
+  "model": "",
   "brand": "Zastor",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue / White",
@@ -19,15 +19,15 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Instant cold bag Zastor - white and blue",
-    "tagline": "Immediate and practical relief in emergency situations",
-    "intro": "The Instant Cold Zastor bag provides a quick and effective cold effect to relieve pain after a blow or injury. Its disposable design makes it a safe and ready to use resource at any time.",
+    "subtitle": "Disposable Zastor instant cold pack in white and blue.",
+    "tagline": "Quick cooling after a knock.",
+    "intro": "The Zastor instant cold pack provides a cooling effect after activation. It is disposable and does not need to be stored in a fridge.",
     "collection": "",
     "key_benefits": [
-      "Immediate action: Offers instant cold after activation.",
-      "Alivio eficaz: Reduce inflamaciones y molestias ocasionadas por golpes o lesiones.",
-      "Practical use: Cold effect without storage in the refrigerator.",
-      "Easy activation: Just hit the bag so that the reaction of the nitrogen salts generates the cold effect."
+      "Quick cooling: Starts cooling after activation.",
+      "After a knock: Can be used to cool an area after an impact or injury.",
+      "No fridge needed: Ready to use without refrigeration.",
+      "Simple to activate: Hit the pack to start the cooling reaction."
     ],
     "technical_details": {
       "range": "frío Zastor intantáneo ICY",

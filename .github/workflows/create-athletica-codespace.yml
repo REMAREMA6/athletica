@@ -2,6 +2,11 @@ name: athletica-codespace-actions
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - scrape-workspace/plans/boots-queue.txt
 
 permissions:
   contents: read
@@ -55,6 +60,12 @@ jobs:
           GH_TOKEN: ${{ secrets.CHATGPT }}
         run: |
           gh codespace ssh --codespace "$CS" -- 'echo ATHLETICA_CODESPACE_READY; uname -sr'
+
+      - name: Run product translation audit
+        env:
+          GH_TOKEN: ${{ secrets.CHATGPT }}
+        run: |
+          gh codespace ssh --codespace "$CS" -- 'cd /workspaces/athletica && sed "s|/home/lordwhitefire/current-project/athletica|/workspaces/athletica|" scrape-workspace/scripts/audit-english.py > /tmp/audit-english.py && python3 /tmp/audit-english.py'
 
       - name: Delete temporary Codespace
         if: always() && env.CS != ''

@@ -1,4 +1,5 @@
 name: athletica-codespace-actions
+# Runs the product translation audit and batch checks when the queue or workflow changes.
 
 on:
   workflow_dispatch:

@@ -7,6 +7,7 @@ on:
       - main
     paths:
       - scrape-workspace/plans/boots-queue.txt
+      - .github/workflows/create-athletica-codespace.yml
 
 permissions:
   contents: read
@@ -66,6 +67,12 @@ jobs:
           GH_TOKEN: ${{ secrets.CHATGPT }}
         run: |
           gh codespace ssh --codespace "$CS" -- 'cd /workspaces/athletica && sed "s|/home/lordwhitefire/current-project/athletica|/workspaces/athletica|" scrape-workspace/scripts/audit-english.py > /tmp/audit-english.py && python3 /tmp/audit-english.py'
+
+      - name: Validate rewritten batch
+        env:
+          GH_TOKEN: ${{ secrets.CHATGPT }}
+        run: |
+          gh codespace ssh --codespace "$CS" -- 'cd /workspaces/athletica && python3 -c "import json,collections,pathlib; root=pathlib.Path(\"scrape-workspace/deliverables/products\"); ids=pathlib.Path(\"scrape-workspace/plans/product-rewrite-done.txt\").read_text().splitlines()[-100:]; batch={i:json.loads((root/i).read_text()) for i in ids}; groups=collections.defaultdict(list); [groups[p.get(\"slug\",\"\")].append(i) for i,p in batch.items()]; print(\"BATCH_SLUG_DUPLICATES\", {k:v for k,v in groups.items() if k and len(v)>1}); allgroups=collections.defaultdict(list); [(allgroups[p.get(\"slug\",\"\")].append(f.name)) for f in root.glob(\"*.json\") for p in [json.loads(f.read_text())] if p.get(\"slug\")]; print(\"GLOBAL_SLUG_COLLISIONS\", {k:v for k,v in allgroups.items() if len(v)>1 and any(x in batch for x in v)}); print(\"BENEFIT_COUNT_MISMATCH\", [i for i,p in batch.items() if len(p.get(\"description\",{}).get(\"key_benefits\",[])) != len(p.get(\"source\",{}).get(\"key_benefits\",[]))]); print(\"NONEMPTY_CATEGORY_OR_MODEL\", [i for i,p in batch.items() if p.get(\"category\") or p.get(\"category_slug\") or p.get(\"model\")])"'
 
       - name: Delete temporary Codespace
         if: always() && env.CS != ''

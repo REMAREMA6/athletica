@@ -1,42 +1,36 @@
 {
   "id": "783218-01",
-  "slug": "camiseta-puma-suiza-26-red",
-  "name": "Puma Suiza 26",
-  "model": "Suiza 26",
+  "slug": "puma-switzerland-2026-home-shirt-red-white-783218-01",
+  "name": "Puma Switzerland 2026 Home Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "T-shirt of the first equipment Puma Switzerland 2026 - red",
-    "tagline": "Switzerland 2026: Precision Football",
-    "intro": "As its reputation suggests, Switzerland’s new shirt combines Swiss elegance with state-of-the-art Puma technology. A balanced design, ideal for stylish football.",
+    "subtitle": "Red Puma Switzerland 2026 home shirt with white details",
+    "tagline": "A modern take on Switzerland's classic red shirt",
+    "intro": "This Puma home shirt is part of Switzerland's 2026 national team kit. It has a bold red base with clean white details, subtle geometric patterning, a crew neck and short sleeves. The 100% polyester fabric is quick-drying and easy to care for.",
     "collection": "",
     "key_benefits": [
-      "National identity: Classic Swiss red with high-definition embroidered shield.",
-      "Technical lightness: Ideal for maximum performance in competitions.",
-      "Clean design: Modern and minimalist cut for maximum versatility."
+      "National colours: Uses Switzerland's traditional red and white.",
+      "Geometric pattern: Adds subtle texture across the body.",
+      "Quick-drying fabric: 100% polyester construction dries quickly."
     ],
     "technical_details": {
-      "range": "Puma Suiza 26",
+      "range": "Puma Switzerland 2026 home shirt",
       "sole_type": "",
       "upper_material": "",
       "adjustment": ""
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783218-01_camiseta-color-rojo-puma-suiza-26_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783218-01_camiseta-color-rojo-puma-suiza-26_1_completa-frontal.jpg",

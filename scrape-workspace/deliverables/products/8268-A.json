@@ -1,11 +1,11 @@
 {
   "id": "8268-A",
-  "slug": "tobillera-arquer-termica-tubular-black",
-  "name": "Arquer tubular thermal tobillera",
-  "model": "Tobillera Arquer térmica tubular",
+  "slug": "arquer-tubular-thermal-ankle-support-8268-a",
+  "name": "Arquer Tubular Thermal Ankle Support",
+  "model": "",
   "brand": "Arquer",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,13 +19,18 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
-    "tagline": "",
-    "intro": "",
+    "subtitle": "Black Arquer neoprene tubular ankle support",
+    "tagline": "Thermal compression with a seamless tubular fit",
+    "intro": "The Arquer Tubular Thermal Ankle Support is made from 2.5 mm neoprene in a seamless tubular design. Its anatomical shape provides 360-degree compression around the ankle, while an opening at the heel helps improve comfort and fit.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "2.5 mm neoprene: Provides a thermal, compressive layer around the ankle.",
+      "360-degree compression: The anatomical tubular shape helps stabilise the ankle joint.",
+      "Seamless design: The tubular construction reduces seams against the skin.",
+      "Heel opening: An opening at the heel supports a more comfortable fit."
+    ],
     "technical_details": {
-      "range": "Arquer térmica tubular",
+      "range": "Arquer Thermal Tubular Ankle Support",
       "sole_type": "",
       "upper_material": "",
       "adjustment": ""

@@ -50,3 +50,14 @@
 - **Last layer:** RLS on `rollout.products`, `rollout.analytics`, `rollout.admin_access_keys`
 - **Proxy:** `src/proxy.ts` — fast-path 404 for signed-out traffic on admin routes
 - **Scripts:** `issue-admin-key.mjs`, `issue-invite.mjs` — owner tools on their machine
+
+## Product translation workflow (added 5 Dec 2026)
+
+**Status:** Workflow added. Tested only against a fake provider; not yet run on GitHub or with Kilo.
+
+- Run: Actions → **Translate products** → Run workflow (number of products, model)
+- Needs: repository secret `KILOGATE`
+- Files: `.github/workflows/translate-products.yml`, `scripts/translate_products.py`
+- Output: a `translate/run-*` branch; review and merge it before the next run
+- Flagged by the Spanish check on 5 Dec 2026: 428 products
+- This is separate from product rewriting (`product-rewrite-done.txt`)

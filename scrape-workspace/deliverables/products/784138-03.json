@@ -1,34 +1,28 @@
 {
   "id": "784138-03",
-  "slug": "camiseta-puma-3a-milan-26-27-grey",
-  "name": "Puma 3rd Milan 26 27",
-  "model": "3a Milan 26 27",
+  "slug": "puma-ac-milan-2026-27-third-shirt-dark-grey-784138-03",
+  "name": "Puma AC Milan 2026/27 Third Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Grey",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "T-shirt of the third equipment Puma of AC Milan 2026 2027 - dark grey",
-    "tagline": "A third outfit with Milan DNA",
-    "intro": "The Puma 3rd AC Milan 2026 2027 T-shirt offers a modern and sophisticated image to represent the Rossonero ensemble inside and outside the pitch. Its dark grey finish combines a contemporary design with the club's historical identity, while dryCELL technology helps keep skin dry and comfortable throughout the match.",
+    "subtitle": "Dark-grey Puma AC Milan 2026/27 third shirt",
+    "tagline": "A modern third shirt with Milan's identity",
+    "intro": "This Puma shirt is AC Milan's 2026/27 third design. Its dark-grey finish gives the club a modern look while keeping its historic identity. dryCELL technology helps keep the skin dry, and the lightweight fabric supports movement on and off the pitch.",
     "collection": "",
     "key_benefits": [
-      "Official design: Third AC Milan team for the 2026/27 season.",
-      "DryCELL technology: Promote sweat evacuation to maintain comfort.",
-      "Lightweight fabric: It offers great freedom of movement during the game.",
-      "Comodidad duradera: Ideal para entrenamientos, partidos o uso diario.",
-      "Sustainable Commitment: Made of recycled polyester to reduce environmental impact."
+      "Official design: AC Milan's third shirt for the 2026/27 season.",
+      "Moisture management: dryCELL technology helps keep the skin dry.",
+      "Lightweight fabric: Supports freedom of movement during play.",
+      "Everyday comfort: Suitable for training, matches and daily wear.",
+      "Recycled material: Made with recycled polyester."
     ],
     "technical_details": {
       "range": "Puma 3a Milan 26 27",
@@ -38,7 +32,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784138-03_camiseta-color-gris-puma-3a-milan-26-27_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784138-03_camiseta-color-gris-puma-3a-milan-26-27_1_completa-frontal.jpg",
@@ -96,5 +90,6 @@
     "submodel": "",
     "product_model": "3rd Milan 26 27",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

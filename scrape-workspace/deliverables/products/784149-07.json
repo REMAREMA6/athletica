@@ -1,33 +1,27 @@
 {
   "id": "784149-07",
-  "slug": "short-puma-milan-26-27-black",
-  "name": "Puma Milan 26 27",
-  "model": "Milan 26 27",
+  "slug": "puma-ac-milan-2026-27-home-shorts-black-784149-07",
+  "name": "Puma AC Milan 2026/27 Home Shorts",
+  "model": "",
   "brand": "Puma",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "Short pants of the first team Puma of the AC Milan 2026 2027 - black",
-    "tagline": "Juega como el Milan",
-    "intro": "The short Puma Milan 26 27 is part of the first official AC Milan team for the 2026 2027 season. Designed for footballers, it combines the unmistakable style of the Rossonian club with lightweight and breathable materials to offer maximum comfort both in the field and outside.",
+    "subtitle": "Black Puma AC Milan 2026/27 home shorts",
+    "tagline": "Wear Milan's colours on the pitch",
+    "intro": "These Puma shorts are part of AC Milan's 2026/27 home kit. They combine the club's familiar style with lightweight, breathable materials for comfort on and off the pitch.",
     "collection": "",
     "key_benefits": [
-      "DryCELL technology: Helps keep skin dry and comfortable.",
-      "Light fabric: Promotes freedom of movement.",
-      "Elastic waist: Comfortable and safe fit.",
-      "Official design AC Milan: Shield and colours inspired by the club's equipment."
+      "Moisture management: dryCELL technology helps keep the skin dry and comfortable.",
+      "Lightweight fabric: Supports freedom of movement.",
+      "Elastic waistband: Provides a comfortable, secure fit.",
+      "Official AC Milan design: Features the club crest and team colours."
     ],
     "technical_details": {
       "range": "Puma Milan 26 27",
@@ -37,7 +31,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784149-07_pantalon-corto-color-negro-puma-milan-26-27_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784149-07_pantalon-corto-color-negro-puma-milan-26-27_1_completa-frontal.jpg",
@@ -92,5 +86,6 @@
     "submodel": "",
     "product_model": "Milan 26 27",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

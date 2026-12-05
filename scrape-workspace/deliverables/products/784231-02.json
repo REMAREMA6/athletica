@@ -1,32 +1,26 @@
 {
   "id": "784231-02",
-  "slug": "camiseta-puma-2a-psv-26-27-white",
-  "name": "Puma 2nd PSV 26 27",
-  "model": "2a PSV 26 27",
+  "slug": "puma-psv-2026-27-away-shirt-white-784231-02",
+  "name": "Puma PSV 2026/27 Away Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "T-shirt of the second PSV puma gear 2026 2027 - white",
-    "tagline": "The second PSV equipment to conquer any stadium",
-    "intro": "The Puma 2nd PSV Eindhoven 26 27 T-shirt accompanies the Dutch team in their games as a visitor with a modern design and full of personality. Made of recycled materials and incorporating dryCELL technology, it offers comfort, lightness and breathability to enjoy football inside and outside the pitch.",
+    "subtitle": "White Puma PSV 2026/27 away shirt",
+    "tagline": "PSV's away design for the new season",
+    "intro": "This Puma shirt is PSV Eindhoven's 2026/27 away design. It is made with recycled materials and has dryCELL technology to help keep the skin dry and comfortable. The double-face jacquard fabric is lightweight and durable, with the official PSV crest.",
     "collection": "",
     "key_benefits": [
-      "Puma dryCELL: Helps keep skin dry and comfortable throughout the activity.",
-      "Double-sided jacquard fabric: Lightweight, durable and with a premium finish.",
-      "Official PSV Eindhoven Shield: Authentic design for the followers of the Dutch ensemble."
+      "dryCELL technology: Helps keep the skin dry and comfortable.",
+      "Double-face jacquard fabric: Lightweight, durable and smooth.",
+      "Official PSV crest: Shows your support for the Dutch club."
     ],
     "technical_details": {
       "range": "Puma 2a PSV 26 27",
@@ -36,7 +30,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784231-02_camiseta-color-blanco-puma-2a-psv-26-27_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784231-02_camiseta-color-blanco-puma-2a-psv-26-27_1_completa-frontal.jpg",
@@ -92,5 +86,6 @@
     "submodel": "",
     "product_model": "2nd PSV 26 27",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

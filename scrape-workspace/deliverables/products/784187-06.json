@@ -1,34 +1,28 @@
 {
   "id": "784187-06",
-  "slug": "camiseta-puma-suiza-pre-match-red",
-  "name": "Puma Suiza Pre-Match",
-  "model": "Suiza Pre-Match",
+  "slug": "puma-switzerland-2026-pre-match-shirt-red-784187-06",
+  "name": "Puma Switzerland 2026 Pre-Match Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "Swiss selection Puma pre-party warm-up t-shirt 2026 - red",
-    "tagline": "Prepare as Switzerland before the match",
-    "intro": "The Swiss Puma 2026 Pre-Match T-shirt is designed for the moments before the match, where activation and concentration begin. Inspired by the one used by players during the warm-up, it offers lightness, comfort and performance.",
+    "subtitle": "Red Puma Switzerland 2026 pre-match warm-up shirt",
+    "tagline": "Prepare for the match like Switzerland's players",
+    "intro": "This Puma pre-match shirt is designed for the moments before Switzerland's games. It is inspired by the shirt worn by players during warm-ups and offers a lightweight, comfortable feel for movement before kick-off.",
     "collection": "",
     "key_benefits": [
-      "Official pre-match design: Used by players during heating.",
-      "Light fabric: Promotes mobility and comfort.",
-      "Alta transpirabilidad: Mantiene la piel fresca durante el esfuerzo.",
-      "Fast drying: Evacuate sweat for comfort.",
-      "Estilo deportivo: Ideal para entrenar o uso diario."
+      "Official pre-match design: Inspired by the shirt players wear during warm-ups.",
+      "Lightweight fabric: Supports movement and comfort.",
+      "Breathable fabric: Helps keep the skin fresh during activity.",
+      "Quick-drying fabric: Helps move sweat away for comfort.",
+      "Sporty style: Suitable for training and everyday wear."
     ],
     "technical_details": {
       "range": "Puma Suiza Pre-Match",
@@ -38,7 +32,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784187-06_camiseta-color-rojo-puma-suiza-pre-match_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784187-06_camiseta-color-rojo-puma-suiza-pre-match_1_completa-frontal.jpg",
@@ -92,5 +86,6 @@
     "submodel": "",
     "product_model": "Suiza Pre-Match",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

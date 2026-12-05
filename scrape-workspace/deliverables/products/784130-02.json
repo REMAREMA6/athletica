@@ -1,33 +1,27 @@
 {
   "id": "784130-02",
-  "slug": "camiseta-puma-2a-milan-26-27-white",
-  "name": "Puma 2nd Milan 26 27",
-  "model": "2a Milan 26 27",
+  "slug": "puma-ac-milan-2026-27-away-shirt-white-784130-02",
+  "name": "Puma AC Milan 2026/27 Away Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "T-shirt of the second equipment Puma of the AC Milan 2026 2027 - white",
-    "tagline": "The Rossonera tradition travels with you",
-    "intro": "The Puma 2nd Milan 26 27 T-shirt represents the second AC Milan team for the 2026/27 season. Inspired by one of the club’s most iconic victories, its elegant white design keeps the Rossonian legacy alive and reflects the confidence with which Milan faces every game away from San Siro.",
+    "subtitle": "White Puma AC Milan 2026/27 away shirt",
+    "tagline": "Milan's away shirt for the new season",
+    "intro": "This Puma shirt is AC Milan's 2026/27 away design. Its white colour reflects the club's history and one of its most memorable victories. The shirt features the club's identity in a clean design for matches away from San Siro.",
     "collection": "",
     "key_benefits": [
-      "DryCELL Technology: Helps keep skin dry and comfortable during play.",
-      "Design AC Milan: Inspired by the history of the Rossonero club.",
-      "Jacquard fabric: Greater comfort, lightness and breathability.",
-      "Comfortable cut: Ideal fit for cheering and playing freely."
+      "Moisture management: dryCELL technology helps keep the skin dry and comfortable.",
+      "Official AC Milan design: Inspired by the history of the Rossoneri.",
+      "Jacquard fabric: Offers a light and breathable feel.",
+      "Comfortable fit: Designed for supporters and players to move freely."
     ],
     "technical_details": {
       "range": "Puma 2a Milan 26 27",
@@ -37,7 +31,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784130-02_camiseta-color-blanco-puma-2a-milan-26-27_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784130-02_camiseta-color-blanco-puma-2a-milan-26-27_1_completa-frontal.jpg",
@@ -98,5 +92,6 @@
     "submodel": "",
     "product_model": "2nd Milan 26 27",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

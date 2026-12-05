@@ -1,33 +1,27 @@
 {
   "id": "784150-07",
-  "slug": "short-puma-milan-nino-26-27-black",
-  "name": "Puma Milan Kids 26 27",
-  "model": "Milan niño 26 27",
+  "slug": "puma-ac-milan-2026-27-kids-home-shorts-black-784150-07",
+  "name": "Puma AC Milan 2026/27 Kids' Home Shorts",
+  "model": "",
   "brand": "Puma",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "Children's shorts of the first team Puma del Milan 2026 2027 - black",
-    "tagline": "Juega como las futuras estrellas del Milan",
-    "intro": "The Puma Milan 26 27 children's short is part of the first official AC Milan team for the 2026 2027 season. Designed for young footballers, it combines the unmistakable style of the Rossonian club with light and breathable materials to offer maximum comfort both in the field and outside.",
+    "subtitle": "Black Puma AC Milan 2026/27 home shorts for kids",
+    "tagline": "Milan's colours for young players",
+    "intro": "These kids' Puma shorts are part of AC Milan's 2026/27 home kit. They use lightweight, breathable materials for comfort on and off the pitch, with a design inspired by the club's official team kit.",
     "collection": "",
     "key_benefits": [
-      "DryCELL technology: Helps keep skin dry and comfortable.",
-      "Light fabric: Promotes freedom of movement.",
-      "Elastic waist: Comfortable and safe fit.",
-      "Official design AC Milan: Shield and colours inspired by the club's equipment."
+      "Moisture management: dryCELL technology helps keep the skin dry and comfortable.",
+      "Lightweight fabric: Supports freedom of movement.",
+      "Elastic waistband: Provides a comfortable, secure fit.",
+      "Official AC Milan design: Features the club crest and team colours."
     ],
     "technical_details": {
       "range": "Puma Milan niño 26 27",
@@ -37,7 +31,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784150-07_pantalon-corto-color-negro-puma-milan-nino-26-27_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784150-07_pantalon-corto-color-negro-puma-milan-nino-26-27_1_completa-frontal.jpg",
@@ -92,5 +86,6 @@
     "submodel": "",
     "product_model": "Milan child 26 27",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

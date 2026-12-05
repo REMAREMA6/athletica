@@ -1,33 +1,27 @@
 {
   "id": "784256-01",
-  "slug": "camiseta-puma-olympique-marsella-nino-26-27-white",
-  "name": "Puma Olympique Marsella Kids 26 27",
-  "model": "Olympique Marsella niño 26 27",
+  "slug": "puma-olympique-marseille-2026-27-kids-home-shirt-white-784256-01",
+  "name": "Puma Olympique de Marseille 2026/27 Kids' Home Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "White",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "Children's T-shirt of the first team Puma del Olympique de Marseille 2026 2027 - white",
-    "tagline": "The passion of the Marseille Olympian for the younger",
-    "intro": "The Puma children's shirt from the Marseille Olympics 26 27 allows young fans to dress the colors of one of the most iconic clubs in France. Inspired by the official outfit worn by OM players, it features an elegant white design with blue and gold details that reflect the club's historical identity.",
+    "subtitle": "White Puma Olympique de Marseille 2026/27 home shirt for kids",
+    "tagline": "Marseille's colours for young supporters",
+    "intro": "This kids' Puma shirt is Olympique de Marseille's 2026/27 home design. Its white base has blue and gold details that reflect the club's identity. Jacquard fabric and side mesh panels support comfort and ventilation for young fans.",
     "collection": "",
     "key_benefits": [
-      "DryCELL Technology: Helps keep skin dry and comfortable during play.",
-      "Jacquard fabric: Provides softness, strength and comfort.",
-      "Side mesh panels: They favor ventilation and breathability.",
-      "Official design Olympia Marseille 26/27: Inspired by the equipment used by the club players."
+      "Moisture management: dryCELL technology helps keep the skin dry and comfortable.",
+      "Jacquard fabric: Adds softness, strength and comfort.",
+      "Side mesh panels: Support ventilation and airflow.",
+      "Official club design: Inspired by the shirt worn by Olympique de Marseille's players."
     ],
     "technical_details": {
       "range": "Puma Olympique Marsella niño 26 27",
@@ -37,7 +31,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784256-01_camiseta-color-blanco-puma-olympique-marsella-nino-26-27_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784256-01_camiseta-color-blanco-puma-olympique-marsella-nino-26-27_1_completa-frontal.jpg",
@@ -90,5 +84,6 @@
     "submodel": "",
     "product_model": "Olympique Marseille child 26 27",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

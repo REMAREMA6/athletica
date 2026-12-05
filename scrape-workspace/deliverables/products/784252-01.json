@@ -1,33 +1,27 @@
 {
   "id": "784252-01",
-  "slug": "camiseta-puma-olympique-marsella-26-27-white",
-  "name": "Puma Olympique Marsella 26 27",
-  "model": "Olympique Marsella 26 27",
+  "slug": "puma-olympique-marseille-2026-27-home-shirt-white-784252-01",
+  "name": "Puma Olympique de Marseille 2026/27 Home Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "T-shirt of the first equipment Puma del Olympique de Marseille 2026 2027 - white",
-    "tagline": "Vive el Olympique de Marsella",
-    "intro": "The Puma T-shirt of the Marseille 26 27 Olympian maintains the historic essence of the French club with an elegant white design accompanied by details in blue and gold. Designed for fans who live football with passion, this T-shirt combines the classic style of the OM with modern technologies that enhance comfort both inside and outside the stadium.",
+    "subtitle": "White Puma Olympique de Marseille 2026/27 home shirt with blue and gold details",
+    "tagline": "Wear Marseille's colours with pride",
+    "intro": "This Puma shirt is Olympique de Marseille's 2026/27 home design. Its white base has blue and gold details that reflect the club's history. Jacquard fabric and side mesh panels support comfort and ventilation, while dryCELL technology helps keep the skin dry.",
     "collection": "",
     "key_benefits": [
-      "DryCELL Technology: Helps to evacuate sweat to keep skin dry and comfortable.",
-      "Jacquard fabric: Quality finish that provides comfort and durability.",
-      "Side mesh panels: Improve ventilation and breathability.",
-      "Official design Olympia Marseille 26/27: Inspired by the historical identity of the OM."
+      "Moisture management: dryCELL technology helps keep the skin dry and comfortable.",
+      "Jacquard fabric: Adds comfort and durability.",
+      "Side mesh panels: Improve ventilation and airflow.",
+      "Official club design: Inspired by Olympique de Marseille's history."
     ],
     "technical_details": {
       "range": "Puma Olympique Marsella 26 27",
@@ -37,7 +31,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784252-01_camiseta-color-blanco-puma-olympique-marsella-26-27_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784252-01_camiseta-color-blanco-puma-olympique-marsella-26-27_1_completa-frontal.jpg",
@@ -94,5 +88,6 @@
     "submodel": "",
     "product_model": "Olympique Marsella 26 27",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

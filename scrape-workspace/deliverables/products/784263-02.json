@@ -1,33 +1,27 @@
 {
   "id": "784263-02",
-  "slug": "camiseta-puma-2a-olympique-marsella-26-27-blue",
-  "name": "Puma 2nd Olympique Marsella 26 27",
-  "model": "2a Olympique Marsella 26 27",
+  "slug": "puma-olympique-marseille-2026-27-away-shirt-navy-784263-02",
+  "name": "Puma Olympique de Marseille 2026/27 Away Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "T-shirt of the second equipment Puma del Olympique de Marseille 2026 2027 - navy blue",
-    "tagline": "Vive el Olympique de Marsella",
-    "intro": "The Puma T-shirt from the second gear of the Marseille Olympic 26 27 reflects the influence of the Mediterranean Sea in the city of Marseille. Designed for fans who live football with passion, this T-shirt combines style with modern technology that enhances comfort both inside and outside the stadium.",
+    "subtitle": "Navy Puma Olympique de Marseille 2026/27 away shirt",
+    "tagline": "A Marseille away shirt inspired by the Mediterranean",
+    "intro": "This Puma shirt is Olympique de Marseille's 2026/27 away design. It draws on the influence of the Mediterranean Sea on the city of Marseille, bringing a regional reference to the club's away colours.",
     "collection": "",
     "key_benefits": [
-      "DryCELL Technology: Helps to evacuate sweat to keep skin dry and comfortable.",
-      "Jacquard fabric: Quality finish that provides comfort and durability.",
-      "Side mesh panels: Improve ventilation and breathability.",
-      "Official design Olympia Marseille 26/27: Inspired by the Mediterranean identity of the OM."
+      "Moisture management: dryCELL technology helps keep the skin dry and comfortable.",
+      "Jacquard fabric: Adds comfort and durability.",
+      "Side mesh panels: Improve ventilation and airflow.",
+      "Official club design: Inspired by Olympique de Marseille's Mediterranean identity."
     ],
     "technical_details": {
       "range": "Puma 2a Olympique Marsella 26 27",
@@ -37,7 +31,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784263-02_camiseta-color-azul-puma-2a-olympique-marsella-26-27_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784263-02_camiseta-color-azul-puma-2a-olympique-marsella-26-27_1_completa-frontal.jpg",
@@ -94,5 +88,6 @@
     "submodel": "",
     "product_model": "2nd Olympique Marsella 26 27",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

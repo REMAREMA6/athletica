@@ -1,34 +1,28 @@
 {
   "id": "784223-01",
-  "slug": "camiseta-puma-psv-26-27-rojo-blanco",
-  "name": "Puma PSV 26 27",
-  "model": "PSV 26 27",
+  "slug": "puma-psv-2026-27-home-shirt-red-white-784223-01",
+  "name": "Puma PSV 2026/27 Home Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red / White",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "First-team PSV 2026 2027 Puma T-shirt - red, white",
-    "tagline": "The tradition of the PSV, renewed for a new season",
-    "intro": "The Puma T-shirt from the first outfit of the PSV 2026 2027 keeps the club's identity intact with the classic red and white vertical stripes that have accompanied generations of fans. A subtle print on the red stripes brings a modern touch, while black neck details and cuffs complete an elegant design and true to the history of the Eindhoven ensemble.",
+    "subtitle": "Red and white Puma PSV 2026/27 home shirt",
+    "tagline": "PSV's classic stripes for a new season",
+    "intro": "This Puma shirt is PSV's 2026/27 home design. It keeps the club's familiar red and white vertical stripes, with a subtle print on the red panels. Black details on the collar and cuffs complete the look.",
     "collection": "",
     "key_benefits": [
-      "Historical design: It preserves the iconic red and white vertical stripes of the PSV.",
-      "Exclusive details: The tonal print on the stripes adds personality without losing the essence of the club.",
-      "Greater comfort: DryCELL technology helps keep your skin dry during the effort.",
-      "Elegant finish: Neck and black cuffs that enhance the classic design.",
-      "Sustainable Commitment: Made of recycled polyester to reduce environmental impact."
+      "Historic design: Keeps PSV's iconic red and white vertical stripes.",
+      "Distinctive details: A tonal print adds character to the stripes.",
+      "Moisture management: dryCELL technology helps keep the skin dry.",
+      "Classic finish: Black collar and cuffs complete the design.",
+      "Recycled material: Made with recycled polyester."
     ],
     "technical_details": {
       "range": "Puma PSV 26 27",
@@ -38,7 +32,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784223-01_camiseta-color-rojo-y-blanco-puma-psv-26-27_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784223-01_camiseta-color-rojo-y-blanco-puma-psv-26-27_1_completa-frontal.jpg",
@@ -100,5 +94,6 @@
     "submodel": "",
     "product_model": "PSV 26 27",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

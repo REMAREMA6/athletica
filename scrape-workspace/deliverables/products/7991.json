@@ -1,11 +1,11 @@
 {
   "id": "7991",
-  "slug": "mallas-de-portero-mcdavid-hex-black",
-  "name": "Mallas de Goalkeeper McDavid Hex",
-  "model": "Mallas de Goalkeeper McDavid Hex",
+  "slug": "mcdavid-hex-protective-shorts-black-7991",
+  "name": "McDavid HEX Protective Shorts – Black",
+  "model": "",
   "brand": "Mc David",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -19,13 +19,18 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
-    "tagline": "",
-    "intro": "",
+    "subtitle": "Black McDavid HEX protective shorts with wrap-around thigh padding",
+    "tagline": "Flexible protection for contact sports",
+    "intro": "The McDavid HEX Protective Shorts are designed to protect the thighs, hips and tailbone during contact sports. Their contoured wrap-around fit positions lightweight 9 mm HEX padding where protection is needed, while compression fabric and hDc moisture management support comfort and movement.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Wrap-around protection: Contoured padding covers the thighs, hips and tailbone.",
+      "9 mm HEX padding: Lightweight, flexible and breathable cushioning helps absorb impact.",
+      "Compression support: The close fit supports large muscle groups during activity.",
+      "hDc moisture management: Helps keep the wearer cool and dry."
+    ],
     "technical_details": {
-      "range": "de portero McDavid Hex",
+      "range": "McDavid HEX Protective Shorts",
       "sole_type": "",
       "upper_material": "",
       "adjustment": ""

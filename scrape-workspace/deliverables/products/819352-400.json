@@ -1,11 +1,11 @@
 {
   "id": "819352-400",
-  "slug": "chanclas-nike-kawa-nino-blue",
-  "name": "Chanclas Nike Kawa Kids",
-  "model": "Chanclas Nike Kawa Kids",
+  "slug": "nike-kawa-kids-slides-hyper-cobalt-white-819352-400",
+  "name": "Nike Kawa Kids' Slides – Hyper Cobalt/White",
+  "model": "",
   "brand": "Nike",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -19,13 +19,17 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "",
-    "tagline": "",
-    "intro": "",
+    "subtitle": "Hyper Cobalt and white Nike Kawa slides for kids",
+    "tagline": "Easy slip-on comfort after play",
+    "intro": "The Nike Kawa Kids' Slides are easy slip-ons for everyday wear and recovery after sport or play. A soft synthetic strap holds the foot in place, while plush foam underfoot and flexible grooves in the sole make each step feel comfortable and natural.",
     "collection": "",
-    "key_benefits": [],
+    "key_benefits": [
+      "Soft foam footbed: Cushioned foam provides a plush feel underfoot.",
+      "Flexible sole: Wavy grooves help the slides bend naturally with each step.",
+      "Secure strap: A soft synthetic strap helps hold the foot in place."
+    ],
     "technical_details": {
-      "range": "Nike Kawa niño",
+      "range": "Nike Kawa Kids' Slides",
       "sole_type": "",
       "upper_material": "",
       "adjustment": ""

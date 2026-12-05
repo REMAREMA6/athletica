@@ -1,33 +1,27 @@
 {
   "id": "784124-01",
-  "slug": "camiseta-puma-milan-nino-26-27-negro-rojo",
-  "name": "Puma Milan Kids 26 27",
-  "model": "Milan niño 26 27",
+  "slug": "puma-ac-milan-2026-27-kids-home-shirt-black-red-784124-01",
+  "name": "Puma AC Milan 2026/27 Kids' Home Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black / Red",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "Children's T-shirt of the first team AC Milan Puma 2026 2027 - black, red",
-    "tagline": "AC Milan for young fans",
-    "intro": "The Puma Milan 26 27 children's shirt brings the passion and history of AC Milan to the young with the iconic black and red strip design that represents the club around the world. Inspired by the official equipment used in San Siro, it combines classic style and modern details to live each game intensely.",
+    "subtitle": "Black and red Puma AC Milan 2026/27 home shirt for kids",
+    "tagline": "AC Milan's colours for young supporters",
+    "intro": "This kids' Puma shirt is AC Milan's 2026/27 home design. It has the club's familiar black and red stripes, inspired by the shirt worn at San Siro. The jacquard fabric is lightweight, durable and breathable, with a comfortable fit for young supporters.",
     "collection": "",
     "key_benefits": [
-      "DryCELL Technology: Helps keep skin dry and comfortable during play.",
-      "Official design AC Milan: Inspired by the equipment used by the team.",
-      "Jacquard fabric: Lightweight, resistant and breathable.",
-      "Comfortable fit: Ideal for workouts, matches and daily use."
+      "Moisture management: dryCELL technology helps keep skin dry and comfortable.",
+      "Official AC Milan design: Inspired by the shirt worn by the team.",
+      "Jacquard fabric: Lightweight, durable and breathable.",
+      "Comfortable fit: Suitable for training, matches and everyday wear."
     ],
     "technical_details": {
       "range": "Puma Milan niño 26 27",
@@ -37,7 +31,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784124-01_camiseta-color-negro-y-rojo-puma-milan-nino-26-27_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784124-01_camiseta-color-negro-y-rojo-puma-milan-nino-26-27_1_completa-frontal.jpg",
@@ -92,5 +86,6 @@
     "submodel": "",
     "product_model": "Milan child 26 27",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

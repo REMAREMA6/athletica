@@ -1,33 +1,27 @@
 {
   "id": "784088-01",
-  "slug": "camiseta-puma-borussia-dortmund-26-27-yellow",
-  "name": "Puma Borussia Dortmund 26 27",
-  "model": "Borussia Dortmund 26 27",
+  "slug": "puma-borussia-dortmund-2026-27-home-shirt-yellow-784088-01",
+  "name": "Puma Borussia Dortmund 2026/27 Home Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Yellow",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "T-shirt of the first equipment Puma del Borussia Dortmund 2026 2027 - yellow",
-    "tagline": "Vive cada partido con el Borussia Dortmund",
-    "intro": "The Borussia Dortmund 26 27 Puma T-shirt combines the club’s historical essence with a modern design inspired by the architecture of the city of Dortmund. Its characteristic yellow color keeps the BVB’s identity intact and conveys the entire passion of Signal Iduna Park.",
+    "subtitle": "Yellow Puma Borussia Dortmund 2026/27 home shirt",
+    "tagline": "Live every match with Borussia Dortmund",
+    "intro": "This Puma shirt is Borussia Dortmund's 2026/27 home design. Its yellow colour reflects the club's identity, while the modern design draws inspiration from the history and architecture of Dortmund. It features the club crest and Puma logo.",
     "collection": "",
     "key_benefits": [
-      "DryCELL technology: Helps keep the body dry and comfortable.",
-      "Lightweight fabric: Promotes breathability and comfort.",
-      "Official design Borussia Dortmund: Inspired by the history and city of the club.",
-      "Regular cut: Comfortable fit for daily and sports use."
+      "Moisture management: dryCELL technology helps keep the body dry and comfortable.",
+      "Lightweight fabric: Supports breathability and comfort.",
+      "Official club design: Inspired by Borussia Dortmund's history and city.",
+      "Regular fit: Comfortable for everyday wear and sport."
     ],
     "technical_details": {
       "range": "Puma Borussia Dortmund 26 27",
@@ -37,7 +31,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784088-01_camiseta-color-amarillo-puma-borussia-dortmund-26-27_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784088-01_camiseta-color-amarillo-puma-borussia-dortmund-26-27_1_completa-frontal.jpg",
@@ -94,5 +88,6 @@
     "submodel": "",
     "product_model": "Borussia Dortmund 26 27",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

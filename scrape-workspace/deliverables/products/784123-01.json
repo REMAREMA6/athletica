@@ -1,33 +1,27 @@
 {
   "id": "784123-01",
-  "slug": "camiseta-puma-milan-mujer-26-27-negro-rojo",
-  "name": "Puma Milan Women 26 27",
-  "model": "Milan mujer 26 27",
+  "slug": "puma-ac-milan-2026-27-womens-home-shirt-black-red-784123-01",
+  "name": "Puma AC Milan 2026/27 Women's Home Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Women",
   "color": "Black / Red",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "Women's T-shirt of the first team AC Milan Puma 2026 2027 - black, red",
-    "tagline": "Experience AC Milan at the highest level",
-    "intro": "The Puma women's shirt from Milan 26 27 represents the passion and history of AC Milan with the iconic design of black and red stripes that identifies the club around the world. Inspired by the equipment used in San Siro, this feminine version combines tradition and modernity to accompany you inside and outside the stadium.",
+    "subtitle": "Black and red Puma AC Milan 2026/27 women's home shirt",
+    "tagline": "AC Milan's classic colours in a women's fit",
+    "intro": "This women's Puma shirt is AC Milan's 2026/27 home design. It features the club's iconic black and red stripes, inspired by the shirt worn at San Siro. The women's cut combines the traditional design with a fit for everyday wear and match days.",
     "collection": "",
     "key_benefits": [
-      "DryCELL Technology: Helps to evacuate sweat to keep skin dry and comfortable.",
-      "Female design: Comfortable fit designed for day to day and matches.",
-      "Official AC Milan style: Inspired by the equipment used by the players and the team.",
-      "Jacquard fabric: Light, breathable and resistant."
+      "Moisture management: dryCELL technology helps move sweat away.",
+      "Women's fit: Designed for comfort during daily wear and matches.",
+      "Official AC Milan style: Inspired by the team's shirt.",
+      "Jacquard fabric: Lightweight, breathable and durable."
     ],
     "technical_details": {
       "range": "Puma Milan mujer 26 27",
@@ -37,7 +31,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784123-01_camiseta-color-negro-y-rojo-puma-milan-mujer-26-27_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784123-01_camiseta-color-negro-y-rojo-puma-milan-mujer-26-27_1_completa-frontal.jpg",
@@ -94,5 +88,6 @@
     "submodel": "",
     "product_model": "Milan woman 26 27",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

@@ -1,33 +1,27 @@
 {
   "id": "784091-01",
-  "slug": "camiseta-puma-borussia-dortmund-nino-26-27-yellow",
-  "name": "Puma Borussia Dortmund Kids 26 27",
-  "model": "Borussia Dortmund niño 26 27",
+  "slug": "puma-borussia-dortmund-2026-27-kids-home-shirt-yellow-784091-01",
+  "name": "Puma Borussia Dortmund 2026/27 Kids' Home Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Yellow",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "Children's T-shirt of the first equipment Puma del Borussia Dortmund 2026 2027 - yellow",
-    "tagline": "Borussia Dortmund for young amateurs",
-    "intro": "The Puma children's shirt of Borussia Dortmund 26 27 allows the youngest to feel the passion of the BVB in each match and training. Inspired by the club's official equipment, its design pays tribute to the history and architecture of the city of Dortmund.",
+    "subtitle": "Yellow Puma Borussia Dortmund 2026/27 home shirt for kids",
+    "tagline": "Borussia Dortmund colours for young fans",
+    "intro": "This kids' Puma shirt is Borussia Dortmund's 2026/27 home design. It draws on the club's history and the architecture of Dortmund, with the team's yellow colour and official club details. It is made for young supporters to wear for matches, training and everyday use.",
     "collection": "",
     "key_benefits": [
-      "DryCELL Technology: Helps keep your skin dry and fresh.",
-      "Lightweight fabric: Promotes comfort and freedom of movement.",
-      "Official design Borussia Dortmund: Inspired by the equipment of the first team.",
-      "Comfortable cut: Ideal for daily and sports use."
+      "Moisture management: dryCELL technology helps keep skin dry and fresh.",
+      "Lightweight fabric: Supports comfort and freedom of movement.",
+      "Official club design: Inspired by the first team's shirt.",
+      "Comfortable fit: Suitable for daily wear and sport."
     ],
     "technical_details": {
       "range": "Puma Borussia Dortmund niño 26 27",
@@ -37,7 +31,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784091-01_camiseta-color-amarillo-puma-borussia-dortmund-nino-26-27_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784091-01_camiseta-color-amarillo-puma-borussia-dortmund-nino-26-27_1_completa-frontal.jpg",
@@ -92,5 +86,6 @@
     "submodel": "",
     "product_model": "Borussia Dortmund child 26 27",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

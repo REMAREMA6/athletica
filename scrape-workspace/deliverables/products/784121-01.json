@@ -1,33 +1,27 @@
 {
   "id": "784121-01",
-  "slug": "camiseta-puma-milan-26-27-negro-rojo",
-  "name": "Puma Milan 26 27",
-  "model": "Milan 26 27",
+  "slug": "puma-ac-milan-2026-27-home-shirt-black-red-784121-01",
+  "name": "Puma AC Milan 2026/27 Home Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black / Red",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "First gear T-shirt AC Milan Puma 2026 2027 - black, red",
-    "tagline": "Vive cada partido con el AC Milan",
-    "intro": "The Puma T-shirt of Milan 26 27 pays tribute to the fidelity and unbreakable passion of AC Milan fans. Its classic design with black and red stripes keeps alive the club's historical essence while incorporating modern details for the day of the match.",
+    "subtitle": "Black and red Puma AC Milan 2026/27 home shirt",
+    "tagline": "Wear Milan's colours on match day",
+    "intro": "This Puma shirt is AC Milan's 2026/27 home design. Its classic red and black stripes keep the club's traditional look, with modern details for match days and everyday support.",
     "collection": "",
     "key_benefits": [
-      "DryCELL Technology: Helps keep skin dry and comfortable during play.",
-      "Official design AC Milan: Classic rose-shaped stripes with modern inspiration.",
-      "Jacquard fabric: Greater comfort, lightness and breathability.",
-      "Comfortable cut: Ideal fit for cheering and playing freely."
+      "Moisture management: dryCELL technology helps keep the skin dry and comfortable.",
+      "Official AC Milan design: Classic red and black stripes with a modern look.",
+      "Jacquard fabric: Offers a light and breathable feel.",
+      "Comfortable fit: Designed for supporters and players to move freely."
     ],
     "technical_details": {
       "range": "Puma Milan 26 27",
@@ -37,7 +31,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784121-01_camiseta-color-negro-y-rojo-puma-milan-26-27_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784121-01_camiseta-color-negro-y-rojo-puma-milan-26-27_1_completa-frontal.jpg",
@@ -94,5 +88,6 @@
     "submodel": "",
     "product_model": "Milan 26 27",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

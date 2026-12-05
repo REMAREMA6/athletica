@@ -1,33 +1,27 @@
 {
   "id": "784114-07",
-  "slug": "short-puma-borussia-dortmund-26-27-black",
-  "name": "Puma Borussia Dortmund 26 27",
-  "model": "Borussia Dortmund 26 27",
+  "slug": "puma-borussia-dortmund-2026-27-home-shorts-black-yellow-784114-07",
+  "name": "Puma Borussia Dortmund 2026/27 Home Shorts",
+  "model": "",
   "brand": "Puma",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "Short pants of the first equipment Puma del Borussia Dortmund 2026 2027 - black",
-    "tagline": "Vive el Borussia Dortmund con comodidad",
-    "intro": "Borussia Dortmund 26 27’s short Puma completes the first BVB equipment with a design inspired by the German club’s passion and identity. Its combination of black and yellow maintains the characteristic Borussia Dortmund style both inside and outside the playing field.",
+    "subtitle": "Black Puma Borussia Dortmund 2026/27 home shorts with yellow details",
+    "tagline": "Show your support for Dortmund in comfort",
+    "intro": "These Puma shorts complete Borussia Dortmund's 2026/27 home kit. Their black and yellow design reflects the club's colours. dryCELL technology helps keep the skin dry, while the lightweight fabric and elastic waistband support comfort and movement.",
     "collection": "",
     "key_benefits": [
-      "DryCELL technology: Helps keep skin dry and comfortable.",
-      "Light fabric: Promotes freedom of movement.",
-      "Elastic waist: Comfortable and safe fit.",
-      "Official design Borussia Dortmund: Shield and colours inspired by the club's equipment."
+      "Moisture management: dryCELL technology helps keep the skin dry and comfortable.",
+      "Lightweight fabric: Supports freedom of movement.",
+      "Elastic waistband: Provides a comfortable, secure fit.",
+      "Official club design: Features the crest and colours of Dortmund's kit."
     ],
     "technical_details": {
       "range": "Puma Borussia Dortmund 26 27",
@@ -37,7 +31,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784114-07_pantalon-corto-color-negro-puma-borussia-dortmund-26-27_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784114-07_pantalon-corto-color-negro-puma-borussia-dortmund-26-27_1_completa-frontal.jpg",
@@ -92,5 +86,6 @@
     "submodel": "",
     "product_model": "Borussia Dortmund 26 27",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

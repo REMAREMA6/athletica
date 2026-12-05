@@ -1,33 +1,27 @@
 {
   "id": "784120-01",
-  "slug": "camiseta-puma-milan-authentic-26-27-negro-rojo",
-  "name": "Puma Milan authentic 26 27",
-  "model": "Milan authentic 26 27",
+  "slug": "puma-ac-milan-2026-27-authentic-home-shirt-black-red-784120-01",
+  "name": "Puma AC Milan 2026/27 Authentic Home Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black / Red",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "First team shirt Puma of AC Milan 2026 2027 player version - black, red",
-    "tagline": "Experience AC Milan at the highest level",
-    "intro": "The Puma T-shirt of Milan authentic 26 27 reproduces the same equipment that AC Milan players use on the playing field. Its iconic design with red and black stripes keeps the Roson tradition alive while incorporating state-of-the-art technical materials.",
+    "subtitle": "Black and red Puma AC Milan 2026/27 authentic home shirt, in the player version",
+    "tagline": "The player version of Milan's home shirt",
+    "intro": "This Puma authentic shirt is the player version of AC Milan's 2026/27 home kit. Its red and black stripes continue the club's traditional look, with technical materials designed for performance on the pitch.",
     "collection": "",
     "key_benefits": [
-      "Authentic Version: Same technology and finishes used by professional players.",
-      "ULTRAWEAVE Technology: Evacuate sweat to maintain comfort.",
-      "Light fabric: Promotes ventilation and freedom of movement.",
-      "Official design AC Milan: Inspired by the historic Rossonera T-shirt."
+      "Authentic version: Uses the technology and finish of the professional player shirt.",
+      "ULTRAWEAVE technology: Helps move sweat away to support comfort.",
+      "Lightweight fabric: Supports ventilation and freedom of movement.",
+      "Official AC Milan design: Inspired by the club's classic red and black shirt."
     ],
     "technical_details": {
       "range": "Puma Milan authentic 26 27",
@@ -37,7 +31,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784120-01_camiseta-color-negro-y-rojo-puma-milan-authentic-26-27_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784120-01_camiseta-color-negro-y-rojo-puma-milan-authentic-26-27_1_completa-frontal.jpg",
@@ -94,5 +88,6 @@
     "submodel": "",
     "product_model": "Milan authentic 26 27",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

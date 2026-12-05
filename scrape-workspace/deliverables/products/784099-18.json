@@ -1,34 +1,28 @@
 {
   "id": "784099-18",
-  "slug": "camiseta-puma-2a-borussia-dortmund-26-27-black",
-  "name": "Puma 2nd Borussia Dortmund 26 27",
-  "model": "2a Borussia Dortmund 26 27",
+  "slug": "puma-borussia-dortmund-2026-27-away-shirt-black-784099-18",
+  "name": "Puma Borussia Dortmund 2026/27 Away Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "T-shirt of the second equipment Puma del Borussia Dortmund 2026 2027 - black",
-    "tagline": "La intensidad del Borussia Dortmund en cada partido",
-    "intro": "The Puma 2nd Borussia Dortmund 26 27 T-Shirt brings the energy, commitment and tradition of the BVB to its second equipment for the 2026 2027 season. Designed to accompany you when the rhythm of the game increases, it combines a football aesthetic with a comfortable and functional clothing both to play and to support the team.",
+    "subtitle": "Black Puma Borussia Dortmund 2026/27 away shirt",
+    "tagline": "The BVB's away colours for the new season",
+    "intro": "This Puma shirt is Borussia Dortmund's 2026/27 away design. It has a standard fit and double-face jacquard fabric, with a classic round neck and short sleeves. The fabric is made from 100% recycled material, excluding trims and decorations, and dryCELL technology helps move sweat away from the body.",
     "collection": "",
     "key_benefits": [
-      "Moisture control: Technical tissue helps dissipate sweat to keep a feeling dry and comfortable.",
-      "Comfort during play: Its standard setting allows to move naturally during activity.",
-      "Technical fabric: Double-sided jacquard packaging combines comfort and strength for frequent use.",
-      "Football design: The round neck and short sleeves create a classic and versatile silhouette.",
-      "Responsible clothing: Made of 100% recycled material, except trimmings and ornaments."
+      "Moisture control: Technical fabric helps move sweat away and keep you comfortable.",
+      "Comfort during play: Standard fit allows natural movement.",
+      "Jacquard fabric: Double-face construction balances comfort and durability.",
+      "Football style: Round neck and short sleeves create a classic look.",
+      "Recycled material: Made from 100% recycled material, excluding trims and decorations."
     ],
     "technical_details": {
       "range": "Puma 2a Borussia Dortmund 26 27",
@@ -38,7 +32,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784099-18_camiseta-color-negro-puma-2a-borussia-dortmund-26-27_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784099-18_camiseta-color-negro-puma-2a-borussia-dortmund-26-27_1_completa-frontal.jpg",
@@ -96,5 +90,6 @@
     "submodel": "",
     "product_model": "2nd Borussia Dortmund 26 27",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

@@ -1,33 +1,27 @@
 {
   "id": "784129-02",
-  "slug": "camiseta-puma-2a-milan-authentic-26-27-white",
-  "name": "Puma 2nd Milan authentic 26 27",
-  "model": "2a Milan authentic 26 27",
+  "slug": "puma-ac-milan-2026-27-authentic-away-shirt-white-784129-02",
+  "name": "Puma AC Milan 2026/27 Authentic Away Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "T-shirt of the second team Puma of AC Milan 2026 2027 player version - white",
-    "tagline": "The elegance of Milan in professional version",
-    "intro": "The Puma 2nd Milan authentic 26 27 is the player version of the second AC Milan team for the 2026/27 season. Its white design conveys the elegance and confidence that characterize the Rossonero club in its matches away from San Siro, combining tradition and performance to the highest level.",
+    "subtitle": "White Puma AC Milan 2026/27 authentic away shirt, in the player version",
+    "tagline": "Milan's away colours in the authentic player version",
+    "intro": "This Puma authentic shirt is the player version of AC Milan's 2026/27 away kit. Its white design reflects the club's Rossoneri identity and is made with the technology and finish used by professional players.",
     "collection": "",
     "key_benefits": [
-      "Authentic Version: Same technology and finishes used by professional players.",
-      "ULTRAWEAVE Technology: Evacuate sweat to maintain comfort.",
-      "Light fabric: Promotes ventilation and freedom of movement.",
-      "Design AC Milan: Inspired by the Rossonera identity."
+      "Authentic version: Uses the technology and finish of the professional player shirt.",
+      "ULTRAWEAVE technology: Helps move sweat away to support comfort.",
+      "Lightweight fabric: Supports ventilation and freedom of movement.",
+      "AC Milan design: Inspired by the club's Rossoneri identity."
     ],
     "technical_details": {
       "range": "Puma 2a Milan authentic 26 27",
@@ -37,7 +31,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784129-02_camiseta-color-blanco-puma-2a-milan-authentic-26-27_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784129-02_camiseta-color-blanco-puma-2a-milan-authentic-26-27_1_completa-frontal.jpg",
@@ -98,5 +92,6 @@
     "submodel": "",
     "product_model": "2nd Milan authentic 26 27",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

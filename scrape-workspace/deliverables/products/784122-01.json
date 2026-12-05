@@ -1,33 +1,27 @@
 {
   "id": "784122-01",
-  "slug": "camiseta-manga-larga-puma-milan-26-27-negro-rojo",
-  "name": "Long Sleeve Puma Milan 26 27",
-  "model": "Long Sleeve Puma Milan 26 27",
+  "slug": "puma-ac-milan-2026-27-long-sleeve-home-shirt-black-red-784122-01",
+  "name": "Puma AC Milan 2026/27 Long-Sleeve Home Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black / Red",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "Long sleeve shirt of the first team Puma of the AC Milan 2026 2027 - black, red",
-    "tagline": "Vive cada partido con el AC Milan",
-    "intro": "The Puma long sleeve shirt of Milan 26 27 recovers the historical essence of AC Milan with the classic design of black and red stripes that symbolizes the club's identity. Inspired by the equipment used in San Siro, this long sleeve version provides an extra cover and comfort for the coolest days.",
+    "subtitle": "Black and red Puma AC Milan 2026/27 long-sleeve home shirt",
+    "tagline": "Milan's classic colours with long sleeves",
+    "intro": "This Puma long-sleeve shirt is AC Milan's 2026/27 home design. It has the club's classic black and red stripes, inspired by the shirt worn at San Siro. The long sleeves add coverage, while the jacquard fabric is light, durable and breathable.",
     "collection": "",
     "key_benefits": [
-      "DryCELL technology: Helps keep skin dry and comfortable.",
-      "Long sleeve: Greater protection and comfort in cool temperatures.",
-      "Official design AC Milan: Inspired by the equipment used by the team in San Siro.",
-      "Jacquard fabric: Lightweight, resistant and breathable."
+      "Moisture management: dryCELL technology helps keep the skin dry and comfortable.",
+      "Long sleeves: Add coverage and comfort in cooler weather.",
+      "Official AC Milan design: Inspired by the shirt worn by the team at San Siro.",
+      "Jacquard fabric: Lightweight, durable and breathable."
     ],
     "technical_details": {
       "range": "manga larga Puma Milan 26 27",
@@ -37,7 +31,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784122-01_camiseta-manga-larga-color-negro-y-rojo-puma-milan-26-27_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784122-01_camiseta-manga-larga-color-negro-y-rojo-puma-milan-26-27_1_completa-frontal.jpg",
@@ -94,5 +88,6 @@
     "submodel": "",
     "product_model": "Long Sleeve Puma Milan 26 27",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

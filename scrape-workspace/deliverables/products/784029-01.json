@@ -1,32 +1,26 @@
 {
   "id": "784029-01",
-  "slug": "camiseta-puma-red-bull-leipzig-25-26-se-negro-azul",
-  "name": "Puma Red Bull Leipzig 25 26 SE",
-  "model": "Red Bull Leipzig 25 26 SE",
+  "slug": "puma-rb-leipzig-2025-26-special-edition-shirt-black-blue-784029-01",
+  "name": "Puma RB Leipzig 2025/26 Special Edition Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black / Blue",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "Special edition T-shirt Red Bull Leipzig 2025 2025 - black, navy blue",
-    "tagline": "Breaker design for a unique identity",
-    "intro": "The Puma Red Bull Leipzig SE 25/26 T-shirt stands out for its bold graphic design in black and electric blue tones that pays tribute to the city of Leipzig and the club’s energy. This special edition merges football and urban culture into a garment designed for fans who seek to differentiate themselves.",
+    "subtitle": "Black and navy Puma RB Leipzig 2025/26 special-edition shirt",
+    "tagline": "A bold graphic design inspired by Leipzig",
+    "intro": "This Puma special-edition shirt celebrates RB Leipzig and the city of Leipzig. Its black and electric-blue graphic design brings together football and urban culture for supporters who want a different look.",
     "collection": "",
     "key_benefits": [
-      "Exclusive aesthetics: Integral design with graphics inspired by the club's identity.",
-      "Breathable comfort: Light technical fabric that favors ventilation.",
-      "Official details: RB Leipzig Shield and Puma logo integrated into the design."
+      "Special-edition design: A full graphic print inspired by the club.",
+      "Breathable comfort: Lightweight technical fabric supports ventilation.",
+      "Official details: Features the RB Leipzig crest and Puma logo."
     ],
     "technical_details": {
       "range": "Puma Red Bull Leipzig 25 26 SE",
@@ -36,7 +30,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784029-01_camiseta-color-negro-y-azul-puma-red-bull-leipzig-25-26-se_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784029-01_camiseta-color-negro-y-azul-puma-red-bull-leipzig-25-26-se_1_completa-frontal.jpg",
@@ -90,5 +84,6 @@
     "submodel": "",
     "product_model": "Red Bull Leipzig 25 26 SE",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

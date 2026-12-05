@@ -1,33 +1,27 @@
 {
   "id": "784042-01",
-  "slug": "camiseta-puma-red-bull-leipzig-26-27-white",
-  "name": "Puma Red Bull Leipzig 26 27",
-  "model": "Red Bull Leipzig 26 27",
+  "slug": "puma-rb-leipzig-2026-27-home-shirt-white-red-784042-01",
+  "name": "Puma RB Leipzig 2026/27 Home Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "T-shirt of the first team Puma of the Red Bull Leipzig 2026 2027 - white",
-    "tagline": "Passion and energy in each party",
-    "intro": "The Red Bull Leipzig 26 27 Puma T-shirt represents the intensity and competitive character of the German club. Its clean white design with red details conveys identity and pride in each play.",
+    "subtitle": "White Puma RB Leipzig 2026/27 home shirt with red details",
+    "tagline": "Show your support for Leipzig",
+    "intro": "This Puma shirt is RB Leipzig's 2026/27 home design. Its clean white base has red details that reflect the club's identity. The lightweight fabric is designed for comfort, with a fit suited to sport and casual wear.",
     "collection": "",
     "key_benefits": [
-      "Lightweight fabric: Promotes comfort throughout the game.",
-      "Breathing technology: Helps keep the skin dry and fresh.",
-      "Official design: Inspired by the team of Red Bull Leipzig.",
-      "Comfortable fit: Ideal for sports or casual use."
+      "Lightweight fabric: Supports comfort throughout the game.",
+      "Breathable fabric: Helps keep the skin dry and fresh.",
+      "Official design: Inspired by RB Leipzig's team shirt.",
+      "Comfortable fit: Suitable for sport or casual wear."
     ],
     "technical_details": {
       "range": "Puma Red Bull Leipzig 26 27",
@@ -37,7 +31,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784042-01_camiseta-color-blanco-puma-red-bull-leipzig-26-27_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784042-01_camiseta-color-blanco-puma-red-bull-leipzig-26-27_1_completa-frontal.jpg",
@@ -98,5 +92,6 @@
     "submodel": "",
     "product_model": "Red Bull Leipzig 26 27",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

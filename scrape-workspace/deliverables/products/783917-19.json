@@ -1,34 +1,28 @@
 {
   "id": "783917-19",
-  "slug": "chaqueta-puma-portugal-king-himno-black",
-  "name": "Puma Portugal King himno",
-  "model": "Portugal King himno",
+  "slug": "puma-portugal-king-anthem-jacket-black-783917-19",
+  "name": "Puma Portugal King Anthem Jacket",
+  "model": "",
   "brand": "Puma",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "Puma anthem jacket from Portugal - black",
-    "tagline": "Portuguese style before initial beep",
-    "intro": "The Portugal King 2025 anthem jacket by Puma stands out for its elegance and functionality. Inspired by the moments before the match, this garment represents national pride with a modern black design and high quality materials for total comfort before jumping to the field.",
+    "subtitle": "Black Puma Portugal King anthem jacket",
+    "tagline": "A smart layer for Portugal supporters",
+    "intro": "This Puma anthem jacket is made for Portugal's team and supporters. Its black design has details that represent the national team. The regular fit allows freedom of movement, while the cotton and recycled polyester blend offers a soft feel.",
     "collection": "",
     "key_benefits": [
-      "National Pride: Official Portuguese design with team representative details.",
-      "Premium Comfort: Combination of recycled cotton and polyester for softness and performance.",
-      "Pre-game style: Ideal for pre-game or casual appearances.",
-      "Modern fit: Regular cut with freedom of movement.",
-      "Sober and elegant design: Versatile black color with distinctive selection touches."
+      "National identity: Official Portugal design with team details.",
+      "Soft fabric: A blend of cotton and recycled polyester.",
+      "Pre-match style: Suitable for wearing before a game or casually.",
+      "Regular fit: Allows freedom of movement.",
+      "Versatile design: A black colour with details from the national team."
     ],
     "technical_details": {
       "range": "Puma Portugal King himno",
@@ -38,7 +32,7 @@
     }
   },
   "traction": "",
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783917-19_chaqueta-color-negro-puma-portugal-king-himno_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783917-19_chaqueta-color-negro-puma-portugal-king-himno_1_completa-frontal.jpg",
@@ -92,5 +86,6 @@
     "submodel": "King himno",
     "product_model": "Portugal King himno",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

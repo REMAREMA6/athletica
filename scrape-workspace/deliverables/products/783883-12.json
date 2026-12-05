@@ -1,34 +1,28 @@
 {
   "id": "783883-12",
-  "slug": "camiseta-puma-austria-pre-match-blue",
-  "name": "Puma Austria Pre-Match",
-  "model": "Austria Pre-Match",
+  "slug": "puma-austria-2026-pre-match-shirt-navy-783883-12",
+  "name": "Puma Austria 2026 Pre-Match Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "Pre-party warm-up T-shirt Austrian selection 2026 - navy blue",
-    "tagline": "Calienta como los profesionales de Austria",
-    "intro": "The Puma Austria 2026 Pre-Match T-shirt is designed for the moments before the match, offering comfort and performance while you're preparing to jump into the field. Inspired by the one used by players during the warm-up, it combines style and functionality.",
+    "subtitle": "Navy Puma Austria 2026 pre-match warm-up shirt",
+    "tagline": "Austria's team look for the pre-match warm-up",
+    "intro": "This Puma pre-match shirt is designed for Austria's players to wear before a game. It follows the team's warm-up look and combines a modern design with comfort and freedom of movement.",
     "collection": "",
     "key_benefits": [
-      "Official pre-match design: Same line used by players before the match.",
-      "Lightweight fabric: Promotes mobility and comfort during heating.",
-      "Alta transpirabilidad: Mantiene la piel seca y fresca.",
-      "Fast drying: Evacuate sweat for optimal performance.",
-      "Estilo moderno: Ideal tanto para entrenar como para uso casual."
+      "Official pre-match design: From the line worn by Austria's players before a game.",
+      "Lightweight fabric: Supports movement and comfort during warm-ups.",
+      "Breathable fabric: Helps keep the skin dry and fresh.",
+      "Quick-drying fabric: Helps move sweat away.",
+      "Versatile style: Suitable for training and casual wear."
     ],
     "technical_details": {
       "range": "Puma Austria Pre-Match",
@@ -38,7 +32,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783883-12_camiseta-color-azul-puma-austria-pre-match_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783883-12_camiseta-color-azul-puma-austria-pre-match_1_completa-frontal.jpg",
@@ -92,5 +86,6 @@
     "submodel": "",
     "product_model": "Austria Pre-Match",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

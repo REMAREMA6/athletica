@@ -1,33 +1,27 @@
 {
   "id": "784087-01",
-  "slug": "camiseta-puma-borussia-dortmund-authentic-26-27-yellow",
-  "name": "Puma Borussia Dortmund authentic 26 27",
-  "model": "Borussia Dortmund authentic 26 27",
+  "slug": "puma-borussia-dortmund-2026-27-authentic-home-shirt-yellow-784087-01",
+  "name": "Puma Borussia Dortmund 2026/27 Authentic Home Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Yellow",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "First team T-shirt Borussia Dortmund Puma 2026 2027 player version - yellow",
-    "tagline": "Live Borussia Dortmund at the highest level",
-    "intro": "The Borussia Dortmund Authentic 26 27 Puma T-shirt is designed to offer the same performance and sensations that professional BVB players enjoy on the playing field. Inspired by Dortmund’s architecture and history, it combines iconic design with lightweight and breathable materials.",
+    "subtitle": "Yellow Puma Borussia Dortmund 2026/27 authentic home shirt, in the player version",
+    "tagline": "The player version of Dortmund's home shirt",
+    "intro": "This Puma authentic shirt is the player version of Borussia Dortmund's 2026/27 home design. It draws on the club's history and the architecture of Dortmund. Lightweight, breathable materials support movement and comfort on the pitch.",
     "collection": "",
     "key_benefits": [
-      "Authentic version: Design and finishes identical to those used by players.",
-      "ULTRAWEAVE Technology: Evacuate sweat to maintain comfort.",
-      "Light fabric: Promotes ventilation and freedom of movement.",
-      "Official design Borussia Dortmund: Inspired by the club's historical identity."
+      "Authentic version: The design and finish match the player shirt.",
+      "ULTRAWEAVE technology: Helps move sweat away to support comfort.",
+      "Lightweight fabric: Supports airflow and freedom of movement.",
+      "Official club design: Inspired by Borussia Dortmund's history."
     ],
     "technical_details": {
       "range": "Puma Borussia Dortmund authentic 26 27",
@@ -37,7 +31,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784087-01_camiseta-color-amarillo-puma-borussia-dortmund-authentic-26-27_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784087-01_camiseta-color-amarillo-puma-borussia-dortmund-authentic-26-27_1_completa-frontal.jpg",
@@ -94,5 +88,6 @@
     "submodel": "",
     "product_model": "Borussia Dortmund authentic 26 27",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

@@ -1,33 +1,27 @@
 {
   "id": "783999-01",
-  "slug": "camiseta-puma-borussia-monchengladbach-26-27-white",
-  "name": "Puma Borussia Mönchengladbach 26 27",
-  "model": "Borussia Mönchengladbach 26 27",
+  "slug": "borussia-monchengladbach-2026-27-home-shirt-white-783999-01",
+  "name": "Borussia Mönchengladbach 2026/27 Home Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "First-stage adidas shirt from Borussia Mönchengladbach 2026 2027 - white",
-    "tagline": "Tradition of Borussia Mönchengladbach",
-    "intro": "The Puma T-shirt of the Borussia Mönchengladbach 26 27 combines the history of the German club with a current design inspired by the classical identity of the foals. Its style stands out both inside and outside the field.",
+    "subtitle": "White Borussia Mönchengladbach 2026/27 home shirt",
+    "tagline": "A modern shirt rooted in the club's history",
+    "intro": "This shirt is Borussia Mönchengladbach's 2026/27 home design. It brings the club's traditional identity into a modern look for supporters on and off the pitch.",
     "collection": "",
     "key_benefits": [
-      "DryCELL Technology: Helps keep skin dry and comfortable during play.",
-      "Official design Borussia Mönchengladbach: Inspired by the club's first team for the 2026 2027 season.",
-      "Jacquard fabric: Greater comfort, lightness and breathability.",
-      "Comfortable cut: Ideal fit for cheering and playing freely."
+      "Moisture management: dryCELL technology helps keep the skin dry and comfortable.",
+      "Official club design: Inspired by Borussia Mönchengladbach's 2026/27 home kit.",
+      "Jacquard fabric: Offers a light and breathable feel.",
+      "Comfortable fit: Designed for supporters and players to move freely."
     ],
     "technical_details": {
       "range": "Puma Borussia Mönchengladbach 26 27",
@@ -37,7 +31,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783999-01_camiseta-color-blanco-puma-borussia-monchengladbach-26-27_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783999-01_camiseta-color-blanco-puma-borussia-monchengladbach-26-27_1_completa-frontal.jpg",
@@ -94,5 +88,6 @@
     "submodel": "",
     "product_model": "Borussia Mönchengladbach 26 27",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

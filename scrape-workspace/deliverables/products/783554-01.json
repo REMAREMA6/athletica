@@ -1,33 +1,27 @@
 {
   "id": "783554-01",
-  "slug": "camiseta-puma-egipto-nino-26-red",
-  "name": "Puma Egipto Kids 26",
-  "model": "Egipto niño 26",
+  "slug": "puma-egypt-2026-kids-home-shirt-red-783554-01",
+  "name": "Puma Egypt 2026 Kids' Home Shirt",
+  "model": "",
   "brand": "Puma",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "",
+  "category_slug": "",
   "audience": "kids",
   "gender": "Kids",
   "color": "Red",
   "color_variants": [],
-  "price": {
-    "current": 0,
-    "original": 0,
-    "discount_percent": 0,
-    "member_price": 0,
-    "currency": "€"
-  },
-  "sizes": [],
+  "price": "",
+  "sizes": "",
   "description": {
-    "subtitle": "Children's T-shirt of the first team Puma of the Egypt selection 2026 - red",
-    "tagline": "Egypt’s first gear for 2026",
-    "intro": "The Puma Egypt 2026 children's shirt from local combines tradition and modernity in a design inspired by the rich cultural history of the country. Its intense red color is complemented by a frontal graphic that evokes iconic symbols, representing the strength and legacy of the Pharaohs.",
+    "subtitle": "Red Puma Egypt 2026 home shirt for kids",
+    "tagline": "Egypt's national colours for young supporters",
+    "intro": "This kids' Puma shirt is Egypt's 2026 home design. Its red colour and front graphic draw on the country's cultural history and symbols associated with the Pharaohs. The shirt features the national crest and Puma logo.",
     "collection": "",
     "key_benefits": [
-      "Historical inspiration: Design that pays tribute to the Egyptian cultural legacy.",
-      "Light comfort: Breathable fabric that favors comfort.",
-      "Modern Style: Frontal Graphic that provides depth and character.",
-      "Official identity: National team crest and Puma logo."
+      "Historical inspiration: Pays tribute to Egypt's cultural heritage.",
+      "Lightweight comfort: Breathable fabric supports comfortable wear.",
+      "Modern graphic: Adds depth and character to the front.",
+      "Official team shirt: Features Egypt's crest and Puma logo."
     ],
     "technical_details": {
       "range": "Puma Egipto niño 26",
@@ -37,7 +31,7 @@
     }
   },
   "traction": null,
-  "asin": null,
+  "asin": "",
   "status": "published",
   "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783554-01_camiseta-color-rojo-puma-egipto-nino-26_1_completa-frontal.jpg",
   "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783554-01_camiseta-color-rojo-puma-egipto-nino-26_1_completa-frontal.jpg",
@@ -90,5 +84,6 @@
     "submodel": "",
     "product_model": "Egypt child 26",
     "sole_type": ""
-  }
+  },
+  "stock": ""
 }

@@ -1,40 +1,55 @@
 #!/usr/bin/env python3
-"""Translate product files that still contain Spanish, using Kilo Gateway."""
-import glob, json, os, re, sys, time, urllib.error, urllib.request
+"""Translate product files that still contain Spanish, ONE product per request.
+
+Safe to stop and run again: every finished product is saved and marked done,
+and the next run continues with the products that are not done yet.
+"""
+import glob, json, os, re, subprocess, sys, time, urllib.error, urllib.request
 
 WS = "scrape-workspace"
 PRODUCTS = f"{WS}/deliverables/products"
-REVIEWED = f"{WS}/deliverables/translation/translation-reviewed.json"
+TRANS = f"{WS}/deliverables/translation"
+REVIEWED = f"{TRANS}/translation-reviewed.json"
+FAILED = f"{TRANS}/translation-failed.json"
 CACHE = f"{WS}/structures/translation-cache.json"
 URL = os.environ.get("KILO_URL", "https://ai-gateway.kilo.ai/api/v1/chat/completions")
-GROUP = 10
+CHECKPOINT_EVERY = 20
 
-SPANISH = re.compile(
-    r"[áéíóúñ¿¡]|\b(botas?|fútbol|futbol|césped|cesped|blanc[oa]s?|negr[oa]s?|"
-    r"roj[oa]s?|azul(?:es)?|verdes?|amarill[oa]s?|naranjas?|rosas?|morad[oa]s?|"
-    r"grises?|marron(?:es)?|jugadores?|unidad|espuma|tejido|suela|ajuste|"
-    r"colección|coleccion|medias?|calcetines?|camiseta|camisetas|equipación|"
-    r"equipacion|pantalón|pantalon|sudadera|chaqueta|gorra|guantes|portero|"
-    r"balón|balon|espinilleras|niño|niña|mujer|hombre|entrenamiento|manga larga)\b",
-    re.IGNORECASE)
+WORDS = (r"\b(botas?|fútbol|futbol|césped|cesped|blanc[oa]s?|negr[oa]s?|"
+         r"roj[oa]s?|azul(?:es)?|verdes?|amarill[oa]s?|naranjas?|rosas?|morad[oa]s?|"
+         r"grises?|marron(?:es)?|jugadores?|unidad|espuma|tejido|suela|ajuste|"
+         r"colección|coleccion|medias?|calcetines?|camiseta|camisetas|equipación|"
+         r"equipacion|pantalón|pantalon|sudadera|chaqueta|gorra|guantes|portero|"
+         r"balón|balon|espinilleras|niño|niña|mujer|hombre|entrenamiento|manga larga)\b")
+SPANISH_WORD = re.compile(WORDS.replace("medias?", "medias"), re.IGNORECASE)  # used to check replies
+SPANISH = re.compile(r"[áéíóúñ¿¡]|" + WORDS, re.IGNORECASE)           # used to find products
 
 KEYS = ["name", "color", "description.subtitle", "description.tagline",
         "description.intro", "description.collection", "description.key_benefits",
         "classification.root_model", "classification.submodel",
         "classification.product_model"]
 
-PROMPT = """You translate football shop product data from Spanish to natural British/international shop English.
+PROMPT = """You translate ONE football shop product from Spanish to natural English, the way a football shop would write it.
 Rules:
-- Keep brand, model, team, league and player names, SKUs and technology names unchanged.
-- Use: Jersey, Kit, Boots, Indoor Shoes, Shin Guards, Goalkeeper Gloves, Socks, Kids, Women, Men, Training, Long Sleeve.
-- Colours in English, capitalised.
-- Rewrite half-Spanish or badly machine-translated text into clean English. "Real Betis Balompié" is a club name.
-- If a value is already good English, return it unchanged.
-- Do not invent facts.
-Reply with ONLY a JSON object with exactly the same file names, field names and list lengths as the input."""
+- Keep brand, model, team, league and player names, SKUs and technology names unchanged (Real Madrid, Bernabéu, El Clásico, Predator, Nitro, AEROREADY ...).
+- Use the shop's words: Jersey (not T-shirt), Kit (not equipment), Boots, Indoor Shoes, Shin Guards, Goalkeeper Gloves, Socks, Kids, Women, Men, Training, Long Sleeve.
+- Colours in English, capitalised: White, Black, Red, Blue ...
+- Do not translate word for word. Keep the meaning, tone and details (colours, technologies, years).
+- If a value is half Spanish or badly machine-translated, rewrite the whole value into clean English. Fix broken club names (for example "Real Betis Balopí" is "Real Betis Balompié").
+- If a value is already good English and only a proper name triggered the flag, return it unchanged.
+- Do not invent facts. If the Spanish does not say it, the English must not.
+- A list must come back with the same number of items in the same order.
+The user message is a JSON object: {"brand":..., "category":..., "fields": {...}}.
+Reply with ONLY a JSON object that has exactly the same field names as "fields", with the English values. No explanation, no markdown."""
+
 
 class BadReply(Exception):
     pass
+
+
+class Fatal(Exception):
+    pass
+
 
 def load(path, default=None):
     if default is not None and not os.path.exists(path):
@@ -42,21 +57,27 @@ def load(path, default=None):
     with open(path, encoding="utf-8") as f:
         return json.load(f)
 
+
 def save(path, data, indent):
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    with open(path, "w", encoding="utf-8") as f:
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=indent)
+    os.replace(tmp, path)
+
 
 def get(p, key):
     a, _, b = key.partition(".")
     return (p.get(a) or {}).get(b) if b else p.get(a)
 
+
 def put(p, key, value):
     a, _, b = key.partition(".")
     if b:
-        p[a][b] = value
+        p.setdefault(a, {})[b] = value
     else:
         p[a] = value
+
 
 def flagged(p):
     out = {}
@@ -67,41 +88,94 @@ def flagged(p):
             out[key] = v
     return out
 
-def ask(batch, key, model):
-    body = json.dumps({"model": model, "temperature": 0.2, "messages": [
+
+def strings(v):
+    return v if isinstance(v, list) else [v]
+
+
+def ask(item, key, model):
+    body = json.dumps({"model": model, "temperature": 0.2, "max_tokens": 4000, "messages": [
         {"role": "system", "content": PROMPT},
-        {"role": "user", "content": json.dumps(batch, ensure_ascii=False)}]}).encode()
+        {"role": "user", "content": json.dumps(item, ensure_ascii=False)}]}).encode()
     req = urllib.request.Request(URL, body, {
         "Authorization": f"Bearer {key}", "Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=300) as r:
         reply = json.load(r)
     try:
-        text = reply["choices"][0]["message"]["content"].strip()
+        choice = reply["choices"][0]
+        if choice.get("finish_reason") == "length":
+            raise BadReply("reply was cut off")
+        text = choice["message"]["content"].strip()
         text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
         return json.loads(text)
     except (KeyError, IndexError, TypeError, AttributeError, ValueError):
         raise BadReply("reply was not valid JSON")
 
-def same_shape(old, new):
-    if isinstance(old, str):
-        return isinstance(new, str) and bool(new.strip())
-    if isinstance(old, list):
-        return (isinstance(new, list) and len(new) == len(old)
-                and all(o == n or same_shape(o, n) for o, n in zip(old, new)))
-    return old == new
 
-def check(batch, out):
-    if not isinstance(out, dict) or set(out) != set(batch):
-        raise BadReply("wrong file names")
-    for name, fields in batch.items():
-        got = out[name]
-        if not isinstance(got, dict) or set(got) != set(fields):
-            raise BadReply(f"{name}: wrong field names")
-        for k, old in fields.items():
-            if not same_shape(old, got[k]):
-                raise BadReply(f"{name}: bad value for {k}")
+def check(fields, out):
+    """Raise BadReply unless the reply is safe to save."""
+    if not isinstance(out, dict) or set(out) != set(fields):
+        raise BadReply("wrong field names")
+    for k, old in fields.items():
+        new = out[k]
+        if isinstance(old, list):
+            if not (isinstance(new, list) and len(new) == len(old)):
+                raise BadReply(f"{k}: list must keep {len(old)} items")
+        old_s, new_s = strings(old), strings(new)
+        for n in new_s:
+            if not (isinstance(n, str) and n.strip()):
+                raise BadReply(f"{k}: empty or not text")
+            if SPANISH_WORD.search(n.replace("La Roja", "")) or re.search(r"[¿¡]", n):
+                raise BadReply(f"{k}: still has Spanish: {n[:60]!r}")
+
+
+def git(*args):
+    return subprocess.run(["git", *args], capture_output=True, text=True)
+
+
+def checkpoint(message):
+    """Commit and push saved work to the work branch (if one is set)."""
+    branch = os.environ.get("CHECKPOINT_BRANCH")
+    if not branch:
+        return
+    git("add", WS)
+    if git("diff", "--cached", "--quiet").returncode == 0:
+        return
+    git("commit", "-m", message)
+    for _ in range(2):
+        r = git("push", "origin", f"HEAD:{branch}")
+        if r.returncode == 0:
+            print("checkpoint pushed", flush=True)
+            return
+        time.sleep(5)
+    print("WARNING: checkpoint push failed: " + r.stderr[-200:], flush=True)
+
+
+def translate_one(item, key, model, wait):
+    """Returns the checked reply, or raises BadReply. Raises Fatal for errors that retrying cannot fix."""
+    reason = "unknown"
+    for attempt in range(1, 5):
+        delay = wait * attempt
+        try:
+            out = ask(item, key, model)
+            check(item["fields"], out)
+            return out
+        except urllib.error.HTTPError as e:
+            reason = f"HTTP {e.code}: {e.read(300).decode(errors='replace')}"
+            if e.code in (400, 401, 402, 403, 404):
+                raise Fatal(reason)
+            if e.code == 429:
+                delay = wait * 6 * attempt  # rate limit: wait longer
+        except (BadReply, OSError, ValueError) as e:
+            reason = str(e)
+        print(f"  try {attempt} failed: {reason}", flush=True)
+        if attempt < 4:
+            time.sleep(delay)
+    raise BadReply(reason)
+
 
 def main():
+    started = time.time()
     key = os.environ.get("KILOGATE", "").strip()
     if not key:
         sys.exit("The KILOGATE secret is empty or missing.")
@@ -110,76 +184,84 @@ def main():
         sys.exit("Count must be a whole number above 0.")
     model = os.environ["MODEL"].strip()
     wait = float(os.environ.get("RETRY_WAIT", "10"))
+    deadline = float(os.environ.get("DEADLINE_MIN", "340")) * 60
 
     reviewed = set(load(REVIEWED, []))
+    failed_before = set(load(FAILED, []))
     cache = load(CACHE, {})
+
     todo = []
     for path in sorted(glob.glob(f"{PRODUCTS}/*.json")):
         name = os.path.basename(path)
         if name not in reviewed:
             fields = flagged(load(path))
             if fields:
-                todo.append((name, fields))
-    total, todo = len(todo), todo[:int(count)]
-    print(f"{total} products remaining; doing {len(todo)}", flush=True)
+                todo.append(name)
+    total = len(todo)
+    # products that failed before go last, so one bad product never blocks the rest
+    todo.sort(key=lambda n: n in failed_before)
+    todo = todo[:int(count)]
+    print(f"{total} products remaining; doing up to {len(todo)}, one at a time", flush=True)
 
-    done, failed, fails_in_row, stop = 0, 0, 0, ""
-    for i in range(0, len(todo), GROUP):
-        batch = dict(todo[i:i + GROUP])
-        out = None
-        for attempt in range(1, 4):
-            try:
-                out = ask(batch, key, model)
-                check(batch, out)
-                break
-            except urllib.error.HTTPError as e:
-                out, reason = None, f"HTTP {e.code}: {e.read(300).decode(errors='replace')}"
-                if e.code in (400, 401, 402, 403, 404):
-                    stop = reason  # retrying will not help
-                    break
-            except (BadReply, OSError, ValueError) as e:
-                out, reason = None, str(e)
-            print(f"group {i // GROUP + 1}, try {attempt} failed: {reason}", flush=True)
-            if attempt < 3:
-                time.sleep(wait * attempt)
-        if stop:
+    done, skipped, in_row, stop = 0, [], 0, ""
+    for n, name in enumerate(todo, 1):
+        if time.time() - started > deadline:
+            stop = "time limit reached. Run again to continue where this stopped."
             break
-        if out is None:
-            failed += len(batch)
-            fails_in_row += 1
-            if fails_in_row == 3:
-                stop = "3 groups failed in a row"
+        path = f"{PRODUCTS}/{name}"
+        p = load(path)
+        fields = flagged(p)
+        if not fields:
+            reviewed.add(name)
+            continue
+        item = {"brand": p.get("brand"), "category": p.get("category"), "fields": fields}
+        print(f"[{n}/{len(todo)}] {name}", flush=True)
+        try:
+            out = translate_one(item, key, model, wait)
+        except Fatal as e:
+            stop = f"stopped, retrying will not help: {e}"
+            break
+        except BadReply as e:
+            print(f"  SKIPPED: {e}", flush=True)
+            skipped.append(name)
+            failed_before.add(name)
+            save(FAILED, sorted(failed_before), 1)
+            in_row += 1
+            if in_row >= 5:
+                stop = "5 products failed in a row"
                 break
             continue
-        fails_in_row = 0
-        for name, fields in batch.items():
-            path = f"{PRODUCTS}/{name}"
-            p = load(path)
-            changed = False
-            for k, old in fields.items():
-                new = out[name][k]
-                if new != old:
-                    pairs = zip(old, new) if isinstance(old, list) else [(old, new)]
-                    cache.update({o: n for o, n in pairs if o != n})
-                    put(p, k, new)
-                    changed = True
-            if changed:
-                save(path, p, 2)
-            reviewed.add(name)
-            done += 1
+        in_row = 0
+        for k, old in fields.items():
+            new = out[k]
+            if new != old:
+                pairs = zip(old, new) if isinstance(old, list) else [(old, new)]
+                cache.update({o: nw for o, nw in pairs if o != nw})
+                put(p, k, new)
+        save(path, p, 2)
+        reviewed.add(name)
+        failed_before.discard(name)
+        done += 1
         save(CACHE, cache, None)
         save(REVIEWED, sorted(reviewed), 1)
-        print(f"saved {done}/{len(todo)}", flush=True)
+        save(FAILED, sorted(failed_before), 1)
+        if done % CHECKPOINT_EVERY == 0:
+            checkpoint(f"chore: translate products ({done} so far)")
 
-    summary = f"Translated: {done}. Failed: {failed}. Still remaining: {total - done}."
+    checkpoint(f"chore: translate products ({done} this run)")
+    summary = (f"Translated: {done}. Skipped (will retry next run): {len(skipped)}. "
+               f"Still remaining: {total - done}.")
+    if skipped:
+        summary += "\nSkipped files: " + ", ".join(skipped)
     if stop:
-        summary += f" Stopped early: {stop}"
+        summary += f"\nStopped early: {stop}"
     print(summary)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
             f.write(summary + "\n\n")
-    if stop or failed:
+    if stop and "time limit" not in stop:
         sys.exit(1)
+
 
 if __name__ == "__main__":
     main()

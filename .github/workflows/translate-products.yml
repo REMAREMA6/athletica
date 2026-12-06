@@ -4,13 +4,13 @@ on:
   workflow_dispatch:
     inputs:
       count:
-        description: "How many products to translate"
+        description: "How many products to translate (one by one)"
         required: true
-        default: "100"
+        default: "10"
       model:
-        description: "Kilo model ID (provider/model-name)"
+        description: "Kilo model ID"
         required: true
-        default: "anthropic/claude-sonnet-4.5"
+        default: "baidu/ernie-5.5-flash-preview:free"
 
 permissions:
   contents: write
@@ -21,30 +21,44 @@ concurrency:
 jobs:
   translate:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 358
+    env:
+      WORK_BRANCH: translation-work
     steps:
       - uses: actions/checkout@v4
+
+      # Continue from the work branch if an earlier run made it.
+      - name: Continue from last run
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin "$WORK_BRANCH" >/dev/null; then
+            git fetch --depth=1 origin "$WORK_BRANCH"
+            git checkout -B "$WORK_BRANCH" FETCH_HEAD
+            echo "Continuing from branch $WORK_BRANCH" >> "$GITHUB_STEP_SUMMARY"
+          else
+            git checkout -b "$WORK_BRANCH"
+            echo "Starting a new branch $WORK_BRANCH" >> "$GITHUB_STEP_SUMMARY"
+          fi
 
       - name: Translate
         env:
           KILOGATE: ${{ secrets.KILOGATE }}
           COUNT: ${{ inputs.count }}
           MODEL: ${{ inputs.model }}
+          CHECKPOINT_BRANCH: translation-work
+          DEADLINE_MIN: "340"
         run: python3 scripts/translate_products.py
 
-      # Runs even if translation failed part way, so finished work is kept.
-      - name: Save results to a branch
+      # Backup save. Runs even if the step above failed.
+      - name: Save anything left over
         if: always()
         run: |
           git add scrape-workspace
           if git diff --cached --quiet; then
-            echo "Nothing to save."
-            exit 0
+            echo "Nothing left to save."
+          else
+            git commit -m "chore: translate products (final save)"
+            git push origin "HEAD:$WORK_BRANCH"
           fi
-          BRANCH="translate/run-${{ github.run_id }}-${{ github.run_attempt }}"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -b "$BRANCH"
-          git commit -m "chore: translate products to English"
-          git push origin "$BRANCH"
-          echo "Review: ${{ github.server_url }}/${{ github.repository }}/compare/${{ github.ref_name }}...$BRANCH" >> "$GITHUB_STEP_SUMMARY"
+          echo "Review: ${{ github.server_url }}/${{ github.repository }}/compare/main...$WORK_BRANCH" >> "$GITHUB_STEP_SUMMARY"

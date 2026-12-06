@@ -19,7 +19,7 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Athletic 2026 2027 Nike Home Kids' Jersey - Red, White",
+    "subtitle": "Atlético 2026 2027 Nike Home Kids' Jersey - Red, White",
     "tagline": "The equipment of future athletes",
     "intro": "The Nike Atlético de Madrid Kids 26 27 Dri-FIT Stadium Jersey lets young fans feel the excitement of wearing their favorite team's colors. Its design combines White, Red and Blue with a tonal trident pattern woven into the mesh, a nod to the Fountain of Neptune, the traditional avenue for Atlético de Madrid's title celebrations.",
     "collection": "",
@@ -92,9 +92,9 @@
     "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'camiseta'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic child 26 27 Dri-Fit Stadium",
+    "product_model": "Atlético child 26 27 Dri-Fit Stadium",
     "sole_type": ""
   }
 }

@@ -19,7 +19,7 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Athletic 2026 2027 Nike Home Women's Jersey - Red, White",
+    "subtitle": "Atlético 2026 2027 Nike Home Women's Jersey - Red, White",
     "tagline": "The red and white passion with a specific fit for women",
     "intro": "The Nike Atlético de Madrid 26/27 Dri-FIT Stadium Jersey for women brings Atlético de Madrid's entire identity to a design tailored to the female silhouette. It combines the colours White, Red and Blue with a tonal trident pattern woven into the mesh stripes, as a nod to the Neptune Fountain, the traditional setting for Atlético de Madrid's title celebrations.",
     "collection": "",
@@ -28,7 +28,7 @@
       "Women's specific cut: Fit designed to provide greater comfort and freedom of movement.",
       "Official Stadium design: Inspired by the equipment used by the club's players.",
       "Trident detail: Tonal pattern integrated into the red stripes as a symbol of strength and victory.",
-      "Athletic inspiration: Design linked to the Neptune Fountain, a red and white celebration venue."
+      "Atlético inspiration: Design linked to the Neptune Fountain, a red and white celebration venue."
     ],
     "technical_details": {
       "range": "Nike Atlético mujer 26 27 Dri-Fit Stadium",
@@ -96,9 +96,9 @@
     "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'camiseta'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic female 26 27 Dri-Fit Stadium",
+    "product_model": "Atlético female 26 27 Dri-Fit Stadium",
     "sole_type": ""
   }
 }

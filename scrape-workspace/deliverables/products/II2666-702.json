@@ -92,9 +92,9 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains training",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic Kid Dri-Fit Strike Training",
+    "product_model": "Atlético Kid Dri-Fit Strike Training",
     "sole_type": ""
   }
 }

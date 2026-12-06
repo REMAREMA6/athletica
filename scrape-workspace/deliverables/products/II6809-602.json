@@ -27,7 +27,7 @@
       "Comfort during training: The sporty design keeps you comfortable during football sessions and other physical activities.",
       "Moisture management: Dri-FIT technology helps move sweat away from your skin to keep you feeling drier.",
       "Football-focused design: The Nike Strike line offers a technical look designed specifically for training.",
-      "Athletic identity: The Red finish lets you train and dress showing the colors of Atlético de Madrid."
+      "Atlético identity: The Red finish lets you train and dress showing the colors of Atlético de Madrid."
     ],
     "technical_details": {
       "range": "Nike Atlético entrenamiento Dri-Fit Strike",
@@ -90,9 +90,9 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains training",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic Dri-Fit Strike Training",
+    "product_model": "Atlético Dri-Fit Strike Training",
     "sole_type": ""
   }
 }

@@ -19,7 +19,7 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Athletic Nike Home Shirt 2026 2027 - Red, White",
+    "subtitle": "Atlético Nike Home Shirt 2026 2027 - Red, White",
     "tagline": "The red and white passion inspired by the Fountain of Neptune",
     "intro": "The Nike Atlético de Madrid 26/27 Dri-FIT Stadium Jersey is a home kit full of classic mattress identity. Its design combines White, Red and Blue with a tonal trident pattern woven into the stripes, a nod to the Neptune Fountain, the traditional avenue for Atlético de Madrid's titles.",
     "collection": "",
@@ -96,9 +96,9 @@
     "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'camiseta'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic 26 27 Dri-Fit Stadium",
+    "product_model": "Atlético 26 27 Dri-Fit Stadium",
     "sole_type": ""
   }
 }

@@ -19,7 +19,7 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Athletic 2026 2027 Nike pre-match warm-up shirt - network",
+    "subtitle": "Atlético 2026 2027 Nike pre-match warm-up shirt - red",
     "tagline": "Get ready for the game with athletic style",
     "intro": "The Nike Atlético de Madrid Pre-Match Dri-FIT Jersey is inspired by the jersey worn by Atlético players during pre-match warm-ups. Its design in red tones reflects the energy and personality of the club.",
     "collection": "",
@@ -88,9 +88,9 @@
     "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'camiseta'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Pre-Match Athletic Dri-Fit",
+    "product_model": "Pre-Match Atlético Dri-Fit",
     "sole_type": ""
   }
 }

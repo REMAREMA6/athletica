@@ -19,7 +19,7 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Athletic 2026 2027 Nike home shorts - blue",
+    "subtitle": "Atlético 2026 2027 Nike home shorts - blue",
     "tagline": "Complete the official look of Atlético de Madrid",
     "intro": "The Nike Atlético de Madrid 26/27 Dri-FIT Stadium shorts are part of the club's official first kit for the 2026/2027 season. Designed to complement the Jersey inspired by the Fountain of Neptune, they feature an elegant Blue finish. The lightweight fabric incorporates Nike Dri-FIT technology to help keep your skin dry and comfortable during training, matches or everyday use.",
     "collection": "",
@@ -88,9 +88,9 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'short'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic 26 27 Dri-Fit Stadium",
+    "product_model": "Atlético 26 27 Dri-Fit Stadium",
     "sole_type": ""
   }
 }

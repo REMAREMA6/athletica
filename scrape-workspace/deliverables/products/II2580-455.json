@@ -19,7 +19,7 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Athletic 2026 2027 Nike home kit children's shorts - blue",
+    "subtitle": "Atlético 2026 2027 Nike home kit children's shorts - blue",
     "tagline": "The official pants for the red-and-white youth",
     "intro": "The Nike Atlético de Madrid 26/27 Dri-FIT Stadium kids shorts let the youngest players complete the club's official first kit with the same look worn by their idols. Designed to match the Fountain of Neptune inspired jersey. Its lightweight fabric incorporates Nike Dri-FIT technology to help keep skin dry and comfortable during training, matches or everyday wear.",
     "collection": "",
@@ -90,9 +90,9 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'short'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic child 26 27 Dri-Fit Stadium",
+    "product_model": "Atlético child 26 27 Dri-Fit Stadium",
     "sole_type": ""
   }
 }

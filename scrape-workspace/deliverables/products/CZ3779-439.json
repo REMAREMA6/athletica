@@ -80,9 +80,9 @@
     "category": "socks",
     "confidence": "high",
     "rule": "name contains 'media'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic 2021 2022 Stadium",
+    "product_model": "Atlético 2021 2022 Stadium",
     "sole_type": ""
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "II2709-683-05C.L-P",
   "slug": "camiseta-nike-barcelona-cubarsi-match-26-27-aero-fit-liga-azul-rojo",
-  "name": "Nike Barcelona Cubarsí Match 26 27 Aero-Fit Liga",
+  "name": "Nike Barcelona Cubarsí Match 26/27 Aero-Fit La Liga",
   "model": "Barcelona Cubarsí Match 26 27 Aero-Fit Liga",
   "brand": "Nike",
   "category": "Jerseys",
@@ -19,7 +19,7 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "FC Barcelona Cubarsí Nike home kit shirt for La Liga 26 27 player version - bluegrana",
+    "subtitle": "FC Barcelona Cubarsí Nike home kit Jersey for La Liga 26/27 player version - Blue and Red",
     "tagline": "The jersey that brings professional performance closer to fans",
     "intro": "The Nike FC Barcelona 26/27 Match Aero-FIT shirt is the player version of the Barça home kit for the 2026/2027 season. Inspired by the renewed Spotify Camp Nou, it presents an innovative design with three shades of blue and three of red that provide depth and dynamism to the club's historical colors. Made with high-performance materials and equipped with advanced Nike Aero-FIT technology.",
     "collection": "",
@@ -90,7 +90,7 @@
     "rule": "name contains 'camiseta'",
     "root_model": "Barcelona Cubarsí",
     "submodel": "",
-    "product_model": "Barcelona Cubarsí Match 26 27 Aero-Fit Liga",
+    "product_model": "Barcelona Cubarsí Match 26/27 Aero-Fit La Liga",
     "sole_type": ""
   }
 }

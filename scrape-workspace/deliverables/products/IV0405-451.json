@@ -1,7 +1,7 @@
 {
   "id": "IV0405-451",
   "slug": "braga-de-cuello-nike-atletico-blue",
-  "name": "Nike Atlético Neck Brag",
+  "name": "Nike Atlético Neck Warmer",
   "model": "Braga de cuello Nike Atlético",
   "brand": "Nike",
   "category": "Clothing",
@@ -19,14 +19,14 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Nike neck bra from Atlético de Madrid - navy blue",
+    "subtitle": "Nike Neck Warmer from Atlético de Madrid - Navy Blue",
     "tagline": "Protection and comfort with the colours of the Atleti",
-    "intro": "The Nike Atlético neck panties from Madrid are the perfect complement to train or protect you from the cold while supporting your team. Its elastic fabric with Nike Dri-FIT technology helps keep your skin dry and offers a comfortable and personalized fit throughout the activity.",
+    "intro": "The Nike Atlético de Madrid Neck Warmer is the perfect accessory to train in or to shield yourself from the cold while supporting your team. Its elastic fabric with Nike Dri-FIT technology helps keep your skin dry and offers a comfortable, personalised fit throughout your activity.",
     "collection": "",
     "key_benefits": [
-      "Nike Dri-FIT Technology: Promote sweat evacuation to maintain comfort.",
-      "Elastic fabric: It adapts comfortably to the contours of the neck and face.",
-      "Versatile design: Ideal for training and daily use on the coldest days.",
+      "Nike Dri-FIT Technology: Wicks away sweat to keep you comfortable.",
+      "Elastic fabric: Adapts comfortably to the contours of your neck and face.",
+      "Versatile design: Ideal for training and everyday use on the coldest days.",
       "Official Atlético de Madrid Crest: Show your passion for the club at any time."
     ],
     "technical_details": {
@@ -84,7 +84,7 @@
     "rule": "name contains 'braga'",
     "root_model": "Braga",
     "submodel": "",
-    "product_model": "Nike Atlético Neck Brag",
+    "product_model": "Nike Atlético Neck Warmer",
     "sole_type": ""
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "HJ5281-615-19JAL.L",
   "slug": "camiseta-nike-atletico-j-alvarez-nino-25-26-df-stadium-liga-rojo-blanco",
-  "name": "Nike Atlético J.Álvarez Kids 25 26 DF Stadium Liga",
+  "name": "Nike Atlético J.Álvarez Kids 25 26 DF Stadium League",
   "model": "Atlético J.Álvarez niño 25 26 DF Stadium Liga",
   "brand": "Nike",
   "category": "Jerseys",
@@ -21,7 +21,7 @@
   "description": {
     "subtitle": "Nike Atlético de Madrid 2025 2026 Julián Álvarez League Kids' Home Jersey - Red, White",
     "tagline": "Red-white style for every occasion",
-    "intro": "Wear the Atleti colours with the Nike Atlético Kids 25 26 Dri-Fit Stadium shirt. Designed for faithful fans, this shirt combines comfort, breathability and authentic design. Ideal for training or cheering your team with pride.",
+    "intro": "Wear the Atleti colours with the Nike Atlético Kids 25 26 Dri-FIT Stadium Jersey. Designed for faithful fans, this jersey combines comfort, breathability and authentic design. Ideal for training or cheering on your team with pride.",
     "collection": "",
     "key_benefits": [
       "Authentic design: Inspired by Atlético's classic kit.",
@@ -100,7 +100,7 @@
     "rule": "name contains 'camiseta'",
     "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Atlético J.Álvarez Kids 25 26 DF Stadium Liga",
+    "product_model": "Atlético J.Álvarez Kids 25 26 DF Stadium League",
     "sole_type": ""
   }
 }

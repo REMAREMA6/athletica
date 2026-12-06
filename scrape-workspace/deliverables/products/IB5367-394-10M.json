@@ -1,7 +1,7 @@
 {
   "id": "IB5367-394-10M",
   "slug": "camiseta-nike-2a-francia-mbappe-26-dri-fit-stadium-green",
-  "name": "Nike 2nd France Mbappé 26 Dri-Fit Stadium",
+  "name": "Nike 2nd France Mbappé 26 Dri-FIT Stadium",
   "model": "2a Francia Mbappé 26 Dri-Fit Stadium",
   "brand": "Nike",
   "category": "Jerseys",
@@ -19,7 +19,7 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "France 2026 Mbappé Nike Away Shirt - Light Green",
+    "subtitle": "France 2026 Mbappé Nike Away Jersey - Light Green",
     "tagline": "Historical inspiration with a unique design",
     "intro": "The Nike France 2026 away jersey pays tribute to the Statue of Liberty, a symbol shared between France and the United States. Its tonality and details reflect the evolution of the iconic monument, providing an elegant and differential style.",
     "collection": "",
@@ -90,7 +90,7 @@
     "rule": "name contains 'camiseta'",
     "root_model": "2nd",
     "submodel": "",
-    "product_model": "2nd France Mbappé 26 Dri-Fit Stadium",
+    "product_model": "2nd France Mbappé 26 Dri-FIT Stadium",
     "sole_type": ""
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "MPA109",
   "slug": "mallas-de-portero-rinat-3-4-portero-moya-protec-black",
-  "name": "Goalkeeper Rinat 3/4 Goalkeeper Moyá Protec",
+  "name": "Rinat 3/4 Moyá Protec Goalkeeper Gloves",
   "model": "Mallas de Goalkeeper Rinat 3/4 Goalkeeper Moyá Protec",
   "brand": "Rinat",
   "category": "Goalkeeper Gloves",
@@ -76,7 +76,7 @@
     "rule": "name contains 'portero'",
     "root_model": "Mallas",
     "submodel": "",
-    "product_model": "Goalkeeper Rinat 3/4 Goalkeeper Moyá Protec",
+    "product_model": "Rinat 3/4 Moyá Protec Goalkeeper Gloves",
     "sole_type": ""
   }
 }

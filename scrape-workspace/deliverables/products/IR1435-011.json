@@ -1,7 +1,7 @@
 {
   "id": "IR1435-011",
   "slug": "camiseta-nike-2a-atletico-match-26-27-aero-fit-black",
-  "name": "Nike 2nd Atlético Match 26 27 Aero-Fit",
+  "name": "Nike 2nd Atlético Match 26 27 Aero-FIT",
   "model": "2a Atlético Match 26 27 Aero-Fit",
   "brand": "Nike",
   "category": "Jerseys",
@@ -19,15 +19,15 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "T-shirt of the second Nike equipment of the Atlético de Madrid 2026 2027 player version - black",
+    "subtitle": "Jersey from the second Nike kit for the Atlético de Madrid 2026 2027 Player Version - Black",
     "tagline": "Orgullo colchonero para los grandes partidos",
-    "intro": "The Nike T-shirt from the Atlético Madrid Match 26 27 is the version used by Atlético footballers in official matches. Inspired by the club’s energy and passion, it features a black design with fluorescent details that reflect the intensity of the Madrid team.",
+    "intro": "The Nike Jersey from the Atlético de Madrid Match 26 27 is the version used by Atlético de Madrid players in official matches. Inspired by the club's energy and passion, it features a Black design with fluorescent details that reflect the intensity of the Madrid team.",
     "collection": "",
     "key_benefits": [
       "Nike Aero-FIT technology: Optimizes ventilation and keeps the body cool in situations of maximum intensity.",
-      "Version Match: Same shirt used by professional players of Atlético Madrid.",
-      "Ultralight fabric: Feeling of lightness and comfort throughout the game.",
-      "Maximum breathability: Promotes sweat removal to keep the skin dry."
+      "Match Version: The same Jersey worn by professional Atlético de Madrid players.",
+      "Ultralight fabric: A feeling of lightness and comfort throughout the match.",
+      "Maximum breathability: Promotes sweat wicking to keep the skin dry."
     ],
     "technical_details": {
       "range": "Nike 2a Atlético Match 26 27 Aero-Fit",
@@ -94,7 +94,7 @@
     "rule": "name contains 'camiseta'",
     "root_model": "2nd",
     "submodel": "",
-    "product_model": "2nd Atlético Match 26 27 Aero-Fit",
+    "product_model": "2nd Atlético Match 26 27 Aero-FIT",
     "sole_type": ""
   }
 }

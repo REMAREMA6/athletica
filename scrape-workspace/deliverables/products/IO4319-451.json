@@ -84,9 +84,9 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'pantalon'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic Repel I96",
+    "product_model": "Atlético Repel I96",
     "sole_type": ""
   }
 }

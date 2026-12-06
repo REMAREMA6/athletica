@@ -1,7 +1,7 @@
 {
   "id": "IO0596-010",
   "slug": "camiseta-nike-2a-atletico-pre-match-dri-fit-black",
-  "name": "Nike 2nd Pre-Match Athletic Dri-Fit",
+  "name": "Nike 2nd Pre-Match Atlético Dri-Fit",
   "model": "2a Atlético Pre-Match Dri-Fit",
   "brand": "Nike",
   "category": "Jerseys",
@@ -92,7 +92,7 @@
     "rule": "name contains 'camiseta'",
     "root_model": "2nd",
     "submodel": "",
-    "product_model": "2nd Athletic Pre-Match Dri-Fit",
+    "product_model": "2nd Atlético Pre-Match Dri-Fit",
     "sole_type": ""
   }
 }

@@ -90,9 +90,9 @@
     "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'camiseta'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic child",
+    "product_model": "Atlético child",
     "sole_type": ""
   }
 }

@@ -92,9 +92,9 @@
     "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'camiseta'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic woman WordMark",
+    "product_model": "Atlético woman WordMark",
     "sole_type": ""
   }
 }

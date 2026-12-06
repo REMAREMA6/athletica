@@ -4,13 +4,15 @@
 Safe to stop and run again: every finished product is saved and marked done,
 and the next run continues with the products that are not done yet.
 """
-import glob, json, os, re, subprocess, sys, time, urllib.error, urllib.request
+import difflib, glob, json, os, re, subprocess, sys, time, urllib.error, urllib.request
 
 WS = "scrape-workspace"
 PRODUCTS = f"{WS}/deliverables/products"
 TRANS = f"{WS}/deliverables/translation"
-REVIEWED = f"{TRANS}/translation-reviewed.json"
-FAILED = f"{TRANS}/translation-failed.json"
+MODE = os.environ.get("MODE", "translate")  # "translate" or "cleanup"
+SUFFIX = "" if MODE == "translate" else "-cleanup"
+REVIEWED = f"{TRANS}/translation{SUFFIX}-reviewed.json"
+FAILED = f"{TRANS}/translation{SUFFIX}-failed.json"
 CACHE = f"{WS}/structures/translation-cache.json"
 URL = os.environ.get("KILO_URL", "https://ai-gateway.kilo.ai/api/v1/chat/completions")
 CHECKPOINT_EVERY = 20
@@ -41,6 +43,50 @@ Rules:
 - A list must come back with the same number of items in the same order.
 The user message is a JSON object: {"brand":..., "category":..., "fields": {...}}.
 Reply with ONLY a JSON object that has exactly the same field names as "fields", with the English values. No explanation, no markdown."""
+
+
+# --- clean-up mode: mistakes the old translation script left that look like English ---
+CLUBS = r"(Madrid|Betis|Sociedad|Valladolid|Zaragoza|Oviedo|Mallorca|Racing|Murcia|Union|Unión)"
+CLEAN_ALWAYS = re.compile(
+    r"\bRoyal " + CLUBS + r"\b|\bstockings?\b|\bsweaters?\b|NUNCE|LEAVES TO BELIEVE", re.IGNORECASE)
+CLEAN_ATLETICO = re.compile(r"\bAthletic\b(?!\s+(fit|fitting|cut|cutting|adjustment|style|look|feel|performance|build)\b)")  # only wrong when the club is Atlético
+
+
+def is_atletico(p):
+    blob = (p.get("slug") or "") + json.dumps(p.get("source") or {}, ensure_ascii=False)
+    return bool(re.search(r"atl[eé]tico", blob, re.IGNORECASE))
+
+
+def clean_pattern(p):
+    return (CLEAN_ALWAYS, CLEAN_ATLETICO) if is_atletico(p) else (CLEAN_ALWAYS,)
+
+
+def needs_cleanup(text, p):
+    return any(rx.search(text) for rx in clean_pattern(p))
+
+
+def flagged_cleanup(p):
+    out = {}
+    for key in KEYS:
+        v = get(p, key)
+        items = v if isinstance(v, list) else [v]
+        if any(isinstance(x, str) and needs_cleanup(x, p) for x in items):
+            out[key] = v
+    return out
+
+
+CLEAN_PROMPT = """You fix mistakes in ONE football shop product that was translated from Spanish to English by an old, careless script.
+You get the English text with the mistakes, and the Spanish original so you can see what was meant.
+Fix ONLY the mistakes. Keep everything else exactly as written, word for word.
+Known mistakes:
+- "Athletic" where the club is Atlético de Madrid -> "Atlético" (or "Atlético de Madrid" if the text already says "de Madrid").
+- "Royal Madrid", "Royal Betis", "Royal Sociedad" and other "Royal" clubs -> "Real ...". (Royal Blue as a colour is correct and stays.)
+- "stockings" -> "socks".
+- "sweater" -> check the Spanish: "sudadera" is Sweatshirt, "camiseta" is Jersey.
+- Garbled club mottos: fix them using the Spanish ("Nunca dejes de creer" -> "Never stop believing").
+Keep names with accents (Atlético, Balompié, Bernabéu). Do not invent facts. A list must keep the same number of items in the same order.
+The user message is a JSON object: {"brand":..., "category":..., "slug":..., "spanish_original":{...}, "fields": {...}}.
+Reply with ONLY a JSON object with exactly the same field names as "fields", with the corrected English values. No explanation, no markdown."""
 
 
 class BadReply(Exception):
@@ -79,6 +125,10 @@ def put(p, key, value):
         p[a] = value
 
 
+def find_fields(p):
+    return flagged_cleanup(p) if MODE == "cleanup" else flagged(p)
+
+
 def flagged(p):
     out = {}
     for key in KEYS:
@@ -95,7 +145,7 @@ def strings(v):
 
 def ask(item, key, model):
     body = json.dumps({"model": model, "temperature": 0.2, "max_tokens": 4000, "messages": [
-        {"role": "system", "content": PROMPT},
+        {"role": "system", "content": CLEAN_PROMPT if MODE == "cleanup" else PROMPT},
         {"role": "user", "content": json.dumps(item, ensure_ascii=False)}]}).encode()
     req = urllib.request.Request(URL, body, {
         "Authorization": f"Bearer {key}", "Content-Type": "application/json"})
@@ -112,7 +162,7 @@ def ask(item, key, model):
         raise BadReply("reply was not valid JSON")
 
 
-def check(fields, out):
+def check(fields, out, product=None):
     """Raise BadReply unless the reply is safe to save."""
     if not isinstance(out, dict) or set(out) != set(fields):
         raise BadReply("wrong field names")
@@ -127,6 +177,12 @@ def check(fields, out):
                 raise BadReply(f"{k}: empty or not text")
             if SPANISH_WORD.search(n.replace("La Roja", "")) or re.search(r"[¿¡]", n):
                 raise BadReply(f"{k}: still has Spanish: {n[:60]!r}")
+            if MODE == "cleanup" and product is not None and needs_cleanup(n, product):
+                raise BadReply(f"{k}: mistake still there: {n[:60]!r}")
+        if MODE == "cleanup":  # fix only the mistakes: the text must stay close to the old text
+            for o, n in zip(old_s, new_s):
+                if difflib.SequenceMatcher(None, o, n).ratio() < 0.6:
+                    raise BadReply(f"{k}: changed too much")
 
 
 def git(*args):
@@ -156,7 +212,7 @@ def checkpoint(message):
     print("WARNING: checkpoint push failed: " + r.stderr[-200:], flush=True)
 
 
-def translate_one(item, key, model, wait):
+def translate_one(item, key, model, wait, product=None):
     """Returns the checked reply, or raises BadReply. Raises Fatal for errors that retrying cannot fix.
 
     Bad replies get 4 tries. A busy provider (429 / 5xx / network) gets up to 8 tries,
@@ -166,7 +222,7 @@ def translate_one(item, key, model, wait):
     while bad < 4 and busy < 8:
         try:
             out = ask(item, key, model)
-            check(item["fields"], out)
+            check(item["fields"], out, product)
             return out
         except urllib.error.HTTPError as e:
             reason = f"HTTP {e.code}: {e.read(300).decode(errors='replace')}"
@@ -207,7 +263,7 @@ def main():
     for path in sorted(glob.glob(f"{PRODUCTS}/*.json")):
         name = os.path.basename(path)
         if name not in reviewed:
-            fields = flagged(load(path))
+            fields = find_fields(load(path))
             if fields:
                 todo.append(name)
     total = len(todo)
@@ -223,14 +279,18 @@ def main():
             break
         path = f"{PRODUCTS}/{name}"
         p = load(path)
-        fields = flagged(p)
+        fields = find_fields(p)
         if not fields:
             reviewed.add(name)
             continue
         item = {"brand": p.get("brand"), "category": p.get("category"), "fields": fields}
+        if MODE == "cleanup":
+            src = p.get("source") or {}
+            item["slug"] = p.get("slug")
+            item["spanish_original"] = {k: src[k] for k in ("subtitle", "tagline", "intro", "collection", "key_benefits") if src.get(k)}
         print(f"[{n}/{len(todo)}] {name}", flush=True)
         try:
-            out = translate_one(item, key, model, wait)
+            out = translate_one(item, key, model, wait, p)
         except Fatal as e:
             stop = f"stopped, retrying will not help: {e}"
             break
@@ -249,20 +309,22 @@ def main():
             new = out[k]
             if new != old:
                 pairs = zip(old, new) if isinstance(old, list) else [(old, new)]
-                cache.update({o: nw for o, nw in pairs if o != nw})
+                if MODE == "translate":
+                    cache.update({o: nw for o, nw in pairs if o != nw})
                 put(p, k, new)
         save(path, p, 2)
         reviewed.add(name)
         failed_before.discard(name)
         done += 1
-        save(CACHE, cache, None)
+        if MODE == "translate":
+            save(CACHE, cache, None)
         save(REVIEWED, sorted(reviewed), 1)
         save(FAILED, sorted(failed_before), 1)
         if done % CHECKPOINT_EVERY == 0:
             checkpoint(f"chore: translate products ({done} so far)")
 
     checkpoint(f"chore: translate products ({done} this run)")
-    summary = (f"Translated: {done}. Skipped (will retry next run): {len(skipped)}. "
+    summary = (f"[{MODE}] Fixed: {done}. Skipped (will retry next run): {len(skipped)}. "
                f"Still remaining: {total - done}.")
     if skipped:
         summary += "\nSkipped files: " + ", ".join(skipped)

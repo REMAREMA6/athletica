@@ -7,6 +7,14 @@ on:
         description: "How many products to translate (one by one)"
         required: true
         default: "10"
+      mode:
+        description: "translate = Spanish to English. cleanup = fix old mistakes (Athletic, Royal Madrid, stockings ...)"
+        required: true
+        type: choice
+        options:
+          - translate
+          - cleanup
+        default: translate
       model:
         description: "Kilo model ID"
         required: true
@@ -39,6 +47,7 @@ jobs:
           KILOGATE: ${{ secrets.KILOGATE }}
           COUNT: ${{ inputs.count }}
           MODEL: ${{ inputs.model }}
+          MODE: ${{ inputs.mode }}
           CHECKPOINT_BRANCH: main
           DEADLINE_MIN: "340"
         run: python3 scripts/translate_products.py

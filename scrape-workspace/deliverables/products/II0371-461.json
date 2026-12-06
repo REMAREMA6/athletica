@@ -1,7 +1,7 @@
 {
   "id": "II0371-461",
   "slug": "camiseta-nike-nino-dri-fit-mbappe-blue",
-  "name": "Nike Kids Dri-Fit Mbappé",
+  "name": "Nike Kids Dri-FIT Mbappé",
   "model": "niño Dri-Fit Mbappé",
   "brand": "Nike",
   "category": "Jerseys",
@@ -19,14 +19,14 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Kylian Mbappé Nike Cotton T-shirt - Brown",
+    "subtitle": "Nike Kylian Mbappé Cotton Jersey - Brown",
     "tagline": "Speed and style inspired by Kylian Mbappé",
-    "intro": "The Nike Dri-FIT Mbappé T-shirt for children is designed for young footballers who dream of playing with the explosiveness of the French striker. Its brown design incorporates the exclusive KM Air chart, symbol of power and speed.",
+    "intro": "The Nike Dri-FIT Mbappé Jersey for Kids is designed for young footballers who dream of playing with the explosiveness of the French striker. Its Brown design incorporates the exclusive KM Air graphic, a symbol of power and speed.",
     "collection": "",
     "key_benefits": [
       "Dri-FIT technology: Promotes sweat evaporation to keep skin dry and comfortable.",
-      "Soft and durable fabric: Cotton and polyester mix that provides comfort and durability.",
-      "Exclusive design Mbappé: KM Air frontal chart inspired by one of the most decisive players in today's football.",
+      "Soft and durable fabric: A cotton and polyester blend that provides comfort and durability.",
+      "Exclusive Mbappé design: Front KM Air graphic inspired by one of the most decisive players in today's football.",
       "Unisex Junior Cut: Comfortable fit that allows total freedom of movement."
     ],
     "technical_details": {
@@ -94,7 +94,7 @@
     "rule": "name contains 'camiseta'",
     "root_model": "Kids",
     "submodel": "",
-    "product_model": "Dri-Fit Mbappé child",
+    "product_model": "Dri-FIT Mbappé Kids",
     "sole_type": ""
   }
 }

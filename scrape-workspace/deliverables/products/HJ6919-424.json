@@ -21,7 +21,7 @@
   "description": {
     "subtitle": "Nike Long Sleeve Training Trousers from Atlético de Madrid - Navy Blue",
     "tagline": "Comodidad y rendimiento en cada movimiento",
-    "intro": "The Nike Athletic Dri-Fit Strike training pants are designed to offer freedom of movement and breathability in every move. Ideal for intense workouts or matches, their technical fabric keeps the skin dry and comfortable fit ensures optimal performance.",
+    "intro": "The Nike Atlético Dri-Fit Strike training pants are designed to offer freedom of movement and breathability in every move. Ideal for intense workouts or matches, their technical fabric keeps the skin dry and comfortable fit ensures optimal performance.",
     "collection": "",
     "key_benefits": [
       "Active Performance: Designed to offer freedom in every move.",
@@ -94,9 +94,9 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains training",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic Dri-Fit Strike Training",
+    "product_model": "Atlético Dri-Fit Strike Training",
     "sole_type": ""
   }
 }

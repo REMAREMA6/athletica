@@ -88,9 +88,9 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'chaqueta'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic T90 Woven",
+    "product_model": "Atlético T90 Woven",
     "sole_type": ""
   }
 }

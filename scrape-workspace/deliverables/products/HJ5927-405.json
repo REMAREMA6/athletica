@@ -96,9 +96,9 @@
     "category": "socks",
     "confidence": "high",
     "rule": "name contains 'media'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic 25 26 Strike",
+    "product_model": "Atlético 25 26 Strike",
     "sole_type": ""
   }
 }

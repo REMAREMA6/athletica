@@ -25,8 +25,8 @@
     "collection": "",
     "key_benefits": [
       "Daily comfort: Soft cotton ideal for urban or relaxed use.",
-      "Athletic design: Graphic and club shield to show your hobby.",
-      "Practicidad: Cintura ajustable y bolsillos funcionales."
+      "Atlético design: Graphic and club shield to show your hobby.",
+      "Practicality: Adjustable waist and functional pockets."
     ],
     "technical_details": {
       "range": "Nike Atlético Sportswear Club",
@@ -86,7 +86,7 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'pantalon'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
     "product_model": "Atlético Sportswear Club",
     "sole_type": ""

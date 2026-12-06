@@ -21,7 +21,7 @@
   "description": {
     "subtitle": "Nike pre-match warm-up Jersey from the Atlético de Madrid third Kit 2025 2025 - Black, Blue",
     "tagline": "Preparado para rendir desde el primer minuto",
-    "intro": "The Nike Athletic Pre-Match Dri-Fit Academy Pro T-shirt is the perfect shirt for a stylish sport look. Its Dri-FIT technology and dynamic design in black and blue allow you to warm up with style and efficiency.",
+    "intro": "The Nike Atlético Pre-Match Dri-Fit Academy Pro T-shirt is the perfect shirt for a stylish sport look. Its Dri-FIT technology and dynamic design in black and blue allow you to warm up with style and efficiency.",
     "collection": "",
     "key_benefits": [
       "Official pre-match design: Same aesthetic used by players.",
@@ -94,9 +94,9 @@
     "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'camiseta'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Athletic Pre-Match Dri-Fit Academy Pro",
+    "product_model": "Atlético Pre-Match Dri-Fit Academy Pro",
     "sole_type": ""
   }
 }

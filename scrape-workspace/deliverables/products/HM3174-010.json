@@ -1,7 +1,7 @@
 {
   "id": "HM3174-010",
   "slug": "chaleco-nike-atletico-windrunner-black",
-  "name": "Nike Athletic Windrunner Vest",
+  "name": "Nike Atlético Windrunner Vest",
   "model": "Chaleco Nike Atlético Windrunner",
   "brand": "Nike",
   "category": "Accessories",
@@ -86,7 +86,7 @@
     "rule": "source fallback 'equipos'",
     "root_model": "Chaleco",
     "submodel": "",
-    "product_model": "Nike Athletic Windrunner Vest",
+    "product_model": "Nike Atlético Windrunner Vest",
     "sole_type": ""
   }
 }

@@ -19,15 +19,15 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Kylian Mbappé Nike Child Training T-Shirt - light green",
-    "tagline": "Train with Mbappé speed",
-    "intro": "The Nike Dri-FIT Academy 25 Mbappé T-shirt for children is designed for young footballers who want to improve every day with the intensity of their idol. Inspired by the style of Kylian Mbappé, it combines a modern design in light green with graphic details on the sleeves and the iconic KM Air logo.",
+    "subtitle": "Kylian Mbappé Nike Kids Training Jersey - Light Green",
+    "tagline": "Train with Mbappé's speed",
+    "intro": "The Nike Dri-FIT Academy 25 Mbappé Kids Jersey is designed for young footballers who want to improve every day with the intensity of their idol. Inspired by Kylian Mbappé's style, it pairs a modern Light Green design with graphic details on the sleeves and the iconic KM Air logo.",
     "collection": "",
     "key_benefits": [
-      "Dri-FIT technology: Expels sweat and keeps skin dry during training.",
-      "Nike Academy Line: Designed for constant improvement and technical work.",
-      "Lightweight and breathable fabric: Promotes ventilation and freedom of movement.",
-      "Exclusive design Mbappé: Graphical details and aesthetics inspired by the explosiveness of the French front."
+      "Dri-FIT technology: Wicks away sweat and keeps skin dry during training.",
+      "Nike Academy line: Built for constant improvement and technical work.",
+      "Lightweight, breathable fabric: Promotes airflow and freedom of movement.",
+      "Exclusive Mbappé design: Graphic details and a look inspired by the explosiveness of the French forward."
     ],
     "technical_details": {
       "range": "Nike niño Dri-Fit Academy 25 Mbappé",
@@ -94,7 +94,7 @@
     "rule": "name contains 'camiseta'",
     "root_model": "Kids",
     "submodel": "",
-    "product_model": "Dri-Fit Academy 25 Mbappé child",
+    "product_model": "Dri-FIT Academy 25 Mbappé Kids",
     "sole_type": ""
   }
 }

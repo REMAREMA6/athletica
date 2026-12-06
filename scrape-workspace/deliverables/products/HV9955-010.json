@@ -1,7 +1,7 @@
 {
   "id": "HV9955-010",
   "slug": "polo-nike-atletico-dri-fit-2-0-black",
-  "name": "Nike Atlético Dri-Fit 2.0 Jersey",
+  "name": "Nike Atlético Dri-FIT 2.0 Jersey",
   "model": "Polo Nike Atlético Dri-Fit 2.0",
   "brand": "Nike",
   "category": "Apparel",
@@ -19,9 +19,9 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Atlético de Madrid Nike polo - black",
+    "subtitle": "Atlético de Madrid Nike Polo - Black",
     "tagline": "Red and white elegance for every day",
-    "intro": "This Nike Atlético de Madrid polo accompaniies you with a casual style that reflects the team's identity. Ideal for urban looks with a sporty touch.",
+    "intro": "This Nike Atlético de Madrid polo accompanies you with a casual style that reflects the team's identity. Ideal for urban looks with a sporty touch.",
     "collection": "",
     "key_benefits": [
       "Elegant design: Classic cut with the Atleti crest to represent your passion.",
@@ -86,7 +86,7 @@
     "rule": "name contains 'polo'",
     "root_model": "Polo",
     "submodel": "",
-    "product_model": "Nike Atlético Dri-Fit 2.0 Jersey",
+    "product_model": "Nike Atlético Dri-FIT 2.0 Jersey",
     "sole_type": ""
   }
 }

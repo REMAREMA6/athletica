@@ -1,7 +1,7 @@
 {
   "id": "JP3931-10M",
   "slug": "equipacion-adidas-3a-real-madrid-mbappe-nino-25-26-blue",
-  "name": "Kit adidas 3rd Real Madrid Mbappé Kids 25 26",
+  "name": "adidas Third Kit Real Madrid Mbappé Kids 25 26",
   "model": "Kit adidas 3a Real Madrid Mbappé Kids 25 26",
   "brand": "adidas",
   "category": "Kits",
@@ -19,7 +19,7 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Children's outfit of the third equipment adidas de Mbappé del Real Madrid 2025 2026 - blue",
+    "subtitle": "Kids adidas Third Kit Real Madrid Mbappé 2025 2026 - Blue",
     "tagline": "Conjunto completo para vivir el escudo",
     "intro": "The Real Madrid children's 25/26 kit brings together a shirt, shorts and socks in an official combination, with the blue that pays tribute to the merengue legacy and the adidas Originals design.",
     "collection": "",
@@ -98,7 +98,7 @@
     "rule": "name contains 'equipacion'",
     "root_model": "Kit",
     "submodel": "",
-    "product_model": "Kit adidas 3rd Real Madrid Mbappé Kids 25 26",
+    "product_model": "adidas Third Kit Real Madrid Mbappé Kids 25 26",
     "sole_type": ""
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "DZ3281-417",
   "slug": "cortavientos-nike-atletico-mujer-windrunner-blue",
-  "name": "Windbreaker Nike Atlético Women Windrunner",
+  "name": "Nike Atlético Women Windrunner Windbreaker",
   "model": "Cortavientos Nike Atlético Women Windrunner",
   "brand": "Nike",
   "category": "Clothing",
@@ -82,7 +82,7 @@
     "rule": "source fallback 'ropa'",
     "root_model": "Windbreaker",
     "submodel": "",
-    "product_model": "Windbreaker Nike Atlético Women Windrunner",
+    "product_model": "Nike Atlético Women Windrunner Windbreaker",
     "sole_type": ""
   }
 }

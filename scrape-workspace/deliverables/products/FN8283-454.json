@@ -1,7 +1,7 @@
 {
   "id": "FN8283-454",
   "slug": "polo-nike-atletico-dri-fit-blue",
-  "name": "Nike Atlético Dri-fit Polo",
+  "name": "Nike Atlético Dri-FIT Polo",
   "model": "Polo Nike Atlético Dri-fit",
   "brand": "Nike",
   "category": "Apparel",
@@ -82,7 +82,7 @@
     "rule": "name contains 'polo'",
     "root_model": "Polo",
     "submodel": "",
-    "product_model": "Nike Atlético Dri-fit Polo",
+    "product_model": "Nike Atlético Dri-FIT Polo",
     "sole_type": ""
   }
 }

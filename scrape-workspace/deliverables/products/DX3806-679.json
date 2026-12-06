@@ -1,7 +1,7 @@
 {
   "id": "DX3806-679",
   "slug": "sudadera-nike-atletico-entrenamiento-mujer-dri-fit-strike-red",
-  "name": "Nike Atlético Training Women Dri-Fit Strike",
+  "name": "Nike Atlético Training Women Dri-FIT Strike",
   "model": "Atlético entrenamiento mujer Dri-Fit Strike",
   "brand": "Nike",
   "category": "Apparel",
@@ -82,7 +82,7 @@
     "rule": "name contains training",
     "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Atlético Women Training Dri-Fit Strike",
+    "product_model": "Atlético Women Training Dri-FIT Strike",
     "sole_type": ""
   }
 }

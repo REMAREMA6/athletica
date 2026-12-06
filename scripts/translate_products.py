@@ -157,10 +157,13 @@ def checkpoint(message):
 
 
 def translate_one(item, key, model, wait):
-    """Returns the checked reply, or raises BadReply. Raises Fatal for errors that retrying cannot fix."""
-    reason = "unknown"
-    for attempt in range(1, 5):
-        delay = wait * attempt
+    """Returns the checked reply, or raises BadReply. Raises Fatal for errors that retrying cannot fix.
+
+    Bad replies get 4 tries. A busy provider (429 / 5xx / network) gets up to 8 tries,
+    waiting longer each time (up to 5 minutes), because it is not the product's fault.
+    """
+    reason, bad, busy = "unknown", 0, 0
+    while bad < 4 and busy < 8:
         try:
             out = ask(item, key, model)
             check(item["fields"], out)
@@ -169,13 +172,18 @@ def translate_one(item, key, model, wait):
             reason = f"HTTP {e.code}: {e.read(300).decode(errors='replace')}"
             if e.code in (400, 401, 402, 403, 404):
                 raise Fatal(reason)
-            if e.code == 429:
-                delay = wait * 6 * attempt  # rate limit: wait longer
-        except (BadReply, OSError, ValueError) as e:
+            busy += 1
+            delay = min(wait * 6 * busy, 300)
+        except OSError as e:
             reason = str(e)
-        print(f"  try {attempt} failed: {reason}", flush=True)
-        if attempt < 4:
-            time.sleep(delay)
+            busy += 1
+            delay = min(wait * 6 * busy, 300)
+        except (BadReply, ValueError) as e:
+            reason = str(e)
+            bad += 1
+            delay = wait * bad
+        print(f"  try failed (bad={bad}, busy={busy}): {reason[:150]}", flush=True)
+        time.sleep(delay)
     raise BadReply(reason)
 
 

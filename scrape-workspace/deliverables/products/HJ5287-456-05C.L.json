@@ -1,7 +1,7 @@
 {
   "id": "HJ5287-456-05C.L",
   "slug": "camiseta-nike-barcelona-cubarsi-nino-25-26-df-stadium-liga-azul-rojo",
-  "name": "Nike Barcelona Cubarsí Kids 25 26 DF Stadium Liga",
+  "name": "Nike Barcelona Cubarsí Kids 25 26 DF Stadium League Jersey",
   "model": "Barcelona Cubarsí niño 25 26 DF Stadium Liga",
   "brand": "Nike",
   "category": "Jerseys",
@@ -100,7 +100,7 @@
     "rule": "name contains 'camiseta'",
     "root_model": "Barcelona Cubarsí",
     "submodel": "",
-    "product_model": "Barcelona Cubarsí Kids 25 26 DF Stadium Liga",
+    "product_model": "Barcelona Cubarsí Kids 25 26 DF Stadium League Jersey",
     "sole_type": ""
   }
 }

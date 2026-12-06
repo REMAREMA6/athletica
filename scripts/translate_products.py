@@ -142,12 +142,17 @@ def checkpoint(message):
     if git("diff", "--cached", "--quiet").returncode == 0:
         return
     git("commit", "-m", message)
-    for _ in range(2):
+    for _ in range(3):
         r = git("push", "origin", f"HEAD:{branch}")
         if r.returncode == 0:
             print("checkpoint pushed", flush=True)
             return
-        time.sleep(5)
+        # someone else pushed to the branch meanwhile: put our commits on top of theirs
+        git("fetch", "--depth=50", "origin", branch)
+        if git("rebase", f"origin/{branch}").returncode != 0:
+            git("rebase", "--abort")
+            break
+        time.sleep(3)
     print("WARNING: checkpoint push failed: " + r.stderr[-200:], flush=True)
 
 

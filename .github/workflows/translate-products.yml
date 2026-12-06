@@ -23,30 +23,23 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 358
     env:
-      WORK_BRANCH: translation-work
+      WORK_BRANCH: main
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
 
-      # Continue from the work branch if an earlier run made it.
-      - name: Continue from last run
+      - name: Set up git
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git ls-remote --exit-code --heads origin "$WORK_BRANCH" >/dev/null; then
-            git fetch --depth=1 origin "$WORK_BRANCH"
-            git checkout -B "$WORK_BRANCH" FETCH_HEAD
-            echo "Continuing from branch $WORK_BRANCH" >> "$GITHUB_STEP_SUMMARY"
-          else
-            git checkout -b "$WORK_BRANCH"
-            echo "Starting a new branch $WORK_BRANCH" >> "$GITHUB_STEP_SUMMARY"
-          fi
 
       - name: Translate
         env:
           KILOGATE: ${{ secrets.KILOGATE }}
           COUNT: ${{ inputs.count }}
           MODEL: ${{ inputs.model }}
-          CHECKPOINT_BRANCH: translation-work
+          CHECKPOINT_BRANCH: main
           DEADLINE_MIN: "340"
         run: python3 scripts/translate_products.py
 
@@ -59,6 +52,8 @@ jobs:
             echo "Nothing left to save."
           else
             git commit -m "chore: translate products (final save)"
-            git push origin "HEAD:$WORK_BRANCH"
           fi
-          echo "Review: ${{ github.server_url }}/${{ github.repository }}/compare/main...$WORK_BRANCH" >> "$GITHUB_STEP_SUMMARY"
+          for i in 1 2 3; do
+            git push origin "HEAD:$WORK_BRANCH" && break
+            git fetch --depth=50 origin "$WORK_BRANCH" && git rebase "origin/$WORK_BRANCH" || break
+          done

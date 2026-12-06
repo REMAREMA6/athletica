@@ -1,7 +1,7 @@
 {
   "id": "HJ8025-557",
   "slug": "chandal-nike-atletico-nino-entrenamiento-dri-fit-strike-purple",
-  "name": "Nike Atlético Kids Training Dri-Fit Strike",
+  "name": "Nike Atlético Kids Training Dri-FIT Strike",
   "model": "Chándal Nike Atlético Kids Training Dri-Fit Strike",
   "brand": "Nike",
   "category": "Apparel",
@@ -21,14 +21,14 @@
   "description": {
     "subtitle": "Nike Atlético de Madrid Kids' Training Tracksuit - Purple",
     "tagline": "Give as much as your idols",
-    "intro": "The Nike Strike kids' sweatshirt from Atlético de Madrid is designed for the youngest fans who train with passion. With Dri-FIT technology and a sporty fit, it maintains freshness and freedom of movement in every session.",
+    "intro": "The Nike Strike kids' sweatshirt from Atlético de Madrid is designed for the youngest fans who train with passion. With Dri-FIT technology and a sporty fit, it keeps you fresh and free to move in every session.",
     "collection": "",
     "key_benefits": [
-      "Professional Style: Inspired by the Atlético players training model.",
+      "Professional Style: Inspired by the Atlético de Madrid players' training kit.",
       "Comfort in action: Breathable fabric with Dri-FIT technology that regulates moisture.",
-      "Freedom of movement: Slim cut for unrestricted tight fit.",
-      "Functional details: Trousers with zips and a jacket with useful pockets.",
-      "Complete set: Includes jacket and pants for a coordinated look."
+      "Freedom of movement: Slim fit for unrestricted movement.",
+      "Functional details: Trousers with zips and a jacket with handy pockets.",
+      "Complete set: Includes jacket and trousers for a coordinated look."
     ],
     "technical_details": {
       "range": "Nike Atlético niño entrenamiento Dri-Fit Strike",
@@ -102,7 +102,7 @@
     "rule": "name contains training",
     "root_model": "Tracksuit",
     "submodel": "",
-    "product_model": "Nike Atlético Kids Training Dri-Fit Strike",
+    "product_model": "Nike Atlético Kids Training Dri-FIT Strike",
     "sole_type": ""
   }
 }

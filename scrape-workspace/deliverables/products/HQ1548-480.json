@@ -1,7 +1,7 @@
 {
   "id": "HQ1548-480",
   "slug": "pantalon-nike-atletico-dri-fit-blue",
-  "name": "Nike Atlético Dri-Fit",
+  "name": "Nike Atlético de Madrid Dri-FIT",
   "model": "Atlético Dri-Fit",
   "brand": "Nike",
   "category": "Apparel",
@@ -88,9 +88,9 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'pantalon'",
-    "root_model": "Atlético",
+    "root_model": "Atlético de Madrid",
     "submodel": "",
-    "product_model": "Atlético Dri-Fit",
+    "product_model": "Atlético de Madrid Dri-FIT",
     "sole_type": ""
   }
 }

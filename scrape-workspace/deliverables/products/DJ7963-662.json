@@ -1,7 +1,7 @@
 {
   "id": "DJ7963-662",
   "slug": "camiseta-de-algodon-nike-atletico-mujer-crest-red",
-  "name": "Nike Atlético Women Crest cotton",
+  "name": "Nike Atlético Women Crest Cotton Jersey",
   "model": "de algodón Nike Atlético Women Crest",
   "brand": "Nike",
   "category": "Jerseys",
@@ -84,7 +84,7 @@
     "rule": "name contains 'camiseta'",
     "root_model": "Atlético",
     "submodel": "",
-    "product_model": "Nike Atlético Women Crest cotton",
+    "product_model": "Nike Atlético Women Crest Cotton Jersey",
     "sole_type": ""
   }
 }

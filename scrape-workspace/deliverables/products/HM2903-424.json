@@ -86,7 +86,7 @@
     "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'pantalon'",
-    "root_model": "Athletic",
+    "root_model": "Atlético",
     "submodel": "",
     "product_model": "Atlético Sportswear Club",
     "sole_type": ""

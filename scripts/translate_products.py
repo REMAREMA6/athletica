@@ -161,7 +161,7 @@ def strings(v):
 
 
 def ask(item, key, model):
-    body = json.dumps({"model": model, "temperature": 0.2, "max_tokens": 4000, "messages": [
+    body = json.dumps({"model": model, "temperature": 0.2, "max_tokens": 12000, "messages": [
         {"role": "system", "content": CLEAN_PROMPT if MODE == "cleanup" else PROMPT},
         {"role": "user", "content": json.dumps(item, ensure_ascii=False)}]}).encode()
     req = urllib.request.Request(URL, body, {

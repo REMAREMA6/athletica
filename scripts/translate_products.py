@@ -9,8 +9,8 @@ import difflib, glob, json, os, re, subprocess, sys, time, urllib.error, urllib.
 WS = "scrape-workspace"
 PRODUCTS = f"{WS}/deliverables/products"
 TRANS = f"{WS}/deliverables/translation"
-MODE = os.environ.get("MODE", "translate")  # "translate" or "cleanup"
-SUFFIX = "" if MODE == "translate" else "-cleanup"
+MODE = os.environ.get("MODE", "translate")  # translate | cleanup | rewrite | describe
+SUFFIX = "" if MODE == "translate" else f"-{MODE}"
 REVIEWED = f"{TRANS}/translation{SUFFIX}-reviewed.json"
 FAILED = f"{TRANS}/translation{SUFFIX}-failed.json"
 CACHE = f"{WS}/structures/translation-cache.json"
@@ -124,6 +124,106 @@ The user message is a JSON object: {"brand":..., "category":..., "slug":..., "sp
 Reply with ONLY a JSON object with exactly the same field names as "fields", with the corrected English values. No explanation, no markdown."""
 
 
+# --- rewrite mode: write fresh English from the Spanish original, for every product that has text ---
+REWRITE_KEYS = ["name", "color", "description.subtitle", "description.tagline", "description.intro",
+                "description.collection", "description.key_benefits"]
+
+
+def rewrite_fields(p):
+    d = p.get("description") or {}
+    if not (d.get("intro") or d.get("subtitle")):
+        return {}
+    out = {}
+    for key in REWRITE_KEYS:
+        v = get(p, key)
+        if (isinstance(v, str) and v.strip()) or (isinstance(v, list) and v):
+            out[key] = v
+    return out
+
+
+REWRITE_PROMPT = """You write the product page text for ONE football shop product, in excellent English.
+You are given "spanish_original" (the real source text) and "fields" (the current English, which is POOR: literal and clunky).
+Write every field fresh from the Spanish original. Do NOT polish or copy the current English. If there is no Spanish original for a field, rewrite the current English so it reads naturally.
+Quality rules:
+- It must read as if a good English football shop copywriter wrote it: fluent, natural, clear, with the same tone and details (colours, technologies, years).
+- Never translate word for word. "Ajuste" is "fit", "equipación" is "kit", and so on. Avoid awkward phrasing like "Functional adjustment" or "Thought for those who...".
+- Keep brand, model, team, league and player names, SKUs and technology names unchanged, with their accents (Atlético, Bernabéu, Balompié). The club is Atlético de Madrid, never "Athletic" and never "Royal Madrid" (it is Real Madrid).
+- Use the shop's words: Jersey, Kit, Boots, Indoor Shoes, Shin Guards, Goalkeeper Gloves, Socks, Kids, Women, Men, Training, Long Sleeve.
+- Colours in English, capitalised.
+- Key benefits keep the form "Heading: one clear sentence." and the same number of items, same order, as the current list.
+- Do not invent facts. If the Spanish does not say it, the English must not.
+The user message is a JSON object: {"brand":..., "category":..., "slug":..., "spanish_original":{...}, "fields":{...}}.
+Reply with ONLY a JSON object with exactly the same field names as "fields". No explanation, no markdown."""
+
+
+# --- describe mode: products with NO text. Read the original product page, then write from its facts only ---
+DESCRIBE_FIELDS = {"description.subtitle": "", "description.tagline": "", "description.intro": "",
+                   "description.key_benefits": []}
+
+DESCRIBE_PROMPT = """You write the product page text for ONE football shop product in excellent English.
+You get its known details and "page_text", the text of the product's original Spanish web page.
+Use ONLY facts found in the details or the page text. Never invent features, materials, technologies or claims.
+If the page text does not contain enough real facts about this product to write an honest description, reply with exactly {"insufficient": true}.
+Otherwise reply with ONLY this JSON, no markdown:
+{"subtitle": "...", "tagline": "...", "intro": "...", "key_benefits": ["Heading: one clear sentence.", ...]}
+Style (follow this example):
+subtitle: "Nike long training trousers from Atlético de Madrid - navy blue"
+tagline: "Comfort and performance in every movement"
+intro: 2 to 3 sentences, natural and fluent, benefits first.
+key_benefits: 3 to 6 items, each "Heading: one clear sentence."
+Rules: keep brand, model, team and player names and accents. Use the shop's words (Jersey, Kit, Boots, Socks, Kids, Women, Men, Training, Long Sleeve). Colours in English. Never translate word for word."""
+
+
+class Insufficient(Exception):
+    pass
+
+
+def page_text(url):
+    base = os.environ.get("PAGE_BASE")
+    if base:
+        url = re.sub(r"^https?://[^/]+", base, url)
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; AthleticaBot/1.0)",
+                                               "Accept-Language": "es"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        html_ = r.read().decode("utf-8", "replace")
+    import html as htmllib
+    parts = []
+    for m_ in re.finditer(r'<script[^>]+ld\+json[^>]*>(.*?)</script>', html_, re.S | re.I):
+        try:
+            data = json.loads(m_.group(1))
+        except ValueError:
+            continue
+        for obj in (data if isinstance(data, list) else [data]):
+            if isinstance(obj, dict) and obj.get("description"):
+                parts.append("Description: " + str(obj["description"]))
+    for m_ in re.finditer(r'<meta[^>]+(?:name|property)=["\'](?:og:)?description["\'][^>]+content=["\']([^"\']+)', html_, re.I):
+        parts.append("Meta: " + htmllib.unescape(m_.group(1)))
+    body = re.sub(r"(?is)<(script|style|noscript|svg|nav|footer|header|form)\b.*?</\1>", " ", html_)
+    text = htmllib.unescape(re.sub(r"<[^>]+>", " ", body))
+    parts.append(re.sub(r"\s+", " ", text)[:5000])
+    return "\n".join(parts)[:8000]
+
+
+def check_describe(out):
+    if isinstance(out, dict) and out.get("insufficient") is True:
+        raise Insufficient("the page has no real facts about this product")
+    want = {"subtitle", "tagline", "intro", "key_benefits"}
+    if not isinstance(out, dict) or set(out) != want:
+        raise BadReply("wrong field names")
+    for k in ("subtitle", "tagline", "intro"):
+        if not (isinstance(out[k], str) and out[k].strip()):
+            raise BadReply(f"{k}: empty")
+    kb = out["key_benefits"]
+    if not (isinstance(kb, list) and 3 <= len(kb) <= 6 and all(isinstance(x, str) and x.strip() for x in kb)):
+        raise BadReply("key_benefits must be 3 to 6 sentences")
+    if len(out["intro"]) < 60:
+        raise BadReply("intro too short")
+    for k in want:
+        for t in strings(out[k]):
+            if SPANISH_WORD.search(t.replace("La Roja", "")) or re.search(r"[¿¡]", t) or looks_spanish(t):
+                raise BadReply(f"{k}: still has Spanish: {t[:60]!r}")
+
+
 class BadReply(Exception):
     pass
 
@@ -161,7 +261,14 @@ def put(p, key, value):
 
 
 def find_fields(p):
-    return flagged_cleanup(p) if MODE == "cleanup" else flagged(p)
+    if MODE == "cleanup":
+        return flagged_cleanup(p)
+    if MODE == "rewrite":
+        return rewrite_fields(p)
+    if MODE == "describe":
+        d = p.get("description") or {}
+        return {} if (d.get("intro") or d.get("subtitle")) else dict(DESCRIBE_FIELDS)
+    return flagged(p)
 
 
 def flagged(p):
@@ -181,7 +288,7 @@ def strings(v):
 
 def ask(item, key, model):
     body = json.dumps({"model": model, "temperature": 0.2, "max_tokens": 12000, "messages": [
-        {"role": "system", "content": CLEAN_PROMPT if MODE == "cleanup" else PROMPT},
+        {"role": "system", "content": {"cleanup": CLEAN_PROMPT, "rewrite": REWRITE_PROMPT, "describe": DESCRIBE_PROMPT}.get(MODE, PROMPT)},
         {"role": "user", "content": json.dumps(item, ensure_ascii=False)}]}).encode()
     req = urllib.request.Request(URL, body, {
         "Authorization": f"Bearer {key}", "Content-Type": "application/json"})
@@ -200,6 +307,8 @@ def ask(item, key, model):
 
 def check(fields, out, product=None):
     """Raise BadReply unless the reply is safe to save."""
+    if MODE == "describe":
+        return check_describe(out)
     if not isinstance(out, dict) or set(out) != set(fields):
         raise BadReply("wrong field names")
     for k, old in fields.items():
@@ -258,7 +367,7 @@ def translate_one(item, key, model, wait, product=None):
     while bad < 4 and busy < 8:
         try:
             out = ask(item, key, model)
-            check(item["fields"], out, product)
+            check(item.get("fields"), out, product)
             return out
         except urllib.error.HTTPError as e:
             reason = f"HTTP {e.code}: {e.read(300).decode(errors='replace')}"
@@ -270,6 +379,8 @@ def translate_one(item, key, model, wait, product=None):
             reason = str(e)
             busy += 1
             delay = min(wait * 6 * busy, 300)
+        except Insufficient:
+            raise
         except (BadReply, ValueError) as e:
             reason = str(e)
             bad += 1
@@ -320,7 +431,23 @@ def main():
             reviewed.add(name)
             continue
         item = {"brand": p.get("brand"), "category": p.get("category"), "fields": fields}
-        if MODE == "cleanup":
+        if MODE == "describe":
+            d_ = p.get("description") or {}
+            tech = {k: v for k, v in (d_.get("technical_details") or {}).items() if v}
+            item = {"brand": p.get("brand"), "category": p.get("category"), "audience": p.get("audience"),
+                    "gender": p.get("gender"), "name": p.get("name"), "model": p.get("model"),
+                    "color": p.get("color"), "details": tech}
+            url = (p.get("source") or {}).get("url")
+            try:
+                item["page_text"] = page_text(url) if url else ""
+            except (OSError, ValueError) as e:
+                print(f"  SKIPPED: could not read the page: {e}", flush=True)
+                skipped.append(name); failed_before.add(name); save(FAILED, sorted(failed_before), 1); in_row += 1
+                if in_row >= 5:
+                    stop = "5 products failed in a row"; break
+                continue
+            print(f"  page text: {len(item['page_text'])} characters", flush=True)
+        if MODE in ("cleanup", "rewrite"):
             src = p.get("source") or {}
             item["slug"] = p.get("slug")
             item["spanish_original"] = {k: src[k] for k in ("subtitle", "tagline", "intro", "collection", "key_benefits") if src.get(k)}
@@ -330,6 +457,12 @@ def main():
         except Fatal as e:
             stop = f"stopped, retrying will not help: {e}"
             break
+        except Insufficient as e:
+            print(f"  SKIPPED: {e}", flush=True)
+            skipped.append(name)
+            failed_before.add(name)
+            save(FAILED, sorted(failed_before), 1)
+            continue
         except BadReply as e:
             print(f"  SKIPPED: {e}", flush=True)
             skipped.append(name)
@@ -341,6 +474,8 @@ def main():
                 break
             continue
         in_row = 0
+        if MODE == "describe":
+            out = {"description." + k: v for k, v in out.items()}
         for k, old in fields.items():
             new = out[k]
             if new != old:

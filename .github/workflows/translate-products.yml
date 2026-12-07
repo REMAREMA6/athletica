@@ -8,17 +8,19 @@ on:
         required: true
         default: "10"
       mode:
-        description: "translate = Spanish to English. cleanup = fix old mistakes (Athletic, Royal Madrid, stockings ...)"
+        description: "rewrite = fresh English from the Spanish. describe = write descriptions for products with none. translate / cleanup = older passes"
         required: true
         type: choice
         options:
+          - rewrite
+          - describe
           - translate
           - cleanup
-        default: translate
+        default: rewrite
       model:
         description: "Kilo model ID"
         required: true
-        default: "baidu/ernie-5.5-flash-preview:free"
+        default: "stealth/tinsel-alpha"
 
 permissions:
   contents: write

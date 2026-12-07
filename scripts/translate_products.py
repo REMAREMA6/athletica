@@ -52,17 +52,34 @@ CLEAN_ALWAYS = re.compile(
 CLEAN_ATLETICO = re.compile(r"\bAthletic\b(?!\s+(fit|fitting|cut|cutting|adjustment|style|look|feel|performance|build)\b)")  # only wrong when the club is Atlético
 
 
-def is_atletico(p):
-    blob = (p.get("slug") or "") + json.dumps(p.get("source") or {}, ensure_ascii=False)
-    return bool(re.search(r"atl[eé]tico", blob, re.IGNORECASE))
+SRC_KEY = {"description.subtitle": "subtitle", "description.tagline": "tagline",
+           "description.intro": "intro", "description.collection": "collection"}
 
 
-def clean_pattern(p):
-    return (CLEAN_ALWAYS, CLEAN_ATLETICO) if is_atletico(p) else (CLEAN_ALWAYS,)
+def spanish_for(p, key, i=None):
+    """The Spanish original for this field (or list item), or None if there is none."""
+    src = p.get("source") or {}
+    if key == "description.key_benefits":
+        kb, mine = src.get("key_benefits") or [], get(p, key) or []
+        return kb[i] if i is not None and len(kb) == len(mine) else " ".join(kb) or None
+    return src.get(SRC_KEY.get(key, ""))
 
 
-def needs_cleanup(text, p):
-    return any(rx.search(text) for rx in clean_pattern(p))
+def club_in_spanish(text):
+    """Atlético the club is written with a capital A; the adjective 'atlético' is not."""
+    return bool(text and re.search(r"Atl[eé]tico", text))
+
+
+def needs_cleanup(text, p, key=None, i=None):
+    if CLEAN_ALWAYS.search(text):
+        return True
+    if not CLEAN_ATLETICO.search(text):
+        return False
+    src = spanish_for(p, key, i)
+    if src is None:  # name / classification fields have no Spanish copy: use the whole product
+        slug = p.get("slug") or ""
+        return "atletico" in slug and club_in_spanish(json.dumps(p.get("source") or {}, ensure_ascii=False)) or "atletico" in slug and not p.get("source")
+    return club_in_spanish(src)
 
 
 def flagged_cleanup(p):
@@ -70,7 +87,7 @@ def flagged_cleanup(p):
     for key in KEYS:
         v = get(p, key)
         items = v if isinstance(v, list) else [v]
-        if any(isinstance(x, str) and needs_cleanup(x, p) for x in items):
+        if any(isinstance(x, str) and needs_cleanup(x, p, key, i) for i, x in enumerate(items)):
             out[key] = v
     return out
 
@@ -172,12 +189,12 @@ def check(fields, out, product=None):
             if not (isinstance(new, list) and len(new) == len(old)):
                 raise BadReply(f"{k}: list must keep {len(old)} items")
         old_s, new_s = strings(old), strings(new)
-        for n in new_s:
+        for idx, n in enumerate(new_s):
             if not (isinstance(n, str) and n.strip()):
                 raise BadReply(f"{k}: empty or not text")
             if SPANISH_WORD.search(n.replace("La Roja", "")) or re.search(r"[¿¡]", n):
                 raise BadReply(f"{k}: still has Spanish: {n[:60]!r}")
-            if MODE == "cleanup" and product is not None and needs_cleanup(n, product):
+            if MODE == "cleanup" and product is not None and needs_cleanup(n, product, k, idx):
                 raise BadReply(f"{k}: mistake still there: {n[:60]!r}")
         if MODE == "cleanup":  # fix only the mistakes: the text must stay close to the old text
             for o, n in zip(old_s, new_s):

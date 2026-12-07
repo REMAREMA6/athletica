@@ -1,7 +1,7 @@
 {
   "id": "AF001",
   "slug": "carnet-futbolmaniaco-black",
-  "name": "Carnet Futbolmaniaco",
+  "name": "Futbolmaniaco Membership Card",
   "model": "Carnet Futbolmaniaco",
   "brand": "",
   "category": "Accessories",
@@ -19,15 +19,15 @@
   },
   "sizes": [],
   "description": {
-    "subtitle": "Partner's card in footballmania - black",
-    "tagline": "Special advantages for even more football",
-    "intro": "The Futbolmaniaco Card is the card of football partner, designed for those who want to access special prices in their purchases of football material. It can be used both in physical stores and on the football website, offering advantages when buying on either of the two channels.",
+    "subtitle": "Futbolmania membership card - Black",
+    "tagline": "Special benefits to enjoy football even more",
+    "intro": "The Futbolmaniaco Card is the Futbolmania membership card, giving you access to special prices on football gear. Use it in store and online at Futbolmania to enjoy member benefits whichever way you shop.",
     "collection": "",
     "key_benefits": [
-      "Precios especiales: Permite disfrutar de condiciones especiales para socios en productos y compras aplicables.",
-      "Online and in-store use: Its advantages can be exploited both on the web and in physical football stores.",
-      "More advantages when buying: An option designed for regular customers who want to benefit from the conditions associated with the card.",
-      "Experiencia de socio: Identifica al usuario como miembro Futbolmaniaco para acceder a los beneficios disponibles."
+      "Special prices: Enjoy member terms on eligible products and purchases.",
+      "Online and in-store use: Enjoy the benefits both online and in Futbolmania stores.",
+      "More benefits when you shop: Designed for regular customers who want to make the most of the benefits associated with the card.",
+      "Member experience: Identifies you as a Futbolmaniaco member so you can access the available benefits."
     ],
     "technical_details": {
       "range": "Futbolmaniaco",

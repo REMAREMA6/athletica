@@ -26,12 +26,30 @@ WORDS = (r"\b(botas?|fútbol|futbol|césped|cesped|blanc[oa]s?|negr[oa]s?|"
 SPANISH_WORD = re.compile(WORDS.replace("medias?", "medias"), re.IGNORECASE)  # used to check replies
 SPANISH = re.compile(r"[áéíóúñ¿¡]|" + WORDS, re.IGNORECASE)           # used to find products
 
+# Stronger detector: counts common Spanish function words, so whole Spanish sentences are caught
+# even when none of the product words above appear.
+ES_WORDS = set("el la los las del con para que una un por se su sus al más muy sin como tu te lo unos unas "
+               "este esta estos estas diseño ajuste tejido cómodo comodidad rendimiento escudo sobre pecho "
+               "donde cada también tiene está son ser".split())
+ES_WEAK = {"de", "en", "es"}  # also common in English names, count half
+EN_WORDS = set("the and of with for is to in your you a an this that it on at by from its are be all up".split())
+
+
+def looks_spanish(text):
+    if not isinstance(text, str) or len(text) < 12:
+        return False
+    toks = re.findall(r"[a-záéíóúñü]+", text.lower())
+    es = sum(w in ES_WORDS for w in toks) + 0.5 * sum(w in ES_WEAK for w in toks)
+    en = sum(w in EN_WORDS for w in toks)
+    return es >= 3 and es > en * 1.5
+
+
 KEYS = ["name", "color", "description.subtitle", "description.tagline",
         "description.intro", "description.collection", "description.key_benefits",
         "classification.root_model", "classification.submodel",
         "classification.product_model"]
 
-PROMPT = """You translate ONE football shop product from Spanish to natural English, the way a football shop would write it.
+PROMPT = """You rewrite ONE football shop product from Spanish into well-written English, the way a good football shop copywriter would write it. The text must read as if it was written in English in the first place: fluent, natural, clear. Never translate word for word; if a literal translation sounds odd, rewrite the sentence so it sounds right in English while keeping the same meaning.
 Rules:
 - Keep brand, model, team, league and player names, SKUs and technology names unchanged (Real Madrid, Bernabéu, El Clásico, Predator, Nitro, AEROREADY ...).
 - Use the shop's words: Jersey (not T-shirt), Kit (not equipment), Boots, Indoor Shoes, Shin Guards, Goalkeeper Gloves, Socks, Kids, Women, Men, Training, Long Sleeve.
@@ -151,7 +169,8 @@ def flagged(p):
     for key in KEYS:
         v = get(p, key)
         items = v if isinstance(v, list) else [v]
-        if any(isinstance(s, str) and SPANISH.search(s) for s in items):
+        if any(isinstance(s, str) and (SPANISH.search(s) or (not key.startswith("classification") and looks_spanish(s)))
+               for s in items):
             out[key] = v
     return out
 
@@ -192,7 +211,7 @@ def check(fields, out, product=None):
         for idx, n in enumerate(new_s):
             if not (isinstance(n, str) and n.strip()):
                 raise BadReply(f"{k}: empty or not text")
-            if SPANISH_WORD.search(n.replace("La Roja", "")) or re.search(r"[¿¡]", n):
+            if SPANISH_WORD.search(n.replace("La Roja", "")) or re.search(r"[¿¡]", n) or looks_spanish(n):
                 raise BadReply(f"{k}: still has Spanish: {n[:60]!r}")
             if MODE == "cleanup" and product is not None and needs_cleanup(n, product, k, idx):
                 raise BadReply(f"{k}: mistake still there: {n[:60]!r}")

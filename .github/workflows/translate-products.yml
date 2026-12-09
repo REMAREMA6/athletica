@@ -20,7 +20,7 @@ on:
       model:
         description: "Kilo model ID"
         required: true
-        default: "stealth/tinsel-alpha"
+        default: "meta/muse-ember-1.1:free"
 
 permissions:
   contents: write

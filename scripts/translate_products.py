@@ -150,7 +150,7 @@ Quality rules:
 - Keep brand, model, team, league and player names, SKUs and technology names unchanged, with their accents (Atlético, Bernabéu, Balompié). The club is Atlético de Madrid, never "Athletic" and never "Royal Madrid" (it is Real Madrid).
 - Use the shop's words: Jersey, Kit, Boots, Indoor Shoes, Shin Guards, Goalkeeper Gloves, Socks, Kids, Women, Men, Training, Long Sleeve.
 - Colours in English. Capitalise a colour only in the colour field and in the subtitle after the " - "; inside sentences write it in lowercase ("black football boots").
-- Key benefits keep the form "Heading: one clear sentence." and the same number of items, same order, as the current list.
+- Key benefits keep the form "Heading: one clear sentence." with the heading in sentence case (only the first word capitalised, like "Club identity"), and the same number of items, same order, as the current list.
 - Do not invent facts. If the Spanish does not say it, the English must not.
 The user message is a JSON object: {"brand":..., "category":..., "slug":..., "spanish_original":{...}, "fields":{...}}.
 Reply with ONLY a JSON object with exactly the same field names as "fields". No explanation, no markdown."""

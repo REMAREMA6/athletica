@@ -357,6 +357,25 @@ def checkpoint(message):
     print("WARNING: checkpoint push failed: " + r.stderr[-200:], flush=True)
 
 
+def normalize(fields, out):
+    """Accept harmless differences in the reply shape: fields nested one level down, short names
+    ("intro" for "description.intro"), extra fields, or a missing name/colour (keep the old one)."""
+    if not isinstance(out, dict) or not fields:
+        return out
+    if len(out) == 1 and isinstance(next(iter(out.values())), dict):
+        out = next(iter(out.values()))
+    fixed = {}
+    for k in fields:
+        for cand in (k, k.split(".")[-1]):
+            if cand in out:
+                fixed[k] = out[cand]
+                break
+    for k in ("name", "color"):
+        if k in fields and k not in fixed:
+            fixed[k] = fields[k]
+    return fixed
+
+
 def translate_one(item, key, model, wait, product=None):
     """Returns the checked reply, or raises BadReply. Raises Fatal for errors that retrying cannot fix.
 
@@ -367,6 +386,8 @@ def translate_one(item, key, model, wait, product=None):
     while bad < 4 and busy < 8:
         try:
             out = ask(item, key, model)
+            if MODE != "describe":
+                out = normalize(item.get("fields"), out)
             check(item.get("fields"), out, product)
             return out
         except urllib.error.HTTPError as e:

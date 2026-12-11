@@ -157,21 +157,21 @@ Reply with ONLY a JSON object with exactly the same field names as "fields". No 
 
 
 # --- describe mode: products with NO text. Read the original product page, then write from its facts only ---
-DESCRIBE_FIELDS = {"description.subtitle": "", "description.tagline": "", "description.intro": "",
+DESCRIBE_FIELDS = {"name": "", "description.subtitle": "", "description.tagline": "", "description.intro": "",
                    "description.key_benefits": []}
 
-DESCRIBE_PROMPT = """You write the product page text for ONE football shop product in excellent English.
-You get its known details and "page_text", the text of the product's original Spanish web page.
-Use ONLY facts found in the details or the page text. Never invent features, materials, technologies or claims.
-If the page text does not contain enough real facts about this product to write an honest description, reply with exactly {"insufficient": true}.
-Otherwise reply with ONLY this JSON, no markdown:
-{"subtitle": "...", "tagline": "...", "intro": "...", "key_benefits": ["Heading: one clear sentence.", ...]}
-Style (follow this example):
-subtitle: "Nike long training trousers from Atlético de Madrid - navy blue"
-tagline: "Comfort and performance in every movement"
-intro: 2 to 3 sentences, natural and fluent, benefits first.
-key_benefits: 3 to 6 items, each "Heading: one clear sentence."
-Rules: keep brand, model, team and player names and accents. Use the shop's words (Jersey, Kit, Boots, Socks, Kids, Women, Men, Training, Long Sleeve). Colours in English. Never translate word for word."""
+DESCRIBE_PROMPT = """You write short product page text for ONE football shop product in excellent English.
+You only know: brand, category, audience, gender, name, model, colour and a few details. Nothing else about the product is known.
+Use ONLY those facts. NEVER invent features, materials, technologies, fit, performance or claims.
+What you may say: what the product is (jersey, ball, boots...), the brand, the team/season if it is in the name, the colour, who it is for, and the official/replica nature ONLY if the name says so (e.g. "Match" = match version).
+Reply with ONLY this JSON, no markdown:
+{"name": "...", "subtitle": "...", "tagline": "...", "intro": "...", "key_benefits": []}
+- name: the current name in clean English. Keep brand, team, player names and model codes. Translate only Spanish words (country names: Francia -> France, Holanda -> Netherlands, etc.). Same name if already English.
+- subtitle: e.g. "Puma Girona casual jersey - blue"
+- tagline: one short, plain line. No hype claims.
+- intro: 1 to 2 plain sentences using only the known facts.
+- key_benefits: always an empty list [].
+Shop words: Jersey, Kit, Boots, Indoor Shoes, Shin Guards, Goalkeeper Gloves, Socks, Kids, Women, Men, Training, Long Sleeve. Colours in English."""
 
 
 class Insufficient(Exception):
@@ -207,16 +207,16 @@ def page_text(url):
 def check_describe(out):
     if isinstance(out, dict) and out.get("insufficient") is True:
         raise Insufficient("the page has no real facts about this product")
-    want = {"subtitle", "tagline", "intro", "key_benefits"}
+    want = {"name", "subtitle", "tagline", "intro", "key_benefits"}
     if not isinstance(out, dict) or set(out) != want:
         raise BadReply("wrong field names")
-    for k in ("subtitle", "tagline", "intro"):
+    for k in ("name", "subtitle", "tagline", "intro"):
         if not (isinstance(out[k], str) and out[k].strip()):
             raise BadReply(f"{k}: empty")
     kb = out["key_benefits"]
-    if not (isinstance(kb, list) and 3 <= len(kb) <= 6 and all(isinstance(x, str) and x.strip() for x in kb)):
-        raise BadReply("key_benefits must be 3 to 6 sentences")
-    if len(out["intro"]) < 60:
+    if kb != []:
+        raise BadReply("key_benefits must be empty (no facts to support them)")
+    if len(out["intro"]) < 40:
         raise BadReply("intro too short")
     for k in want:
         for t in strings(out[k]):
@@ -468,16 +468,18 @@ def main():
             item = {"brand": p.get("brand"), "category": p.get("category"), "audience": p.get("audience"),
                     "gender": p.get("gender"), "name": p.get("name"), "model": p.get("model"),
                     "color": p.get("color"), "details": tech}
-            url = (p.get("source") or {}).get("url")
+            url = (p.get("source") or {}).get("url") if os.environ.get("DESCRIBE_PAGE") == "1" else None
             try:
-                item["page_text"] = page_text(url) if url else ""
+                if url:
+                    item["page_text"] = page_text(url)
             except (OSError, ValueError) as e:
                 print(f"  SKIPPED: could not read the page: {e}", flush=True)
                 skipped.append(name); failed_before.add(name); save(FAILED, sorted(failed_before), 1); in_row += 1
                 if in_row >= 5:
                     stop = "5 products failed in a row"; break
                 continue
-            print(f"  page text: {len(item['page_text'])} characters", flush=True)
+            if url:
+                print(f"  page text: {len(item['page_text'])} characters", flush=True)
         if MODE in ("cleanup", "rewrite"):
             src = p.get("source") or {}
             item["slug"] = p.get("slug")
@@ -506,7 +508,7 @@ def main():
             continue
         in_row = 0
         if MODE == "describe":
-            out = {"description." + k: v for k, v in out.items()}
+            out = {(k if k == "name" else "description." + k): v for k, v in out.items()}
         for k, old in fields.items():
             new = out[k]
             if new != old:

@@ -220,8 +220,18 @@ def check_describe(out):
         raise BadReply("intro too short")
     for k in want:
         for t in strings(out[k]):
-            if SPANISH_WORD.search(t.replace("La Roja", "")) or re.search(r"[¿¡]", t) or looks_spanish(t):
+            if SPANISH_WORD.search(strip_names(t)) or re.search(r"[¿¡]", t) or looks_spanish(t):
                 raise BadReply(f"{k}: still has Spanish: {t[:60]!r}")
+
+
+# Proper names that contain Spanish/Catalan words but are correct in English text
+ALLOWED_NAMES = ["La Roja", "Federació Catalana de Futbol", "Los Blancos", "Los Rojiblancos"]
+
+
+def strip_names(text):
+    for n in ALLOWED_NAMES:
+        text = text.replace(n, "")
+    return text
 
 
 class BadReply(Exception):
@@ -320,7 +330,7 @@ def check(fields, out, product=None):
         for idx, n in enumerate(new_s):
             if not (isinstance(n, str) and n.strip()):
                 raise BadReply(f"{k}: empty or not text")
-            if SPANISH_WORD.search(n.replace("La Roja", "")) or re.search(r"[¿¡]", n) or looks_spanish(n):
+            if SPANISH_WORD.search(strip_names(n)) or re.search(r"[¿¡]", n) or looks_spanish(n):
                 raise BadReply(f"{k}: still has Spanish: {n[:60]!r}")
             if MODE == "cleanup" and product is not None and needs_cleanup(n, product, k, idx):
                 raise BadReply(f"{k}: mistake still there: {n[:60]!r}")

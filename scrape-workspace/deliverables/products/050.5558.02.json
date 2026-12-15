@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/5/050.5558.02_pantalon-pirata-color-negro-ho-soccer-logo-jr_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/5/050.5558.02_pantalon-pirata-color-negro-ho-soccer-logo-jr_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6a910e99d577b82678a2d607a6f99cf1b8d2fb97-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6a910e99d577b82678a2d607a6f99cf1b8d2fb97-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/5/050.5558.02_pirata-negro-ho-soccer-logo-jr_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/5/050.5558.02_pesqueros-ho-soccer-logo-jr-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/5/050.5558.02_pantalon-pirata-ho-soccer-logo-jr-negro_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/5/050.5558.02_pantalon-pirata-ho-soccer-logo-jr-negro_5_detalle-protecciones.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b04e72ef1d9e62c17f3f56156f8cbff9a07d03b4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b7f82975fad24117fe54cded47f0b9d0b0c23073-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0030a83f56fcb09ce20a5ab6ded274f6af05a480-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b5d84249f66a045aa7a4005e56018b445764bb4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/5/050.5558.02_pantalon-pirata-color-negro-ho-soccer-logo-jr_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/5/050.5558.02_pirata-negro-ho-soccer-logo-jr_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/5/050.5558.02_pesqueros-ho-soccer-logo-jr-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/5/050.5558.02_pantalon-pirata-ho-soccer-logo-jr-negro_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/5/050.5558.02_pantalon-pirata-ho-soccer-logo-jr-negro_5_detalle-protecciones.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a910e99d577b82678a2d607a6f99cf1b8d2fb97-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b04e72ef1d9e62c17f3f56156f8cbff9a07d03b4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b7f82975fad24117fe54cded47f0b9d0b0c23073-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0030a83f56fcb09ce20a5ab6ded274f6af05a480-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b5d84249f66a045aa7a4005e56018b445764bb4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

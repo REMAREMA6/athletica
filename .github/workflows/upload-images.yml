@@ -1,0 +1,22 @@
+name: Upload images to Sanity
+on:
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "How many products to do (0 = none). Use 10 first."
+        default: "10"
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - name: Upload
+        env:
+          SANITY: ${{ secrets.SANITY }}
+          COUNT: ${{ inputs.count }}
+          DEADLINE_MIN: "335"
+        run: python scripts/upload_images_to_sanity.py

@@ -1,0 +1,26 @@
+name: Sanity check
+on:
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: List Sanity projects
+        env:
+          SANITY: ${{ secrets.SANITY }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.error
+          tok = os.environ.get("SANITY", "")
+          print("secret present:", bool(tok))
+          req = urllib.request.Request("https://api.sanity.io/v2021-06-07/projects",
+                                       headers={"Authorization": "Bearer " + tok})
+          try:
+              data = json.load(urllib.request.urlopen(req, timeout=60))
+          except urllib.error.HTTPError as e:
+              print("HTTP", e.code, e.read(300).decode(errors="replace")); raise SystemExit(1)
+          print("projects:", len(data))
+          for p in data:
+              print("-", p.get("id"), "|", p.get("displayName"), "| members:", len(p.get("members") or []), "| created:", p.get("createdAt"))
+          PY

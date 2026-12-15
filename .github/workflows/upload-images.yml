@@ -5,6 +5,9 @@ on:
       count:
         description: "How many products to do (0 = none). Use 10 first."
         default: "10"
+permissions:
+  contents: write
+
 jobs:
   upload:
     runs-on: ubuntu-latest

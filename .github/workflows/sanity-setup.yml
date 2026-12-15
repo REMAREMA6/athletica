@@ -1,0 +1,38 @@
+name: Sanity setup
+on:
+  workflow_dispatch:
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create Athletica project
+        env:
+          SANITY: ${{ secrets.SANITY }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.error
+          tok = os.environ["SANITY"]
+          def call(method, url, body=None):
+              req = urllib.request.Request(url, json.dumps(body).encode() if body is not None else None,
+                    {"Authorization": "Bearer " + tok, "Content-Type": "application/json"}, method=method)
+              try:
+                  return json.load(urllib.request.urlopen(req, timeout=60))
+              except urllib.error.HTTPError as e:
+                  print("HTTP", e.code, url, e.read(400).decode(errors="replace")); return None
+          orgs = call("GET", "https://api.sanity.io/v2021-06-07/organizations")
+          print("orgs:", [(o.get("id"), o.get("name")) for o in (orgs or [])])
+          body = {"displayName": "Athletica"}
+          if orgs: body["organizationId"] = orgs[0]["id"]
+          proj = call("POST", "https://api.sanity.io/v2021-06-07/projects", body)
+          print("created:", proj and {k: proj.get(k) for k in ("id", "displayName")})
+          if proj:
+              pid = proj["id"]
+              print("dataset:", call("PUT", f"https://api.sanity.io/v2021-06-07/projects/{pid}/datasets/production", {"aclMode": "public"}))
+              open("scrape-workspace/structures/sanity-project.json", "w").write(json.dumps({"projectId": pid, "dataset": "production"}))
+          PY
+      - name: Save project id
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add scrape-workspace/structures/sanity-project.json 2>/dev/null && git commit -qm "Record Athletica Sanity project id" && git push -q origin HEAD:main || echo "nothing to save"

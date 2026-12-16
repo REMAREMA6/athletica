@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7301_mini-balon-color-blanco-y-rojo-adidas-bayern-talla-mini_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7301_mini-balon-color-blanco-y-rojo-adidas-bayern-talla-mini_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/35cf75a3a639dc0f6cbfc60b220e4c271b79d1d0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/35cf75a3a639dc0f6cbfc60b220e4c271b79d1d0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7301_mini-pelota-blanco--rojo-adidas-bayern-talla-mini_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7301_balon-mini-adidas-bayern-talla-mini-color-blanco-y-rojo_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7301_mini-balon-adidas-bayern-talla-mini-blanco--rojo_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d71b14630774eb23fd938946426a8d5fb00ca701-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8e13e7f1af66d0045612b8f39077055d518d17d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71927bdf1ab0ff8eca4f5f45265144e59879e79b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7301_mini-balon-color-blanco-y-rojo-adidas-bayern-talla-mini_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7301_mini-pelota-blanco--rojo-adidas-bayern-talla-mini_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7301_balon-mini-adidas-bayern-talla-mini-color-blanco-y-rojo_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7301_mini-balon-adidas-bayern-talla-mini-blanco--rojo_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35cf75a3a639dc0f6cbfc60b220e4c271b79d1d0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d71b14630774eb23fd938946426a8d5fb00ca701-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8e13e7f1af66d0045612b8f39077055d518d17d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71927bdf1ab0ff8eca4f5f45265144e59879e79b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4400_pantalon-corto-color-marron-adidas-2a-espana-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4400_pantalon-corto-color-marron-adidas-2a-espana-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2ca74aa372302ff650f0398f25788ff90338c154-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2ca74aa372302ff650f0398f25788ff90338c154-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4400_short-beige-adidas-2a-espana-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4400_pantalon-corto-adidas-2a-espana-26-color-marron_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4400_short-adidas-2a-espana-26-beige_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4f7ee7a3fa54160a5ee64e5037b191369a8de559-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee38c9423321836e3f59b7b710de2e34eecd45b2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/982c572ef2e222c6bb9172feca2fdb29af7564f9-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4400_pantalon-corto-color-marron-adidas-2a-espana-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4400_short-beige-adidas-2a-espana-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4400_pantalon-corto-adidas-2a-espana-26-color-marron_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4400_short-adidas-2a-espana-26-beige_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ca74aa372302ff650f0398f25788ff90338c154-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4f7ee7a3fa54160a5ee64e5037b191369a8de559-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee38c9423321836e3f59b7b710de2e34eecd45b2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/982c572ef2e222c6bb9172feca2fdb29af7564f9-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

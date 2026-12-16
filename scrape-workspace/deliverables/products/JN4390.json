@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390_camiseta-color-rojo-adidas-espana-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390_camiseta-color-rojo-adidas-espana-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/af0aa688d790281f54c52d5966b73034bf3f6d15-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/af0aa688d790281f54c52d5966b73034bf3f6d15-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390_camiseta-roja-adidas-espana-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390_camiseta-adidas-espana-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390_camiseta-adidas-espana-26-roja_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390_camiseta-color-rojo-adidas-espana-26_5_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1991e000b1e34f6c6ac92b6d3d7d5692098fe761-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0fe59cdbf87cb306c76900ca212754911a4e384d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c8c7277f90b9c72a61060b229c9263f139d23cc9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ecfcd822fb5bcfc9200659ce3d5f0852ca516020-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390_camiseta-color-rojo-adidas-espana-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390_camiseta-roja-adidas-espana-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390_camiseta-adidas-espana-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390_camiseta-adidas-espana-26-roja_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390_camiseta-color-rojo-adidas-espana-26_5_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af0aa688d790281f54c52d5966b73034bf3f6d15-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1991e000b1e34f6c6ac92b6d3d7d5692098fe761-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0fe59cdbf87cb306c76900ca212754911a4e384d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c8c7277f90b9c72a61060b229c9263f139d23cc9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ecfcd822fb5bcfc9200659ce3d5f0852ca516020-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

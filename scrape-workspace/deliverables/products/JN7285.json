@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7285_mini-balon-color-blanco-adidas-argentina-talla-mini_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7285_mini-balon-color-blanco-adidas-argentina-talla-mini_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/443f04c283fc36217a678f6caf1fccfb57d7a2c0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/443f04c283fc36217a678f6caf1fccfb57d7a2c0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7285_mini-pelota-blanco-adidas-argentina-talla-mini_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7285_balon-mini-adidas-argentina-talla-mini-color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7285_mini-balon-adidas-argentina-talla-mini-blanco_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14a702f1508e92af955febc6f1eb56b1ff07c2a8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/edc530fdf7b74eb8c613e9d646f9919b8d0bd3d6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/760d0f093cacf982e4c9212828e6ba07e2652105-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7285_mini-balon-color-blanco-adidas-argentina-talla-mini_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7285_mini-pelota-blanco-adidas-argentina-talla-mini_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7285_balon-mini-adidas-argentina-talla-mini-color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7285_mini-balon-adidas-argentina-talla-mini-blanco_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/443f04c283fc36217a678f6caf1fccfb57d7a2c0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14a702f1508e92af955febc6f1eb56b1ff07c2a8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/edc530fdf7b74eb8c613e9d646f9919b8d0bd3d6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/760d0f093cacf982e4c9212828e6ba07e2652105-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

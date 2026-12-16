@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4171_pantalon-largo-color-gris-adidas-real-madrid-presentacion_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4171_pantalon-largo-color-gris-adidas-real-madrid-presentacion_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0e621562565b64c1736db52c44687dd4b2a0410f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0e621562565b64c1736db52c44687dd4b2a0410f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4171_pantalon-chandal-gris-adidas-real-madrid-presentacion_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4171_pantalon-chandal-adidas-real-madrid-presentacion-color-gris_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4171_pantalon-largo-adidas-real-madrid-presentacion-gris_4_detalle-bajos.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4171_pantalon-chandal-color-gris-adidas-real-madrid-presentacion_5_detalle-logotipo-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13f32ebc888a3875488ba9327bd97c6f6375a649-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c9ba01d97d128f507247997077b60cdaf4703cdc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/41640721d5298f0288db11f86bc965310774bdad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5212640ca9e97841461bc74ec7bd7543c49875d1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4171_pantalon-largo-color-gris-adidas-real-madrid-presentacion_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4171_pantalon-chandal-gris-adidas-real-madrid-presentacion_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4171_pantalon-chandal-adidas-real-madrid-presentacion-color-gris_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4171_pantalon-largo-adidas-real-madrid-presentacion-gris_4_detalle-bajos.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4171_pantalon-chandal-color-gris-adidas-real-madrid-presentacion_5_detalle-logotipo-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e621562565b64c1736db52c44687dd4b2a0410f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13f32ebc888a3875488ba9327bd97c6f6375a649-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c9ba01d97d128f507247997077b60cdaf4703cdc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/41640721d5298f0288db11f86bc965310774bdad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5212640ca9e97841461bc74ec7bd7543c49875d1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

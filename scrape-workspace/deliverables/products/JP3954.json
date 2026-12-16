@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3954_conjunto-color-azul-adidas-2a-real-madrid-nino-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3954_conjunto-color-azul-adidas-2a-real-madrid-nino-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0e7431f257f63032c03c0cd61ee8977ce8c166c9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0e7431f257f63032c03c0cd61ee8977ce8c166c9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3954_equipacion-azul-marino-adidas-2a-real-madrid-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3954_uniforme-adidas-2a-real-madrid-nino-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3954_kit-adidas-2a-real-madrid-nino-25-26-azul-marino_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df850bb0cef4089b2870e5fb8c4dafc35ac73125-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/84e27917cb7a18fb4be9356cfceca4e8c945514d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e1388eec50aba03b0f59cc7f76ff49aec6015ea8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3954_conjunto-color-azul-adidas-2a-real-madrid-nino-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3954_equipacion-azul-marino-adidas-2a-real-madrid-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3954_uniforme-adidas-2a-real-madrid-nino-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3954_kit-adidas-2a-real-madrid-nino-25-26-azul-marino_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e7431f257f63032c03c0cd61ee8977ce8c166c9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df850bb0cef4089b2870e5fb8c4dafc35ac73125-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/84e27917cb7a18fb4be9356cfceca4e8c945514d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e1388eec50aba03b0f59cc7f76ff49aec6015ea8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4160_camiseta-color-azul-adidas-real-madrid-mujer-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4160_camiseta-color-azul-adidas-real-madrid-mujer-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f1fa840f5c16427b48000aa7bcc857e7b3b916bf-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f1fa840f5c16427b48000aa7bcc857e7b3b916bf-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4160_camiseta-azul-adidas-real-madrid-mujer-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4160_camiseta-adidas-real-madrid-mujer-pre-match-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4160_camiseta-adidas-real-madrid-mujer-pre-match-azul_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb6b355f97006cf2ce10c003bd8815302045845d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6fe1f1a70b142d07213b37cf77aacac42c6e2c17-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6133c45a5cf3b6376459fea44a03446bb133a181-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4160_camiseta-color-azul-adidas-real-madrid-mujer-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4160_camiseta-azul-adidas-real-madrid-mujer-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4160_camiseta-adidas-real-madrid-mujer-pre-match-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4160_camiseta-adidas-real-madrid-mujer-pre-match-azul_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1fa840f5c16427b48000aa7bcc857e7b3b916bf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb6b355f97006cf2ce10c003bd8815302045845d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6fe1f1a70b142d07213b37cf77aacac42c6e2c17-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6133c45a5cf3b6376459fea44a03446bb133a181-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

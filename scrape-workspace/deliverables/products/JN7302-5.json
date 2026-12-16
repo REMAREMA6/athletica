@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7302-5_balon-de-futbol-color-blanco-y-rojo-adidas-bayern-club-talla-5_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7302-5_balon-de-futbol-color-blanco-y-rojo-adidas-bayern-club-talla-5_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6e3a9fa4b94ed5255917df53b2d46be229f72524-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6e3a9fa4b94ed5255917df53b2d46be229f72524-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7302-5_pelota-futbol-11-blanca--roja-adidas-bayern-club-talla-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7302-5_pelota-futbol-adidas-bayern-club-talla-5-color-blanco-y-rojo_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7302-5_balon-de-futbol-11-adidas-bayern-club-talla-5-blanca--roja_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/75cc1608b53f42ca790fca0ce60a48a5207b79e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c0f986bcddca7ac132e54f38550b436eb7560f85-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a4c8b409faf31349b3389b961625203fe7da141-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7302-5_balon-de-futbol-color-blanco-y-rojo-adidas-bayern-club-talla-5_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7302-5_pelota-futbol-11-blanca--roja-adidas-bayern-club-talla-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7302-5_pelota-futbol-adidas-bayern-club-talla-5-color-blanco-y-rojo_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN7302-5_balon-de-futbol-11-adidas-bayern-club-talla-5-blanca--roja_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e3a9fa4b94ed5255917df53b2d46be229f72524-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/75cc1608b53f42ca790fca0ce60a48a5207b79e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c0f986bcddca7ac132e54f38550b436eb7560f85-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a4c8b409faf31349b3389b961625203fe7da141-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

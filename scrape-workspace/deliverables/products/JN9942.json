@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/j/n/jn9942_1.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/j/n/jn9942_1.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e406737673bbc5a75ede0c1004a1c39d3da479b8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e406737673bbc5a75ede0c1004a1c39d3da479b8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN9942_camiseta-color-rojo-adidas-benfica-nino-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN9942_camiseta-adidas-benfica-nino-25-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN9942_camiseta-adidas-benfica-nino-25-26-roja_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN9942_camiseta-roja-adidas-benfica-nino-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/612e1917e93058f6ce2e090fd338584dd5157e5c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67d754abe5cdb7d417816d5c01e6f150a21e615b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/738d699f0e46998d29ba1499f1e9809adeeff0dd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bbf0c2fda7befda7fc550f45815e91fa38ac7ea5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/j/n/jn9942_1.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN9942_camiseta-color-rojo-adidas-benfica-nino-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN9942_camiseta-adidas-benfica-nino-25-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN9942_camiseta-adidas-benfica-nino-25-26-roja_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN9942_camiseta-roja-adidas-benfica-nino-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e406737673bbc5a75ede0c1004a1c39d3da479b8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/612e1917e93058f6ce2e090fd338584dd5157e5c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67d754abe5cdb7d417816d5c01e6f150a21e615b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/738d699f0e46998d29ba1499f1e9809adeeff0dd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bbf0c2fda7befda7fc550f45815e91fa38ac7ea5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

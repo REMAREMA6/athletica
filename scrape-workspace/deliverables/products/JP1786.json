@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1786_camiseta-color-rojo-y-naranja-adidas-bayern-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1786_camiseta-color-rojo-y-naranja-adidas-bayern-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7cd61607c7cf48b9cb4fee2f19f92384643c5079-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7cd61607c7cf48b9cb4fee2f19f92384643c5079-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1786_camiseta-roja-adidas-bayern-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1786_camiseta-adidas-bayern-entrenamiento-color-rojo-y-naranja_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1786_camiseta-adidas-bayern-entrenamiento-roja_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/558a9444cc5fe2e6cf37e10afe550029605f8eef-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a4afa54f91589a356723bbd9c8435a0d6fb3cc9b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9b736b57d77793f12bf3d7d0c45c194c16e7e3c7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1786_camiseta-color-rojo-y-naranja-adidas-bayern-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1786_camiseta-roja-adidas-bayern-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1786_camiseta-adidas-bayern-entrenamiento-color-rojo-y-naranja_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1786_camiseta-adidas-bayern-entrenamiento-roja_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7cd61607c7cf48b9cb4fee2f19f92384643c5079-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/558a9444cc5fe2e6cf37e10afe550029605f8eef-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a4afa54f91589a356723bbd9c8435a0d6fb3cc9b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9b736b57d77793f12bf3d7d0c45c194c16e7e3c7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

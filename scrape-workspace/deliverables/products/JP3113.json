@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3113_camiseta-color-blanco-adidas-manchester-united-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3113_camiseta-color-blanco-adidas-manchester-united-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f9b31855ce5f1e4f715433dfccedfa3d5bdb5a03-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f9b31855ce5f1e4f715433dfccedfa3d5bdb5a03-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3113_camiseta-blanca-adidas-manchester-united-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3113_camiseta-adidas-manchester-united-entrenamiento-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3113_camiseta-adidas-manchester-united-entrenamiento-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/38ac0cc4b0bdf23d560d07e2273c999df20a90c7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f981c7f341b02bf7e105a8a4823db1cf525f87a2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d22eddafb47d8624755081749a46c2a76fcf6674-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3113_camiseta-color-blanco-adidas-manchester-united-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3113_camiseta-blanca-adidas-manchester-united-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3113_camiseta-adidas-manchester-united-entrenamiento-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3113_camiseta-adidas-manchester-united-entrenamiento-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9b31855ce5f1e4f715433dfccedfa3d5bdb5a03-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/38ac0cc4b0bdf23d560d07e2273c999df20a90c7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f981c7f341b02bf7e105a8a4823db1cf525f87a2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d22eddafb47d8624755081749a46c2a76fcf6674-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

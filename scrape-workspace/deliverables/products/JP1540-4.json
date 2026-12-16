@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1540-4_balon-de-futbol-color-blanco-y-azul-adidas-champions-league-25-26-league-talla-4_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1540-4_balon-de-futbol-color-blanco-y-azul-adidas-champions-league-25-26-league-talla-4_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/43dfdd8c9f9de882683e81491be566c7b29c8a56-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/43dfdd8c9f9de882683e81491be566c7b29c8a56-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1540-4_pelota-futbol-7-blanco--azul-adidas-champions-league-25-26-league-talla-4_2_detalle-competicion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1540-4_pelota-de-futbol-adidas-champions-league-25-26-league-talla-4-color-blanco-y-azul_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1540-4_balon-futbol-7-adidas-champions-league-25-26-league-talla-4-blanco--azul_4_detalle-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/793574b00834665aa9dc95fcb7e3b70c09706839-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a3963e10e74c70b178b5510bac820731d953fd97-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e87f118d5876225f531b6e3f7d8cf82ecc6108e0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1540-4_balon-de-futbol-color-blanco-y-azul-adidas-champions-league-25-26-league-talla-4_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1540-4_pelota-futbol-7-blanco--azul-adidas-champions-league-25-26-league-talla-4_2_detalle-competicion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1540-4_pelota-de-futbol-adidas-champions-league-25-26-league-talla-4-color-blanco-y-azul_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1540-4_balon-futbol-7-adidas-champions-league-25-26-league-talla-4-blanco--azul_4_detalle-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/43dfdd8c9f9de882683e81491be566c7b29c8a56-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/793574b00834665aa9dc95fcb7e3b70c09706839-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a3963e10e74c70b178b5510bac820731d953fd97-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e87f118d5876225f531b6e3f7d8cf82ecc6108e0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

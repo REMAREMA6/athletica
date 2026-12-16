@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3012_camiseta-color-rojo-adidas-manchester-united-mujer-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3012_camiseta-color-rojo-adidas-manchester-united-mujer-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/940fb786c73a7a4b909ef4b95b191d5342be2a27-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/940fb786c73a7a4b909ef4b95b191d5342be2a27-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3012_camiseta-roja-adidas-manchester-united-mujer-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3012_camiseta-adidas-manchester-united-mujer-25-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3012_camiseta-adidas-manchester-united-mujer-25-26-roja_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67fee0441affdad79ece4d17b0b258d9b534745c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/da002eafa9601df4c751d660aaaabeb6022ef9f8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2cb82e2bc6320086f6382b47f49cb6e0b967dc4d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3012_camiseta-color-rojo-adidas-manchester-united-mujer-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3012_camiseta-roja-adidas-manchester-united-mujer-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3012_camiseta-adidas-manchester-united-mujer-25-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3012_camiseta-adidas-manchester-united-mujer-25-26-roja_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/940fb786c73a7a4b909ef4b95b191d5342be2a27-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67fee0441affdad79ece4d17b0b258d9b534745c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/da002eafa9601df4c751d660aaaabeb6022ef9f8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2cb82e2bc6320086f6382b47f49cb6e0b967dc4d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

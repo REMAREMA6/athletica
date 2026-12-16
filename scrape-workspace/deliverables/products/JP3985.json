@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3985_pantalon-largo-color-gris-adidas-real-madrid-nino-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3985_pantalon-largo-color-gris-adidas-real-madrid-nino-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e85c1b2b1e1ef9863d2a737fba013e93be8b2b05-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e85c1b2b1e1ef9863d2a737fba013e93be8b2b05-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3985_pantalon-chandal-gris-adidas-real-madrid-nino-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3985_pantalon-chandal-adidas-real-madrid-nino-entrenamiento-color-gris_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3985_pantalon-largo-adidas-real-madrid-nino-entrenamiento-gris_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1ec323414a6a5aaee866d606fea780c58f52143-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/27458218b19cc2fb528954c78d100782470b5b10-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6858410b768d6bd145cdf639f0043d29491a4d69-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3985_pantalon-largo-color-gris-adidas-real-madrid-nino-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3985_pantalon-chandal-gris-adidas-real-madrid-nino-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3985_pantalon-chandal-adidas-real-madrid-nino-entrenamiento-color-gris_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3985_pantalon-largo-adidas-real-madrid-nino-entrenamiento-gris_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e85c1b2b1e1ef9863d2a737fba013e93be8b2b05-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1ec323414a6a5aaee866d606fea780c58f52143-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/27458218b19cc2fb528954c78d100782470b5b10-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6858410b768d6bd145cdf639f0043d29491a4d69-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

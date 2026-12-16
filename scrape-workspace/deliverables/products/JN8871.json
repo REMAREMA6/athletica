@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8871_camiseta-manga-larga-color-blanco-adidas-real-madrid-nino-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8871_camiseta-manga-larga-color-blanco-adidas-real-madrid-nino-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/67c7f1a6634bc271ead420a7f39241c5fbee1e60-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/67c7f1a6634bc271ead420a7f39241c5fbee1e60-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8871_camiseta-manga-larga-blanca-adidas-real-madrid-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8871_camiseta-manga-larga-adidas-real-madrid-nino-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8871_camiseta-manga-larga-adidas-real-madrid-nino-25-26-blanca_4_detalle-lateral-y-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8871_camiseta-manga-larga-color-blanco-adidas-real-madrid-nino-25-26_5_detalle-estampacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f173f19148640388b9560546a0a3e875858d43cd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db401f2c72ba8b17f768fcc6236261ce76e22a5c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e85debc93375267dff9cb10e6962ae82befeb51-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d899f6557c83eb96ea5c424585e68d7e7e88c1c7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8871_camiseta-manga-larga-color-blanco-adidas-real-madrid-nino-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8871_camiseta-manga-larga-blanca-adidas-real-madrid-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8871_camiseta-manga-larga-adidas-real-madrid-nino-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8871_camiseta-manga-larga-adidas-real-madrid-nino-25-26-blanca_4_detalle-lateral-y-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8871_camiseta-manga-larga-color-blanco-adidas-real-madrid-nino-25-26_5_detalle-estampacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67c7f1a6634bc271ead420a7f39241c5fbee1e60-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f173f19148640388b9560546a0a3e875858d43cd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db401f2c72ba8b17f768fcc6236261ce76e22a5c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e85debc93375267dff9cb10e6962ae82befeb51-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d899f6557c83eb96ea5c424585e68d7e7e88c1c7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

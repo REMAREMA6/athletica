@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390-24C_camiseta-color-rojo-adidas-espana-cucurella-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390-24C_camiseta-color-rojo-adidas-espana-cucurella-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f5fc956a50b31e4cf6d35745392fd2b3ae63549e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f5fc956a50b31e4cf6d35745392fd2b3ae63549e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390-24C_camiseta-adidas-espana-cucurella-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390-24C_camiseta-adidas-espana-cucurella-26-roja_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390-24C_camiseta-roja-adidas-espana-cucurella-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/edf1e72680b9966f14617a70bcd55453e10ce6e7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8f18280c886fce565a1e33463e6c0273443c90d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1ef9900bc6b57585173716db3d01f69ef3e90c9d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390-24C_camiseta-color-rojo-adidas-espana-cucurella-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390-24C_camiseta-adidas-espana-cucurella-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390-24C_camiseta-adidas-espana-cucurella-26-roja_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390-24C_camiseta-roja-adidas-espana-cucurella-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f5fc956a50b31e4cf6d35745392fd2b3ae63549e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/edf1e72680b9966f14617a70bcd55453e10ce6e7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8f18280c886fce565a1e33463e6c0273443c90d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1ef9900bc6b57585173716db3d01f69ef3e90c9d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN5608_sudadera-color-rojo-y-naranja-adidas-bayern-mujer-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN5608_sudadera-color-rojo-y-naranja-adidas-bayern-mujer-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c4471f55754d3c9ae5c6d1ea929958ec4bd0a584-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c4471f55754d3c9ae5c6d1ea929958ec4bd0a584-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN5608_sudadera-rojo-adidas-bayern-mujer-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN5608_sudadera-adidas-bayern-mujer-entrenamiento-color-rojo-y-naranja_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN5608_sudadera-adidas-bayern-mujer-entrenamiento-rojo_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c68bd78ff740e47302cfa0041d206f201162b313-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86a693fdd0c080a5ba5a498538b88daa0315e53a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf4b4c6977d6697a89b39b071a3f44b4a8c05fff-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN5608_sudadera-color-rojo-y-naranja-adidas-bayern-mujer-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN5608_sudadera-rojo-adidas-bayern-mujer-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN5608_sudadera-adidas-bayern-mujer-entrenamiento-color-rojo-y-naranja_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN5608_sudadera-adidas-bayern-mujer-entrenamiento-rojo_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c4471f55754d3c9ae5c6d1ea929958ec4bd0a584-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c68bd78ff740e47302cfa0041d206f201162b313-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86a693fdd0c080a5ba5a498538b88daa0315e53a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf4b4c6977d6697a89b39b071a3f44b4a8c05fff-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

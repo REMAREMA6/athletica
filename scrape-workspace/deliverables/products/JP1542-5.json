@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1542-5_balon-de-futbol-color-blanco-y-azul-adidas-champions-league-25-26-league-talla-5-j290_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1542-5_balon-de-futbol-color-blanco-y-azul-adidas-champions-league-25-26-league-talla-5-j290_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d213b9112be43b57757f22d0d1129e223ab151bc-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d213b9112be43b57757f22d0d1129e223ab151bc-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1542-5_balon-de-futbol-color-blanco-y-azul-adidas-ucl-25-26-jr-290g-lge-talla-5_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1542-5_pelota-futbol-11-blanco--azul-adidas-ucl-25-26-jr-290g-lge-talla-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1542-5_balon-de-futbol-11-adidas-ucl-25-26-jr-290g-lge-talla-5-blanco--azul_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1542-5_pelota-futbol-adidas-ucl-25-26-jr-290g-lge-talla-5-color-blanco-y-azul_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d213b9112be43b57757f22d0d1129e223ab151bc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13a9386e541b032f59fd53f4dd3a3bb003802a00-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1c6b8e693c09c870e0e75b443c51ab448b0a1b93-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/712f6e7351bd1bd43b403186eef991ef275b077e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1542-5_balon-de-futbol-color-blanco-y-azul-adidas-champions-league-25-26-league-talla-5-j290_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1542-5_balon-de-futbol-color-blanco-y-azul-adidas-ucl-25-26-jr-290g-lge-talla-5_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1542-5_pelota-futbol-11-blanco--azul-adidas-ucl-25-26-jr-290g-lge-talla-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1542-5_balon-de-futbol-11-adidas-ucl-25-26-jr-290g-lge-talla-5-blanco--azul_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1542-5_pelota-futbol-adidas-ucl-25-26-jr-290g-lge-talla-5-color-blanco-y-azul_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d213b9112be43b57757f22d0d1129e223ab151bc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d213b9112be43b57757f22d0d1129e223ab151bc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13a9386e541b032f59fd53f4dd3a3bb003802a00-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1c6b8e693c09c870e0e75b443c51ab448b0a1b93-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/712f6e7351bd1bd43b403186eef991ef275b077e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3984_pantalon-largo-color-gris-adidas-real-madrid-mujer-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3984_pantalon-largo-color-gris-adidas-real-madrid-mujer-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e334f8ee3f78c9e1b0cfba6fcca5dc71971acc97-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e334f8ee3f78c9e1b0cfba6fcca5dc71971acc97-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3984_pantalon-chandal-gris-adidas-real-madrid-mujer-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3984_pantalon-chandal-adidas-real-madrid-mujer-entrenamiento-color-gris_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3984_pantalon-largo-adidas-real-madrid-mujer-entrenamiento-gris_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/980f794d9856f78aed8d2c04972c8e54eae6b7c7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d9fee342e5affa0d8357467ce35b5371cbecb23f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e2803b37ec6d9726c6892e100a5585674670be0b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3984_pantalon-largo-color-gris-adidas-real-madrid-mujer-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3984_pantalon-chandal-gris-adidas-real-madrid-mujer-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3984_pantalon-chandal-adidas-real-madrid-mujer-entrenamiento-color-gris_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3984_pantalon-largo-adidas-real-madrid-mujer-entrenamiento-gris_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e334f8ee3f78c9e1b0cfba6fcca5dc71971acc97-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/980f794d9856f78aed8d2c04972c8e54eae6b7c7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d9fee342e5affa0d8357467ce35b5371cbecb23f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e2803b37ec6d9726c6892e100a5585674670be0b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

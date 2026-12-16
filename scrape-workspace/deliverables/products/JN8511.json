@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8511_pantalon-corto-color-rojo-adidas-bayern-nino-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8511_pantalon-corto-color-rojo-adidas-bayern-nino-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/51e9af827531ed79946353cc662d16f448473f6f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/51e9af827531ed79946353cc662d16f448473f6f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8511_short-rojo-adidas-bayern-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8511_pantalon-corto-adidas-bayern-nino-25-26-color-rojo_3_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8511_short-adidas-bayern-nino-25-26-rojo_4_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b67394841bb50c95aef6f2d8631d02cf94c578a9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/920f5ef6bfc0207da8e2f1e0b6d520c91afa4421-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a3020155d0cb2a1521782e42a4210bc7a45e36cc-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8511_pantalon-corto-color-rojo-adidas-bayern-nino-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8511_short-rojo-adidas-bayern-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8511_pantalon-corto-adidas-bayern-nino-25-26-color-rojo_3_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8511_short-adidas-bayern-nino-25-26-rojo_4_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/51e9af827531ed79946353cc662d16f448473f6f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b67394841bb50c95aef6f2d8631d02cf94c578a9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/920f5ef6bfc0207da8e2f1e0b6d520c91afa4421-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a3020155d0cb2a1521782e42a4210bc7a45e36cc-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

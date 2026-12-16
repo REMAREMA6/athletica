@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3108_chaqueta-color-blanco-adidas-manchester-united-presentacion_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3108_chaqueta-color-blanco-adidas-manchester-united-presentacion_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a635c486101065be96cc69d62103d58f2d8632ee-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a635c486101065be96cc69d62103d58f2d8632ee-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3108_chaqueta-chandal-blanca-adidas-manchester-united-presentacion_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3108_chaqueta-entretiempo-adidas-manchester-united-presentacion-color-blanco_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3108_chaqueta-adidas-manchester-united-presentacion-blanca_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac55084a79bca087e6ead161db7078ae6148b1e4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b2362e1cbd5e3e6067fe58e3cbb65177fdebaced-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/02d86ed3d37903ee6e3594dfcbfab4a94eac4c05-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3108_chaqueta-color-blanco-adidas-manchester-united-presentacion_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3108_chaqueta-chandal-blanca-adidas-manchester-united-presentacion_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3108_chaqueta-entretiempo-adidas-manchester-united-presentacion-color-blanco_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3108_chaqueta-adidas-manchester-united-presentacion-blanca_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a635c486101065be96cc69d62103d58f2d8632ee-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac55084a79bca087e6ead161db7078ae6148b1e4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b2362e1cbd5e3e6067fe58e3cbb65177fdebaced-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/02d86ed3d37903ee6e3594dfcbfab4a94eac4c05-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

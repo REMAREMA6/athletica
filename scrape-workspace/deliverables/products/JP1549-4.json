@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1549-4_balon-de-futbol-color-plata-y-azul-adidas-champions-league-25-26-training-foil-talla-4_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1549-4_balon-de-futbol-color-plata-y-azul-adidas-champions-league-25-26-training-foil-talla-4_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e0a1b0d8b7b8862b86a7bc4af85a0209a32589bc-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e0a1b0d8b7b8862b86a7bc4af85a0209a32589bc-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1549-4_pelota-futbol-7-plateado--azul-adidas-champions-league-25-26-training-foil-talla-4_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1549-4_pelota-de-futbol-adidas-champions-league-25-26-training-foil-talla-4-color-plata-y-azul_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1549-4_balon-futbol-7-adidas-champions-league-25-26-training-foil-talla-4-plateado--azul_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f41722c34b8c3200712999feae65d3323c5803d6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c0c965fdff6bd189b619a26c322f5e13cdf59e0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/19e1e51b553cb53200d2fba562fa555b9af69a3f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1549-4_balon-de-futbol-color-plata-y-azul-adidas-champions-league-25-26-training-foil-talla-4_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1549-4_pelota-futbol-7-plateado--azul-adidas-champions-league-25-26-training-foil-talla-4_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1549-4_pelota-de-futbol-adidas-champions-league-25-26-training-foil-talla-4-color-plata-y-azul_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1549-4_balon-futbol-7-adidas-champions-league-25-26-training-foil-talla-4-plateado--azul_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e0a1b0d8b7b8862b86a7bc4af85a0209a32589bc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f41722c34b8c3200712999feae65d3323c5803d6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c0c965fdff6bd189b619a26c322f5e13cdf59e0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/19e1e51b553cb53200d2fba562fa555b9af69a3f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

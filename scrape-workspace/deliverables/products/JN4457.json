@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4457_camiseta-color-blanco-adidas-argelia-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4457_camiseta-color-blanco-adidas-argelia-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/eac3aa45ef03b9b636bb4343b983687411ee057a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/eac3aa45ef03b9b636bb4343b983687411ee057a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4457_camiseta-blanca-adidas-argelia-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4457_camiseta-adidas-argelia-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4457_camiseta-adidas-argelia-26-blanca_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/96f1275119aff46b5340de800c09b8715016cacd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/190eb9806a3ecf8a11f71e7505909b3f07aff955-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/513c2623e81a7f15f5a0c92eb6a7800c600d880a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4457_camiseta-color-blanco-adidas-argelia-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4457_camiseta-blanca-adidas-argelia-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4457_camiseta-adidas-argelia-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4457_camiseta-adidas-argelia-26-blanca_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eac3aa45ef03b9b636bb4343b983687411ee057a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/96f1275119aff46b5340de800c09b8715016cacd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/190eb9806a3ecf8a11f71e7505909b3f07aff955-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/513c2623e81a7f15f5a0c92eb6a7800c600d880a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

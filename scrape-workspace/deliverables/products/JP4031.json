@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4031_pantalon-largo-color-azul-adidas-real-madrid-nino-entrenamiento-ucl_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4031_pantalon-largo-color-azul-adidas-real-madrid-nino-entrenamiento-ucl_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b4abe31f339c7300a1600ef44bee590bf5101238-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b4abe31f339c7300a1600ef44bee590bf5101238-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4031_pantalon-chandal-azul-adidas-real-madrid-nino-entrenamiento-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4031_pantalon-chandal-adidas-real-madrid-nino-entrenamiento-ucl-color-azul_3_detalle-lateral-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4031_pantalon-largo-adidas-real-madrid-nino-entrenamiento-ucl-azul_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd8bdd53c49eb23bdc7387186508883ff585dff6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9c04d74bb00220da58d095afea1039016d474dbd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8cf29987c14ced6ec91d79373302cd148d6fc579-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4031_pantalon-largo-color-azul-adidas-real-madrid-nino-entrenamiento-ucl_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4031_pantalon-chandal-azul-adidas-real-madrid-nino-entrenamiento-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4031_pantalon-chandal-adidas-real-madrid-nino-entrenamiento-ucl-color-azul_3_detalle-lateral-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4031_pantalon-largo-adidas-real-madrid-nino-entrenamiento-ucl-azul_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b4abe31f339c7300a1600ef44bee590bf5101238-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd8bdd53c49eb23bdc7387186508883ff585dff6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9c04d74bb00220da58d095afea1039016d474dbd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8cf29987c14ced6ec91d79373302cd148d6fc579-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

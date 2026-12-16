@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4030_pantalon-corto-color-azul-adidas-real-madrid-entrenamiento-ucl_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4030_pantalon-corto-color-azul-adidas-real-madrid-entrenamiento-ucl_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/391c0ac0b6f0533b13c86f84328ce3dca48abbe3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/391c0ac0b6f0533b13c86f84328ce3dca48abbe3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4030_short-azul-adidas-real-madrid-entrenamiento-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4030_pantalon-corto-adidas-real-madrid-entrenamiento-ucl-color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4030_short-adidas-real-madrid-entrenamiento-ucl-azul_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/57ec75f8bc7f68db0efa6061f28f70693b9aca76-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f1653b8ced9195bd0b6fca677745aaf776bb677-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8b4f2cb487a115316557573ad63a0c86cd97a529-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4030_pantalon-corto-color-azul-adidas-real-madrid-entrenamiento-ucl_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4030_short-azul-adidas-real-madrid-entrenamiento-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4030_pantalon-corto-adidas-real-madrid-entrenamiento-ucl-color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP4030_short-adidas-real-madrid-entrenamiento-ucl-azul_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/391c0ac0b6f0533b13c86f84328ce3dca48abbe3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/57ec75f8bc7f68db0efa6061f28f70693b9aca76-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f1653b8ced9195bd0b6fca677745aaf776bb677-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8b4f2cb487a115316557573ad63a0c86cd97a529-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

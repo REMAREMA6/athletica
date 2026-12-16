@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3112_camiseta-color-purpura-adidas-manchester-united-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3112_camiseta-color-purpura-adidas-manchester-united-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/29a18a2bdfe5d2c30c7e3bb4f8ed6943cc3dc389-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/29a18a2bdfe5d2c30c7e3bb4f8ed6943cc3dc389-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3112_camiseta-lila-adidas-manchester-united-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3112_camiseta-adidas-manchester-united-entrenamiento-color-purpura_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3112_camiseta-adidas-manchester-united-entrenamiento-lila_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8733324aef8be88eceb8091cf3633cce40632df4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d50b0ece21d5c2d0fba4f1239a4ed5452a70db4c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/165e3e7e9b36b45a9c34780721bd6b1554cf8852-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3112_camiseta-color-purpura-adidas-manchester-united-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3112_camiseta-lila-adidas-manchester-united-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3112_camiseta-adidas-manchester-united-entrenamiento-color-purpura_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3112_camiseta-adidas-manchester-united-entrenamiento-lila_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/29a18a2bdfe5d2c30c7e3bb4f8ed6943cc3dc389-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8733324aef8be88eceb8091cf3633cce40632df4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d50b0ece21d5c2d0fba4f1239a4ed5452a70db4c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/165e3e7e9b36b45a9c34780721bd6b1554cf8852-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

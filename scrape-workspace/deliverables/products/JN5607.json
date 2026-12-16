@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN5607_sudadera-color-rojo-y-naranja-adidas-bayern-nino-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN5607_sudadera-color-rojo-y-naranja-adidas-bayern-nino-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a1366d68eb8c910db8d7e0624c70b3093ebf960b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a1366d68eb8c910db8d7e0624c70b3093ebf960b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN5607_sudadera-rojo-adidas-bayern-nino-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN5607_sudadera-adidas-bayern-nino-entrenamiento-color-rojo-y-naranja_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN5607_sudadera-adidas-bayern-nino-entrenamiento-rojo_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2dff0939500280a51629efb3b89115d24f430761-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d5c0d45bf2adc347c1f827fd21e9d58aa4e0eb0d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/11006ff3ce1d8dbe5994e64cc98099dac58b1cfc-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN5607_sudadera-color-rojo-y-naranja-adidas-bayern-nino-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN5607_sudadera-rojo-adidas-bayern-nino-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN5607_sudadera-adidas-bayern-nino-entrenamiento-color-rojo-y-naranja_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN5607_sudadera-adidas-bayern-nino-entrenamiento-rojo_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a1366d68eb8c910db8d7e0624c70b3093ebf960b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2dff0939500280a51629efb3b89115d24f430761-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d5c0d45bf2adc347c1f827fd21e9d58aa4e0eb0d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/11006ff3ce1d8dbe5994e64cc98099dac58b1cfc-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

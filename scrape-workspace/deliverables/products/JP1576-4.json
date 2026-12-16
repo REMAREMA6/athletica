@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1576-4_balon-de-futbol-color-blanco-y-verde-adidas-women-s-champions-league-25-26-league-talla-4_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1576-4_balon-de-futbol-color-blanco-y-verde-adidas-women-s-champions-league-25-26-league-talla-4_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3170a0f3c2e5a1fba7c4577c5fc36855285607fc-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3170a0f3c2e5a1fba7c4577c5fc36855285607fc-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1576-4_pelota-futbol-7-blanco--verde-adidas-women-s-champions-league-25-26-league-talla-4_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1576-4_pelota-de-futbol-adidas-women-s-champions-league-25-26-league-talla-4-color-blanco-y-verde_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1576-4_balon-futbol-7-adidas-women-s-champions-league-25-26-league-talla-4-blanco--verde_4_detalle-competicion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/29854bbe5ccd5f1137557d0961599babad6b465d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/152ca959c44a6205ab20a29d646e5387fcfb2585-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e1d429a2969788bfc1e9fec31f659cc67933a48-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1576-4_balon-de-futbol-color-blanco-y-verde-adidas-women-s-champions-league-25-26-league-talla-4_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1576-4_pelota-futbol-7-blanco--verde-adidas-women-s-champions-league-25-26-league-talla-4_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1576-4_pelota-de-futbol-adidas-women-s-champions-league-25-26-league-talla-4-color-blanco-y-verde_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP1576-4_balon-futbol-7-adidas-women-s-champions-league-25-26-league-talla-4-blanco--verde_4_detalle-competicion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3170a0f3c2e5a1fba7c4577c5fc36855285607fc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/29854bbe5ccd5f1137557d0961599babad6b465d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/152ca959c44a6205ab20a29d646e5387fcfb2585-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e1d429a2969788bfc1e9fec31f659cc67933a48-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

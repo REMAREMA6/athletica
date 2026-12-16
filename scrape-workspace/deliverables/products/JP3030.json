@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3030_camiseta-color-blanco-adidas-2a-manchester-united-nino-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3030_camiseta-color-blanco-adidas-2a-manchester-united-nino-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/bc7122270e2c60516787df67a6ba642531618390-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/bc7122270e2c60516787df67a6ba642531618390-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3030_camiseta-blanca-adidas-2a-manchester-united-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3030_camiseta-adidas-2a-manchester-united-nino-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3030_camiseta-adidas-2a-manchester-united-nino-25-26-blanca_4_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab4412d5b4e7a367024705a5ce8e55208e809410-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/26bd64aa2654584287adf021f940ff84dc565859-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f27ac0843d321efc1620bee41a7672a192271ca0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3030_camiseta-color-blanco-adidas-2a-manchester-united-nino-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3030_camiseta-blanca-adidas-2a-manchester-united-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3030_camiseta-adidas-2a-manchester-united-nino-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3030_camiseta-adidas-2a-manchester-united-nino-25-26-blanca_4_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bc7122270e2c60516787df67a6ba642531618390-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab4412d5b4e7a367024705a5ce8e55208e809410-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/26bd64aa2654584287adf021f940ff84dc565859-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f27ac0843d321efc1620bee41a7672a192271ca0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

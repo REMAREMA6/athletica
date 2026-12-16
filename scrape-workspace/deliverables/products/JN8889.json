@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8889_conjunto-color-blanco-adidas-real-madrid-nino-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8889_conjunto-color-blanco-adidas-real-madrid-nino-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fe2ee2b13b026631b3a1be1ee6fe1ccc5482eb9f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fe2ee2b13b026631b3a1be1ee6fe1ccc5482eb9f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8889_equipacion-blanco-adidas-real-madrid-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8889_uniforme-adidas-real-madrid-nino-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8889_kit-adidas-real-madrid-nino-25-26-blanco_4_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8889_traje-color-blanco-adidas-real-madrid-nino-25-26_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2cd3366faa3c78fc5f9718ff2ee85585af863ae5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/476dbe808dcbf6f69f7d7629bb7613dd1661f81f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/966db812cf0f4bc361fc4c82e503640a987426fd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e25784903303cb8dc96e116e519e3265b4935640-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8889_conjunto-color-blanco-adidas-real-madrid-nino-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8889_equipacion-blanco-adidas-real-madrid-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8889_uniforme-adidas-real-madrid-nino-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8889_kit-adidas-real-madrid-nino-25-26-blanco_4_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN8889_traje-color-blanco-adidas-real-madrid-nino-25-26_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fe2ee2b13b026631b3a1be1ee6fe1ccc5482eb9f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2cd3366faa3c78fc5f9718ff2ee85585af863ae5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/476dbe808dcbf6f69f7d7629bb7613dd1661f81f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/966db812cf0f4bc361fc4c82e503640a987426fd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e25784903303cb8dc96e116e519e3265b4935640-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3930_camiseta-color-azul-adidas-3a-real-madrid-nino-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3930_camiseta-color-azul-adidas-3a-real-madrid-nino-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4e19129908fa3321a7c2f42220738a65e36ca94d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4e19129908fa3321a7c2f42220738a65e36ca94d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3930_camiseta-azul-adidas-3a-real-madrid-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3930_camiseta-adidas-3a-real-madrid-nino-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3930_camiseta-adidas-3a-real-madrid-nino-25-26-azul_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e6687e28d8d0a1c7e243f7d0f77e9b863fc174fb-300x300.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e16056e92ab2d3e5c9ba463315cf8d4a27d32c3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f6aaa15630e01a78846228e68df717f9adbb6124-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3930_camiseta-color-azul-adidas-3a-real-madrid-nino-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3930_camiseta-azul-adidas-3a-real-madrid-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3930_camiseta-adidas-3a-real-madrid-nino-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP3930_camiseta-adidas-3a-real-madrid-nino-25-26-azul_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4e19129908fa3321a7c2f42220738a65e36ca94d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e6687e28d8d0a1c7e243f7d0f77e9b863fc174fb-300x300.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e16056e92ab2d3e5c9ba463315cf8d4a27d32c3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f6aaa15630e01a78846228e68df717f9adbb6124-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

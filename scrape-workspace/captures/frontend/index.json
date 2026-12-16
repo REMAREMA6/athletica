@@ -235,5 +235,34 @@
     "css_files": 56
    }
   }
+ },
+ {
+  "slug": "offers",
+  "url": "/es/productos-futbol-ofertas",
+  "kind": "listing",
+  "viewports": {
+   "desktop": {
+    "error": "skipped: this width was stopped by the site's human check earlier (not bypassed)"
+   },
+   "tablet": {
+    "error": "skipped: this width was stopped by the site's human check earlier (not bypassed)"
+   },
+   "mobile": {
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [
+      "mobile-menu-open",
+      "filter-group-open"
+     ],
+     "failed": []
+    },
+    "elements": 8832,
+    "distinct_looks": 683,
+    "doc_height": 12508,
+    "requests": 832,
+    "css_files": 56
+   }
+  }
  }
 ]

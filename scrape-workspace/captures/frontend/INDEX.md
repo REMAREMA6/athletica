@@ -12,6 +12,7 @@ Captured: 2026-12-16 21:43 UTC
 | balls-category | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 692 looks, 2 states |
 | gloves-category | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 757 looks, 2 states |
 | teams | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 705 looks, 2 states |
+| offers | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 683 looks, 2 states |
 
 ## Not captured (by design or by limit)
 

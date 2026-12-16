@@ -5,7 +5,7 @@ Captured: 2026-12-16 22:32 UTC
 | page | desktop | tablet | mobile |
 |---|---|---|---|
 | home | ok, 675 looks, 2 states | ok, 629 looks, 0 states | ok, 691 looks, 3 states |
-| kids-home | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 688 looks, 3 states |
+| kids-home | ok, 682 looks, 2 states | ok, 625 looks, 0 states | ok, 688 looks, 3 states |
 | boots-category | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 745 looks, 2 states |
 | boots-brand-nike | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 744 looks, 2 states |
 | jerseys-category | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 716 looks, 2 states |

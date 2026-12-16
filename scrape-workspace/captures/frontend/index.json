@@ -65,10 +65,38 @@
   "kind": "home",
   "viewports": {
    "desktop": {
-    "error": "skipped: this width was stopped by the site's human check earlier (not bypassed)"
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [
+      "search-typing",
+      "cart-hover"
+     ],
+     "failed": [
+      {
+       "name": "nav-hover",
+       "error": "could not find the top menu items"
+      }
+     ]
+    },
+    "elements": 7248,
+    "distinct_looks": 682,
+    "doc_height": 12543,
+    "requests": 449,
+    "css_files": 26
    },
    "tablet": {
-    "error": "skipped: this width was stopped by the site's human check earlier (not bypassed)"
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [],
+     "failed": []
+    },
+    "elements": 6893,
+    "distinct_looks": 625,
+    "doc_height": 11274,
+    "requests": 326,
+    "css_files": 26
    },
    "mobile": {
     "status": 200,

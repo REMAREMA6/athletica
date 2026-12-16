@@ -34,22 +34,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGTA191_guantes-de-portero-color-naranja-rinat-egotiko-vengador-turf_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGTA191_guantes-de-portero-color-naranja-rinat-egotiko-vengador-turf_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3e7eb0ecdd878567c6e6c835eca3eab05f6c6cbd-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3e7eb0ecdd878567c6e6c835eca3eab05f6c6cbd-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGTA191_guantes-portero-naranjas-rinat-egotiko-vengador-turf_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGTA191_guantes-de-arquero-rinat-egotiko-vengador-turf-color-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGTA191_guantes-de-futbol-rinat-egotiko-vengador-turf-naranjas_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGTA191_guantes-guardameta-color-naranja-rinat-egotiko-vengador-turf_5_completa-dorso-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGTA191_guantes-de-portero-naranjas-rinat-egotiko-vengador-turf_6_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/daa498fce45ed1339925699cb7c596068f61d914-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/659247996a326a9c064ccbac02e5d95a5f226856-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd8e2d56f9274ed63407f017df6b5b961c4c4207-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/54a367e49d6f4e55eb74e2a8c0f3887d2a35c622-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b7dc37cb5394e03b943034a6b39b026b5ca492b4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGTA191_guantes-de-portero-color-naranja-rinat-egotiko-vengador-turf_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGTA191_guantes-portero-naranjas-rinat-egotiko-vengador-turf_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGTA191_guantes-de-arquero-rinat-egotiko-vengador-turf-color-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGTA191_guantes-de-futbol-rinat-egotiko-vengador-turf-naranjas_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGTA191_guantes-guardameta-color-naranja-rinat-egotiko-vengador-turf_5_completa-dorso-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGTA191_guantes-de-portero-naranjas-rinat-egotiko-vengador-turf_6_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3e7eb0ecdd878567c6e6c835eca3eab05f6c6cbd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/daa498fce45ed1339925699cb7c596068f61d914-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/659247996a326a9c064ccbac02e5d95a5f226856-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd8e2d56f9274ed63407f017df6b5b961c4c4207-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/54a367e49d6f4e55eb74e2a8c0f3887d2a35c622-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b7dc37cb5394e03b943034a6b39b026b5ca492b4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

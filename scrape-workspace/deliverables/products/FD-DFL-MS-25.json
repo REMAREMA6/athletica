@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/D/FD-DFL-MS-25_trofeo-color-plata-dfl-bundesliga-70-mm_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/D/FD-DFL-MS-25_trofeo-color-plata-dfl-bundesliga-70-mm_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6d5c6c27e38fdb4f98e00b31e21eebfa069c5129-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6d5c6c27e38fdb4f98e00b31e21eebfa069c5129-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/D/FD-DFL-MS-25_copa-plateada-dfl-bundesliga-70-mm_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/D/FD-DFL-MS-25_trofeo-campeon-dfl-bundesliga-70-mm-color-plata_3_escala.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/D/FD-DFL-MS-25_trofeo-dfl-bundesliga-70-mm-plateada_4_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/76eacc503eef895ae9408b66a03f42fa7645c00c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7e3208db0b2956d7285ad1a3b6ab26606f205927-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3328319b95cb0d0968aaa362e171547660967412-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/D/FD-DFL-MS-25_trofeo-color-plata-dfl-bundesliga-70-mm_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/D/FD-DFL-MS-25_copa-plateada-dfl-bundesliga-70-mm_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/D/FD-DFL-MS-25_trofeo-campeon-dfl-bundesliga-70-mm-color-plata_3_escala.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/D/FD-DFL-MS-25_trofeo-dfl-bundesliga-70-mm-plateada_4_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6d5c6c27e38fdb4f98e00b31e21eebfa069c5129-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/76eacc503eef895ae9408b66a03f42fa7645c00c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7e3208db0b2956d7285ad1a3b6ab26606f205927-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3328319b95cb0d0968aaa362e171547660967412-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

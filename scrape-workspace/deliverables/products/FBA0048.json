@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FBA0048_carpeta-tactica-color-negro-wiseplayerfc-carpeta-futbol--3_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FBA0048_carpeta-tactica-color-negro-wiseplayerfc-carpeta-futbol--3_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5bfc328d674e4b7a88fac0e18412cde8b9655f5b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5bfc328d674e4b7a88fac0e18412cde8b9655f5b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FBA0048_cuaderno-entrenador-wiseplayerfc-carpeta-futbol--3-color-negro_3_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FBA0048_libreta-entrenador-negra-wiseplayerfc-carpeta-futbol--3_2_interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FBA0048_cuaderno-tactico-color-negro-wiseplayerfc-carpeta-futbol--3_5_aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FBA0048_libreta-tactica-wiseplayerfc-carpeta-futbol--3-negra_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/65da2e019ae03816dd9213bc041345f23dfd655b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/858b10d976dec1c5fed5fa09a0d0fe20809ab5d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ea6e15b5d908e816f623330a2bd6b2942713f41-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fdd82cae83d70983aab1da2947208a6b5d50f0e8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FBA0048_carpeta-tactica-color-negro-wiseplayerfc-carpeta-futbol--3_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FBA0048_cuaderno-entrenador-wiseplayerfc-carpeta-futbol--3-color-negro_3_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FBA0048_libreta-entrenador-negra-wiseplayerfc-carpeta-futbol--3_2_interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FBA0048_cuaderno-tactico-color-negro-wiseplayerfc-carpeta-futbol--3_5_aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FBA0048_libreta-tactica-wiseplayerfc-carpeta-futbol--3-negra_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5bfc328d674e4b7a88fac0e18412cde8b9655f5b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/65da2e019ae03816dd9213bc041345f23dfd655b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/858b10d976dec1c5fed5fa09a0d0fe20809ab5d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ea6e15b5d908e816f623330a2bd6b2942713f41-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fdd82cae83d70983aab1da2947208a6b5d50f0e8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

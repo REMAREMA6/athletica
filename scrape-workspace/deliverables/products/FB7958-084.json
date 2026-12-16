@@ -34,22 +34,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7958-084_mallas-cortas-color-gris-nike-pro-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7958-084_mallas-cortas-color-gris-nike-pro-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7f9527f08f24196b7bc917fd76f49bfd7b8b53f3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7f9527f08f24196b7bc917fd76f49bfd7b8b53f3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7958-084_licras-cortas-gris-nike-pro-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7958-084_calentadores-nike-pro-dri-fit-color-gris_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7958-084_mallas-cortas-nike-pro-dri-fit-gris_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7958-084_calentadores-color-gris-nike-pro-dri-fit_5_lateral-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7958-084_mallas-cortas-gris-nike-pro-dri-fit_6_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eaf4412168db7ef32afa1e2b82158f7da5de41f8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f114dd55bc13f9a21196ba8d9e22b409cf3cce5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/215b919789af8b47c94b603224b061506f7417fa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63a96d741a896b8ece166d33ee93102f446ee2a9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d24c2d4eb88dc17222adb6494679ea192d835be2-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7958-084_mallas-cortas-color-gris-nike-pro-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7958-084_licras-cortas-gris-nike-pro-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7958-084_calentadores-nike-pro-dri-fit-color-gris_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7958-084_mallas-cortas-nike-pro-dri-fit-gris_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7958-084_calentadores-color-gris-nike-pro-dri-fit_5_lateral-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7958-084_mallas-cortas-gris-nike-pro-dri-fit_6_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7f9527f08f24196b7bc917fd76f49bfd7b8b53f3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eaf4412168db7ef32afa1e2b82158f7da5de41f8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f114dd55bc13f9a21196ba8d9e22b409cf3cce5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/215b919789af8b47c94b603224b061506f7417fa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63a96d741a896b8ece166d33ee93102f446ee2a9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d24c2d4eb88dc17222adb6494679ea192d835be2-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

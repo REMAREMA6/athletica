@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ0760-010_pantalon-largo-color-negro-nike-psg-x-jordan-entrenamiento-df-adv-strike-elite-ucl_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ0760-010_pantalon-largo-color-negro-nike-psg-x-jordan-entrenamiento-df-adv-strike-elite-ucl_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2829d2058dcc2eb9192ba94a73ab14c6bff00ed3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2829d2058dcc2eb9192ba94a73ab14c6bff00ed3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ0760-010_pantalon-chandal-negro-nike-psg-x-jordan-entrenamiento-df-adv-strike-elite-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ0760-010_pantalon-chandal-nike-psg-x-jordan-entrenamiento-df-adv-strike-elite-ucl-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ0760-010_pantalon-largo-nike-psg-x-jordan-entrenamiento-df-adv-strike-elite-ucl-negro_4_detalle-bolsillo-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2d8b96c3198b8e025b49071f699cf6187a759aeb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d9b02cd283eea0ce36a7b1c3fa25756aea3d7ecf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ca92cd3b947b837d92fe6b0f0ad6ed3006ba532-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ0760-010_pantalon-largo-color-negro-nike-psg-x-jordan-entrenamiento-df-adv-strike-elite-ucl_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ0760-010_pantalon-chandal-negro-nike-psg-x-jordan-entrenamiento-df-adv-strike-elite-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ0760-010_pantalon-chandal-nike-psg-x-jordan-entrenamiento-df-adv-strike-elite-ucl-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ0760-010_pantalon-largo-nike-psg-x-jordan-entrenamiento-df-adv-strike-elite-ucl-negro_4_detalle-bolsillo-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2829d2058dcc2eb9192ba94a73ab14c6bff00ed3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2d8b96c3198b8e025b49071f699cf6187a759aeb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d9b02cd283eea0ce36a7b1c3fa25756aea3d7ecf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ca92cd3b947b837d92fe6b0f0ad6ed3006ba532-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

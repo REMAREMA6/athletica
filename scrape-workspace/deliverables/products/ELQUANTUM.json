@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELQUANTUM_guantes-de-portero-color-azul-elite-quantum_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELQUANTUM_guantes-de-portero-color-azul-elite-quantum_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/61c20917cf910dba9c52052718b38f15d4db0280-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/61c20917cf910dba9c52052718b38f15d4db0280-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELQUANTUM_guantes-portero-azules-elite-quantum_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELQUANTUM_guantes-de-arquero-elite-quantum-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELQUANTUM_guantes-de-futbol-elite-quantum-azules_4_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/56ce665db3fbcfea3e67dbdf35d16fd228c0eae4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d56e41a7bff1b0ed2786adab7382d9fe83349992-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af2af4f140b9c72a23ab75926cfd4618444260e4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELQUANTUM_guantes-de-portero-color-azul-elite-quantum_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELQUANTUM_guantes-portero-azules-elite-quantum_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELQUANTUM_guantes-de-arquero-elite-quantum-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELQUANTUM_guantes-de-futbol-elite-quantum-azules_4_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61c20917cf910dba9c52052718b38f15d4db0280-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/56ce665db3fbcfea3e67dbdf35d16fd228c0eae4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d56e41a7bff1b0ed2786adab7382d9fe83349992-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af2af4f140b9c72a23ab75926cfd4618444260e4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

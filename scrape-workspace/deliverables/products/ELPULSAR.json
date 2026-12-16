@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELPULSAR_guantes-portero-futbol-con-proteccion-en-los-dedos-color-blanco-elite-sport-pulsar_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELPULSAR_guantes-portero-futbol-con-proteccion-en-los-dedos-color-blanco-elite-sport-pulsar_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/08090f2c5c6bb10ae7e708edb4cf9df5a2c78912-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/08090f2c5c6bb10ae7e708edb4cf9df5a2c78912-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELPULSAR_guantes-portero-con-proteccion-blancos-elite-sport-pulsar_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELPULSAR_guantes-con-ferulas-elite-sport-pulsar-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELPULSAR_guantes-de-arquero-con-ferula-elite-sport-pulsar-blancos_4_detalle-cierre-en-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2b3796a96fbb26868d63876992d49a248e91fe28-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a0b4ae9c5faca75d573a07e3fb0764fc3fd06a12-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8c61eb216ba06cabea5f586bd32a8498aabebbb-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELPULSAR_guantes-portero-futbol-con-proteccion-en-los-dedos-color-blanco-elite-sport-pulsar_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELPULSAR_guantes-portero-con-proteccion-blancos-elite-sport-pulsar_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELPULSAR_guantes-con-ferulas-elite-sport-pulsar-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELPULSAR_guantes-de-arquero-con-ferula-elite-sport-pulsar-blancos_4_detalle-cierre-en-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/08090f2c5c6bb10ae7e708edb4cf9df5a2c78912-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2b3796a96fbb26868d63876992d49a248e91fe28-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a0b4ae9c5faca75d573a07e3fb0764fc3fd06a12-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8c61eb216ba06cabea5f586bd32a8498aabebbb-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

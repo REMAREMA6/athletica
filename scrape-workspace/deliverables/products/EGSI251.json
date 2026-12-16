@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGSI251_guantes-de-portero-color-azul-rinat-egotiko-x-as-jr_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGSI251_guantes-de-portero-color-azul-rinat-egotiko-x-as-jr_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/44035e1b57f9f87e19fa741daa9e91ac27500e3d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/44035e1b57f9f87e19fa741daa9e91ac27500e3d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGSI251_guantes-portero-azul-claro-rinat-egotiko-x-as-jr_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGSI251_guantes-de-arquero-rinat-egotiko-x-as-jr-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGSI251_guantes-de-futbol-rinat-egotiko-x-as-jr-azul-claro_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGSI251_guantes-guardameta-color-azul-rinat-egotiko-x-as-jr_5_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGSI251_guantes-de-portero-azul-claro-rinat-egotiko-x-as-jr_6_detalle-cierre-muneca-interior.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35e0852008a1279ba15829cde32221804c236e94-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a08b766477149f26bb1ed15296556d1c8a651e75-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/691ad030d1648f8a1e4b61bd52d1fd9d1c313a6f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71d8e5d2e497da9f9737a86db5b64985e0000f68-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d93183a99a0617d8c475788aab3aec0350fa916c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGSI251_guantes-de-portero-color-azul-rinat-egotiko-x-as-jr_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGSI251_guantes-portero-azul-claro-rinat-egotiko-x-as-jr_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGSI251_guantes-de-arquero-rinat-egotiko-x-as-jr-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGSI251_guantes-de-futbol-rinat-egotiko-x-as-jr-azul-claro_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGSI251_guantes-guardameta-color-azul-rinat-egotiko-x-as-jr_5_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGSI251_guantes-de-portero-azul-claro-rinat-egotiko-x-as-jr_6_detalle-cierre-muneca-interior.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/44035e1b57f9f87e19fa741daa9e91ac27500e3d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35e0852008a1279ba15829cde32221804c236e94-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a08b766477149f26bb1ed15296556d1c8a651e75-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/691ad030d1648f8a1e4b61bd52d1fd9d1c313a6f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71d8e5d2e497da9f9737a86db5b64985e0000f68-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d93183a99a0617d8c475788aab3aec0350fa916c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

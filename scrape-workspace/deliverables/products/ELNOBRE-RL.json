@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELNOBRE-RL_guantes-de-portero-color-blanco-elite-nobre-real_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELNOBRE-RL_guantes-de-portero-color-blanco-elite-nobre-real_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b97384615e6079115675b70489a85d016731af66-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b97384615e6079115675b70489a85d016731af66-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELNOBRE-RL_guantes-portero-blancos-elite-nobre-real_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELNOBRE-RL_guantes-de-arquero-elite-nobre-real-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELNOBRE-RL_guantes-de-futbol-elite-nobre-real-blancos_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db8a277b1d49a9f85aadbc7f86fccc3bf8fa8b35-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af88d22cfa1199d5d03ea7ba5b63950ffa4b7ac4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c537dfcc83055980909737bd82b6dcbc239a7b3-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELNOBRE-RL_guantes-de-portero-color-blanco-elite-nobre-real_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELNOBRE-RL_guantes-portero-blancos-elite-nobre-real_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELNOBRE-RL_guantes-de-arquero-elite-nobre-real-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELNOBRE-RL_guantes-de-futbol-elite-nobre-real-blancos_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b97384615e6079115675b70489a85d016731af66-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db8a277b1d49a9f85aadbc7f86fccc3bf8fa8b35-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af88d22cfa1199d5d03ea7ba5b63950ffa4b7ac4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c537dfcc83055980909737bd82b6dcbc239a7b3-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

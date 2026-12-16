@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/e/d/ed1757_imagen-del-lanyard-adidas-performance-2021-negro_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/e/d/ed1757_imagen-del-lanyard-adidas-performance-2021-negro_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/de645ff31002c28546e9727cd5669abe8378f0f8-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/de645ff31002c28546e9727cd5669abe8378f0f8-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/e/d/ed1757_imagen-del-lanyard-adidas-performance-2021-negro_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/e/d/ed1757_imagen-del-lanyard-adidas-performance-2021-negro_3_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/567ef2e3848ef2f2712da8fdb20ee7c74bcfb759-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a5748577883f40c8850b1858cb79ddb2f81dfe9-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/e/d/ed1757_imagen-del-lanyard-adidas-performance-2021-negro_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/e/d/ed1757_imagen-del-lanyard-adidas-performance-2021-negro_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/e/d/ed1757_imagen-del-lanyard-adidas-performance-2021-negro_3_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/de645ff31002c28546e9727cd5669abe8378f0f8-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/567ef2e3848ef2f2712da8fdb20ee7c74bcfb759-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a5748577883f40c8850b1858cb79ddb2f81dfe9-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

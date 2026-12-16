@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGXA133_guantes-de-portero-color-negro-y-naranja-rinat-egotiko-x-pro_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGXA133_guantes-de-portero-color-negro-y-naranja-rinat-egotiko-x-pro_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3dcdc10dc4a7d63f3d0fb9709babec2f086f06a1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3dcdc10dc4a7d63f3d0fb9709babec2f086f06a1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGXA133_guantes-portero-negros--naranjas-rinat-egotiko-x-pro_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGXA133_guantes-de-arquero-rinat-egotiko-x-pro-color-negro-y-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGXA133_guantes-de-futbol-rinat-egotiko-x-pro-negros--naranjas_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGXA133_guantes-guardameta-color-negro-y-naranja-rinat-egotiko-x-pro_5_detalle-cierre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGXA133_guantes-de-portero-negros--naranjas-rinat-egotiko-x-pro_6_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f5394cbc9b176ee53a7a0ac9680e02b6023c558d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2af739515fb4aa39c40e858638e5b36561ecc80b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e77a18ef053dead1e8efca0eef3176ef33f455ba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9c902d3e0c703391edfdfcbe945452f4b134a12-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9c902d3e0c703391edfdfcbe945452f4b134a12-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGXA133_guantes-de-portero-color-negro-y-naranja-rinat-egotiko-x-pro_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGXA133_guantes-portero-negros--naranjas-rinat-egotiko-x-pro_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGXA133_guantes-de-arquero-rinat-egotiko-x-pro-color-negro-y-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGXA133_guantes-de-futbol-rinat-egotiko-x-pro-negros--naranjas_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGXA133_guantes-guardameta-color-negro-y-naranja-rinat-egotiko-x-pro_5_detalle-cierre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/G/EGXA133_guantes-de-portero-negros--naranjas-rinat-egotiko-x-pro_6_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3dcdc10dc4a7d63f3d0fb9709babec2f086f06a1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f5394cbc9b176ee53a7a0ac9680e02b6023c558d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2af739515fb4aa39c40e858638e5b36561ecc80b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e77a18ef053dead1e8efca0eef3176ef33f455ba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9c902d3e0c703391edfdfcbe945452f4b134a12-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9c902d3e0c703391edfdfcbe945452f4b134a12-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

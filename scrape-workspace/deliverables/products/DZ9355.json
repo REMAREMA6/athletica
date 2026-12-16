@@ -34,14 +34,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ9355_imagen-del-pack-3-de-calcetines-adidas-blanco-negro-gris_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ9355_imagen-del-pack-3-de-calcetines-adidas-blanco-negro-gris_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fd56d3272fbfc18298e9a289577d77b8e7e31707-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fd56d3272fbfc18298e9a289577d77b8e7e31707-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ9355_imagen-del-pack-3-de-calcetines-adidas-blanco-negro-gris_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf9a4eaf4498f26859b75da97cff80336888ead1-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ9355_imagen-del-pack-3-de-calcetines-adidas-blanco-negro-gris_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ9355_imagen-del-pack-3-de-calcetines-adidas-blanco-negro-gris_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fd56d3272fbfc18298e9a289577d77b8e7e31707-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf9a4eaf4498f26859b75da97cff80336888ead1-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

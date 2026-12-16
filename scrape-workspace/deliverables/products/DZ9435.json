@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/d/z/dz9435_imagen-del-pack-de-calcetines-3-adidas-light-ankle-3ppp-blanco_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/d/z/dz9435_imagen-del-pack-de-calcetines-3-adidas-light-ankle-3ppp-blanco_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/357a9b01718c03ac6f6e0a60894c151311b23ca5-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/357a9b01718c03ac6f6e0a60894c151311b23ca5-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/d/z/dz9435_imagen-del-pack-de-calcetines-3-adidas-light-ankle-3ppp-blanco_hover_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ9435_calcetines-tobilleros-adidas-3-pares-finos-color-blanco_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/43268c09a4c603a031c57d4e1c174bd4ae7fe371-400x400.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c061217fbba47c3264b44063fba5204956a4c3ea-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/d/z/dz9435_imagen-del-pack-de-calcetines-3-adidas-light-ankle-3ppp-blanco_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/d/z/dz9435_imagen-del-pack-de-calcetines-3-adidas-light-ankle-3ppp-blanco_hover_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ9435_calcetines-tobilleros-adidas-3-pares-finos-color-blanco_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/357a9b01718c03ac6f6e0a60894c151311b23ca5-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/43268c09a4c603a031c57d4e1c174bd4ae7fe371-400x400.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c061217fbba47c3264b44063fba5204956a4c3ea-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

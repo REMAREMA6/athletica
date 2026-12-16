@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/D/FD3130-011_pantalon-corto-color-negro-nike-nino-academy-23-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/D/FD3130-011_pantalon-corto-color-negro-nike-nino-academy-23-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3a41c9fc9ec03c009f00f2428b34ed6c10d2e1d1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3a41c9fc9ec03c009f00f2428b34ed6c10d2e1d1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/D/FD3130-011_short-negro-nike-nino-academy-23-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/D/FD3130-011_pantalon-corto-nike-nino-academy-23-dri-fit-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/D/FD3130-011_short-nike-nino-academy-23-dri-fit-negro_4_detalle-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fe5f67ce53f79a76e1f39d52dec5483aee749b1a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c1f658700fe3fdfdcae1cf2d653a2fd7373ae34a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dace033ef069112c12e9c955403681342ed27369-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/D/FD3130-011_pantalon-corto-color-negro-nike-nino-academy-23-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/D/FD3130-011_short-negro-nike-nino-academy-23-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/D/FD3130-011_pantalon-corto-nike-nino-academy-23-dri-fit-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/D/FD3130-011_short-nike-nino-academy-23-dri-fit-negro_4_detalle-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3a41c9fc9ec03c009f00f2428b34ed6c10d2e1d1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fe5f67ce53f79a76e1f39d52dec5483aee749b1a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c1f658700fe3fdfdcae1cf2d653a2fd7373ae34a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dace033ef069112c12e9c955403681342ed27369-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

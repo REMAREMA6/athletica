@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7932-100_camiseta-color-blanco-nike-pro-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7932-100_camiseta-color-blanco-nike-pro-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5163073144ce8dd34dbbdc0b9329004b0ceee8ec-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5163073144ce8dd34dbbdc0b9329004b0ceee8ec-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7932-100_camiseta-blanca-nike-pro-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7932-100_camiseta-nike-pro-dri-fit-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7932-100_camiseta-nike-pro-dri-fit-blanca_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bb2e98ff99385bc6ce8c6f4b21967331bfec94f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fcef40023f73a944c5b0e22c62498b74564669de-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/156e681705cccc4ef2037b7f13406f5b724617ef-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7932-100_camiseta-color-blanco-nike-pro-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7932-100_camiseta-blanca-nike-pro-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7932-100_camiseta-nike-pro-dri-fit-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7932-100_camiseta-nike-pro-dri-fit-blanca_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5163073144ce8dd34dbbdc0b9329004b0ceee8ec-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bb2e98ff99385bc6ce8c6f4b21967331bfec94f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fcef40023f73a944c5b0e22c62498b74564669de-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/156e681705cccc4ef2037b7f13406f5b724617ef-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

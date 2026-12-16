@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELWARRIOR-WH_guantes-de-portero-color-blanco-elite-warrior-jr_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELWARRIOR-WH_guantes-de-portero-color-blanco-elite-warrior-jr_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c2474336411459fd603fc5be79f6013e158307fa-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c2474336411459fd603fc5be79f6013e158307fa-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELWARRIOR-WH_guantes-de-arquero-elite-warrior-jr-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELWARRIOR-WH_guantes-de-futbol-elite-warrior-jr-blancos_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELWARRIOR-WH_guantes-portero-blancos-elite-warrior-jr_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/000181c216e9769b5c8d27de000fec5732283bdd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/778759e4e9c6cecb7d7c62bbd0c966c7cdba6502-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/201903072807b971b5fa328d51117e5db1b2a77e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELWARRIOR-WH_guantes-de-portero-color-blanco-elite-warrior-jr_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELWARRIOR-WH_guantes-de-arquero-elite-warrior-jr-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELWARRIOR-WH_guantes-de-futbol-elite-warrior-jr-blancos_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELWARRIOR-WH_guantes-portero-blancos-elite-warrior-jr_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2474336411459fd603fc5be79f6013e158307fa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/000181c216e9769b5c8d27de000fec5732283bdd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/778759e4e9c6cecb7d7c62bbd0c966c7cdba6502-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/201903072807b971b5fa328d51117e5db1b2a77e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

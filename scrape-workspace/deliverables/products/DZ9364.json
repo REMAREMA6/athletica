@@ -34,14 +34,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ9364_imagen-de-los-calcetines-pack-3-adidas-negro-blanco-azul_1_derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ9364_imagen-de-los-calcetines-pack-3-adidas-negro-blanco-azul_1_derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cc75d8040c776e3a2e9008f64ab599c96f9c0273-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cc75d8040c776e3a2e9008f64ab599c96f9c0273-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ9364_imagen-de-los-calcetines-pack-3-adidas-negro-blanco-azul_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/74e602dce8a9de3c6c82d6e26a63e04e5e5deaaa-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ9364_imagen-de-los-calcetines-pack-3-adidas-negro-blanco-azul_1_derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ9364_imagen-de-los-calcetines-pack-3-adidas-negro-blanco-azul_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc75d8040c776e3a2e9008f64ab599c96f9c0273-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/74e602dce8a9de3c6c82d6e26a63e04e5e5deaaa-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

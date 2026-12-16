@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/3/F35542_imagen-de-las-chanclas-adidas-ADILETTE_AQUA-2021-azul_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/3/F35542_imagen-de-las-chanclas-adidas-ADILETTE_AQUA-2021-azul_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/86255d028dd1f644eae8c1b7ecd989558d08444d-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/86255d028dd1f644eae8c1b7ecd989558d08444d-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/3/F35542_imagen-de-las-chanclas-adidas-ADILETTE_AQUA-2021-azul_2_suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/3/F35542_imagen-de-las-chanclas-adidas-ADILETTE_AQUA-2021-azul_3_vista-superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/3/F35542_imagen-de-las-chanclas-adidas-ADILETTE_AQUA-2021-azul_4_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a4be20b2db5a09d2557dbbabb8b523b076e1ff83-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f6a43c3279b966dceac50977d9c28ded4d7fa2b-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/20724916a56359845f30a1b0c41350ea52969c0f-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/3/F35542_imagen-de-las-chanclas-adidas-ADILETTE_AQUA-2021-azul_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/3/F35542_imagen-de-las-chanclas-adidas-ADILETTE_AQUA-2021-azul_2_suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/3/F35542_imagen-de-las-chanclas-adidas-ADILETTE_AQUA-2021-azul_3_vista-superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/3/F35542_imagen-de-las-chanclas-adidas-ADILETTE_AQUA-2021-azul_4_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86255d028dd1f644eae8c1b7ecd989558d08444d-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a4be20b2db5a09d2557dbbabb8b523b076e1ff83-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f6a43c3279b966dceac50977d9c28ded4d7fa2b-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/20724916a56359845f30a1b0c41350ea52969c0f-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

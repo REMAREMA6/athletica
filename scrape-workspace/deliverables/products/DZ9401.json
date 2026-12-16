@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ9401_imagen-de-los-calcetines-pack-3-adidas-Low-Cut-Socks-blanco_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ9401_imagen-de-los-calcetines-pack-3-adidas-Low-Cut-Socks-blanco_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1b4844d659847e74e0bf749a7fef8af7be698e1f-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1b4844d659847e74e0bf749a7fef8af7be698e1f-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ9401_imagen-de-los-calcetines-pack-3-adidas-Low-Cut-Socks-blanco_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ9401_calcetines-invisibles-adidas-3-pares-finos-color-blanco_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d2c44c9dda74b86dd91034050676385b48dcf1c-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3aef562262b3ee560c10a2456b063e8d802177d4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ9401_imagen-de-los-calcetines-pack-3-adidas-Low-Cut-Socks-blanco_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ9401_imagen-de-los-calcetines-pack-3-adidas-Low-Cut-Socks-blanco_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Z/DZ9401_calcetines-invisibles-adidas-3-pares-finos-color-blanco_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b4844d659847e74e0bf749a7fef8af7be698e1f-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d2c44c9dda74b86dd91034050676385b48dcf1c-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3aef562262b3ee560c10a2456b063e8d802177d4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

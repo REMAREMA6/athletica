@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7932-084_camiseta-color-gris-nike-pro-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7932-084_camiseta-color-gris-nike-pro-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7b06882c6f2446f35728a54305e7e553af7c6786-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7b06882c6f2446f35728a54305e7e553af7c6786-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7932-084_camiseta-gris-nike-pro-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7932-084_camiseta-nike-pro-dri-fit-color-gris_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7932-084_camiseta-nike-pro-dri-fit-gris_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7932-084_camiseta-color-gris-nike-pro-dri-fit_5_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/766a225dd99c2c534cf2780c9fa5a0a8e762b4ca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b7b384023e953ca3b090e7cf574e20d31ae67d83-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/adab6b265628c0dffc3c2a1c0a1edff321f689a6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f465b40978ca6367bcb8f000b75e94d2b95bfb95-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7932-084_camiseta-color-gris-nike-pro-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7932-084_camiseta-gris-nike-pro-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7932-084_camiseta-nike-pro-dri-fit-color-gris_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7932-084_camiseta-nike-pro-dri-fit-gris_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FB7932-084_camiseta-color-gris-nike-pro-dri-fit_5_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b06882c6f2446f35728a54305e7e553af7c6786-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/766a225dd99c2c534cf2780c9fa5a0a8e762b4ca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b7b384023e953ca3b090e7cf574e20d31ae67d83-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/adab6b265628c0dffc3c2a1c0a1edff321f689a6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f465b40978ca6367bcb8f000b75e94d2b95bfb95-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

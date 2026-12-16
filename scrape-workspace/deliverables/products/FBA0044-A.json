@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FBA0044-A_silbato-color-amarillo-wiseplayerfc-silbato_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FBA0044-A_silbato-color-amarillo-wiseplayerfc-silbato_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b07b7d3bfa5e02f8c009c751bd1c5e0c7da0deda-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b07b7d3bfa5e02f8c009c751bd1c5e0c7da0deda-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FBA0044-A_pito-amarillo-wiseplayerfc-silbato_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FBA0044-A_silbato-wiseplayerfc-silbato-color-amarillo_3_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FBA0044-A_pito-wiseplayerfc-silbato-amarillo_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2bd426af5362cf1255e6f51d8d32b043672c833b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0fc501fdb789679ec8a267b65424c9662f59fb2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/02d704c94415bd2bd57ef5fb58d77df2f82d0e10-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FBA0044-A_silbato-color-amarillo-wiseplayerfc-silbato_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FBA0044-A_pito-amarillo-wiseplayerfc-silbato_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FBA0044-A_silbato-wiseplayerfc-silbato-color-amarillo_3_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/B/FBA0044-A_pito-wiseplayerfc-silbato-amarillo_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b07b7d3bfa5e02f8c009c751bd1c5e0c7da0deda-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2bd426af5362cf1255e6f51d8d32b043672c833b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0fc501fdb789679ec8a267b65424c9662f59fb2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/02d704c94415bd2bd57ef5fb58d77df2f82d0e10-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELSPCSUPREF_guantes-de-portero-color-blanco-elite-supreme-fn_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELSPCSUPREF_guantes-de-portero-color-blanco-elite-supreme-fn_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b7c0404fda07f665d6af4241d3f0809dd1e3555d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b7c0404fda07f665d6af4241d3f0809dd1e3555d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELSPCSUPREF_guantes-portero-blancos-elite-supreme-fn_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELSPCSUPREF_guantes-de-arquero-elite-supreme-fn-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELSPCSUPREF_guantes-de-futbol-elite-supreme-fn-blancos_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/50631d96c678c0d3162bf1ecc549f708538e80e5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/60d11d6eaebbb501d89b0f101a8b1754796cf41f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e1408bb90e6ea17d8dad11984fe3b8e462eb1ab7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELSPCSUPREF_guantes-de-portero-color-blanco-elite-supreme-fn_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELSPCSUPREF_guantes-portero-blancos-elite-supreme-fn_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELSPCSUPREF_guantes-de-arquero-elite-supreme-fn-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/E/L/ELSPCSUPREF_guantes-de-futbol-elite-supreme-fn-blancos_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b7c0404fda07f665d6af4241d3f0809dd1e3555d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/50631d96c678c0d3162bf1ecc549f708538e80e5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/60d11d6eaebbb501d89b0f101a8b1754796cf41f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e1408bb90e6ea17d8dad11984fe3b8e462eb1ab7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

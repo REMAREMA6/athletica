@@ -4,8 +4,8 @@
   "name": "Uhlsport Offense 23 Goalkeeper Set",
   "model": "",
   "brand": "Uhlsport",
-  "category": "",
-  "category_slug": "",
+  "category": "Kits",
+  "category_slug": "kits",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red",
@@ -92,7 +92,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/100520403-a"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "kits",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "Kit",

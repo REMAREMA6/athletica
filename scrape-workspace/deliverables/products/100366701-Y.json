@@ -4,8 +4,8 @@
   "name": "Uhlsport Kids Reaction Goalkeeper Set",
   "model": "",
   "brand": "Uhlsport",
-  "category": "",
-  "category_slug": "",
+  "category": "Kits",
+  "category_slug": "kits",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/100366701-y"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "kits",
     "confidence": "high",
     "rule": "name contains 'goalkeeper'",
     "root_model": "Kit",

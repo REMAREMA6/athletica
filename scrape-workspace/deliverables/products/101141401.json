@@ -4,8 +4,8 @@
   "name": "Uhlsport FangMaschine Absolutgrip HN Fit Goalkeeper Gloves",
   "model": "",
   "brand": "Uhlsport",
-  "category": "",
-  "category_slug": "",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red",
@@ -100,7 +100,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/101141401"
   },
   "classification": {
-    "category": "accessories",
+    "category": "goalkeeper-gloves",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "FangMaschine",

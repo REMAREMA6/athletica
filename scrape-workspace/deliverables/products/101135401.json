@@ -4,8 +4,8 @@
   "name": "Uhlsport Soft HN Comp Goalkeeper Gloves",
   "model": "",
   "brand": "Uhlsport",
-  "category": "",
-  "category_slug": "",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -94,7 +94,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/101135401"
   },
   "classification": {
-    "category": "accessories",
+    "category": "goalkeeper-gloves",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Soft",

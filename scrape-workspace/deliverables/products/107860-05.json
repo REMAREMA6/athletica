@@ -4,8 +4,8 @@
   "name": "Puma Pressing IV TT",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black / Yellow",
@@ -112,7 +112,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/107860-05"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "medium",
     "rule": "source fallback 'botas'",
     "root_model": "Pressing",

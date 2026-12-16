@@ -4,8 +4,8 @@
   "name": "Puma Future 7 Match IT",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -112,7 +112,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/107936-01"
   },
   "classification": {
-    "category": "boots",
+    "category": "indoor-shoes",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Future",

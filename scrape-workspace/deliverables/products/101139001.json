@@ -4,8 +4,8 @@
   "name": "Uhlsport Soft Resist+ Goalkeeper Gloves",
   "model": "",
   "brand": "Uhlsport",
-  "category": "",
-  "category_slug": "",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Orange / Black",
@@ -98,7 +98,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/101139001"
   },
   "classification": {
-    "category": "accessories",
+    "category": "goalkeeper-gloves",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Soft",

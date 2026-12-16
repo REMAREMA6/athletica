@@ -4,8 +4,8 @@
   "name": "Uhlsport Guard Stay Shin Guard Straps",
   "model": "",
   "brand": "Uhlsport",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -76,7 +76,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/1006963050001"
   },
   "classification": {
-    "category": "shin-guards",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'espinillera'",
     "root_model": "Cinta",

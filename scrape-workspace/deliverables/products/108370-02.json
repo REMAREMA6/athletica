@@ -4,8 +4,8 @@
   "name": "Puma Future 8 Match TT Turf Boots",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -106,7 +106,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/108370-02"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Future",

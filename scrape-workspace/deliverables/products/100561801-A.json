@@ -4,8 +4,8 @@
   "name": "Uhlsport Anatomic Kevlar Goalkeeper Pants",
   "model": "",
   "brand": "Uhlsport",
-  "category": "",
-  "category_slug": "",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -92,7 +92,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/100561801-a"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "Goalkeeper",

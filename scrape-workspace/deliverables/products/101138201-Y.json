@@ -4,8 +4,8 @@
   "name": "Uhlsport Kids Cybertec Soft Flex Frame Goalkeeper Gloves",
   "model": "",
   "brand": "Uhlsport",
-  "category": "",
-  "category_slug": "",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue / White",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/101138201-y"
   },
   "classification": {
-    "category": "accessories",
+    "category": "goalkeeper-gloves",
     "confidence": "medium",
     "rule": "source fallback 'ofertas'",
     "root_model": "Cybertec",

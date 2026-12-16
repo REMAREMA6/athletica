@@ -18,7 +18,7 @@ export function AudienceTabs() {
   const kids = useKids();
   const tab = (on: boolean) => `focus-ring rounded-full px-3.5 py-1 text-xs font-bold uppercase tracking-wide transition ${on ? "bg-lime text-black" : "text-neutral-400 hover:text-white"}`;
   return (
-    <div className="hidden items-center rounded-full border border-line bg-panel p-0.5 sm:flex">
+    <div className="flex items-center rounded-full border border-line bg-panel p-0.5">
       <Link href="/" className={tab(!kids)}>Adults</Link>
       <Link href="/kids" className={tab(kids)}>Kids</Link>
     </div>

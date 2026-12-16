@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX4610-100_espinilleras-con-tobillera-color-blanco-nike-charge-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX4610-100_espinilleras-con-tobillera-color-blanco-nike-charge-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/dcf54aa6394ec102b829cda9e685a796a585fdb6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/dcf54aa6394ec102b829cda9e685a796a585fdb6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX4610-100_canilleras-con-tobillera-blancas-nike-charge-nino_2_detalle-perfil-e-interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX4610-100_espinilleras-con-tobillera-nike-charge-nino-color-blanco_3_detalle-colocacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX4610-100_canilleras-con-tobillera-nike-charge-nino-blancas_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ddf30be64c184c55a40b735a40d7e26cf63aacbd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f911856f4703ed9ef8dd7610bc84387c029bd17a-300x300.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/482bf7d48ab1a105a14888a08f3dd62f92a3a4e5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX4610-100_espinilleras-con-tobillera-color-blanco-nike-charge-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX4610-100_canilleras-con-tobillera-blancas-nike-charge-nino_2_detalle-perfil-e-interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX4610-100_espinilleras-con-tobillera-nike-charge-nino-color-blanco_3_detalle-colocacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX4610-100_canilleras-con-tobillera-nike-charge-nino-blancas_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dcf54aa6394ec102b829cda9e685a796a585fdb6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ddf30be64c184c55a40b735a40d7e26cf63aacbd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f911856f4703ed9ef8dd7610bc84387c029bd17a-300x300.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/482bf7d48ab1a105a14888a08f3dd62f92a3a4e5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2750-325_camiseta-manga-larga-color-verde-nike-barcelona-nino-portero-2023-2024-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2750-325_camiseta-manga-larga-color-verde-nike-barcelona-nino-portero-2023-2024-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/feab8b2c6a7dbe2c4f306f82e0cc76c5c7a7c0ad-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/feab8b2c6a7dbe2c4f306f82e0cc76c5c7a7c0ad-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2750-325_camiseta-manga-larga-verde-nike-barcelona-nino-portero-2023-2024-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2750-325_camiseta-manga-larga-nike-barcelona-nino-portero-2023-2024-dri-fit-stadium-color-verde_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2750-325_camiseta-manga-larga-nike-barcelona-nino-portero-2023-2024-dri-fit-stadium-verde_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e3a363e9fe72fce8be9cc6c66c11d8e13d345667-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/39877644913ffa1dac0c363ca22796e1c32f3250-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a5a19aa22d1e493f497162dbef14829a22b4a94-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2750-325_camiseta-manga-larga-color-verde-nike-barcelona-nino-portero-2023-2024-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2750-325_camiseta-manga-larga-verde-nike-barcelona-nino-portero-2023-2024-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2750-325_camiseta-manga-larga-nike-barcelona-nino-portero-2023-2024-dri-fit-stadium-color-verde_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2750-325_camiseta-manga-larga-nike-barcelona-nino-portero-2023-2024-dri-fit-stadium-verde_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/feab8b2c6a7dbe2c4f306f82e0cc76c5c7a7c0ad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e3a363e9fe72fce8be9cc6c66c11d8e13d345667-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/39877644913ffa1dac0c363ca22796e1c32f3250-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a5a19aa22d1e493f497162dbef14829a22b4a94-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

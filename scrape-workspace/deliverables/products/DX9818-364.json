@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX9818-364_camiseta-color-verde-nike-3a-atletico-2023-2024-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX9818-364_camiseta-color-verde-nike-3a-atletico-2023-2024-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3e9120af26daf6076ab4d47d38564d5306d65882-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3e9120af26daf6076ab4d47d38564d5306d65882-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX9818-364_camiseta-verde-claro-nike-3a-atletico-2023-2024-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX9818-364_camiseta-nike-3a-atletico-2023-2024-dri-fit-stadium-color-verde_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX9818-364_camiseta-nike-3a-atletico-2023-2024-dri-fit-stadium-verde-claro_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX9818-364_camiseta-color-verde-nike-3a-atletico-2023-2024-dri-fit-stadium_5_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bfbe677c2a563d9af1518beea1b4c7c954ff8953-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81dde78bb99c83ebc7323a64aae3db2e556ae3f0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/031c22690e6ea18938b6787eef0ea40e3955fef2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/43a59eff534c3476940108c591c4f7fa7e8e3322-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX9818-364_camiseta-color-verde-nike-3a-atletico-2023-2024-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX9818-364_camiseta-verde-claro-nike-3a-atletico-2023-2024-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX9818-364_camiseta-nike-3a-atletico-2023-2024-dri-fit-stadium-color-verde_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX9818-364_camiseta-nike-3a-atletico-2023-2024-dri-fit-stadium-verde-claro_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX9818-364_camiseta-color-verde-nike-3a-atletico-2023-2024-dri-fit-stadium_5_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3e9120af26daf6076ab4d47d38564d5306d65882-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bfbe677c2a563d9af1518beea1b4c7c954ff8953-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81dde78bb99c83ebc7323a64aae3db2e556ae3f0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/031c22690e6ea18938b6787eef0ea40e3955fef2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/43a59eff534c3476940108c591c4f7fa7e8e3322-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

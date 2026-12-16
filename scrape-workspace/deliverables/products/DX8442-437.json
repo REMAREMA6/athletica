@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX8442-437_pantalon-largo-color-azul-marino-nike-barcelona-sportswear-tech-fleece_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX8442-437_pantalon-largo-color-azul-marino-nike-barcelona-sportswear-tech-fleece_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0541d7c3118e305934435a4cdc4b2ab44b889875-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0541d7c3118e305934435a4cdc4b2ab44b889875-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX8442-437_pantalon-chandal-azul-grisaceo-nike-barcelona-sportswear-tech-fleece_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX8442-437_pantalon-chandal-nike-barcelona-sportswear-tech-fleece-color-azul-marino_3_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c56c5189009569db930008155ee8f6ac79e3fc1c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1691fe6fb0059307f4611ffe1193c63b94b0466d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX8442-437_pantalon-largo-color-azul-marino-nike-barcelona-sportswear-tech-fleece_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX8442-437_pantalon-chandal-azul-grisaceo-nike-barcelona-sportswear-tech-fleece_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX8442-437_pantalon-chandal-nike-barcelona-sportswear-tech-fleece-color-azul-marino_3_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0541d7c3118e305934435a4cdc4b2ab44b889875-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c56c5189009569db930008155ee8f6ac79e3fc1c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1691fe6fb0059307f4611ffe1193c63b94b0466d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,14 +34,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX4207-010_camiseta-color-negro-nike-portugal-nino-player_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX4207-010_camiseta-color-negro-nike-portugal-nino-player_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b5d192bda627e182bbb0c0964989b914c485a4b0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b5d192bda627e182bbb0c0964989b914c485a4b0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX4207-010_camiseta-negra-nike-portugal-nino-player_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86d7cf7878554f451b0be01c41f5fd2b997cbc27-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX4207-010_camiseta-color-negro-nike-portugal-nino-player_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX4207-010_camiseta-negra-nike-portugal-nino-player_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b5d192bda627e182bbb0c0964989b914c485a4b0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86d7cf7878554f451b0be01c41f5fd2b997cbc27-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

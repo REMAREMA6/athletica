@@ -34,22 +34,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2719-100_pantalon-corto-color-blanco-nike-tottenham-2023-2024-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2719-100_pantalon-corto-color-blanco-nike-tottenham-2023-2024-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1a00283423008c733ff8245a0784952d2882c3a5-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1a00283423008c733ff8245a0784952d2882c3a5-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2719-100_short-blanco-nike-tottenham-2023-2024-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2719-100_pantalon-corto-nike-tottenham-2023-2024-dri-fit-stadium-color-blanco_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2719-100_short-nike-tottenham-2023-2024-dri-fit-stadium-blanco_4_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2719-100_pantalon-corto-color-blanco-nike-tottenham-2023-2024-dri-fit-stadium_5_detalle-acabados.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2719-100_pantalon-corto-blanco-nike-tottenham-2023-2024-dri-fit-stadium_6_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/08a6fb2d85f5637ef12f96cd5aa743256f5b52ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c8dd01a34bbed90239472c044f7d3d9fe88ee77e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6725232f5675a32197905e996090e19badb87055-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3b6d20218f79a3fae9df69bfc52162b80d62d931-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a0e80bd0c30c805cdaaad2a28758bfc83f0c158c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2719-100_pantalon-corto-color-blanco-nike-tottenham-2023-2024-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2719-100_short-blanco-nike-tottenham-2023-2024-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2719-100_pantalon-corto-nike-tottenham-2023-2024-dri-fit-stadium-color-blanco_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2719-100_short-nike-tottenham-2023-2024-dri-fit-stadium-blanco_4_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2719-100_pantalon-corto-color-blanco-nike-tottenham-2023-2024-dri-fit-stadium_5_detalle-acabados.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2719-100_pantalon-corto-blanco-nike-tottenham-2023-2024-dri-fit-stadium_6_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1a00283423008c733ff8245a0784952d2882c3a5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/08a6fb2d85f5637ef12f96cd5aa743256f5b52ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c8dd01a34bbed90239472c044f7d3d9fe88ee77e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6725232f5675a32197905e996090e19badb87055-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3b6d20218f79a3fae9df69bfc52162b80d62d931-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a0e80bd0c30c805cdaaad2a28758bfc83f0c158c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

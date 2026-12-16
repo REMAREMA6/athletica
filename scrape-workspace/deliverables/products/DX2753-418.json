@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2753-418_camiseta-color-azul-y-blanco-nike-2a-atletico-infantil-2023-2024-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2753-418_camiseta-color-azul-y-blanco-nike-2a-atletico-infantil-2023-2024-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/46ee9d0556eb81bf6ab3371d876e2247d740105c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/46ee9d0556eb81bf6ab3371d876e2247d740105c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2753-418_camiseta-azul--blanca-nike-2a-atletico-infantil-2023-2024-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2753-418_camiseta-nike-2a-atletico-infantil-2023-2024-dri-fit-stadium-azul--blanca_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2753-418_camiseta-nike-2a-atletico-infantil-2023-2024-dri-fit-stadium-color-azul-y-blanco_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d20908171f464fa3dd40bf072c2550756aff42f4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a42220ad7dd225f358d53d9413eddec6cd763e5b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/483a084345b7c5a3b7ab67949d7b711e426c0d7d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2753-418_camiseta-color-azul-y-blanco-nike-2a-atletico-infantil-2023-2024-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2753-418_camiseta-azul--blanca-nike-2a-atletico-infantil-2023-2024-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2753-418_camiseta-nike-2a-atletico-infantil-2023-2024-dri-fit-stadium-azul--blanca_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX2753-418_camiseta-nike-2a-atletico-infantil-2023-2024-dri-fit-stadium-color-azul-y-blanco_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/46ee9d0556eb81bf6ab3371d876e2247d740105c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d20908171f464fa3dd40bf072c2550756aff42f4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a42220ad7dd225f358d53d9413eddec6cd763e5b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/483a084345b7c5a3b7ab67949d7b711e426c0d7d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

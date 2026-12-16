@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/V/DV6246-819_mochila-color-naranja-nike-air-graphic_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/V/DV6246-819_mochila-color-naranja-nike-air-graphic_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a92b6557fb5ef034c30edc93f3d810b9bb2b417a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a92b6557fb5ef034c30edc93f3d810b9bb2b417a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/V/DV6246-819_mochila-naranja-nike-air-graphic_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/V/DV6246-819_mochila-nike-air-graphic-color-naranja_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/V/DV6246-819_mochila-nike-air-graphic-naranja_4_detalle-compartimento-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/V/DV6246-819_mochila-color-naranja-nike-air-graphic_5_detalle-cierre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/V/DV6246-819_mochila-naranja-nike-air-graphic_6_usabilidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e5311c9eb499a6e0d78c36fb472c82b93c3c8a8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df85b9b5bd6e905c39bf2aae53b285aff3322501-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7d2afda52a33e30918a1bf47844d8d306c41d125-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0dae04738bf7ac986ca9c0903b2c17f73d47a701-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/afd7ea682e8a8e0df43bc616f59b03c84b053a7a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/V/DV6246-819_mochila-color-naranja-nike-air-graphic_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/V/DV6246-819_mochila-naranja-nike-air-graphic_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/V/DV6246-819_mochila-nike-air-graphic-color-naranja_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/V/DV6246-819_mochila-nike-air-graphic-naranja_4_detalle-compartimento-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/V/DV6246-819_mochila-color-naranja-nike-air-graphic_5_detalle-cierre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/V/DV6246-819_mochila-naranja-nike-air-graphic_6_usabilidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a92b6557fb5ef034c30edc93f3d810b9bb2b417a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e5311c9eb499a6e0d78c36fb472c82b93c3c8a8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df85b9b5bd6e905c39bf2aae53b285aff3322501-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7d2afda52a33e30918a1bf47844d8d306c41d125-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0dae04738bf7ac986ca9c0903b2c17f73d47a701-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/afd7ea682e8a8e0df43bc616f59b03c84b053a7a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/V/DV5435-325_gorro-color-z-verde-oscuro-nike-sportswear-beanie-fisherman_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/V/DV5435-325_gorro-color-z-verde-oscuro-nike-sportswear-beanie-fisherman_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b3d04bcdbac9cef14c5dca4eff6326483381c8f9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b3d04bcdbac9cef14c5dca4eff6326483381c8f9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/V/DV5435-325_gorro-verde-oscuro-nike-sportswear-beanie-fisherman_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/V/DV5435-325_gorro-nike-sportswear-beanie-fisherman-color-z-verde-oscuro_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/V/DV5435-325_gorro-nike-sportswear-beanie-fisherman-verde-oscuro_4_aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b0968bac71ac0efdb9382277717e0f06181513a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/508fd895235efe6e0309e63baae7669b280ebf92-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7e2e3655cc18a40b09aa97ce2e137ef76fa754df-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/V/DV5435-325_gorro-color-z-verde-oscuro-nike-sportswear-beanie-fisherman_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/V/DV5435-325_gorro-verde-oscuro-nike-sportswear-beanie-fisherman_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/V/DV5435-325_gorro-nike-sportswear-beanie-fisherman-color-z-verde-oscuro_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/V/DV5435-325_gorro-nike-sportswear-beanie-fisherman-verde-oscuro_4_aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b3d04bcdbac9cef14c5dca4eff6326483381c8f9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b0968bac71ac0efdb9382277717e0f06181513a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/508fd895235efe6e0309e63baae7669b280ebf92-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7e2e3655cc18a40b09aa97ce2e137ef76fa754df-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

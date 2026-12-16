@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX3610-101_camiseta-color-blanco-nike-barcelona-pre-match-dri-fit-academy-pro_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX3610-101_camiseta-color-blanco-nike-barcelona-pre-match-dri-fit-academy-pro_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/71acc058d077d38eba80aa67d4260da7f0847f6b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/71acc058d077d38eba80aa67d4260da7f0847f6b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX3610-101_camiseta-blanca-nike-barcelona-pre-match-dri-fit-academy-pro_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX3610-101_camiseta-nike-barcelona-pre-match-dri-fit-academy-pro-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX3610-101_camiseta-nike-barcelona-pre-match-dri-fit-academy-pro-blanca_4_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX3610-101_camiseta-color-blanco-nike-barcelona-pre-match-dri-fit-academy-pro_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/afcd15009a2dccbd896756d76db57a78ecfe6bc0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a9c795d6b2e7deac7309ea210ab83912ac68962-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/05c7ed175b4062243efc68ef1d3045c821f04839-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5c6cb5176d67dc21dc378ad2e439ef6bce7e25e3-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX3610-101_camiseta-color-blanco-nike-barcelona-pre-match-dri-fit-academy-pro_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX3610-101_camiseta-blanca-nike-barcelona-pre-match-dri-fit-academy-pro_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX3610-101_camiseta-nike-barcelona-pre-match-dri-fit-academy-pro-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX3610-101_camiseta-nike-barcelona-pre-match-dri-fit-academy-pro-blanca_4_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/X/DX3610-101_camiseta-color-blanco-nike-barcelona-pre-match-dri-fit-academy-pro_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71acc058d077d38eba80aa67d4260da7f0847f6b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/afcd15009a2dccbd896756d76db57a78ecfe6bc0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a9c795d6b2e7deac7309ea210ab83912ac68962-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/05c7ed175b4062243efc68ef1d3045c821f04839-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5c6cb5176d67dc21dc378ad2e439ef6bce7e25e3-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

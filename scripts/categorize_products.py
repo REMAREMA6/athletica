@@ -59,11 +59,11 @@ def classify(item):
         except urllib.error.HTTPError as e:
             if e.code in (400, 401, 402, 403, 404):
                 print("FATAL", e.code, e.read(200), flush=True); os._exit(1)
-            busy += 1; time.sleep(min(300, 15 * 2 ** busy))
-        except (urllib.error.URLError, TimeoutError, OSError):
-            busy += 1; time.sleep(min(300, 15 * 2 ** busy))
+            print('    busy: HTTP', e.code, flush=True); busy += 1; time.sleep(min(300, 15 * 2 ** busy))
+        except (urllib.error.URLError, TimeoutError, OSError) as e:
+            print('    busy:', str(e)[:80], flush=True); busy += 1; time.sleep(min(300, 15 * 2 ** busy))
         except (ValueError, KeyError, IndexError, TypeError) as e:
-            bad += 1; err = str(e)[:80]
+            bad += 1; print('    bad reply:', str(e)[:100], flush=True)
     return None
 
 
@@ -87,7 +87,9 @@ for f in files[:COUNT]:
     item = {"brand": p.get("brand"), "name": p.get("name"), "slug": p.get("slug"),
             "spanish_shop_section": src.get("category"), "menu": sorted({m.get("root") for m in src.get("menu") or [] if m.get("root")}),
             "old_category": p.get("category") or None, "audience": p.get("audience")}
+    t0 = time.time()
     cat = classify(item)
+    print(f"  {name}: {item['name'][:45]!r} old={item['old_category']} -> {cat} ({time.time()-t0:.0f}s)", flush=True)
     if cat is None:
         failed.add(name); in_row += 1; print("  SKIPPED", name, flush=True)
         if in_row >= 5:

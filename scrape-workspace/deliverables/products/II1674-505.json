@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/i/i/ii1674-505_1.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/i/i/ii1674-505_1.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/012afc7ee0d7ff2924c8541aab42cb88b0ec21ce-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/012afc7ee0d7ff2924c8541aab42cb88b0ec21ce-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1674-505_camiseta-color-purpura-y-negro-nike-2a-barcelona-nino-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1674-505_camiseta-negra--purpura-nike-2a-barcelona-nino-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1674-505_camiseta-nike-2a-barcelona-nino-26-27-dri-fit-stadium-color-purpura-y-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1674-505_camiseta-color-purpura-y-negro-nike-2a-barcelona-nino-26-27-dri-fit-stadium_5_conjunto-general.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1674-505_camiseta-nike-2a-barcelona-nino-26-27-dri-fit-stadium-negra--purpura_4_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f93ffa7d87cec6dffbb15b800342a0dac17d3834-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c9b9441df019cb676ead29d5cb993394f1d5431d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5a7725520bcf4ad946bad73c7e5c4babb236ec56-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5158122380ad4ab7219aa2c3daa0091ded60e0ce-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/90bf414ac820145d887ef4996fba15863b19d9db-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/i/i/ii1674-505_1.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1674-505_camiseta-color-purpura-y-negro-nike-2a-barcelona-nino-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1674-505_camiseta-negra--purpura-nike-2a-barcelona-nino-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1674-505_camiseta-nike-2a-barcelona-nino-26-27-dri-fit-stadium-color-purpura-y-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1674-505_camiseta-color-purpura-y-negro-nike-2a-barcelona-nino-26-27-dri-fit-stadium_5_conjunto-general.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1674-505_camiseta-nike-2a-barcelona-nino-26-27-dri-fit-stadium-negra--purpura_4_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/012afc7ee0d7ff2924c8541aab42cb88b0ec21ce-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f93ffa7d87cec6dffbb15b800342a0dac17d3834-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c9b9441df019cb676ead29d5cb993394f1d5431d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5a7725520bcf4ad946bad73c7e5c4babb236ec56-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5158122380ad4ab7219aa2c3daa0091ded60e0ce-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/90bf414ac820145d887ef4996fba15863b19d9db-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

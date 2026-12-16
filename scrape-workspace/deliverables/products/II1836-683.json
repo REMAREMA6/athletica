@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1836-683_camiseta-color-azul-y-rojo-nike-barcelona-nino-match-26-27-aero-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1836-683_camiseta-color-azul-y-rojo-nike-barcelona-nino-match-26-27-aero-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d02b8b7fcfa72ea8cae3f4c21e68b370d1ba8245-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d02b8b7fcfa72ea8cae3f4c21e68b370d1ba8245-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1836-683_camiseta-azulgrana-nike-barcelona-nino-match-26-27-aero-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1836-683_camiseta-nike-barcelona-nino-match-26-27-aero-fit-color-azul-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1836-683_camiseta-nike-barcelona-nino-match-26-27-aero-fit-azulgrana_4_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1836-683_camiseta-color-azul-y-rojo-nike-barcelona-nino-match-26-27-aero-fit_5_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ae06244a615a12a65aebc459b8c9370bc730045-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1dc855064d20ba63546d0a60828eaf3a9a626618-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/548a963e750e143b2ea65660fbe1f8434071de8c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5b86bc3b93d16c796e579fa1f67edac51381402f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1836-683_camiseta-color-azul-y-rojo-nike-barcelona-nino-match-26-27-aero-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1836-683_camiseta-azulgrana-nike-barcelona-nino-match-26-27-aero-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1836-683_camiseta-nike-barcelona-nino-match-26-27-aero-fit-color-azul-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1836-683_camiseta-nike-barcelona-nino-match-26-27-aero-fit-azulgrana_4_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1836-683_camiseta-color-azul-y-rojo-nike-barcelona-nino-match-26-27-aero-fit_5_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d02b8b7fcfa72ea8cae3f4c21e68b370d1ba8245-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ae06244a615a12a65aebc459b8c9370bc730045-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1dc855064d20ba63546d0a60828eaf3a9a626618-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/548a963e750e143b2ea65660fbe1f8434071de8c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5b86bc3b93d16c796e579fa1f67edac51381402f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

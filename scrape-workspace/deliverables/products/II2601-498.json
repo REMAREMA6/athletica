@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2601-498_pantalon-corto-color-azul-nike-barcelona-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2601-498_pantalon-corto-color-azul-nike-barcelona-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d4cd1a5832844a9fcb112bb62fa5ba5256488716-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d4cd1a5832844a9fcb112bb62fa5ba5256488716-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2601-498_short-azul-marino-nike-barcelona-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2601-498_pantalon-corto-nike-barcelona-entrenamiento-dri-fit-strike-color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2601-498_short-nike-barcelona-entrenamiento-dri-fit-strike-azul-marino_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d7d0423741f74c856d798c7797a6ec9e13c664e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/22aee7b7e8913ede6694d8ed7cf892736be49998-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/98020b2809757ef129b7a79db2ccea75c870babc-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2601-498_pantalon-corto-color-azul-nike-barcelona-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2601-498_short-azul-marino-nike-barcelona-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2601-498_pantalon-corto-nike-barcelona-entrenamiento-dri-fit-strike-color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2601-498_short-nike-barcelona-entrenamiento-dri-fit-strike-azul-marino_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d4cd1a5832844a9fcb112bb62fa5ba5256488716-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d7d0423741f74c856d798c7797a6ec9e13c664e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/22aee7b7e8913ede6694d8ed7cf892736be49998-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/98020b2809757ef129b7a79db2ccea75c870babc-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

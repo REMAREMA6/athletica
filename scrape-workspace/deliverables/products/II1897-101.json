@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1897-101_camiseta-color-blanco-nike-tottenham-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1897-101_camiseta-color-blanco-nike-tottenham-26-27-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/74a2136fce991ad6b8bbb02cc40b5041b221e81f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/74a2136fce991ad6b8bbb02cc40b5041b221e81f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1897-101_camiseta-blanca-nike-tottenham-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1897-101_camiseta-nike-tottenham-26-27-dri-fit-stadium-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1897-101_camiseta-nike-tottenham-26-27-dri-fit-stadium-blanca_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/29c0b37e673279e3b26557c1f655a943a7ff0147-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7f6c86565c0902f34dead8aa9499bd5897ad9d0e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a9359d09459ad52f6c33821fd6bdd17173eba210-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1897-101_camiseta-color-blanco-nike-tottenham-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1897-101_camiseta-blanca-nike-tottenham-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1897-101_camiseta-nike-tottenham-26-27-dri-fit-stadium-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1897-101_camiseta-nike-tottenham-26-27-dri-fit-stadium-blanca_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/74a2136fce991ad6b8bbb02cc40b5041b221e81f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/29c0b37e673279e3b26557c1f655a943a7ff0147-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7f6c86565c0902f34dead8aa9499bd5897ad9d0e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a9359d09459ad52f6c33821fd6bdd17173eba210-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

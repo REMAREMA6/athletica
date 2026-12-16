@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7531-100-5_balon-de-futbol-color-blanco-nike-academy-t90-talla-5_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7531-100-5_balon-de-futbol-color-blanco-nike-academy-t90-talla-5_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0dc8810dbed7235a71164e6f39fa17a23b3ae182-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0dc8810dbed7235a71164e6f39fa17a23b3ae182-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7531-100-5_pelota-futbol-11-blanca-nike-academy-t90-talla-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7531-100-5_pelota-futbol-nike-academy-t90-talla-5-color-blanco_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7531-100-5_balon-de-futbol-11-nike-academy-t90-talla-5-blanca_4_detalle-textura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/758a0355b248c49d265a363e13364f3241e61b7f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8891f69e4bdbbd8baee6164f7276d5e73237d9a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1dccaa2a983795d881e50d8d7fae32f627bbacb0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7531-100-5_balon-de-futbol-color-blanco-nike-academy-t90-talla-5_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7531-100-5_pelota-futbol-11-blanca-nike-academy-t90-talla-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7531-100-5_pelota-futbol-nike-academy-t90-talla-5-color-blanco_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7531-100-5_balon-de-futbol-11-nike-academy-t90-talla-5-blanca_4_detalle-textura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0dc8810dbed7235a71164e6f39fa17a23b3ae182-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/758a0355b248c49d265a363e13364f3241e61b7f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8891f69e4bdbbd8baee6164f7276d5e73237d9a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1dccaa2a983795d881e50d8d7fae32f627bbacb0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

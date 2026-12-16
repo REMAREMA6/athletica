@@ -34,26 +34,26 @@
   "traction": "TF",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7286_botas-multitaco-color-azul-adidas-copa-gloro-ii-tf_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7286_botas-multitaco-color-azul-adidas-copa-gloro-ii-tf_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a27d308e0f497cd8ef8ef69d3cf7ff96f5a2cf4c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a27d308e0f497cd8ef8ef69d3cf7ff96f5a2cf4c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7286_multitaco-azules-adidas-copa-gloro-ii-tf_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7286_zapatillas-multitaco-adidas-copa-gloro-ii-tf-color-azul_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7286_botas-turf-adidas-copa-gloro-ii-tf-azules_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7286_botas-taco-turf-color-azul-adidas-copa-gloro-ii-tf_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7286_botas-multitaco-azules-adidas-copa-gloro-ii-tf_6_detalle-talon.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7286_multitaco-adidas-copa-gloro-ii-tf-color-azul_7_detalle-solapa.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7286_zapatillas-multitaco-adidas-copa-gloro-ii-tf-azules_8_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/022cc3bfbee1e52e859bf87383c357de92d68221-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a6a47d7adc71852e10c5103371e321b9f8a3f0a3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/051eea6ce8e52b196e165d4971c08072931cd369-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc56566dc8b288246fbc9d699e3f842184e15e32-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9260cdecfe17d83d39bf68a6242b4bc74b3722d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c10f25f07e8e827f624c82196a51e46bc12a2317-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b823c849188b999a45a4b0d5044e8a4242157dad-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7286_botas-multitaco-color-azul-adidas-copa-gloro-ii-tf_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7286_multitaco-azules-adidas-copa-gloro-ii-tf_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7286_zapatillas-multitaco-adidas-copa-gloro-ii-tf-color-azul_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7286_botas-turf-adidas-copa-gloro-ii-tf-azules_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7286_botas-taco-turf-color-azul-adidas-copa-gloro-ii-tf_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7286_botas-multitaco-azules-adidas-copa-gloro-ii-tf_6_detalle-talon.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7286_multitaco-adidas-copa-gloro-ii-tf-color-azul_7_detalle-solapa.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7286_zapatillas-multitaco-adidas-copa-gloro-ii-tf-azules_8_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a27d308e0f497cd8ef8ef69d3cf7ff96f5a2cf4c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/022cc3bfbee1e52e859bf87383c357de92d68221-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a6a47d7adc71852e10c5103371e321b9f8a3f0a3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/051eea6ce8e52b196e165d4971c08072931cd369-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc56566dc8b288246fbc9d699e3f842184e15e32-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9260cdecfe17d83d39bf68a6242b4bc74b3722d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c10f25f07e8e827f624c82196a51e46bc12a2317-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b823c849188b999a45a4b0d5044e8a4242157dad-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

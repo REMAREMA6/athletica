@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2031-010_pantalon-corto-color-negro-nike-2a-atletico-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2031-010_pantalon-corto-color-negro-nike-2a-atletico-26-27-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/91f160b419079393163bbe70dd7364024563c2ce-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/91f160b419079393163bbe70dd7364024563c2ce-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2031-010_short-negro-nike-2a-atletico-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2031-010_pantalon-corto-nike-2a-atletico-26-27-dri-fit-stadium-color-negro_3_detalle-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2031-010_short-nike-2a-atletico-26-27-dri-fit-stadium-negro_4_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/408c9626c8a9e426ecf9088c1c2b99f0d7642670-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3219fba9484225201b79454d09dec8b19c4a6fb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc564402a5320d04294976ceba94105a1bb23fa6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2031-010_pantalon-corto-color-negro-nike-2a-atletico-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2031-010_short-negro-nike-2a-atletico-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2031-010_pantalon-corto-nike-2a-atletico-26-27-dri-fit-stadium-color-negro_3_detalle-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2031-010_short-nike-2a-atletico-26-27-dri-fit-stadium-negro_4_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91f160b419079393163bbe70dd7364024563c2ce-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/408c9626c8a9e426ecf9088c1c2b99f0d7642670-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3219fba9484225201b79454d09dec8b19c4a6fb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc564402a5320d04294976ceba94105a1bb23fa6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

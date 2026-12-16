@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1801-498_pantalon-corto-color-azul-nike-barcelona-match-26-27-aero-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1801-498_pantalon-corto-color-azul-nike-barcelona-match-26-27-aero-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4b82757d8fe5b6dce421063dda4e6741f6da3f92-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4b82757d8fe5b6dce421063dda4e6741f6da3f92-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1801-498_short-azul-marino-nike-barcelona-match-26-27-aero-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1801-498_pantalon-corto-nike-barcelona-match-26-27-aero-fit-color-azul_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1801-498_short-nike-barcelona-match-26-27-aero-fit-azul-marino_4_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d23dbbdc1a10416fd18f3dc415d28b3028be9b55-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/788dab7f840e0241b813d9737f4de21ccfea76cb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c625120476e0af6632ea622a45f286ce971c511d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1801-498_pantalon-corto-color-azul-nike-barcelona-match-26-27-aero-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1801-498_short-azul-marino-nike-barcelona-match-26-27-aero-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1801-498_pantalon-corto-nike-barcelona-match-26-27-aero-fit-color-azul_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1801-498_short-nike-barcelona-match-26-27-aero-fit-azul-marino_4_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4b82757d8fe5b6dce421063dda4e6741f6da3f92-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d23dbbdc1a10416fd18f3dc415d28b3028be9b55-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/788dab7f840e0241b813d9737f4de21ccfea76cb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c625120476e0af6632ea622a45f286ce971c511d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

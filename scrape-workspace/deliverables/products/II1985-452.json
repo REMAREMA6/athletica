@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1985-452_pantalon-corto-color-azul-nike-chelsea-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1985-452_pantalon-corto-color-azul-nike-chelsea-26-27-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6c1fe7a403ed1ec6876613c752131ab7ce2207cf-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6c1fe7a403ed1ec6876613c752131ab7ce2207cf-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1985-452_pantalon-corto-nike-chelsea-26-27-dri-fit-stadium-color-azul_3_detalle-cintura-y-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1985-452_short-azul-nike-chelsea-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1985-452_pantalon-corto-color-azul-nike-chelsea-26-27-dri-fit-stadium_5_detalle-general.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1985-452_short-nike-chelsea-26-27-dri-fit-stadium-azul_4_detalle-uso.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0576327bedcd913d0c88ef8776ab9156404f9704-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a58179f0631b5940858673a91bd24150e366402-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c445e950b092ed708babf6f48a708fce31ad6d10-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35bc01b20da140ff796a109656b34907e12d5f53-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1985-452_pantalon-corto-color-azul-nike-chelsea-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1985-452_pantalon-corto-nike-chelsea-26-27-dri-fit-stadium-color-azul_3_detalle-cintura-y-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1985-452_short-azul-nike-chelsea-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1985-452_pantalon-corto-color-azul-nike-chelsea-26-27-dri-fit-stadium_5_detalle-general.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1985-452_short-nike-chelsea-26-27-dri-fit-stadium-azul_4_detalle-uso.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6c1fe7a403ed1ec6876613c752131ab7ce2207cf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0576327bedcd913d0c88ef8776ab9156404f9704-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a58179f0631b5940858673a91bd24150e366402-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c445e950b092ed708babf6f48a708fce31ad6d10-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35bc01b20da140ff796a109656b34907e12d5f53-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

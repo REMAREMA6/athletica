@@ -38,16 +38,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1695-011_camiseta-color-negro-nike-2a-atletico-nino-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1695-011_camiseta-color-negro-nike-2a-atletico-nino-26-27-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e7febca83532e880c161891c1df7655fdc1b8e81-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e7febca83532e880c161891c1df7655fdc1b8e81-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1695-011_camiseta-negra-nike-2a-atletico-nino-26-27-dri-fit-stadium_2_detalle-trasero.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1695-011_camiseta-nike-2a-atletico-nino-26-27-dri-fit-stadium-color-negro_3_detalle-general-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/caf50250bc89b411fa147a909932db3b596caee5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e6cbdde139804cd31f038b7e31400da6831c7f4a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1695-011_camiseta-color-negro-nike-2a-atletico-nino-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1695-011_camiseta-negra-nike-2a-atletico-nino-26-27-dri-fit-stadium_2_detalle-trasero.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1695-011_camiseta-nike-2a-atletico-nino-26-27-dri-fit-stadium-color-negro_3_detalle-general-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e7febca83532e880c161891c1df7655fdc1b8e81-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/caf50250bc89b411fa147a909932db3b596caee5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e6cbdde139804cd31f038b7e31400da6831c7f4a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

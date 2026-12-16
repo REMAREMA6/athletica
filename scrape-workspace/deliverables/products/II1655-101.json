@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1655-101_camiseta-color-rojo-y-blanco-nike-atletico-nino-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1655-101_camiseta-color-rojo-y-blanco-nike-atletico-nino-26-27-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/043b3bff0b8113639573b43a9275f264665d935c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/043b3bff0b8113639573b43a9275f264665d935c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1655-101_camiseta-roja--blanca-nike-atletico-nino-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1655-101_camiseta-nike-atletico-nino-26-27-dri-fit-stadium-color-rojo-y-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1655-101_camiseta-nike-atletico-nino-26-27-dri-fit-stadium-roja--blanca_4_detalle-manga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1655-101_camiseta-color-rojo-y-blanco-nike-atletico-nino-26-27-dri-fit-stadium_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2d670b03273580e388a88e49bf0f5a29c35e4d3d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c397b79261bb75c1f6d97e104915761b84148a2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a37c824f4f7a2a716d5b06f5e14f1dcff71e80b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a12fe5729aea3cf343473f6d7a73dbd189d5b70-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1655-101_camiseta-color-rojo-y-blanco-nike-atletico-nino-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1655-101_camiseta-roja--blanca-nike-atletico-nino-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1655-101_camiseta-nike-atletico-nino-26-27-dri-fit-stadium-color-rojo-y-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1655-101_camiseta-nike-atletico-nino-26-27-dri-fit-stadium-roja--blanca_4_detalle-manga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1655-101_camiseta-color-rojo-y-blanco-nike-atletico-nino-26-27-dri-fit-stadium_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/043b3bff0b8113639573b43a9275f264665d935c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2d670b03273580e388a88e49bf0f5a29c35e4d3d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c397b79261bb75c1f6d97e104915761b84148a2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a37c824f4f7a2a716d5b06f5e14f1dcff71e80b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a12fe5729aea3cf343473f6d7a73dbd189d5b70-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1523-505_camiseta-color-purpura-y-negro-nike-2a-barcelona-mujer-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1523-505_camiseta-color-purpura-y-negro-nike-2a-barcelona-mujer-26-27-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cf303c7a2c23f53908eff2fa0c93d4a8e58d9233-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cf303c7a2c23f53908eff2fa0c93d4a8e58d9233-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1523-505_camiseta-negra--purpura-nike-2a-barcelona-mujer-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1523-505_camiseta-nike-2a-barcelona-mujer-26-27-dri-fit-stadium-color-purpura-y-negro_3_detalle-cuello-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1523-505_camiseta-color-purpura-y-negro-nike-2a-barcelona-mujer-26-27-dri-fit-stadium_5_detalle-manga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1523-505_camiseta-nike-2a-barcelona-mujer-26-27-dri-fit-stadium-negra--purpura_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce16b15e8b63cbde5b1a75a8e9bf7e4096dbf205-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a7c76053f57fa476d65171523c809c680e4ab1b3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/299cc86573056dfc60ed703a89a1a0172411f730-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4cb88db3bb6d5b62224576e5f09725454c40024d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1523-505_camiseta-color-purpura-y-negro-nike-2a-barcelona-mujer-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1523-505_camiseta-negra--purpura-nike-2a-barcelona-mujer-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1523-505_camiseta-nike-2a-barcelona-mujer-26-27-dri-fit-stadium-color-purpura-y-negro_3_detalle-cuello-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1523-505_camiseta-color-purpura-y-negro-nike-2a-barcelona-mujer-26-27-dri-fit-stadium_5_detalle-manga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1523-505_camiseta-nike-2a-barcelona-mujer-26-27-dri-fit-stadium-negra--purpura_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf303c7a2c23f53908eff2fa0c93d4a8e58d9233-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce16b15e8b63cbde5b1a75a8e9bf7e4096dbf205-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a7c76053f57fa476d65171523c809c680e4ab1b3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/299cc86573056dfc60ed703a89a1a0172411f730-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4cb88db3bb6d5b62224576e5f09725454c40024d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

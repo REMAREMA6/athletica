@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1777-658_camiseta-color-rojo-nike-atletico-nino-pre-match-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1777-658_camiseta-color-rojo-nike-atletico-nino-pre-match-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/38dd8cc44aa10266b7abce48544cd83670695c1b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/38dd8cc44aa10266b7abce48544cd83670695c1b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1777-658_camiseta-roja-nike-atletico-nino-pre-match-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1777-658_camiseta-nike-atletico-nino-pre-match-dri-fit-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1777-658_camiseta-nike-atletico-nino-pre-match-dri-fit-roja_4_vista-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/559df399d8371daf8f629958377e61fa4e5e9a8a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b16345ead7ac1f24328b5bd115c7e7a358f9996e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e49e2897370ed5d6e5161593048821b1dced9902-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1777-658_camiseta-color-rojo-nike-atletico-nino-pre-match-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1777-658_camiseta-roja-nike-atletico-nino-pre-match-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1777-658_camiseta-nike-atletico-nino-pre-match-dri-fit-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1777-658_camiseta-nike-atletico-nino-pre-match-dri-fit-roja_4_vista-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/38dd8cc44aa10266b7abce48544cd83670695c1b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/559df399d8371daf8f629958377e61fa4e5e9a8a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b16345ead7ac1f24328b5bd115c7e7a358f9996e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e49e2897370ed5d6e5161593048821b1dced9902-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

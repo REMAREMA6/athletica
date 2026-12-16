@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1667-621_camiseta-color-rojo-nike-barcelona-pre-match-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1667-621_camiseta-color-rojo-nike-barcelona-pre-match-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1aedb57563c06d7e7f3e68a1e20262e1aeb18d80-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1aedb57563c06d7e7f3e68a1e20262e1aeb18d80-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1667-621_camiseta-granate-nike-barcelona-pre-match-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1667-621_camiseta-nike-barcelona-pre-match-dri-fit-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1667-621_camiseta-nike-barcelona-pre-match-dri-fit-granate_4_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba3fe215c6739c00f08f835d9c1d8891502aa7c9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2d115d7dc4463401694f2c1d0335f848f7e0cc3f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf1c24e0e308266f3ae05bc7c67d92b5ed9cdc70-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1667-621_camiseta-color-rojo-nike-barcelona-pre-match-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1667-621_camiseta-granate-nike-barcelona-pre-match-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1667-621_camiseta-nike-barcelona-pre-match-dri-fit-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1667-621_camiseta-nike-barcelona-pre-match-dri-fit-granate_4_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1aedb57563c06d7e7f3e68a1e20262e1aeb18d80-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba3fe215c6739c00f08f835d9c1d8891502aa7c9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2d115d7dc4463401694f2c1d0335f848f7e0cc3f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf1c24e0e308266f3ae05bc7c67d92b5ed9cdc70-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

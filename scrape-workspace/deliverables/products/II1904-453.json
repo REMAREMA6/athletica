@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1904-453_camiseta-color-azul-finger_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1904-453_camiseta-color-azul-finger_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/125693b2b77a0703e8cfb21ac171e953d9bb0f27-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/125693b2b77a0703e8cfb21ac171e953d9bb0f27-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1904-453_camiseta-azul-finger_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1904-453_camiseta-finger-azul_4_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1904-453_camiseta-color-azul-finger_5_detalle-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1904-453_camiseta-finger-color-azul_3_detalle-lateral-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/51f5621547d831e2f3361ca1fc90a9de74f65f1f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/43e8d012f74f13b4aa961ff7683ff13216df7a46-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bb5ab96aaca99e84dbb9d8ebb2a6bde156714216-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/33f90e69a22b9d55298d20b3fd5c503afeb00067-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1904-453_camiseta-color-azul-finger_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1904-453_camiseta-azul-finger_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1904-453_camiseta-finger-azul_4_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1904-453_camiseta-color-azul-finger_5_detalle-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1904-453_camiseta-finger-color-azul_3_detalle-lateral-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/125693b2b77a0703e8cfb21ac171e953d9bb0f27-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/51f5621547d831e2f3361ca1fc90a9de74f65f1f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/43e8d012f74f13b4aa961ff7683ff13216df7a46-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bb5ab96aaca99e84dbb9d8ebb2a6bde156714216-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/33f90e69a22b9d55298d20b3fd5c503afeb00067-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

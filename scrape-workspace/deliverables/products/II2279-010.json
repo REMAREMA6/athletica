@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2279-010_camiseta-color-negro-nike-psg-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2279-010_camiseta-color-negro-nike-psg-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d9ddb722cc3f336af83fbb43a787e232303b7369-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d9ddb722cc3f336af83fbb43a787e232303b7369-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2279-010_camiseta-negra-nike-psg-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2279-010_camiseta-nike-psg-entrenamiento-dri-fit-strike-color-negro_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8c10dc4d6fb4b71fe00d54f71f2daf1e2d344f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/59ed6f2a82e0f6b8fcc0c14db819c70c50120572-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2279-010_camiseta-color-negro-nike-psg-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2279-010_camiseta-negra-nike-psg-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2279-010_camiseta-nike-psg-entrenamiento-dri-fit-strike-color-negro_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d9ddb722cc3f336af83fbb43a787e232303b7369-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8c10dc4d6fb4b71fe00d54f71f2daf1e2d344f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/59ed6f2a82e0f6b8fcc0c14db819c70c50120572-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

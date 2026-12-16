@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1788-101_camiseta-color-blanco-nike-2a-psg-match-26-27-aero-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1788-101_camiseta-color-blanco-nike-2a-psg-match-26-27-aero-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/feea5b9ce9a737345332243295a431b644cb1b5c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/feea5b9ce9a737345332243295a431b644cb1b5c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1788-101_camiseta-blanca-nike-2a-psg-match-26-27-aero-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1788-101_camiseta-nike-2a-psg-match-26-27-aero-fit-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1788-101_camiseta-nike-2a-psg-match-26-27-aero-fit-blanca_4_detalle-lateral--manga-y-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1788-101_camiseta-color-blanco-nike-2a-psg-match-26-27-aero-fit_5_detalle-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3696321a0fc855ed16b184c1ded225b9b5561f4d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7fa43432bf12b07aafffc7a1f6bd173ce60d184c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2fec41eb1843fc8c08e77e06a53ede655897660-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/da8d3b0fccbfcd176c9e9119b8f6fddd3dc28263-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1788-101_camiseta-color-blanco-nike-2a-psg-match-26-27-aero-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1788-101_camiseta-blanca-nike-2a-psg-match-26-27-aero-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1788-101_camiseta-nike-2a-psg-match-26-27-aero-fit-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1788-101_camiseta-nike-2a-psg-match-26-27-aero-fit-blanca_4_detalle-lateral--manga-y-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1788-101_camiseta-color-blanco-nike-2a-psg-match-26-27-aero-fit_5_detalle-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/feea5b9ce9a737345332243295a431b644cb1b5c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3696321a0fc855ed16b184c1ded225b9b5561f4d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7fa43432bf12b07aafffc7a1f6bd173ce60d184c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2fec41eb1843fc8c08e77e06a53ede655897660-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/da8d3b0fccbfcd176c9e9119b8f6fddd3dc28263-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

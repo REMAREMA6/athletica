@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1885-417_camiseta-color-azul-y-rojo-nike-psg-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1885-417_camiseta-color-azul-y-rojo-nike-psg-26-27-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1f3532245f8484ec0972ae71e82a2f9fa6b21c91-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1f3532245f8484ec0972ae71e82a2f9fa6b21c91-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1885-417_camiseta-azul-marino--roja-nike-psg-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1885-417_camiseta-nike-psg-26-27-dri-fit-stadium-azul--roja_4_detalle-esplada.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1885-417_camiseta-color-azul-y-rojo-nike-psg-26-27-dri-fit-stadium_5_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1885-417_camiseta-nike-psg-26-27-dri-fit-stadium-color-azul-y-rojo_3_detalle-cuello-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4a585385c7cea3731303e12e4ac4f6bbe5fd5d91-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/694a66508fa2a018766d2a9ec3c2173a870aa311-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/596d9cb1964f23332690c4cc91c6adf64740c6c4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fecd41a25dfec9c24540c81bd97d2e765ca58e6f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1885-417_camiseta-color-azul-y-rojo-nike-psg-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1885-417_camiseta-azul-marino--roja-nike-psg-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1885-417_camiseta-nike-psg-26-27-dri-fit-stadium-azul--roja_4_detalle-esplada.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1885-417_camiseta-color-azul-y-rojo-nike-psg-26-27-dri-fit-stadium_5_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1885-417_camiseta-nike-psg-26-27-dri-fit-stadium-color-azul-y-rojo_3_detalle-cuello-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1f3532245f8484ec0972ae71e82a2f9fa6b21c91-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4a585385c7cea3731303e12e4ac4f6bbe5fd5d91-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/694a66508fa2a018766d2a9ec3c2173a870aa311-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/596d9cb1964f23332690c4cc91c6adf64740c6c4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fecd41a25dfec9c24540c81bd97d2e765ca58e6f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1889-409_camiseta-color-azul-y-negro-nike-inter-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1889-409_camiseta-color-azul-y-negro-nike-inter-26-27-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/14e16a4662c216f606fa9c4a9d9354c472cef6c1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/14e16a4662c216f606fa9c4a9d9354c472cef6c1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1889-409_camiseta-azul--negra-nike-inter-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1889-409_camiseta-nike-inter-26-27-dri-fit-stadium-color-azul-y-negro_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bc6d5df3736cf34966567fc2f4de85a4c589fcbd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d39d221cc66fddc33687aca5ece16110d45c79d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1889-409_camiseta-color-azul-y-negro-nike-inter-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1889-409_camiseta-azul--negra-nike-inter-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1889-409_camiseta-nike-inter-26-27-dri-fit-stadium-color-azul-y-negro_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14e16a4662c216f606fa9c4a9d9354c472cef6c1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bc6d5df3736cf34966567fc2f4de85a4c589fcbd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d39d221cc66fddc33687aca5ece16110d45c79d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2254-621_camiseta-color-rojo-nike-barcelona-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2254-621_camiseta-color-rojo-nike-barcelona-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/927c6d10f2d65eeb5304bfb671227e43c2be1c36-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/927c6d10f2d65eeb5304bfb671227e43c2be1c36-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2254-621_camiseta-roja-nike-barcelona-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2254-621_camiseta-nike-barcelona-entrenamiento-dri-fit-strike-color-rojo_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/77af6b8e6e8e3345fecbadb4167b9041a673e2f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/84f15c2919eed47009b4d00125c6ce131fb4ae4b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2254-621_camiseta-color-rojo-nike-barcelona-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2254-621_camiseta-roja-nike-barcelona-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2254-621_camiseta-nike-barcelona-entrenamiento-dri-fit-strike-color-rojo_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/927c6d10f2d65eeb5304bfb671227e43c2be1c36-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/77af6b8e6e8e3345fecbadb4167b9041a673e2f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/84f15c2919eed47009b4d00125c6ce131fb4ae4b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1807-683_conjunto-color-azul-y-rojo-nike-barcelona-bebe-3-36-meses-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1807-683_conjunto-color-azul-y-rojo-nike-barcelona-bebe-3-36-meses-26-27-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/18111b8c7b9240dd68b4cf18a84dd86d01e3dfa1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/18111b8c7b9240dd68b4cf18a84dd86d01e3dfa1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1807-683_equipacion-azulgrana-nike-barcelona-bebe-3-36-meses-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1807-683_uniforme-nike-barcelona-bebe-3-36-meses-26-27-dri-fit-stadium-color-azul-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b8a960f97854031dc73e142090b84d029a61598-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b703534aac45cc89c2cead34c18beaade93dbadf-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1807-683_conjunto-color-azul-y-rojo-nike-barcelona-bebe-3-36-meses-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1807-683_equipacion-azulgrana-nike-barcelona-bebe-3-36-meses-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II1807-683_uniforme-nike-barcelona-bebe-3-36-meses-26-27-dri-fit-stadium-color-azul-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/18111b8c7b9240dd68b4cf18a84dd86d01e3dfa1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b8a960f97854031dc73e142090b84d029a61598-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b703534aac45cc89c2cead34c18beaade93dbadf-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

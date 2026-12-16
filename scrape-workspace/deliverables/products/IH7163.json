@@ -40,26 +40,26 @@
   "traction": "AG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7163_botas-de-futbol-para-cesped-artificial-color-negro-adidas-predator-league-ft-ag_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7163_botas-de-futbol-para-cesped-artificial-color-negro-adidas-predator-league-ft-ag_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d2a5985fea9873e2f1f1a45078a43071959329a3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d2a5985fea9873e2f1f1a45078a43071959329a3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7163_botas-de-futbol-cesped-artificial-negras-adidas-predator-league-ft-ag_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7163_botas-de-futbol-hierba-artificial-adidas-predator-league-ft-ag-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7163_zapatillas-de-futbol-para-hierba-sintetica-adidas-predator-league-ft-ag-negras_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7163_botas-de-futbol-con-tacos-color-negro-adidas-predator-league-ft-ag_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7163_botas-de-futbol-para-cesped-artificial-negras-adidas-predator-league-ft-ag_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7163_botas-de-futbol-cesped-artificial-adidas-predator-league-ft-ag-color-negro_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7163_botas-de-futbol-hierba-artificial-adidas-predator-league-ft-ag-negras_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c804dffd94cf04da239911d57d5ea32e05568d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d77e4aaf6ec7957c9bef220c7b0b2f44cd9b1de4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fd9901a78ebf732332c6d32cda89600e61088047-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0793b2c4f7bdb2c6432023827fb0dd312aa2cdb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e91694707a18c67ad3e0137724689f096bb9cdaf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/563fb08260402fd1aefb1f23016cf335f8c339a5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/135ac0c04585bf2c362927411bb98fd12565d271-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7163_botas-de-futbol-para-cesped-artificial-color-negro-adidas-predator-league-ft-ag_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7163_botas-de-futbol-cesped-artificial-negras-adidas-predator-league-ft-ag_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7163_botas-de-futbol-hierba-artificial-adidas-predator-league-ft-ag-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7163_zapatillas-de-futbol-para-hierba-sintetica-adidas-predator-league-ft-ag-negras_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7163_botas-de-futbol-con-tacos-color-negro-adidas-predator-league-ft-ag_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7163_botas-de-futbol-para-cesped-artificial-negras-adidas-predator-league-ft-ag_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7163_botas-de-futbol-cesped-artificial-adidas-predator-league-ft-ag-color-negro_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH7163_botas-de-futbol-hierba-artificial-adidas-predator-league-ft-ag-negras_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d2a5985fea9873e2f1f1a45078a43071959329a3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c804dffd94cf04da239911d57d5ea32e05568d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d77e4aaf6ec7957c9bef220c7b0b2f44cd9b1de4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fd9901a78ebf732332c6d32cda89600e61088047-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0793b2c4f7bdb2c6432023827fb0dd312aa2cdb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e91694707a18c67ad3e0137724689f096bb9cdaf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/563fb08260402fd1aefb1f23016cf335f8c339a5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/135ac0c04585bf2c362927411bb98fd12565d271-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

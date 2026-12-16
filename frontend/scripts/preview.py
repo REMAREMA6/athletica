@@ -6,7 +6,7 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "preview")
 os.makedirs(OUT, exist_ok=True)
 cat = json.load(open(os.path.join(os.path.dirname(__file__), "..", "data", "catalog.json")))
 boot = next(c for c in cat if c["c"] == "boots" and "Predator" in c["n"] and c["a"] == "a")
-PAGES = [("home", "/"), ("kids", "/kids"), ("boots", "/c/boots"), ("boots-filtered", "/c/boots?brand=Nike&color=white"), ("product", f"/p/{boot['s']}"),
+PAGES = [("home", "/"), ("boots", "/c/boots"), ("boots-filtered", "/c/boots?brand=Nike&color=white"), ("product", f"/p/{boot['s']}"),
          ("brands", "/brands"), ("search", "/search?q=predator"), ("gloves", "/c/goalkeeper-gloves"), ("jerseys", "/c/jerseys")]
 VPS = {"desktop": (1440, 900), "mobile": (390, 844)}
 with sync_playwright() as pw:

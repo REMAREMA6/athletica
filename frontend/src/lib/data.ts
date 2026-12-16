@@ -105,3 +105,7 @@ export function options(pm: string, slug: string, n = 10) {
   if (!pm) return [];
   return catalog.filter((c) => c.pm === pm && c.s !== slug).slice(0, n);
 }
+
+export function pickRe(f: Filters, re: RegExp, n = 12, offset = 0) {
+  return catalog.filter((c) => matches(c, f) && re.test(c.n)).slice(offset, offset + n);
+}

@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import { BagIcon, HeartIcon, UserIcon } from "./Icons";
 import { FavCount } from "./Fav";
 import { SearchBox } from "./SearchBox";
-import { Nav, AudienceTabs } from "./Nav";
+import { Nav } from "./Nav";
 
 export function Logo({ className = "" }: { className?: string }) {
   return (
@@ -19,7 +19,6 @@ export function Header() {
       <div className="container-x flex items-center gap-4 py-3 md:gap-8">
         <div className="flex items-center gap-5">
           <Logo />
-          <Suspense fallback={null}><AudienceTabs /></Suspense>
         </div>
         <div className="hidden flex-1 md:block"><Suspense fallback={null}><SearchBox /></Suspense></div>
         <div className="ml-auto flex items-center gap-1 text-neutral-300 md:ml-0">

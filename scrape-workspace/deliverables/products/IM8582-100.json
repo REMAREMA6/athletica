@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM8582-100_camiseta-color-blanco-nike-2a-uruguay-25-26-stadium-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM8582-100_camiseta-color-blanco-nike-2a-uruguay-25-26-stadium-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8549b5140d9bf0d6333b8e59da71d3b2654076ba-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8549b5140d9bf0d6333b8e59da71d3b2654076ba-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM8582-100_camiseta-blanca-nike-2a-uruguay-25-26-stadium-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM8582-100_camiseta-nike-2a-uruguay-25-26-stadium-dri-fit-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4dd87174292fc0eb1582cc70b8aed227c65f9c75-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8d0fad1549563aa7d9bb38668b940ecf23265782-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM8582-100_camiseta-color-blanco-nike-2a-uruguay-25-26-stadium-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM8582-100_camiseta-blanca-nike-2a-uruguay-25-26-stadium-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM8582-100_camiseta-nike-2a-uruguay-25-26-stadium-dri-fit-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8549b5140d9bf0d6333b8e59da71d3b2654076ba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4dd87174292fc0eb1582cc70b8aed227c65f9c75-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8d0fad1549563aa7d9bb38668b940ecf23265782-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0596-010_camiseta-color-negro-nike-2a-atletico-pre-match-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0596-010_camiseta-color-negro-nike-2a-atletico-pre-match-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/70300590ff844bea022cb3eb29a920a446f0e560-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/70300590ff844bea022cb3eb29a920a446f0e560-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0596-010_camiseta-negra-nike-2a-atletico-pre-match-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0596-010_camiseta-nike-2a-atletico-pre-match-dri-fit-color-negro_3_detalle-lateral-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0596-010_camiseta-nike-2a-atletico-pre-match-dri-fit-negra_4_detalle-utilizacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d078fe3662d4c39f966d4919d2e886103e4002f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3897b3d0e82c107c9d4f0c1c6d648861e33ea5d6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d59d414dba20e8c2aa02d3a0f1a3942d4da180b9-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0596-010_camiseta-color-negro-nike-2a-atletico-pre-match-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0596-010_camiseta-negra-nike-2a-atletico-pre-match-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0596-010_camiseta-nike-2a-atletico-pre-match-dri-fit-color-negro_3_detalle-lateral-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0596-010_camiseta-nike-2a-atletico-pre-match-dri-fit-negra_4_detalle-utilizacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/70300590ff844bea022cb3eb29a920a446f0e560-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d078fe3662d4c39f966d4919d2e886103e4002f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3897b3d0e82c107c9d4f0c1c6d648861e33ea5d6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d59d414dba20e8c2aa02d3a0f1a3942d4da180b9-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2752-505-05C.C-P_camiseta-color-purpura-y-negro-nike-2a-barcelona-cubarsi-match-26-27-aero-fit-ucl_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2752-505-05C.C-P_camiseta-color-purpura-y-negro-nike-2a-barcelona-cubarsi-match-26-27-aero-fit-ucl_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e1005707fd0bfff135743ed572a0a9f0124c94d4-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e1005707fd0bfff135743ed572a0a9f0124c94d4-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2752-505-05C.C-P_camiseta-negra--purpura-nike-2a-barcelona-cubarsi-match-26-27-aero-fit-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2752-505-05C.C-P_camiseta-nike-2a-barcelona-cubarsi-match-26-27-aero-fit-ucl-color-purpura-y-negro_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7973875c1ed247b01fda5eb96661ef5218b19d11-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48773eda033df63f839d7de676c8a46f18ff1e7e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2752-505-05C.C-P_camiseta-color-purpura-y-negro-nike-2a-barcelona-cubarsi-match-26-27-aero-fit-ucl_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2752-505-05C.C-P_camiseta-negra--purpura-nike-2a-barcelona-cubarsi-match-26-27-aero-fit-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2752-505-05C.C-P_camiseta-nike-2a-barcelona-cubarsi-match-26-27-aero-fit-ucl-color-purpura-y-negro_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e1005707fd0bfff135743ed572a0a9f0124c94d4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7973875c1ed247b01fda5eb96661ef5218b19d11-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48773eda033df63f839d7de676c8a46f18ff1e7e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

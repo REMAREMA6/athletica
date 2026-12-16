@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II9782-100_camiseta-color-blanco-nike-nino-t90-energy-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II9782-100_camiseta-color-blanco-nike-nino-t90-energy-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9f13a62f048e11200a88174c97e7c9b1675b21a8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9f13a62f048e11200a88174c97e7c9b1675b21a8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II9782-100_camiseta-blanca-nike-nino-t90-energy-dri-fit_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d4501bc2af09b33791a3011c7f5cae1954c0e3b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II9782-100_camiseta-color-blanco-nike-nino-t90-energy-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II9782-100_camiseta-blanca-nike-nino-t90-energy-dri-fit_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f13a62f048e11200a88174c97e7c9b1675b21a8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d4501bc2af09b33791a3011c7f5cae1954c0e3b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

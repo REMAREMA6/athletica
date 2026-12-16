@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM0455-510_mini-balon-color-purpura-nike-barcelona-talla-mini_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM0455-510_mini-balon-color-purpura-nike-barcelona-talla-mini_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8fd8097cfe20e3ac1e04a777c71fb5630255b7fa-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8fd8097cfe20e3ac1e04a777c71fb5630255b7fa-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM0455-510_mini-pelota-purpura-nike-barcelona-talla-mini_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM0455-510_balon-mini-nike-barcelona-talla-mini-color-purpura_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/21b62975e0648dc21e7a6f7ea5a049858e04d063-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d14e0e5fd40d56307d5745192ea88560c7bace7d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM0455-510_mini-balon-color-purpura-nike-barcelona-talla-mini_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM0455-510_mini-pelota-purpura-nike-barcelona-talla-mini_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM0455-510_balon-mini-nike-barcelona-talla-mini-color-purpura_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8fd8097cfe20e3ac1e04a777c71fb5630255b7fa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/21b62975e0648dc21e7a6f7ea5a049858e04d063-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d14e0e5fd40d56307d5745192ea88560c7bace7d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

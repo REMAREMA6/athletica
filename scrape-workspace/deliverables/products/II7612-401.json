@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II7612-401_polo-color-azul-nike-barcelona-ce-match-up_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II7612-401_polo-color-azul-nike-barcelona-ce-match-up_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/dffc9e06f780e70af38b113f2c0d06f8de016ad3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/dffc9e06f780e70af38b113f2c0d06f8de016ad3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II7612-401_niqui-azul-marino-nike-barcelona-ce-match-up_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II7612-401_polo-nike-barcelona-ce-match-up-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II7612-401_niqui-nike-barcelona-ce-match-up-azul-marino_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/636c5d52e3ffa61fca6d99bfc02248f687671a9e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3af7c0a1e820dd96709ee173c7134bc94fa701a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1606c211d90e2cd551cc59a43d17418ad3521612-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II7612-401_polo-color-azul-nike-barcelona-ce-match-up_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II7612-401_niqui-azul-marino-nike-barcelona-ce-match-up_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II7612-401_polo-nike-barcelona-ce-match-up-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II7612-401_niqui-nike-barcelona-ce-match-up-azul-marino_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dffc9e06f780e70af38b113f2c0d06f8de016ad3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/636c5d52e3ffa61fca6d99bfc02248f687671a9e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3af7c0a1e820dd96709ee173c7134bc94fa701a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1606c211d90e2cd551cc59a43d17418ad3521612-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

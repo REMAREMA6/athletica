@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6899-497_pantalon-largo-color-azul-nike-barcelona-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6899-497_pantalon-largo-color-azul-nike-barcelona-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ec1e1df338e33692dff20d8bd23e4c3bb41cbfed-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ec1e1df338e33692dff20d8bd23e4c3bb41cbfed-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6899-497_pantalon-chandal-azul-nike-barcelona-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6899-497_pantalon-chandal-nike-barcelona-entrenamiento-dri-fit-strike-color-azul_3_detalle-cintura-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b5bad8e563ff478f86e812c87ff2123ce10deec8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a1cd4188d03fd79ed64cf2f25cac7f963a23c1ab-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6899-497_pantalon-largo-color-azul-nike-barcelona-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6899-497_pantalon-chandal-azul-nike-barcelona-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6899-497_pantalon-chandal-nike-barcelona-entrenamiento-dri-fit-strike-color-azul_3_detalle-cintura-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec1e1df338e33692dff20d8bd23e4c3bb41cbfed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b5bad8e563ff478f86e812c87ff2123ce10deec8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a1cd4188d03fd79ed64cf2f25cac7f963a23c1ab-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

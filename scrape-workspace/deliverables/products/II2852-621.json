@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2852-621_chandal-color-rojo-nike-barcelona-nino-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2852-621_chandal-color-rojo-nike-barcelona-nino-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fe2932c8efb77415e34d16c00014b611c81e419b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fe2932c8efb77415e34d16c00014b611c81e419b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2852-621_chandal-granate-nike-barcelona-nino-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2852-621_chandal-nike-barcelona-nino-entrenamiento-dri-fit-strike-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2852-621_chandal-nike-barcelona-nino-entrenamiento-dri-fit-strike-granate_4_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cb4258c131d4b4d7dd2bd7a36e4fcf64ed83a99d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c851180d7fb6f7b9078806b2a9d9dcd7d8b8c51a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/60beeaac2b3af2dedea9b6db649a4f06de11f2fe-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2852-621_chandal-color-rojo-nike-barcelona-nino-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2852-621_chandal-granate-nike-barcelona-nino-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2852-621_chandal-nike-barcelona-nino-entrenamiento-dri-fit-strike-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2852-621_chandal-nike-barcelona-nino-entrenamiento-dri-fit-strike-granate_4_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fe2932c8efb77415e34d16c00014b611c81e419b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cb4258c131d4b4d7dd2bd7a36e4fcf64ed83a99d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c851180d7fb6f7b9078806b2a9d9dcd7d8b8c51a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/60beeaac2b3af2dedea9b6db649a4f06de11f2fe-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

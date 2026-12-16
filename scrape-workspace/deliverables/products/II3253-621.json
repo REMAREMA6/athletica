@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3253-621_sudadera-color-rojo-nike-barcelona-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3253-621_sudadera-color-rojo-nike-barcelona-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2648a28067be0c7d8a3ca1d800e1fcbb3dcf514a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2648a28067be0c7d8a3ca1d800e1fcbb3dcf514a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3253-621_sudadera-granate-nike-barcelona-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3253-621_sudadera-nike-barcelona-entrenamiento-dri-fit-strike-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3253-621_sudadera-nike-barcelona-entrenamiento-dri-fit-strike-granate_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/38e78ce505ad4a9be8383b85d61d0008ac39d074-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f59b8fcbe7c43550caeb807a419df8324438847-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/99730394c6805ed002bf1be080c45bdc740c1071-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3253-621_sudadera-color-rojo-nike-barcelona-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3253-621_sudadera-granate-nike-barcelona-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3253-621_sudadera-nike-barcelona-entrenamiento-dri-fit-strike-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3253-621_sudadera-nike-barcelona-entrenamiento-dri-fit-strike-granate_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2648a28067be0c7d8a3ca1d800e1fcbb3dcf514a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/38e78ce505ad4a9be8383b85d61d0008ac39d074-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f59b8fcbe7c43550caeb807a419df8324438847-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/99730394c6805ed002bf1be080c45bdc740c1071-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

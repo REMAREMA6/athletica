@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0925-010_zapatillero-color-negro-nike-academy-team_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0925-010_zapatillero-color-negro-nike-academy-team_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5c3095d9c0a773d6716f9a933be837da0fc49f3c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5c3095d9c0a773d6716f9a933be837da0fc49f3c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0925-010_porta-botas-negro-nike-academy-team_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0925-010_bolsa-calzado-nike-academy-team-color-negro_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0925-010_botero-nike-academy-team-negro_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0925-010_portabotas-color-negro-nike-academy-team_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/299881a30c97d89a7eb8dc1985dfb60e39bed75a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e6ef4e6e2aa54d23d5d8a0c3f5d1cac6e097946-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/04fecb8ba25dad54c52a83bc92e152d6c96ad282-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a18cd8d9d0142365b07209d8c53ea74958a509f8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0925-010_zapatillero-color-negro-nike-academy-team_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0925-010_porta-botas-negro-nike-academy-team_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0925-010_bolsa-calzado-nike-academy-team-color-negro_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0925-010_botero-nike-academy-team-negro_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0925-010_portabotas-color-negro-nike-academy-team_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5c3095d9c0a773d6716f9a933be837da0fc49f3c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/299881a30c97d89a7eb8dc1985dfb60e39bed75a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e6ef4e6e2aa54d23d5d8a0c3f5d1cac6e097946-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/04fecb8ba25dad54c52a83bc92e152d6c96ad282-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a18cd8d9d0142365b07209d8c53ea74958a509f8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

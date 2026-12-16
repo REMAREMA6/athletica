@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2630-010_pantalon-corto-color-negro-nike-atletico-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2630-010_pantalon-corto-color-negro-nike-atletico-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3abc9090a1fab3503c675cdf162ae3c8868255f6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3abc9090a1fab3503c675cdf162ae3c8868255f6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2630-010_short-negro-nike-atletico-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2630-010_pantalon-corto-nike-atletico-entrenamiento-dri-fit-strike-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2630-010_short-nike-atletico-entrenamiento-dri-fit-strike-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/88385198523f23031421d1226d66c33042cae356-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/02a0938a6c5613265e644df34e6bf34f32f1d54d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d932b2fca67d71fbd52b1e39f2b50e0097487f0f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2630-010_pantalon-corto-color-negro-nike-atletico-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2630-010_short-negro-nike-atletico-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2630-010_pantalon-corto-nike-atletico-entrenamiento-dri-fit-strike-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2630-010_short-nike-atletico-entrenamiento-dri-fit-strike-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3abc9090a1fab3503c675cdf162ae3c8868255f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/88385198523f23031421d1226d66c33042cae356-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/02a0938a6c5613265e644df34e6bf34f32f1d54d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d932b2fca67d71fbd52b1e39f2b50e0097487f0f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

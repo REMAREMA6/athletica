@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM5520_mochila-color-negro-adidas-4athlets_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM5520_mochila-color-negro-adidas-4athlets_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/37cfba1848f5b3650d9559c6f8d47c2a0dc39846-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/37cfba1848f5b3650d9559c6f8d47c2a0dc39846-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM5520_mochila-negra-adidas-4athlets_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM5520_mochila-adidas-4athlets-color-negro_3_detalle-asa.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM5520_mochila-adidas-4athlets-negra_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM5520_mochila-color-negro-adidas-4athlets_5_detalle-capacidad-interior.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8b8b40fbbd68e61b0f649bbee4ee901ff4c18d1a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8cc91907bbe1c29f2fa50d8b946ed6aa11600dcf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1c3b250e603a10302e5bc043b70cbc7deb56fd10-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8bc8b3b2f6a81284fb76e73268e22c1fca8c4138-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM5520_mochila-color-negro-adidas-4athlets_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM5520_mochila-negra-adidas-4athlets_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM5520_mochila-adidas-4athlets-color-negro_3_detalle-asa.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM5520_mochila-adidas-4athlets-negra_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM5520_mochila-color-negro-adidas-4athlets_5_detalle-capacidad-interior.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/37cfba1848f5b3650d9559c6f8d47c2a0dc39846-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8b8b40fbbd68e61b0f649bbee4ee901ff4c18d1a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8cc91907bbe1c29f2fa50d8b946ed6aa11600dcf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1c3b250e603a10302e5bc043b70cbc7deb56fd10-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8bc8b3b2f6a81284fb76e73268e22c1fca8c4138-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

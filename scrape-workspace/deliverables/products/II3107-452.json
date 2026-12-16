@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3107-452_pantalon-corto-color-azul-nike-chelsea-nino-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3107-452_pantalon-corto-color-azul-nike-chelsea-nino-26-27-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5262e84d1ccf59b13780451d0be2a312104be555-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5262e84d1ccf59b13780451d0be2a312104be555-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3107-452_short-azul-nike-chelsea-nino-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3107-452_pantalon-corto-nike-chelsea-nino-26-27-dri-fit-stadium-color-azul_3_detalle-lateral-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3107-452_short-nike-chelsea-nino-26-27-dri-fit-stadium-azul_4_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3107-452_pantalon-corto-color-azul-nike-chelsea-nino-26-27-dri-fit-stadium_5_detalle-lateral-y-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3107-452_pantalon-corto-azul-nike-chelsea-nino-26-27-dri-fit-stadium_6_detalle-utilizacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb69c776951eea4ff77f07f89d1917ad399be515-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb69c776951eea4ff77f07f89d1917ad399be515-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/348fc324d336437d9a45f3a56c00c06aec21598e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8597b2dbac8e94681d712ab5896cdfa7f9e507ce-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5866aafc13f5b91656d0d283d3d6b69abaaf5921-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3107-452_pantalon-corto-color-azul-nike-chelsea-nino-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3107-452_short-azul-nike-chelsea-nino-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3107-452_pantalon-corto-nike-chelsea-nino-26-27-dri-fit-stadium-color-azul_3_detalle-lateral-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3107-452_short-nike-chelsea-nino-26-27-dri-fit-stadium-azul_4_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3107-452_pantalon-corto-color-azul-nike-chelsea-nino-26-27-dri-fit-stadium_5_detalle-lateral-y-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3107-452_pantalon-corto-azul-nike-chelsea-nino-26-27-dri-fit-stadium_6_detalle-utilizacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5262e84d1ccf59b13780451d0be2a312104be555-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb69c776951eea4ff77f07f89d1917ad399be515-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb69c776951eea4ff77f07f89d1917ad399be515-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/348fc324d336437d9a45f3a56c00c06aec21598e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8597b2dbac8e94681d712ab5896cdfa7f9e507ce-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5866aafc13f5b91656d0d283d3d6b69abaaf5921-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

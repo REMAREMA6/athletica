@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3406-498_pantalon-largo-color-azul-nike-barcelona-club-jogger-ce_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3406-498_pantalon-largo-color-azul-nike-barcelona-club-jogger-ce_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/29cd15b82ea25b36ca9e58759aa6d73950711661-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/29cd15b82ea25b36ca9e58759aa6d73950711661-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3406-498_pantalon-chandal-azul-marino-nike-barcelona-club-jogger-ce_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3406-498_pantalon-chandal-nike-barcelona-club-jogger-ce-color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3406-498_pantalon-largo-nike-barcelona-club-jogger-ce-azul-marino_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3406-498_pantalon-chandal-color-azul-nike-barcelona-club-jogger-ce_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/83235218eb33f22ed53b3e79c0aefae49ad95847-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c353a23fbd587df647dd286631c53be66dd9b9ae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f200fe776ad0d8f5ef67b0ba4a7afcb605c8c8f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd86ce1d1936cdf79bd0e514444ee11e00751bd1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3406-498_pantalon-largo-color-azul-nike-barcelona-club-jogger-ce_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3406-498_pantalon-chandal-azul-marino-nike-barcelona-club-jogger-ce_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3406-498_pantalon-chandal-nike-barcelona-club-jogger-ce-color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3406-498_pantalon-largo-nike-barcelona-club-jogger-ce-azul-marino_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3406-498_pantalon-chandal-color-azul-nike-barcelona-club-jogger-ce_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/29cd15b82ea25b36ca9e58759aa6d73950711661-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/83235218eb33f22ed53b3e79c0aefae49ad95847-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c353a23fbd587df647dd286631c53be66dd9b9ae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f200fe776ad0d8f5ef67b0ba4a7afcb605c8c8f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd86ce1d1936cdf79bd0e514444ee11e00751bd1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -41,22 +41,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/i/i/ii2741-417_1.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/i/i/ii2741-417_1.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/33c6384847f8e0a7e0a21eeba9be3b4b45107478-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/33c6384847f8e0a7e0a21eeba9be3b4b45107478-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2741-417_camiseta-azul--roja-nike-psg-mujer-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2741-417_camiseta-nike-psg-mujer-26-27-dri-fit-stadium-color-azul-y-rojo_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2741-417_camiseta-nike-psg-mujer-26-27-dri-fit-stadium-azul--roja_4_detalle-espalda-y-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2741-417_camiseta-color-azul-y-rojo-nike-psg-mujer-26-27-dri-fit-stadium_5_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2741-417_camiseta-color-azul-y-rojo-nike-psg-mujer-26-27-dri-fit-stadium_1_completa-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8f3f5e163a0e315e51f99933dbc4cd429854a0bd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6259fd7bf3b7e9ccf21e2b0519e919998f72ebdb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c6c7fc902e158f9bb19c9c7b7b248a7e79c5dea-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2965d9acb68207d5fdc99e812c3146930ca90366-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9096dd34f96a7d89380a8158f3f6123c2bb067f9-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/i/i/ii2741-417_1.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2741-417_camiseta-azul--roja-nike-psg-mujer-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2741-417_camiseta-nike-psg-mujer-26-27-dri-fit-stadium-color-azul-y-rojo_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2741-417_camiseta-nike-psg-mujer-26-27-dri-fit-stadium-azul--roja_4_detalle-espalda-y-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2741-417_camiseta-color-azul-y-rojo-nike-psg-mujer-26-27-dri-fit-stadium_5_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II2741-417_camiseta-color-azul-y-rojo-nike-psg-mujer-26-27-dri-fit-stadium_1_completa-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/33c6384847f8e0a7e0a21eeba9be3b4b45107478-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8f3f5e163a0e315e51f99933dbc4cd429854a0bd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6259fd7bf3b7e9ccf21e2b0519e919998f72ebdb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c6c7fc902e158f9bb19c9c7b7b248a7e79c5dea-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2965d9acb68207d5fdc99e812c3146930ca90366-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9096dd34f96a7d89380a8158f3f6123c2bb067f9-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

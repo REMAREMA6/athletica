@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6870-451_pantalon-largo-color-azul-nike-atletico-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6870-451_pantalon-largo-color-azul-nike-atletico-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b49761897d85f31b1973cf0ef8f19e6a887c50db-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b49761897d85f31b1973cf0ef8f19e6a887c50db-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6870-451_pantalon-chandal-azul-marino-nike-atletico-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6870-451_pantalon-chandal-nike-atletico-entrenamiento-dri-fit-strike-color-azul_3_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c238ad7803e2793fe84d88cfa01d03fe5c7e16ec-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8af8702582fcfca2be99316c5132802c361667f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6870-451_pantalon-largo-color-azul-nike-atletico-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6870-451_pantalon-chandal-azul-marino-nike-atletico-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6870-451_pantalon-chandal-nike-atletico-entrenamiento-dri-fit-strike-color-azul_3_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b49761897d85f31b1973cf0ef8f19e6a887c50db-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c238ad7803e2793fe84d88cfa01d03fe5c7e16ec-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8af8702582fcfca2be99316c5132802c361667f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

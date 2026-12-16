@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6652-301-08P.C-P_camiseta-color-azul-nike-3a-barcelona-pedri-26-27-dri-fit-stadium-ucl_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6652-301-08P.C-P_camiseta-color-azul-nike-3a-barcelona-pedri-26-27-dri-fit-stadium-ucl_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2f9d8bc24442853a09520df0d632d1ab5f4e8e47-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2f9d8bc24442853a09520df0d632d1ab5f4e8e47-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6652-301-08P.C-P_camiseta-turquesa-nike-3a-barcelona-pedri-26-27-dri-fit-stadium-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6652-301-08P.C-P_camiseta-nike-3a-barcelona-pedri-26-27-dri-fit-stadium-ucl-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6652-301-08P.C-P_camiseta-nike-3a-barcelona-pedri-26-27-dri-fit-stadium-ucl-turquesa_4_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d97fa40c68df9a9fd3c7278ecff8ee020ac7f235-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5238105b8e0ec0d8d8d34dd943d4a0f249ed20d9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b10ae3be42f2e869736ea18ba435d3d6f6b3c369-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6652-301-08P.C-P_camiseta-color-azul-nike-3a-barcelona-pedri-26-27-dri-fit-stadium-ucl_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6652-301-08P.C-P_camiseta-turquesa-nike-3a-barcelona-pedri-26-27-dri-fit-stadium-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6652-301-08P.C-P_camiseta-nike-3a-barcelona-pedri-26-27-dri-fit-stadium-ucl-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6652-301-08P.C-P_camiseta-nike-3a-barcelona-pedri-26-27-dri-fit-stadium-ucl-turquesa_4_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f9d8bc24442853a09520df0d632d1ab5f4e8e47-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d97fa40c68df9a9fd3c7278ecff8ee020ac7f235-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5238105b8e0ec0d8d8d34dd943d4a0f249ed20d9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b10ae3be42f2e869736ea18ba435d3d6f6b3c369-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

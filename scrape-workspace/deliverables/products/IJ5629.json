@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/J/IJ5629_camiseta-manga-larga-color-negro-adidas-techfit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/J/IJ5629_camiseta-manga-larga-color-negro-adidas-techfit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7b2234fbabf7e62ef567806870f4e20668b7cee0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7b2234fbabf7e62ef567806870f4e20668b7cee0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/J/IJ5629_camiseta-manga-larga-negra-adidas-techfit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/J/IJ5629_camiseta-manga-larga-adidas-techfit-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/J/IJ5629_camiseta-manga-larga-adidas-techfit-negra_4_detalle-acabado-manga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/J/IJ5629_camiseta-manga-larga-color-negro-adidas-techfit_5_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7deef4ba1206481c251c6957da17a5bd93abdf2c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc234fa7bff88e382b006e3448c6c65d01cdcc7f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a6a6b93286cd53dbb5124e87a120c18eca3d17e0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e76dae7495c513d04d5c578981c80cb8b6230f9a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/J/IJ5629_camiseta-manga-larga-color-negro-adidas-techfit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/J/IJ5629_camiseta-manga-larga-negra-adidas-techfit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/J/IJ5629_camiseta-manga-larga-adidas-techfit-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/J/IJ5629_camiseta-manga-larga-adidas-techfit-negra_4_detalle-acabado-manga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/J/IJ5629_camiseta-manga-larga-color-negro-adidas-techfit_5_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b2234fbabf7e62ef567806870f4e20668b7cee0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7deef4ba1206481c251c6957da17a5bd93abdf2c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc234fa7bff88e382b006e3448c6c65d01cdcc7f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a6a6b93286cd53dbb5124e87a120c18eca3d17e0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e76dae7495c513d04d5c578981c80cb8b6230f9a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

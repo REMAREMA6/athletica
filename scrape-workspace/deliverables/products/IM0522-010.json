@@ -38,16 +38,16 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM0522-010_gorro-color-negro-nike-barcelona-apex-bucket_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM0522-010_gorro-color-negro-nike-barcelona-apex-bucket_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0d9050e201eecc1d8702b42e0a0b008ac6967db1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0d9050e201eecc1d8702b42e0a0b008ac6967db1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM0522-010_gorro-negro-nike-barcelona-apex-bucket_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM0522-010_gorro-nike-barcelona-apex-bucket-color-negro_3_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/012b1d16b1bc560df36d51504d6e8e9281837a2b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d132d63266b8125b372105986c7371dd9abb602-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM0522-010_gorro-color-negro-nike-barcelona-apex-bucket_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM0522-010_gorro-negro-nike-barcelona-apex-bucket_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM0522-010_gorro-nike-barcelona-apex-bucket-color-negro_3_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d9050e201eecc1d8702b42e0a0b008ac6967db1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/012b1d16b1bc560df36d51504d6e8e9281837a2b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d132d63266b8125b372105986c7371dd9abb602-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

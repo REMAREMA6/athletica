@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM5001-010_cuello-color-negro-nike-dri-fit-academy-t90_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM5001-010_cuello-color-negro-nike-dri-fit-academy-t90_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e2b0d5a804efe0dd73d965961c5874f0d93e58f5-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e2b0d5a804efe0dd73d965961c5874f0d93e58f5-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM5001-010_braga-negra-nike-dri-fit-academy-t90_2_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM5001-010_tubular-cuello-nike-dri-fit-academy-t90-color-negro_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/acd53fef56df6be36fb881a2f2615857508af166-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7be5e51b6d09a77a03c28e49797d4a7a95da7e08-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM5001-010_cuello-color-negro-nike-dri-fit-academy-t90_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM5001-010_braga-negra-nike-dri-fit-academy-t90_2_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/M/IM5001-010_tubular-cuello-nike-dri-fit-academy-t90-color-negro_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e2b0d5a804efe0dd73d965961c5874f0d93e58f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/acd53fef56df6be36fb881a2f2615857508af166-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7be5e51b6d09a77a03c28e49797d4a7a95da7e08-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

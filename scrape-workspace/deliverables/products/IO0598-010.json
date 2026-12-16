@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0598-010_camiseta-color-negro-nike-2a-atletico-nino-pre-match-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0598-010_camiseta-color-negro-nike-2a-atletico-nino-pre-match-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6a24bfc3a251c534e888ff92feeed126c8345eac-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6a24bfc3a251c534e888ff92feeed126c8345eac-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0598-010_camiseta-negra-nike-2a-atletico-nino-pre-match-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0598-010_camiseta-nike-2a-atletico-nino-pre-match-dri-fit-color-negro_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/930ad954c781866555ec24b073207e447fedb975-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eafeda989d687bff017e837f3fcf83fa53f7d2f1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0598-010_camiseta-color-negro-nike-2a-atletico-nino-pre-match-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0598-010_camiseta-negra-nike-2a-atletico-nino-pre-match-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO0598-010_camiseta-nike-2a-atletico-nino-pre-match-dri-fit-color-negro_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a24bfc3a251c534e888ff92feeed126c8345eac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/930ad954c781866555ec24b073207e447fedb975-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eafeda989d687bff017e837f3fcf83fa53f7d2f1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

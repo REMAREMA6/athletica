@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/i/i/ii6638-101_1.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/i/i/ii6638-101_1.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/52852afd6f092eb7ccaa5e5c717d38c13c2666c1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/52852afd6f092eb7ccaa5e5c717d38c13c2666c1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6638-101_camiseta-blanca-nike-3a-chelsea-match-26-27-aero-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6638-101_camiseta-nike-3a-chelsea-match-26-27-aero-fit-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6638-101_camiseta-nike-3a-chelsea-match-26-27-aero-fit-blanca_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6638-101_camiseta-color-blanco-nike-3a-chelsea-match-26-27-aero-fit_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ec8826312edc0f8b164d40dbd1e77a680cd6258-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cfa3fbae5088206b0019ec2f2c0fdf24f6c96159-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b423168850ed17cb77775f9387bfd4aad5611619-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cb93a6c436a360641f30357d9f6691afea480b09-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/i/i/ii6638-101_1.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6638-101_camiseta-blanca-nike-3a-chelsea-match-26-27-aero-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6638-101_camiseta-nike-3a-chelsea-match-26-27-aero-fit-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6638-101_camiseta-nike-3a-chelsea-match-26-27-aero-fit-blanca_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6638-101_camiseta-color-blanco-nike-3a-chelsea-match-26-27-aero-fit_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/52852afd6f092eb7ccaa5e5c717d38c13c2666c1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ec8826312edc0f8b164d40dbd1e77a680cd6258-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cfa3fbae5088206b0019ec2f2c0fdf24f6c96159-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b423168850ed17cb77775f9387bfd4aad5611619-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cb93a6c436a360641f30357d9f6691afea480b09-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

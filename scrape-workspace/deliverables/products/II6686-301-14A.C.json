@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6686-301-14A.C_camiseta-color-azul-nike-3a-barcelona-aitana-nino-26-27-dfstadium-ucl_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6686-301-14A.C_camiseta-color-azul-nike-3a-barcelona-aitana-nino-26-27-dfstadium-ucl_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fca75692a8a0d1eb9e77ad7f5557d6d45087aacd-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fca75692a8a0d1eb9e77ad7f5557d6d45087aacd-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6686-301-14A.C_camiseta-turquesa-nike-3a-barcelona-aitana-nino-26-27-dfstadium-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6686-301-14A.C_camiseta-nike-3a-barcelona-aitana-nino-26-27-dfstadium-ucl-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6686-301-14A.C_camiseta-nike-3a-barcelona-aitana-nino-26-27-dfstadium-ucl-turquesa_4_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bcd10bee70825cc6907cf25377e4498caf05438c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f088b364aa6947b913bf241fbfb98e22bb29637-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a6cc244df61d040c5e70a2f289791fc8711b995-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6686-301-14A.C_camiseta-color-azul-nike-3a-barcelona-aitana-nino-26-27-dfstadium-ucl_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6686-301-14A.C_camiseta-turquesa-nike-3a-barcelona-aitana-nino-26-27-dfstadium-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6686-301-14A.C_camiseta-nike-3a-barcelona-aitana-nino-26-27-dfstadium-ucl-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II6686-301-14A.C_camiseta-nike-3a-barcelona-aitana-nino-26-27-dfstadium-ucl-turquesa_4_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fca75692a8a0d1eb9e77ad7f5557d6d45087aacd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bcd10bee70825cc6907cf25377e4498caf05438c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f088b364aa6947b913bf241fbfb98e22bb29637-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a6cc244df61d040c5e70a2f289791fc8711b995-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

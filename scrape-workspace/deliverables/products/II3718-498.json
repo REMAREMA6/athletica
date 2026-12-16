@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3718-498_sudadera-con-capucha-color-azul-nike-barcelona-nino-club-hoodie-ce_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3718-498_sudadera-con-capucha-color-azul-nike-barcelona-nino-club-hoodie-ce_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cd7c218f2e043c0c89f55484d66a8b397be05dce-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cd7c218f2e043c0c89f55484d66a8b397be05dce-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3718-498_sudadera-con-capucha-azul-marino-nike-barcelona-nino-club-hoodie-ce_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3718-498_sudadera-con-capucha-nike-barcelona-nino-club-hoodie-ce-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3718-498_sudadera-con-capucha-nike-barcelona-nino-club-hoodie-ce-azul-marino_4_detalle-capucha-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3718-498_sudadera-con-capucha-color-azul-nike-barcelona-nino-club-hoodie-ce_5_detalle-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/10cde79a2deab1d308a3e2f0160aaaffaa89a5f9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09a88a51460b75ce94b890c232a90c1ead9d2f30-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc85915d03fc42b30acb927c3a31303bc77b3ebf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/17e3f30f0e4405b6a2fc76c1c67af3580cbfc5bd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3718-498_sudadera-con-capucha-color-azul-nike-barcelona-nino-club-hoodie-ce_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3718-498_sudadera-con-capucha-azul-marino-nike-barcelona-nino-club-hoodie-ce_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3718-498_sudadera-con-capucha-nike-barcelona-nino-club-hoodie-ce-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3718-498_sudadera-con-capucha-nike-barcelona-nino-club-hoodie-ce-azul-marino_4_detalle-capucha-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/I/II3718-498_sudadera-con-capucha-color-azul-nike-barcelona-nino-club-hoodie-ce_5_detalle-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd7c218f2e043c0c89f55484d66a8b397be05dce-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/10cde79a2deab1d308a3e2f0160aaaffaa89a5f9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09a88a51460b75ce94b890c232a90c1ead9d2f30-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc85915d03fc42b30acb927c3a31303bc77b3ebf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/17e3f30f0e4405b6a2fc76c1c67af3580cbfc5bd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

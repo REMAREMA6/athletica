@@ -18,20 +18,16 @@
     "cookie_banner": "dismissed",
     "states": {
      "applied": [
+      "mobile-menu-open",
       "search-typing",
       "cart-hover"
      ],
-     "failed": [
-      {
-       "name": "mobile-menu-open",
-       "error": "nothing visible for button[aria-label*=\"enú\" i] | button[aria-label*=\"menu\" i] | [class*=\"burger\" i] | [class*=\"menu-tog"
-      }
-     ]
+     "failed": []
     },
     "elements": 7349,
     "distinct_looks": 691,
     "doc_height": 11486,
-    "requests": 761,
+    "requests": 752,
     "css_files": 54
    }
   }

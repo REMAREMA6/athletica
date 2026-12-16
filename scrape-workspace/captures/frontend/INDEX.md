@@ -1,10 +1,10 @@
 # futbolmania front-end capture
 
-Captured: 2026-12-16 21:37 UTC
+Captured: 2026-12-16 21:41 UTC
 
 | page | desktop | tablet | mobile |
 |---|---|---|---|
-| home | ERROR: BLOCKED by the site's human check (not bypassed): status=403 | ERROR: BLOCKED by the site's human check (not bypassed): status=403 | ok, 691 looks, 2 states |
+| home | ERROR: BLOCKED by the site's human check (not bypassed): status=403 | ERROR: BLOCKED by the site's human check (not bypassed): status=403 | ok, 691 looks, 3 states |
 
 ## Not captured (by design or by limit)
 

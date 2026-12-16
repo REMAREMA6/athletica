@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6977_camiseta-color-rojo-adidas-hungria-nino-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6977_camiseta-color-rojo-adidas-hungria-nino-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/afd5b7c84e8d6dcc04a1af6474c0dd11e16e7ae6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/afd5b7c84e8d6dcc04a1af6474c0dd11e16e7ae6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/j/z/jz6977_2.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6977_camiseta-adidas-hungria-nino-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/99a81424a88352db8e0c7873f0e406f5da364263-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf90659fbab4d79fa0517602bc60ca6be00aa6ef-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6977_camiseta-color-rojo-adidas-hungria-nino-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/j/z/jz6977_2.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6977_camiseta-adidas-hungria-nino-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/afd5b7c84e8d6dcc04a1af6474c0dd11e16e7ae6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/99a81424a88352db8e0c7873f0e406f5da364263-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf90659fbab4d79fa0517602bc60ca6be00aa6ef-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

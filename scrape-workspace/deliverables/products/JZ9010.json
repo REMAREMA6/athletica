@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9010_camiseta-color-gris-adidas-real-madrid-entrenamiento-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9010_camiseta-color-gris-adidas-real-madrid-entrenamiento-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/30298377b0e90a2242414e15f2405dc0786b8b5b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/30298377b0e90a2242414e15f2405dc0786b8b5b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9010_camiseta-gris-adidas-real-madrid-entrenamiento-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9010_camiseta-adidas-real-madrid-entrenamiento-nino-color-gris_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9010_camiseta-adidas-real-madrid-entrenamiento-nino-gris_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6af0427408cfe1d5a007a837bf1e7020e83c5005-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b11ca8acb5cde9d9bd15c3ce958d6717243398e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2f1e2a26043f020e9dee524e248ae1764fbc7f6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9010_camiseta-color-gris-adidas-real-madrid-entrenamiento-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9010_camiseta-gris-adidas-real-madrid-entrenamiento-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9010_camiseta-adidas-real-madrid-entrenamiento-nino-color-gris_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9010_camiseta-adidas-real-madrid-entrenamiento-nino-gris_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/30298377b0e90a2242414e15f2405dc0786b8b5b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6af0427408cfe1d5a007a837bf1e7020e83c5005-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b11ca8acb5cde9d9bd15c3ce958d6717243398e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2f1e2a26043f020e9dee524e248ae1764fbc7f6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4569_camiseta-color-azul-adidas-2a-alemania-nino-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4569_camiseta-color-azul-adidas-2a-alemania-nino-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c9a11a8e7498faf09323d4102b37a72377573f4f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c9a11a8e7498faf09323d4102b37a72377573f4f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4569_camiseta-azul-marino-adidas-2a-alemania-nino-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4569_camiseta-adidas-2a-alemania-nino-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4569_camiseta-adidas-2a-alemania-nino-26-azul-marino_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/39e16029f372f0616cd4019d83cdc96600ca553d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c02dbe892fc74970b2bc241e8da302397677976f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/94f0b0818380413f54cd1b15457985e41db0bf8a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4569_camiseta-color-azul-adidas-2a-alemania-nino-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4569_camiseta-azul-marino-adidas-2a-alemania-nino-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4569_camiseta-adidas-2a-alemania-nino-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4569_camiseta-adidas-2a-alemania-nino-26-azul-marino_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c9a11a8e7498faf09323d4102b37a72377573f4f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/39e16029f372f0616cd4019d83cdc96600ca553d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c02dbe892fc74970b2bc241e8da302397677976f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/94f0b0818380413f54cd1b15457985e41db0bf8a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

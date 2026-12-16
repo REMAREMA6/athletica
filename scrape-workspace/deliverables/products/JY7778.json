@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY7778_pantalon-corto-color-azul-adidas-arsenal-originals_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY7778_pantalon-corto-color-azul-adidas-arsenal-originals_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8d6a4f84c53e7956de988d675ebc3e6e4343b579-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8d6a4f84c53e7956de988d675ebc3e6e4343b579-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY7778_short-azul-marino-adidas-arsenal-originals_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY7778_pantalon-corto-adidas-arsenal-originals-color-azul_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY7778_short-adidas-arsenal-originals-azul-marino_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aff0a81b5558732e852da31a69c388215debc127-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4894b984832f49650c454d073a052b5757052aab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61dc0964f4662a9e751c30baeaf198780c8f0d6e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY7778_pantalon-corto-color-azul-adidas-arsenal-originals_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY7778_short-azul-marino-adidas-arsenal-originals_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY7778_pantalon-corto-adidas-arsenal-originals-color-azul_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY7778_short-adidas-arsenal-originals-azul-marino_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8d6a4f84c53e7956de988d675ebc3e6e4343b579-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aff0a81b5558732e852da31a69c388215debc127-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4894b984832f49650c454d073a052b5757052aab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61dc0964f4662a9e751c30baeaf198780c8f0d6e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7218_camiseta-color-blanco-adidas-real-madrid-authentic-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7218_camiseta-color-blanco-adidas-real-madrid-authentic-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0400f4d2d2873e86afd6713ba83c6d5852278418-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0400f4d2d2873e86afd6713ba83c6d5852278418-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7218_camiseta-blanca-adidas-real-madrid-authentic-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7218_camiseta-adidas-real-madrid-authentic-26-27-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7218_camiseta-adidas-real-madrid-authentic-26-27-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71577f93d72a236149c6c81e43a6ba4c5c03c421-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9460b2afb694881b8c5eedab77e5bacc7ac326f4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/998e89e2b22fcc24d3895c4c3402f7b8bdc3c102-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7218_camiseta-color-blanco-adidas-real-madrid-authentic-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7218_camiseta-blanca-adidas-real-madrid-authentic-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7218_camiseta-adidas-real-madrid-authentic-26-27-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7218_camiseta-adidas-real-madrid-authentic-26-27-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0400f4d2d2873e86afd6713ba83c6d5852278418-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71577f93d72a236149c6c81e43a6ba4c5c03c421-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9460b2afb694881b8c5eedab77e5bacc7ac326f4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/998e89e2b22fcc24d3895c4c3402f7b8bdc3c102-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

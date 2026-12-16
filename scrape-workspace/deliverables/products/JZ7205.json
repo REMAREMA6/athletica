@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7205_camiseta-color-verde-adidas-2a-real-madrid-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7205_camiseta-color-verde-adidas-2a-real-madrid-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/01c2f95e3d2529411883fe51097319ad039efecc-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/01c2f95e3d2529411883fe51097319ad039efecc-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7205_camiseta-verde-oscuro-adidas-2a-real-madrid-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7205_camiseta-adidas-2a-real-madrid-26-27-color-verde_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7205_camiseta-adidas-2a-real-madrid-26-27-verde-oscuro_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/614c0cf8330ffd0ec164d30fc7e192be25596098-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/287033441d45d7360d94dfa426361b485c9d7f94-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f11020c3a305851e25b3f216cd033b8ca9c8e85a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7205_camiseta-color-verde-adidas-2a-real-madrid-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7205_camiseta-verde-oscuro-adidas-2a-real-madrid-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7205_camiseta-adidas-2a-real-madrid-26-27-color-verde_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7205_camiseta-adidas-2a-real-madrid-26-27-verde-oscuro_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/01c2f95e3d2529411883fe51097319ad039efecc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/614c0cf8330ffd0ec164d30fc7e192be25596098-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/287033441d45d7360d94dfa426361b485c9d7f94-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f11020c3a305851e25b3f216cd033b8ca9c8e85a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

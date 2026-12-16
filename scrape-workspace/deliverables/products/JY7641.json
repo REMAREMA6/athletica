@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY7641_camiseta-color-rojo-adidas-belgica-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY7641_camiseta-color-rojo-adidas-belgica-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/686e4b9c05f7ce4de34f1be4727d6ea8678ac72b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/686e4b9c05f7ce4de34f1be4727d6ea8678ac72b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY7641_camiseta-adidas-belgica-pre-match-color-rojo_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY7641_camiseta-adidas-belgica-pre-match-roja_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY7641_camiseta-roja-adidas-belgica-pre-match_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c9debc3796dfae56af375c9b842f0d52b873273-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/90844bec6b3344f8ed7681f41ab874ed12bad9d3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/02a24336b4f4f2db6717dad7b46b096d78c11b54-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY7641_camiseta-color-rojo-adidas-belgica-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY7641_camiseta-adidas-belgica-pre-match-color-rojo_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY7641_camiseta-adidas-belgica-pre-match-roja_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY7641_camiseta-roja-adidas-belgica-pre-match_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/686e4b9c05f7ce4de34f1be4727d6ea8678ac72b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c9debc3796dfae56af375c9b842f0d52b873273-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/90844bec6b3344f8ed7681f41ab874ed12bad9d3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/02a24336b4f4f2db6717dad7b46b096d78c11b54-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

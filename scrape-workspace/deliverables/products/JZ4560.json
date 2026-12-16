@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4560_camiseta-color-blanco-adidas-alemania-nino-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4560_camiseta-color-blanco-adidas-alemania-nino-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5678d6fa14d621459e17a507e90c9814a95e82d2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5678d6fa14d621459e17a507e90c9814a95e82d2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4560_camiseta-blanca-adidas-alemania-nino-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4560_camiseta-adidas-alemania-nino-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4560_camiseta-adidas-alemania-nino-26-blanca_4_detalle-hombro-derecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c20da1096403cd2355f679351a3c0fa40ac96f8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/feb207a55bcf1f90955681c675f857fb393329d3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a067ca6a71769bdabf3e92eae6436eb25a0e3e3e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4560_camiseta-color-blanco-adidas-alemania-nino-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4560_camiseta-blanca-adidas-alemania-nino-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4560_camiseta-adidas-alemania-nino-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4560_camiseta-adidas-alemania-nino-26-blanca_4_detalle-hombro-derecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5678d6fa14d621459e17a507e90c9814a95e82d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c20da1096403cd2355f679351a3c0fa40ac96f8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/feb207a55bcf1f90955681c675f857fb393329d3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a067ca6a71769bdabf3e92eae6436eb25a0e3e3e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

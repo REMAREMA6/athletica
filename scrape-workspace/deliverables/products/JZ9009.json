@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9009_camiseta-color-gris-adidas-real-madrid-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9009_camiseta-color-gris-adidas-real-madrid-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c07f8c60165ff89e3746e7317282c208de3029b8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c07f8c60165ff89e3746e7317282c208de3029b8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9009_camiseta-gris-adidas-real-madrid-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9009_camiseta-adidas-real-madrid-entrenamiento-color-gris_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9009_camiseta-adidas-real-madrid-entrenamiento-gris_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1813d83f9b93d7f1784000d2b5dc102c4a068135-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a0bd1481c77aaa33e96160f3a24c3bb5deeaaefd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd1ee3db72593dc84c2a7628c63ac5d8c9132059-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9009_camiseta-color-gris-adidas-real-madrid-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9009_camiseta-gris-adidas-real-madrid-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9009_camiseta-adidas-real-madrid-entrenamiento-color-gris_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9009_camiseta-adidas-real-madrid-entrenamiento-gris_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c07f8c60165ff89e3746e7317282c208de3029b8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1813d83f9b93d7f1784000d2b5dc102c4a068135-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a0bd1481c77aaa33e96160f3a24c3bb5deeaaefd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd1ee3db72593dc84c2a7628c63ac5d8c9132059-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

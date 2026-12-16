@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9535_camiseta-color-azul-adidas-2a-argentina-pre-match-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9535_camiseta-color-azul-adidas-2a-argentina-pre-match-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/61fbff8d23a5260fbf1c5aae1593b561e65d7d56-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/61fbff8d23a5260fbf1c5aae1593b561e65d7d56-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9535_camiseta-azul-adidas-2a-argentina-pre-match-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9535_camiseta-adidas-2a-argentina-pre-match-26-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9535_camiseta-adidas-2a-argentina-pre-match-26-azul_4_detalle-cuello.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/17aa67c062695e21f4c5dae8e04355e5cbf11a2c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f7467e89485d92e8ca48702dd3efccc71a68f3c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/15b1b732e4538fb68d63e35b64fbcc48d632c174-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9535_camiseta-color-azul-adidas-2a-argentina-pre-match-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9535_camiseta-azul-adidas-2a-argentina-pre-match-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9535_camiseta-adidas-2a-argentina-pre-match-26-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9535_camiseta-adidas-2a-argentina-pre-match-26-azul_4_detalle-cuello.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61fbff8d23a5260fbf1c5aae1593b561e65d7d56-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/17aa67c062695e21f4c5dae8e04355e5cbf11a2c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f7467e89485d92e8ca48702dd3efccc71a68f3c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/15b1b732e4538fb68d63e35b64fbcc48d632c174-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

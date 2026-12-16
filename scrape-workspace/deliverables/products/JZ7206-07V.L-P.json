@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206-07V.L-P_camiseta-color-blanco-adidas-real-madrid-vini-jr-26-27-liga_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206-07V.L-P_camiseta-color-blanco-adidas-real-madrid-vini-jr-26-27-liga_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/561d9b960ebe814fdce74c71866a661ff4a19338-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/561d9b960ebe814fdce74c71866a661ff4a19338-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206-07V.L-P_camiseta-blanca-adidas-real-madrid-vini-jr-26-27-liga_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206-07V.L-P_camiseta-adidas-real-madrid-vini-jr-26-27-liga-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206-07V.L-P_camiseta-adidas-real-madrid-vini-jr-26-27-liga-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9fb909a0447d8ce7bf510ea90c6413a9b13d374-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/18c0735c562080cffac40ad650597e64509c3184-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fbf3836c6b63e5dfed184ed489639f2b8c52fa3e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206-07V.L-P_camiseta-color-blanco-adidas-real-madrid-vini-jr-26-27-liga_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206-07V.L-P_camiseta-blanca-adidas-real-madrid-vini-jr-26-27-liga_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206-07V.L-P_camiseta-adidas-real-madrid-vini-jr-26-27-liga-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206-07V.L-P_camiseta-adidas-real-madrid-vini-jr-26-27-liga-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/561d9b960ebe814fdce74c71866a661ff4a19338-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9fb909a0447d8ce7bf510ea90c6413a9b13d374-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/18c0735c562080cffac40ad650597e64509c3184-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fbf3836c6b63e5dfed184ed489639f2b8c52fa3e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

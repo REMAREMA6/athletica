@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5883_bufanda-color-rojo-y-blanco-adidas-liverpool_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5883_bufanda-color-rojo-y-blanco-adidas-liverpool_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/67e91933bb6b10a7b38bdf6fbb24f2055d515dd1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/67e91933bb6b10a7b38bdf6fbb24f2055d515dd1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5883_bufanda-roja-blanca-adidas-liverpool_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5883_bufanda-adidas-liverpool-color-rojo-y-blanco_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cda436d47357f100fb09b8c67565e1719256777c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4fcc45d3f0ebbb3de7c01e3b647bd001b26e553b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5883_bufanda-color-rojo-y-blanco-adidas-liverpool_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5883_bufanda-roja-blanca-adidas-liverpool_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5883_bufanda-adidas-liverpool-color-rojo-y-blanco_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67e91933bb6b10a7b38bdf6fbb24f2055d515dd1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cda436d47357f100fb09b8c67565e1719256777c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4fcc45d3f0ebbb3de7c01e3b647bd001b26e553b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

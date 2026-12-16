@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4562_pantalon-corto-color-negro-adidas-alemania-nino-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4562_pantalon-corto-color-negro-adidas-alemania-nino-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0c49eb17d77fea8e7a3ff52f582be66e0756f293-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0c49eb17d77fea8e7a3ff52f582be66e0756f293-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4562_short-negro-adidas-alemania-nino-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4562_pantalon-corto-adidas-alemania-nino-26-color-negro_3_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4562_short-adidas-alemania-nino-26-negro_4_detalle-lateral-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff0c489385506127fd6fb24b139ef891df3514ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2cae7da831b3c7e90a783227f7f93cb5d767cb8f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b6fbcba02dcdd41dcdbb6fe44e3faf8a089990a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4562_pantalon-corto-color-negro-adidas-alemania-nino-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4562_short-negro-adidas-alemania-nino-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4562_pantalon-corto-adidas-alemania-nino-26-color-negro_3_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4562_short-adidas-alemania-nino-26-negro_4_detalle-lateral-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c49eb17d77fea8e7a3ff52f582be66e0756f293-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff0c489385506127fd6fb24b139ef891df3514ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2cae7da831b3c7e90a783227f7f93cb5d767cb8f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b6fbcba02dcdd41dcdbb6fe44e3faf8a089990a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3069-09K_camiseta-color-blanco-adidas-2a-bayern-kane-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3069-09K_camiseta-color-blanco-adidas-2a-bayern-kane-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ff5b326856dd2577507817a9e79f798f74932528-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ff5b326856dd2577507817a9e79f798f74932528-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3069-09K_camiseta-blanca-adidas-2a-bayern-kane-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3069-09K_camiseta-adidas-2a-bayern-kane-26-27-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3069-09K_camiseta-adidas-2a-bayern-kane-26-27-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5eb9fb0618f8e05aa824f03de7ebfa36ba03efc2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0bcbbd37f65d369f95fe08a6c93efd06b636f7d1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8f6983e43ec0dbf8d56764facca5b9dfd25ded9e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3069-09K_camiseta-color-blanco-adidas-2a-bayern-kane-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3069-09K_camiseta-blanca-adidas-2a-bayern-kane-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3069-09K_camiseta-adidas-2a-bayern-kane-26-27-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3069-09K_camiseta-adidas-2a-bayern-kane-26-27-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff5b326856dd2577507817a9e79f798f74932528-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5eb9fb0618f8e05aa824f03de7ebfa36ba03efc2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0bcbbd37f65d369f95fe08a6c93efd06b636f7d1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8f6983e43ec0dbf8d56764facca5b9dfd25ded9e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

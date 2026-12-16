@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY8110_camiseta-color-rojo-adidas-nottingham-forest-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY8110_camiseta-color-rojo-adidas-nottingham-forest-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7bbf88078fa6579ac6512165668955785d219e75-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7bbf88078fa6579ac6512165668955785d219e75-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY8110_camiseta-roja-adidas-nottingham-forest-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY8110_camiseta-adidas-nottingham-forest-26-27-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY8110_camiseta-adidas-nottingham-forest-26-27-roja_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9cb645ee39f799d70c9ba6900f09be9022eac563-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c362f7d5972248f273e97d657d1ac9e47389ad2e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7c32865e29dc431f2db78698c4b0cd43c43684f4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY8110_camiseta-color-rojo-adidas-nottingham-forest-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY8110_camiseta-roja-adidas-nottingham-forest-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY8110_camiseta-adidas-nottingham-forest-26-27-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY8110_camiseta-adidas-nottingham-forest-26-27-roja_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7bbf88078fa6579ac6512165668955785d219e75-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9cb645ee39f799d70c9ba6900f09be9022eac563-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c362f7d5972248f273e97d657d1ac9e47389ad2e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7c32865e29dc431f2db78698c4b0cd43c43684f4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

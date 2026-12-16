@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6321_camiseta-color-rojo-y-naranja-adidas-bayern-entrenamiento-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6321_camiseta-color-rojo-y-naranja-adidas-bayern-entrenamiento-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b3f7e0c2817e3f4b8155eb1a467c35b84ceb4494-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b3f7e0c2817e3f4b8155eb1a467c35b84ceb4494-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6321_camiseta-roja-adidas-bayern-entrenamiento-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6321_camiseta-adidas-bayern-entrenamiento-nino-color-rojo-y-naranja_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6321_camiseta-adidas-bayern-entrenamiento-nino-roja_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ad1ac252c39471641db47227f114e641fbb5682-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/087572df139ee0ba89c368723176932f26240a52-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/de0e8974cbf431e63e2401e733eade1c111741af-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6321_camiseta-color-rojo-y-naranja-adidas-bayern-entrenamiento-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6321_camiseta-roja-adidas-bayern-entrenamiento-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6321_camiseta-adidas-bayern-entrenamiento-nino-color-rojo-y-naranja_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6321_camiseta-adidas-bayern-entrenamiento-nino-roja_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b3f7e0c2817e3f4b8155eb1a467c35b84ceb4494-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ad1ac252c39471641db47227f114e641fbb5682-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/087572df139ee0ba89c368723176932f26240a52-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/de0e8974cbf431e63e2401e733eade1c111741af-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

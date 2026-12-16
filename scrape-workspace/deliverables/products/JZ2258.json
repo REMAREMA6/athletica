@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2258_vestido-color-marron-adidas-espana-mujer-originals_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2258_vestido-color-marron-adidas-espana-mujer-originals_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b6b8c771fc25cfb3a21855740fbd6765c61f43f7-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b6b8c771fc25cfb3a21855740fbd6765c61f43f7-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2258_vestido-borgona-adidas-espana-mujer-originals_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2258_vestido-adidas-espana-mujer-originals-color-marron_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2258_vestido-adidas-espana-mujer-originals-borgona_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35e01cbcda024b8f5c8e4dc0b519ed7f47706942-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/efd0553558f64624c7688d78ec414617174eb1e0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0aeef8adc75f75386899eebae59e7ca7b78c64a3-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2258_vestido-color-marron-adidas-espana-mujer-originals_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2258_vestido-borgona-adidas-espana-mujer-originals_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2258_vestido-adidas-espana-mujer-originals-color-marron_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2258_vestido-adidas-espana-mujer-originals-borgona_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6b8c771fc25cfb3a21855740fbd6765c61f43f7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35e01cbcda024b8f5c8e4dc0b519ed7f47706942-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/efd0553558f64624c7688d78ec414617174eb1e0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0aeef8adc75f75386899eebae59e7ca7b78c64a3-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

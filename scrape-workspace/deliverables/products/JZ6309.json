@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6309_vestido-color-blanco-adidas-argentina-mujer-originals_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6309_vestido-color-blanco-adidas-argentina-mujer-originals_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c444c87ae6636c91750c394527a44e4d90caad67-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c444c87ae6636c91750c394527a44e4d90caad67-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6309_vestido-blanco-adidas-argentina-mujer-originals_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6309_vestido-adidas-argentina-mujer-originals-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6309_vestido-adidas-argentina-mujer-originals-blanco_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d793081be122cdfbaffa56f9ae232e4bc7549ed0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/75eca0265be704401a0d521f5efce50acfeba2d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/12077324eedc461de4202c530938f33bff68e414-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6309_vestido-color-blanco-adidas-argentina-mujer-originals_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6309_vestido-blanco-adidas-argentina-mujer-originals_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6309_vestido-adidas-argentina-mujer-originals-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6309_vestido-adidas-argentina-mujer-originals-blanco_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c444c87ae6636c91750c394527a44e4d90caad67-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d793081be122cdfbaffa56f9ae232e4bc7549ed0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/75eca0265be704401a0d521f5efce50acfeba2d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/12077324eedc461de4202c530938f33bff68e414-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

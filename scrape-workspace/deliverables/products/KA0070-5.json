@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA0070-5_balon-de-futbol-color-blanco-y-azul-adidas-champions-league-25-26-club-talla-5_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA0070-5_balon-de-futbol-color-blanco-y-azul-adidas-champions-league-25-26-club-talla-5_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/32ec6b3e04f35e388b6ea624c8ded65b02e2210c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/32ec6b3e04f35e388b6ea624c8ded65b02e2210c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA0070-5_pelota-futbol-11-blanco--azul-adidas-champions-league-25-26-club-talla-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA0070-5_pelota-futbol-adidas-champions-league-25-26-club-talla-5-color-blanco-y-azul_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA0070-5_balon-de-futbol-11-adidas-champions-league-25-26-club-talla-5-blanco--azul_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ae2e7b40629e5dba3c4d333440d52459ac6eb79f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c7dc7db87b2dd1d03fd07d856be7e1568047a881-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d141733dd1aabd396ab29271dc0d75ac14d26a95-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA0070-5_balon-de-futbol-color-blanco-y-azul-adidas-champions-league-25-26-club-talla-5_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA0070-5_pelota-futbol-11-blanco--azul-adidas-champions-league-25-26-club-talla-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA0070-5_pelota-futbol-adidas-champions-league-25-26-club-talla-5-color-blanco-y-azul_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA0070-5_balon-de-futbol-11-adidas-champions-league-25-26-club-talla-5-blanco--azul_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32ec6b3e04f35e388b6ea624c8ded65b02e2210c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ae2e7b40629e5dba3c4d333440d52459ac6eb79f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c7dc7db87b2dd1d03fd07d856be7e1568047a881-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d141733dd1aabd396ab29271dc0d75ac14d26a95-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

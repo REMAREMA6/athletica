@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9014_pantalon-corto-color-negro-adidas-real-madrid-entrenamiento-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9014_pantalon-corto-color-negro-adidas-real-madrid-entrenamiento-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8f0d9cadba3a812807062f6d2eb6ca2a90dd7562-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8f0d9cadba3a812807062f6d2eb6ca2a90dd7562-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9014_short-negro-adidas-real-madrid-entrenamiento-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9014_pantalon-corto-adidas-real-madrid-entrenamiento-nino-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9014_short-adidas-real-madrid-entrenamiento-nino-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/49883a3630110f58f0894b3f80fd6b7ade12314f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/260493b09e6a8aa37c1e8fac09f2cc948d8ac98d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c229787029549c09e93693bdba07d94a461bd32f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9014_pantalon-corto-color-negro-adidas-real-madrid-entrenamiento-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9014_short-negro-adidas-real-madrid-entrenamiento-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9014_pantalon-corto-adidas-real-madrid-entrenamiento-nino-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9014_short-adidas-real-madrid-entrenamiento-nino-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8f0d9cadba3a812807062f6d2eb6ca2a90dd7562-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/49883a3630110f58f0894b3f80fd6b7ade12314f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/260493b09e6a8aa37c1e8fac09f2cc948d8ac98d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c229787029549c09e93693bdba07d94a461bd32f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

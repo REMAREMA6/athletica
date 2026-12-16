@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7005_camiseta-color-azul-adidas-2a-ucrania-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7005_camiseta-color-azul-adidas-2a-ucrania-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/47444609814921ffd35627895484a9411d38ca09-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/47444609814921ffd35627895484a9411d38ca09-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7005_camiseta-azul-adidas-2a-ucrania-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7005_camiseta-adidas-2a-ucrania-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7005_camiseta-adidas-2a-ucrania-26-azul_4_detalle-cuello.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b75675a7b492d72ea2327fdc153ebf0fbf24cff7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a5d04cd1011664a5e5a23ef640130fadd6331771-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4e4a0c9984795cc82efae120560af75f1a7890b1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7005_camiseta-color-azul-adidas-2a-ucrania-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7005_camiseta-azul-adidas-2a-ucrania-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7005_camiseta-adidas-2a-ucrania-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7005_camiseta-adidas-2a-ucrania-26-azul_4_detalle-cuello.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/47444609814921ffd35627895484a9411d38ca09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b75675a7b492d72ea2327fdc153ebf0fbf24cff7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a5d04cd1011664a5e5a23ef640130fadd6331771-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4e4a0c9984795cc82efae120560af75f1a7890b1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

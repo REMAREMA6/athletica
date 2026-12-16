@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9364_sudadera-con-capucha-color-blanco-adidas-italia-hoodie_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9364_sudadera-con-capucha-color-blanco-adidas-italia-hoodie_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d3918feea76c5671012004544e2a6ba7d7300880-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d3918feea76c5671012004544e2a6ba7d7300880-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9364_sudadera-con-capucha-blanca-adidas-italia-hoodie_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9364_sudadera-con-capucha-adidas-italia-hoodie-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9364_sudadera-con-capucha-adidas-italia-hoodie-blanca_4_detalle-lateral-y-capucha.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd3244187bcf9beb0fe5c4d16e78efa0abd07092-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8435b44d6568efe3b29d57971698b2ecd7886b06-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7ac98b4d3a12ba7c80703904482b4545818e287a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9364_sudadera-con-capucha-color-blanco-adidas-italia-hoodie_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9364_sudadera-con-capucha-blanca-adidas-italia-hoodie_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9364_sudadera-con-capucha-adidas-italia-hoodie-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9364_sudadera-con-capucha-adidas-italia-hoodie-blanca_4_detalle-lateral-y-capucha.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3918feea76c5671012004544e2a6ba7d7300880-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd3244187bcf9beb0fe5c4d16e78efa0abd07092-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8435b44d6568efe3b29d57971698b2ecd7886b06-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7ac98b4d3a12ba7c80703904482b4545818e287a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

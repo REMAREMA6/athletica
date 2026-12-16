@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5757-20P_camiseta-color-rojo-adidas-espana-pedri-nino-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5757-20P_camiseta-color-rojo-adidas-espana-pedri-nino-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/89a660e2419a3be49b531004b5c7ddfea3dd9d60-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/89a660e2419a3be49b531004b5c7ddfea3dd9d60-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5757-20P_camiseta-roja-adidas-espana-pedri-nino-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5757-20P_camiseta-adidas-espana-pedri-nino-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5757-20P_camiseta-adidas-espana-pedri-nino-26-roja_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c299b5dad99fef6037ce16f78d0c7f6dd098855a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/186f4528c54a2158533b03383406c8151e409465-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff4c5f7dd1245e8d84b4497aaeb3e847068940a2-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5757-20P_camiseta-color-rojo-adidas-espana-pedri-nino-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5757-20P_camiseta-roja-adidas-espana-pedri-nino-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5757-20P_camiseta-adidas-espana-pedri-nino-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5757-20P_camiseta-adidas-espana-pedri-nino-26-roja_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/89a660e2419a3be49b531004b5c7ddfea3dd9d60-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c299b5dad99fef6037ce16f78d0c7f6dd098855a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/186f4528c54a2158533b03383406c8151e409465-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff4c5f7dd1245e8d84b4497aaeb3e847068940a2-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

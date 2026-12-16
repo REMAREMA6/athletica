@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9538_camiseta-color-blanco-adidas-argentina-nino-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9538_camiseta-color-blanco-adidas-argentina-nino-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/83299aceb66835305ea8d67b32072e1614067dc7-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/83299aceb66835305ea8d67b32072e1614067dc7-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9538_camiseta-blanca--azul-adidas-argentina-nino-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9538_camiseta-adidas-argentina-nino-pre-match-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9538_camiseta-adidas-argentina-nino-pre-match-blanca--azul_4_detalle-general.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9538_camiseta-color-blanco-adidas-argentina-nino-pre-match_5_detalle-uso.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/06a570675fde1638750e7d58e3d2caeca5a40d76-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ebb0bbc21d353777aa02ff9402aa0b8924620789-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e3aafb71a701ccb9ffa19d4448827ec7d2220a58-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3a3d275b9ba68b7b201a299164cdba9767e08895-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9538_camiseta-color-blanco-adidas-argentina-nino-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9538_camiseta-blanca--azul-adidas-argentina-nino-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9538_camiseta-adidas-argentina-nino-pre-match-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9538_camiseta-adidas-argentina-nino-pre-match-blanca--azul_4_detalle-general.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9538_camiseta-color-blanco-adidas-argentina-nino-pre-match_5_detalle-uso.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/83299aceb66835305ea8d67b32072e1614067dc7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/06a570675fde1638750e7d58e3d2caeca5a40d76-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ebb0bbc21d353777aa02ff9402aa0b8924620789-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e3aafb71a701ccb9ffa19d4448827ec7d2220a58-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3a3d275b9ba68b7b201a299164cdba9767e08895-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

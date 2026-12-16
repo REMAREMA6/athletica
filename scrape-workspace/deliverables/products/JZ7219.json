@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7219_camiseta-color-verde-adidas-2a-real-madrid-authentic-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7219_camiseta-color-verde-adidas-2a-real-madrid-authentic-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/45dcccdad7cb72dfc1ae4d3da1c3b2d282720d27-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/45dcccdad7cb72dfc1ae4d3da1c3b2d282720d27-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7219_camiseta-verde-oscuro-adidas-2a-real-madrid-authentic-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7219_camiseta-adidas-2a-real-madrid-authentic-26-27-color-verde_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7219_camiseta-adidas-2a-real-madrid-authentic-26-27-verde-oscuro_4_detalle-utilizacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f0092095b775e81993766bced5d49d8d6ae8db6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1e00720bff60706263e6e9fd09c20dc938f0177-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6c004e3fa487baff729974c9fef555a1a0dead05-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7219_camiseta-color-verde-adidas-2a-real-madrid-authentic-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7219_camiseta-verde-oscuro-adidas-2a-real-madrid-authentic-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7219_camiseta-adidas-2a-real-madrid-authentic-26-27-color-verde_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7219_camiseta-adidas-2a-real-madrid-authentic-26-27-verde-oscuro_4_detalle-utilizacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/45dcccdad7cb72dfc1ae4d3da1c3b2d282720d27-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f0092095b775e81993766bced5d49d8d6ae8db6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1e00720bff60706263e6e9fd09c20dc938f0177-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6c004e3fa487baff729974c9fef555a1a0dead05-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

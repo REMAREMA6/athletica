@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9339_chaqueta-color-blanco-adidas-alemania-himno_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9339_chaqueta-color-blanco-adidas-alemania-himno_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/326491daea5ccaf379c218e4a20e062387dcec94-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/326491daea5ccaf379c218e4a20e062387dcec94-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9339_chaqueta-chandal-blanca-adidas-alemania-himno_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9339_chaqueta-entretiempo-adidas-alemania-himno-color-blanco_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9339_chaqueta-adidas-alemania-himno-blanca_4_detalle-acabado-mangas-y-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ea223f1ed9ca3b3536262275e56998abab1a428-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6ce7683d03e7ef2e978f7adb3a3d7710c40a8880-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f57aea120d07ab130c9e78b06743a57fb5d71173-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9339_chaqueta-color-blanco-adidas-alemania-himno_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9339_chaqueta-chandal-blanca-adidas-alemania-himno_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9339_chaqueta-entretiempo-adidas-alemania-himno-color-blanco_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9339_chaqueta-adidas-alemania-himno-blanca_4_detalle-acabado-mangas-y-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/326491daea5ccaf379c218e4a20e062387dcec94-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ea223f1ed9ca3b3536262275e56998abab1a428-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6ce7683d03e7ef2e978f7adb3a3d7710c40a8880-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f57aea120d07ab130c9e78b06743a57fb5d71173-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

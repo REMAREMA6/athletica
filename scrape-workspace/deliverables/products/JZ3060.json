@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3060_pantalon-corto-color-rojo-adidas-bayern-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3060_pantalon-corto-color-rojo-adidas-bayern-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2cb5bf4ca08463cdea8e678a63387ba3f72c2c1a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2cb5bf4ca08463cdea8e678a63387ba3f72c2c1a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3060_short-rojo-adidas-bayern-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3060_pantalon-corto-adidas-bayern-26-27-color-rojo_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3060_short-adidas-bayern-26-27-rojo_4_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3060_pantalon-corto-color-rojo-adidas-bayern-26-27_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/64a7fbb4721f38519ffa9aa3c80be68f6b906f7f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/772441712d25b04f94d7071d34f4effb03d82c3e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/45a6f093619477fdb84645b011e5bb16ec359a7d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91c46230dfd746029d550264107e98af47a41d55-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3060_pantalon-corto-color-rojo-adidas-bayern-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3060_short-rojo-adidas-bayern-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3060_pantalon-corto-adidas-bayern-26-27-color-rojo_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3060_short-adidas-bayern-26-27-rojo_4_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3060_pantalon-corto-color-rojo-adidas-bayern-26-27_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2cb5bf4ca08463cdea8e678a63387ba3f72c2c1a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/64a7fbb4721f38519ffa9aa3c80be68f6b906f7f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/772441712d25b04f94d7071d34f4effb03d82c3e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/45a6f093619477fdb84645b011e5bb16ec359a7d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91c46230dfd746029d550264107e98af47a41d55-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

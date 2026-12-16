@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206_camiseta-color-blanco-adidas-real-madrid-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206_camiseta-color-blanco-adidas-real-madrid-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/28661cd5e98bf683904cde73fde9c60e10528c85-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/28661cd5e98bf683904cde73fde9c60e10528c85-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206_camiseta-blanca-adidas-real-madrid-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206_camiseta-adidas-real-madrid-26-27-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206_camiseta-adidas-real-madrid-26-27-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e9a68bf3f7db2c0ca7b6560cdffd5f503ee7f71-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6931f8a1eacb1e336ebdf896279ba0cd4ecd63e9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0599cd7e63dbae11b03977791814ce0a7db1e617-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206_camiseta-color-blanco-adidas-real-madrid-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206_camiseta-blanca-adidas-real-madrid-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206_camiseta-adidas-real-madrid-26-27-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206_camiseta-adidas-real-madrid-26-27-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/28661cd5e98bf683904cde73fde9c60e10528c85-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e9a68bf3f7db2c0ca7b6560cdffd5f503ee7f71-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6931f8a1eacb1e336ebdf896279ba0cd4ecd63e9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0599cd7e63dbae11b03977791814ce0a7db1e617-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

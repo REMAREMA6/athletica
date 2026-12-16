@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7289_camiseta-color-rojo-adidas-2a-sevilla-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7289_camiseta-color-rojo-adidas-2a-sevilla-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/05fdc8e528d130bf142223299733182bcac72c05-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/05fdc8e528d130bf142223299733182bcac72c05-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7289_camiseta-roja-adidas-2a-sevilla-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7289_camiseta-adidas-2a-sevilla-26-27-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7289_camiseta-adidas-2a-sevilla-26-27-roja_4_detalle-cuello.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1ff525a4ae3f72b02ca21f151eef9acfd5bb7766-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b21fa4a960740fec1f0dc1a7fe0cc9f2c3973c1e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c4dca4ce4f18be661290aa9354b2bab08ca33e4e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7289_camiseta-color-rojo-adidas-2a-sevilla-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7289_camiseta-roja-adidas-2a-sevilla-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7289_camiseta-adidas-2a-sevilla-26-27-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7289_camiseta-adidas-2a-sevilla-26-27-roja_4_detalle-cuello.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/05fdc8e528d130bf142223299733182bcac72c05-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1ff525a4ae3f72b02ca21f151eef9acfd5bb7766-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b21fa4a960740fec1f0dc1a7fe0cc9f2c3973c1e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c4dca4ce4f18be661290aa9354b2bab08ca33e4e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

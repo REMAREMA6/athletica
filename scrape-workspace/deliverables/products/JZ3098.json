@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3098_camiseta-color-rojo-adidas-bayern-nino-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3098_camiseta-color-rojo-adidas-bayern-nino-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3225cde6502c20101626ad0c7bba284453e7fe99-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3225cde6502c20101626ad0c7bba284453e7fe99-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3098_camiseta-roja-adidas-bayern-nino-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3098_camiseta-adidas-bayern-nino-26-27-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3098_camiseta-adidas-bayern-nino-26-27-roja_4_detalle-esplada.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3098_camiseta-color-rojo-adidas-bayern-nino-26-27_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d89febd4f42fb5c4da7726309366181539183d36-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/54d7fe84e1a9a9a6bb406deb7067cd06ce62ffe0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5044ccc7dee0591fe2804e61e1e4ced80220b1b8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ed8716c36662d4d72dc490dabb35441c42a81ee-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3098_camiseta-color-rojo-adidas-bayern-nino-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3098_camiseta-roja-adidas-bayern-nino-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3098_camiseta-adidas-bayern-nino-26-27-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3098_camiseta-adidas-bayern-nino-26-27-roja_4_detalle-esplada.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3098_camiseta-color-rojo-adidas-bayern-nino-26-27_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3225cde6502c20101626ad0c7bba284453e7fe99-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d89febd4f42fb5c4da7726309366181539183d36-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/54d7fe84e1a9a9a6bb406deb7067cd06ce62ffe0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5044ccc7dee0591fe2804e61e1e4ced80220b1b8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ed8716c36662d4d72dc490dabb35441c42a81ee-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

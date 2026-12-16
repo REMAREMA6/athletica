@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2214_chaqueta-color-azul-y-azul-adidas-2a-argentina-2006_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2214_chaqueta-color-azul-y-azul-adidas-2a-argentina-2006_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f29c3fd87ff71384fd215b792c6b608f0c51039b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f29c3fd87ff71384fd215b792c6b608f0c51039b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2214_chaqueta-chandal-azul-adidas-2a-argentina-2006_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2214_chaqueta-entretiempo-adidas-2a-argentina-2006-color-azul-y-azul_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2214_chaqueta-adidas-2a-argentina-2006-azul_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4e9fbe76cc747251a59c601812e138567c2f07ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/98e249b323053e341f09c0ed93c106f0b05776ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/016657875504d630433f52b4db569e6c418bb213-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2214_chaqueta-color-azul-y-azul-adidas-2a-argentina-2006_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2214_chaqueta-chandal-azul-adidas-2a-argentina-2006_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2214_chaqueta-entretiempo-adidas-2a-argentina-2006-color-azul-y-azul_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2214_chaqueta-adidas-2a-argentina-2006-azul_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f29c3fd87ff71384fd215b792c6b608f0c51039b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4e9fbe76cc747251a59c601812e138567c2f07ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/98e249b323053e341f09c0ed93c106f0b05776ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/016657875504d630433f52b4db569e6c418bb213-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

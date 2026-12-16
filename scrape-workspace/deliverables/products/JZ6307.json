@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6307_camiseta-color-azul-adidas-argentina-originals_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6307_camiseta-color-azul-adidas-argentina-originals_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d2778e7bed2113b8e0efeae4f116c4bcd417f323-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d2778e7bed2113b8e0efeae4f116c4bcd417f323-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6307_camiseta-azul-adidas-argentina-originals_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6307_camiseta-adidas-argentina-originals-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6307_camiseta-adidas-argentina-originals-azul_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/94279e58cdc6ffb8a97f26d99f381aa47bff13ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1ce8c472a2382da868e7b8ab5a3d607cb5be873a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f0f6deafa169132576beb0dd6a884a27c9a8cf4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6307_camiseta-color-azul-adidas-argentina-originals_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6307_camiseta-azul-adidas-argentina-originals_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6307_camiseta-adidas-argentina-originals-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6307_camiseta-adidas-argentina-originals-azul_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d2778e7bed2113b8e0efeae4f116c4bcd417f323-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/94279e58cdc6ffb8a97f26d99f381aa47bff13ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1ce8c472a2382da868e7b8ab5a3d607cb5be873a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f0f6deafa169132576beb0dd6a884a27c9a8cf4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

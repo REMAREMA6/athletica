@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3083_conjunto-color-rojo-adidas-bayern-nino-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3083_conjunto-color-rojo-adidas-bayern-nino-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3e5d43e76a6a0c0767a4f8c8d5a51503e1c20179-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3e5d43e76a6a0c0767a4f8c8d5a51503e1c20179-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3083_equipacion-rojo-adidas-bayern-nino-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3083_uniforme-adidas-bayern-nino-26-27-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3083_kit-adidas-bayern-nino-26-27-rojo_4_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3083_traje-color-rojo-adidas-bayern-nino-26-27_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e82ebd2f9bdf9cf55a7c136457b13c9335d9fae2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d97283188ac26bbc855fe014a424e1fc0c7bd787-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9eb1c2aaec3ac8be43055463baa20fd653042fc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/daf36b97ac5fa5f495d3510954d75090c40be2b3-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3083_conjunto-color-rojo-adidas-bayern-nino-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3083_equipacion-rojo-adidas-bayern-nino-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3083_uniforme-adidas-bayern-nino-26-27-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3083_kit-adidas-bayern-nino-26-27-rojo_4_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3083_traje-color-rojo-adidas-bayern-nino-26-27_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3e5d43e76a6a0c0767a4f8c8d5a51503e1c20179-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e82ebd2f9bdf9cf55a7c136457b13c9335d9fae2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d97283188ac26bbc855fe014a424e1fc0c7bd787-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9eb1c2aaec3ac8be43055463baa20fd653042fc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/daf36b97ac5fa5f495d3510954d75090c40be2b3-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

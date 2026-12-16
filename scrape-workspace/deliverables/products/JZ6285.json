@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6285_chaqueta-color-blanco-adidas-argentina-himno_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6285_chaqueta-color-blanco-adidas-argentina-himno_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/73888886f697ad27a7097a4c82fa5bc82458035e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/73888886f697ad27a7097a4c82fa5bc82458035e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6285_chaqueta-chandal-blanca-adidas-argentina-himno_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6285_chaqueta-entretiempo-adidas-argentina-himno-color-blanco_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6285_chaqueta-adidas-argentina-himno-blanca_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba9b8a0f6dd511d75320518279bc8f95c34b692f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/15853ff25459487a1fa567d32a956c2d7b0f5853-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2d2eb59c851f0e9e3e459a68a7e04216558be57a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6285_chaqueta-color-blanco-adidas-argentina-himno_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6285_chaqueta-chandal-blanca-adidas-argentina-himno_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6285_chaqueta-entretiempo-adidas-argentina-himno-color-blanco_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6285_chaqueta-adidas-argentina-himno-blanca_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73888886f697ad27a7097a4c82fa5bc82458035e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba9b8a0f6dd511d75320518279bc8f95c34b692f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/15853ff25459487a1fa567d32a956c2d7b0f5853-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2d2eb59c851f0e9e3e459a68a7e04216558be57a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5556_chaqueta-color-negro-adidas-liverpool-vis-tech_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5556_chaqueta-color-negro-adidas-liverpool-vis-tech_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/db078b5180b0818e82333106b1ce98359c9a52ea-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/db078b5180b0818e82333106b1ce98359c9a52ea-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5556_chaqueta-chandal-negra-adidas-liverpool-vis-tech_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5556_chaqueta-entretiempo-adidas-liverpool-vis-tech-color-negro_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5556_chaqueta-adidas-liverpool-vis-tech-negra_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ffd38f6bd4bb63c8347f6df3b8764f915194be0b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6d38b8a36d7d3083bbebe2463f08734ef44cb575-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/044f0c03bbee4706d873f27b9c29e26ef3105382-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5556_chaqueta-color-negro-adidas-liverpool-vis-tech_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5556_chaqueta-chandal-negra-adidas-liverpool-vis-tech_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5556_chaqueta-entretiempo-adidas-liverpool-vis-tech-color-negro_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5556_chaqueta-adidas-liverpool-vis-tech-negra_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db078b5180b0818e82333106b1ce98359c9a52ea-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ffd38f6bd4bb63c8347f6df3b8764f915194be0b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6d38b8a36d7d3083bbebe2463f08734ef44cb575-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/044f0c03bbee4706d873f27b9c29e26ef3105382-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

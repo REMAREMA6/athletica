@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9016_camiseta-color-blanco-y-negro-adidas-real-madrid-pre-match-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9016_camiseta-color-blanco-y-negro-adidas-real-madrid-pre-match-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8220d7bbef57c41865b37245c6069b1425434178-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8220d7bbef57c41865b37245c6069b1425434178-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9016_camiseta-blanca--negra-adidas-real-madrid-pre-match-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9016_camiseta-adidas-real-madrid-pre-match-nino-color-blanco-y-negro_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/58335894a4d7eb2c65c9e51f6a58bacba392f099-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a33b3e571af5e4b5e10aa4221cf1cd940bbb5787-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9016_camiseta-color-blanco-y-negro-adidas-real-madrid-pre-match-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9016_camiseta-blanca--negra-adidas-real-madrid-pre-match-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9016_camiseta-adidas-real-madrid-pre-match-nino-color-blanco-y-negro_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8220d7bbef57c41865b37245c6069b1425434178-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/58335894a4d7eb2c65c9e51f6a58bacba392f099-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a33b3e571af5e4b5e10aa4221cf1cd940bbb5787-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

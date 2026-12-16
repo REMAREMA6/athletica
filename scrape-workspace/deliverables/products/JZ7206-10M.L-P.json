@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206-10M.L-P_camiseta-color-blanco-adidas-real-madrid-mbappe-26-27-liga_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206-10M.L-P_camiseta-color-blanco-adidas-real-madrid-mbappe-26-27-liga_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cdf85d0640fcd64e8e9ab9c777c53ea2a545e3e4-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cdf85d0640fcd64e8e9ab9c777c53ea2a545e3e4-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206-10M.L-P_camiseta-blanca-adidas-real-madrid-mbappe-26-27-liga_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206-10M.L-P_camiseta-adidas-real-madrid-mbappe-26-27-liga-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206-10M.L-P_camiseta-adidas-real-madrid-mbappe-26-27-liga-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9fb909a0447d8ce7bf510ea90c6413a9b13d374-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/18c0735c562080cffac40ad650597e64509c3184-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fbf3836c6b63e5dfed184ed489639f2b8c52fa3e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206-10M.L-P_camiseta-color-blanco-adidas-real-madrid-mbappe-26-27-liga_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206-10M.L-P_camiseta-blanca-adidas-real-madrid-mbappe-26-27-liga_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206-10M.L-P_camiseta-adidas-real-madrid-mbappe-26-27-liga-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7206-10M.L-P_camiseta-adidas-real-madrid-mbappe-26-27-liga-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cdf85d0640fcd64e8e9ab9c777c53ea2a545e3e4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9fb909a0447d8ce7bf510ea90c6413a9b13d374-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/18c0735c562080cffac40ad650597e64509c3184-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fbf3836c6b63e5dfed184ed489639f2b8c52fa3e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4578_camiseta-color-azul-adidas-2a-alemania-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4578_camiseta-color-azul-adidas-2a-alemania-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cd2d3f2831baa4b5b52bd717fd6dbc03c70ec9e7-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cd2d3f2831baa4b5b52bd717fd6dbc03c70ec9e7-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4578_camiseta-azul-claro-adidas-2a-alemania-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4578_camiseta-adidas-2a-alemania-pre-match-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4578_camiseta-adidas-2a-alemania-pre-match-azul-claro_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/557a043bd550110b3468822b3da03bb8c8b7c07c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b2eef411955307eae31f37d1932b935e3414e81-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14427b6e2fec24d3a523126ba384e1dcb91f0e6e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4578_camiseta-color-azul-adidas-2a-alemania-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4578_camiseta-azul-claro-adidas-2a-alemania-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4578_camiseta-adidas-2a-alemania-pre-match-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4578_camiseta-adidas-2a-alemania-pre-match-azul-claro_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd2d3f2831baa4b5b52bd717fd6dbc03c70ec9e7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/557a043bd550110b3468822b3da03bb8c8b7c07c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b2eef411955307eae31f37d1932b935e3414e81-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14427b6e2fec24d3a523126ba384e1dcb91f0e6e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

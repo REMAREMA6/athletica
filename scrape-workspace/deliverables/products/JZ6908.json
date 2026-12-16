@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6908_camiseta-color-rojo-adidas-arsenal-pre-match-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6908_camiseta-color-rojo-adidas-arsenal-pre-match-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5ff2b3ba1852b39ac52d817cc8da4cb3cc85ade2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5ff2b3ba1852b39ac52d817cc8da4cb3cc85ade2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6908_camiseta-roja-adidas-arsenal-pre-match-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6908_camiseta-adidas-arsenal-pre-match-nino-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6908_camiseta-adidas-arsenal-pre-match-nino-roja_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0daff6f5b61a6d822f79b1a63166b87d405371a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c3050a64ae4706833f9844bdd74a555728a1bd2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9489cc515140ab8ff1d1887bdf448a958266df7b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6908_camiseta-color-rojo-adidas-arsenal-pre-match-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6908_camiseta-roja-adidas-arsenal-pre-match-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6908_camiseta-adidas-arsenal-pre-match-nino-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6908_camiseta-adidas-arsenal-pre-match-nino-roja_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ff2b3ba1852b39ac52d817cc8da4cb3cc85ade2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0daff6f5b61a6d822f79b1a63166b87d405371a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c3050a64ae4706833f9844bdd74a555728a1bd2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9489cc515140ab8ff1d1887bdf448a958266df7b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

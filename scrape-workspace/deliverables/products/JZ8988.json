@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ8988_chaqueta-color-gris-adidas-real-madrid-all-weather_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ8988_chaqueta-color-gris-adidas-real-madrid-all-weather_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/bac5bbc664e4ffd2b3bd4ad641a96531beb9abe7-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/bac5bbc664e4ffd2b3bd4ad641a96531beb9abe7-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ8988_chaqueta-chandal-gris-adidas-real-madrid-all-weather_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ8988_chaqueta-entretiempo-adidas-real-madrid-all-weather-color-gris_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ8988_chaqueta-adidas-real-madrid-all-weather-gris_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f50b901902b6c5b989ac7d40a8d53c6571790e49-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ecbc5cf47a3fc125d4f7919be78812f17d766f0b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2564c974f8182ae34c0f152c980954cbd90c31c5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ8988_chaqueta-color-gris-adidas-real-madrid-all-weather_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ8988_chaqueta-chandal-gris-adidas-real-madrid-all-weather_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ8988_chaqueta-entretiempo-adidas-real-madrid-all-weather-color-gris_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ8988_chaqueta-adidas-real-madrid-all-weather-gris_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bac5bbc664e4ffd2b3bd4ad641a96531beb9abe7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f50b901902b6c5b989ac7d40a8d53c6571790e49-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ecbc5cf47a3fc125d4f7919be78812f17d766f0b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2564c974f8182ae34c0f152c980954cbd90c31c5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

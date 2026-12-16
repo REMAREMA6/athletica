@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9011_pantalon-largo-color-negro-adidas-real-madrid-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9011_pantalon-largo-color-negro-adidas-real-madrid-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5b23b6f0d37f32cb9b4726f19c21877683b034c8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5b23b6f0d37f32cb9b4726f19c21877683b034c8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9011_pantalon-chandal-negro-adidas-real-madrid-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9011_pantalon-chandal-adidas-real-madrid-entrenamiento-color-negro_3_detalle-lateral-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9011_pantalon-largo-adidas-real-madrid-entrenamiento-negro_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0598ca1d04642da516bd207af311d9295d04b6dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7da5a0b11d2fadb73566e75010080c924d7e1a1a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/85fb0df50180402ef32f7018d7808d00027eb7c1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9011_pantalon-largo-color-negro-adidas-real-madrid-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9011_pantalon-chandal-negro-adidas-real-madrid-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9011_pantalon-chandal-adidas-real-madrid-entrenamiento-color-negro_3_detalle-lateral-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9011_pantalon-largo-adidas-real-madrid-entrenamiento-negro_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5b23b6f0d37f32cb9b4726f19c21877683b034c8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0598ca1d04642da516bd207af311d9295d04b6dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7da5a0b11d2fadb73566e75010080c924d7e1a1a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/85fb0df50180402ef32f7018d7808d00027eb7c1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

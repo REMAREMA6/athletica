@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4559_camiseta-color-blanco-adidas-alemania-mujer-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4559_camiseta-color-blanco-adidas-alemania-mujer-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5f4dcd1a60e41130273fce2991b1e748a4a7f83f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5f4dcd1a60e41130273fce2991b1e748a4a7f83f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4559_camiseta-blanca-adidas-alemania-mujer-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4559_camiseta-adidas-alemania-mujer-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4559_camiseta-adidas-alemania-mujer-26-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b2217c724e8cb0d93add90673dfdb8b48ad41b72-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f05b808dd48d74e3deca145dcd5679286d7f6faa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c62d7e977f29067cb47ab696bb54ed15938736d6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4559_camiseta-color-blanco-adidas-alemania-mujer-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4559_camiseta-blanca-adidas-alemania-mujer-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4559_camiseta-adidas-alemania-mujer-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4559_camiseta-adidas-alemania-mujer-26-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f4dcd1a60e41130273fce2991b1e748a4a7f83f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b2217c724e8cb0d93add90673dfdb8b48ad41b72-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f05b808dd48d74e3deca145dcd5679286d7f6faa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c62d7e977f29067cb47ab696bb54ed15938736d6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

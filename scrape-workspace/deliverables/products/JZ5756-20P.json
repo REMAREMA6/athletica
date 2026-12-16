@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5756-20P_camiseta-color-rojo-adidas-espana-pedri-mujer-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5756-20P_camiseta-color-rojo-adidas-espana-pedri-mujer-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/029ca6dfed6a2bf269e8a38980af7ae90739b338-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/029ca6dfed6a2bf269e8a38980af7ae90739b338-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5756-20P_camiseta-roja-adidas-espana-pedri-mujer-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5756-20P_camiseta-adidas-espana-pedri-mujer-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5756-20P_camiseta-adidas-espana-pedri-mujer-26-roja_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5756-20P_camiseta-color-rojo-adidas-espana-pedri-mujer-26_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a5d33834bf3592608dd643cbb3bf4fecc2fe584-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/093785d7a0be0dfcf381389085983cb33922c81d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34dd1c96db5fd50e1e22d558c5346b6ed06d74eb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/847cb9f892e76813492e1868615359af0e8e834c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5756-20P_camiseta-color-rojo-adidas-espana-pedri-mujer-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5756-20P_camiseta-roja-adidas-espana-pedri-mujer-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5756-20P_camiseta-adidas-espana-pedri-mujer-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5756-20P_camiseta-adidas-espana-pedri-mujer-26-roja_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ5756-20P_camiseta-color-rojo-adidas-espana-pedri-mujer-26_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/029ca6dfed6a2bf269e8a38980af7ae90739b338-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a5d33834bf3592608dd643cbb3bf4fecc2fe584-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/093785d7a0be0dfcf381389085983cb33922c81d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34dd1c96db5fd50e1e22d558c5346b6ed06d74eb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/847cb9f892e76813492e1868615359af0e8e834c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

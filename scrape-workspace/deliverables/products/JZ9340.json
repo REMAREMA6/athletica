@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9340_chaqueta-color-azul-adidas-alemania-originals_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9340_chaqueta-color-azul-adidas-alemania-originals_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b18636c1696fff77bab42e1b85c8ed59521ea386-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b18636c1696fff77bab42e1b85c8ed59521ea386-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9340_chaqueta-chandal-azul-claro-adidas-alemania-originals_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9340_chaqueta-entretiempo-adidas-alemania-originals-color-azul_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9340_chaqueta-adidas-alemania-originals-azul-claro_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ead1132673961fd5ea0c89cfad842260b3dcba2e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b52f39c8f55075b2a8325e41e8a6085512ac0ec2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc766aa4980d61fda8ce7374ffb0233c1b125849-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9340_chaqueta-color-azul-adidas-alemania-originals_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9340_chaqueta-chandal-azul-claro-adidas-alemania-originals_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9340_chaqueta-entretiempo-adidas-alemania-originals-color-azul_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9340_chaqueta-adidas-alemania-originals-azul-claro_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b18636c1696fff77bab42e1b85c8ed59521ea386-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ead1132673961fd5ea0c89cfad842260b3dcba2e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b52f39c8f55075b2a8325e41e8a6085512ac0ec2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc766aa4980d61fda8ce7374ffb0233c1b125849-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

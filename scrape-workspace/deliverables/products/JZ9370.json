@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9370_chaqueta-color-blanco-adidas-italia-presentacion_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9370_chaqueta-color-blanco-adidas-italia-presentacion_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/518da57e6b6df9352e43bc7702eab63fb62f8cd5-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/518da57e6b6df9352e43bc7702eab63fb62f8cd5-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9370_chaqueta-chandal-blanca-adidas-italia-presentacion_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9370_chaqueta-entretiempo-adidas-italia-presentacion-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9370_chaqueta-adidas-italia-presentacion-blanca_4_detalle-logotipo-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35fabac00e3b08663f95783f5c367aab0358176a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e7b767bf272f789316606bed1ffa2f91be5d8947-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0ea8400db708f92cc5d3b387424a1d1ff8dc5944-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9370_chaqueta-color-blanco-adidas-italia-presentacion_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9370_chaqueta-chandal-blanca-adidas-italia-presentacion_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9370_chaqueta-entretiempo-adidas-italia-presentacion-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9370_chaqueta-adidas-italia-presentacion-blanca_4_detalle-logotipo-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/518da57e6b6df9352e43bc7702eab63fb62f8cd5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35fabac00e3b08663f95783f5c367aab0358176a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e7b767bf272f789316606bed1ffa2f91be5d8947-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0ea8400db708f92cc5d3b387424a1d1ff8dc5944-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

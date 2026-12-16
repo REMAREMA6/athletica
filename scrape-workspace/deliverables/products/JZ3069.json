@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3069_camiseta-color-blanco-adidas-2a-bayern-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3069_camiseta-color-blanco-adidas-2a-bayern-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5eb9fb0618f8e05aa824f03de7ebfa36ba03efc2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5eb9fb0618f8e05aa824f03de7ebfa36ba03efc2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3069_camiseta-blanca-adidas-2a-bayern-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3069_camiseta-adidas-2a-bayern-26-27-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3069_camiseta-adidas-2a-bayern-26-27-blanca_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5c06fcbc0d4a91b88f7fe68085cd29d5137244a9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0bcbbd37f65d369f95fe08a6c93efd06b636f7d1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66bc4d4d2afad5df7a2392e15d27980c0e76ec67-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3069_camiseta-color-blanco-adidas-2a-bayern-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3069_camiseta-blanca-adidas-2a-bayern-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3069_camiseta-adidas-2a-bayern-26-27-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ3069_camiseta-adidas-2a-bayern-26-27-blanca_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5eb9fb0618f8e05aa824f03de7ebfa36ba03efc2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5c06fcbc0d4a91b88f7fe68085cd29d5137244a9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0bcbbd37f65d369f95fe08a6c93efd06b636f7d1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66bc4d4d2afad5df7a2392e15d27980c0e76ec67-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9624_camiseta-color-azul-adidas-italia-originals_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9624_camiseta-color-azul-adidas-italia-originals_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5769b252eb6453885d7e3cbc02d59f3969becc1d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5769b252eb6453885d7e3cbc02d59f3969becc1d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9624_camiseta-azul-claro-adidas-italia-originals_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9624_camiseta-adidas-italia-originals-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9624_camiseta-adidas-italia-originals-azul-claro_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/212c2f2c947a5877df0850fae89f24f8f7d816f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4aa795140937e20c18950820f36913fb5326f44f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/929befe7aa40ccb87042f65c0f8fe8b96bd8a40c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9624_camiseta-color-azul-adidas-italia-originals_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9624_camiseta-azul-claro-adidas-italia-originals_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9624_camiseta-adidas-italia-originals-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY9624_camiseta-adidas-italia-originals-azul-claro_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5769b252eb6453885d7e3cbc02d59f3969becc1d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/212c2f2c947a5877df0850fae89f24f8f7d816f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4aa795140937e20c18950820f36913fb5326f44f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/929befe7aa40ccb87042f65c0f8fe8b96bd8a40c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

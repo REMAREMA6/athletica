@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9392_camiseta-color-blanco-adidas-italia-nino-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9392_camiseta-color-blanco-adidas-italia-nino-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/638337c31788476349e70cda562d9ca1b7b5672a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/638337c31788476349e70cda562d9ca1b7b5672a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9392_camiseta-blanca-adidas-italia-nino-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9392_camiseta-adidas-italia-nino-entrenamiento-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9392_camiseta-adidas-italia-nino-entrenamiento-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/60213bc280c6a20e5461af5f584cb035a8944e35-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba750e14e9608b02e1bb3678d6b222e8bdecb66e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4c9d9ad8d13ea9397ac367135d407d33a28e4e1b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9392_camiseta-color-blanco-adidas-italia-nino-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9392_camiseta-blanca-adidas-italia-nino-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9392_camiseta-adidas-italia-nino-entrenamiento-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9392_camiseta-adidas-italia-nino-entrenamiento-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/638337c31788476349e70cda562d9ca1b7b5672a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/60213bc280c6a20e5461af5f584cb035a8944e35-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba750e14e9608b02e1bb3678d6b222e8bdecb66e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4c9d9ad8d13ea9397ac367135d407d33a28e4e1b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

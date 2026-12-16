@@ -40,18 +40,18 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4694_camiseta-color-blanco-y-rojo-adidas-ajax-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4694_camiseta-color-blanco-y-rojo-adidas-ajax-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/197a1012d451cd29937f31e240d298d47dc8f28f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/197a1012d451cd29937f31e240d298d47dc8f28f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4694_camiseta-blanca--roja-adidas-ajax-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4694_camiseta-adidas-ajax-26-27-color-blanco-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4694_camiseta-adidas-ajax-26-27-blanca--roja_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/272a5a9ff36b0ffa7e44faaf97df30c850ea3015-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2dc7c927cf719f0ba4d0bc73b42240cc11f65ae9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/537cc2d4709b4cb0861de5f48f37180afb6f0d3f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4694_camiseta-color-blanco-y-rojo-adidas-ajax-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4694_camiseta-blanca--roja-adidas-ajax-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4694_camiseta-adidas-ajax-26-27-color-blanco-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ4694_camiseta-adidas-ajax-26-27-blanca--roja_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/197a1012d451cd29937f31e240d298d47dc8f28f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/272a5a9ff36b0ffa7e44faaf97df30c850ea3015-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2dc7c927cf719f0ba4d0bc73b42240cc11f65ae9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/537cc2d4709b4cb0861de5f48f37180afb6f0d3f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

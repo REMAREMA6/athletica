@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7214_pantalon-corto-color-blanco-adidas-real-madrid-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7214_pantalon-corto-color-blanco-adidas-real-madrid-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/54b9298dd795ee6fc7d106caa1cc2411e83c93ff-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/54b9298dd795ee6fc7d106caa1cc2411e83c93ff-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7214_short-blanco-adidas-real-madrid-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7214_pantalon-corto-adidas-real-madrid-26-27-color-blanco_3_detalle-lateral-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7214_short-adidas-real-madrid-26-27-blanco_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ef0094d5214b84149e226d6feab5dbf95cff3ed9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/553f7cea468c85c9ff4aca7e1afb3871434c435e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f2d8e606cae7553d75e0f3546f743cba2235518-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7214_pantalon-corto-color-blanco-adidas-real-madrid-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7214_short-blanco-adidas-real-madrid-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7214_pantalon-corto-adidas-real-madrid-26-27-color-blanco_3_detalle-lateral-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ7214_short-adidas-real-madrid-26-27-blanco_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/54b9298dd795ee6fc7d106caa1cc2411e83c93ff-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ef0094d5214b84149e226d6feab5dbf95cff3ed9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/553f7cea468c85c9ff4aca7e1afb3871434c435e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f2d8e606cae7553d75e0f3546f743cba2235518-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

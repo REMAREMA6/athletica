@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2207_camiseta-color-negro-adidas-belgica-originals_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2207_camiseta-color-negro-adidas-belgica-originals_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b1be25d1d76a86d7b1b165546b6b1cfea9605503-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b1be25d1d76a86d7b1b165546b6b1cfea9605503-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2207_camiseta-adidas-belgica-originals-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2207_camiseta-adidas-belgica-originals-negra_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2207_camiseta-negra-adidas-belgica-originals_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b5a3997edeca3e1c8e52859cd6eb517e63d10ff8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a422b05faec88da248f41d83c4cef75c6e26c55-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ec89b74c304bcd74920d7787dbe55fb74e01d93-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2207_camiseta-color-negro-adidas-belgica-originals_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2207_camiseta-adidas-belgica-originals-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2207_camiseta-adidas-belgica-originals-negra_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ2207_camiseta-negra-adidas-belgica-originals_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b1be25d1d76a86d7b1b165546b6b1cfea9605503-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b5a3997edeca3e1c8e52859cd6eb517e63d10ff8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a422b05faec88da248f41d83c4cef75c6e26c55-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ec89b74c304bcd74920d7787dbe55fb74e01d93-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

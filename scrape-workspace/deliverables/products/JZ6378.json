@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6378_camiseta-color-amarillo-adidas-suecia-nino-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6378_camiseta-color-amarillo-adidas-suecia-nino-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/274930aedae152328a8912226fc73ad3d2a5799b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/274930aedae152328a8912226fc73ad3d2a5799b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6378_camiseta-amarilla-adidas-suecia-nino-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6378_camiseta-adidas-suecia-nino-26-color-amarillo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6378_camiseta-adidas-suecia-nino-26-amarilla_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/46c62a687f0bf8c245a57f64fa7b6e43ce9c032a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1de826ae575dae914f09b38ba783b57907077c44-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d7d833e23eb7cf78b225fe3eb780a909fcb3161e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6378_camiseta-color-amarillo-adidas-suecia-nino-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6378_camiseta-amarilla-adidas-suecia-nino-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6378_camiseta-adidas-suecia-nino-26-color-amarillo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ6378_camiseta-adidas-suecia-nino-26-amarilla_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/274930aedae152328a8912226fc73ad3d2a5799b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/46c62a687f0bf8c245a57f64fa7b6e43ce9c032a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1de826ae575dae914f09b38ba783b57907077c44-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d7d833e23eb7cf78b225fe3eb780a909fcb3161e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

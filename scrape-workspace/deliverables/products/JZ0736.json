@@ -39,18 +39,18 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ0736_camiseta-color-blanco-adidas-2a-mexico-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ0736_camiseta-color-blanco-adidas-2a-mexico-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e3f7473eb8d58d38261faac73a79161a23db0f6e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e3f7473eb8d58d38261faac73a79161a23db0f6e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ0736_camiseta-blanca-adidas-2a-mexico-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ0736_camiseta-adidas-2a-mexico-26-color-blanco_3_detalle-cuello.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ0736_camiseta-adidas-2a-mexico-26-blanca_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/31b0ff5f46bca0f7c3642dee45106d330e68ed0c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/55ee9e0dbaa151df8d0602e51e08664349cd163a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6de529f3e4964655531bce9762961d7badf5a4b1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ0736_camiseta-color-blanco-adidas-2a-mexico-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ0736_camiseta-blanca-adidas-2a-mexico-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ0736_camiseta-adidas-2a-mexico-26-color-blanco_3_detalle-cuello.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ0736_camiseta-adidas-2a-mexico-26-blanca_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e3f7473eb8d58d38261faac73a79161a23db0f6e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/31b0ff5f46bca0f7c3642dee45106d330e68ed0c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/55ee9e0dbaa151df8d0602e51e08664349cd163a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6de529f3e4964655531bce9762961d7badf5a4b1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

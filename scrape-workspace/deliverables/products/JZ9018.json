@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9018_camiseta-color-blanco-y-negro-adidas-real-madrid-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9018_camiseta-color-blanco-y-negro-adidas-real-madrid-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2f63fb852f9faee45dfc0b7aadc21950188ad41a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2f63fb852f9faee45dfc0b7aadc21950188ad41a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9018_camiseta-blanca--negra-adidas-real-madrid-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9018_camiseta-adidas-real-madrid-pre-match-color-blanco-y-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9018_camiseta-adidas-real-madrid-pre-match-blanca--negra_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1d3ae7fc183432c9f719d89234f0e8fff16d185b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f7db1827f383bd0b8628c40c7d56dc2c7052ac1f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9c0f885dd3aa5b85b5796d033d37511f9c4398c7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9018_camiseta-color-blanco-y-negro-adidas-real-madrid-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9018_camiseta-blanca--negra-adidas-real-madrid-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9018_camiseta-adidas-real-madrid-pre-match-color-blanco-y-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ9018_camiseta-adidas-real-madrid-pre-match-blanca--negra_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f63fb852f9faee45dfc0b7aadc21950188ad41a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1d3ae7fc183432c9f719d89234f0e8fff16d185b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f7db1827f383bd0b8628c40c7d56dc2c7052ac1f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9c0f885dd3aa5b85b5796d033d37511f9c4398c7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

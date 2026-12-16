@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ8992_chaqueta-color-gris-adidas-real-madrid-presentacion-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ8992_chaqueta-color-gris-adidas-real-madrid-presentacion-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0dabc2e52f5b67dc4610366563972fe0c87d5e00-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0dabc2e52f5b67dc4610366563972fe0c87d5e00-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ8992_chaqueta-chandal-gris-adidas-real-madrid-presentacion-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ8992_chaqueta-entretiempo-adidas-real-madrid-presentacion-nino-color-gris_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ8992_chaqueta-adidas-real-madrid-presentacion-nino-gris_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2bf2b8b55fd537b7862165249627045e718e4084-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d6004153e866620290d7ef778d5351d6689ad46e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c603ba4af455d1464190c9d4ecbc2b0db1d527d9-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ8992_chaqueta-color-gris-adidas-real-madrid-presentacion-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ8992_chaqueta-chandal-gris-adidas-real-madrid-presentacion-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ8992_chaqueta-entretiempo-adidas-real-madrid-presentacion-nino-color-gris_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Z/JZ8992_chaqueta-adidas-real-madrid-presentacion-nino-gris_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0dabc2e52f5b67dc4610366563972fe0c87d5e00-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2bf2b8b55fd537b7862165249627045e718e4084-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d6004153e866620290d7ef778d5351d6689ad46e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c603ba4af455d1464190c9d4ecbc2b0db1d527d9-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

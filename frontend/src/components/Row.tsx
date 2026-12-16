@@ -13,8 +13,8 @@ export function Row({ title, more, children }: { title: string; more?: string; c
         <h2 className="font-display text-3xl font-extrabold uppercase leading-none tracking-wide md:text-4xl">{title}</h2>
         <div className="flex items-center gap-3">
           {more && <Link href={more} className="group hidden items-center gap-1.5 text-sm font-semibold text-lime sm:flex">See all <span className="transition group-hover:translate-x-1"><ArrowRight /></span></Link>}
-          <button aria-label="Scroll left" onClick={() => go(-1)} className={btn}><ChevronLeft /></button>
-          <button aria-label="Scroll right" onClick={() => go(1)} className={btn}><ChevronRight /></button>
+          <button aria-label="Scroll left" onClick={() => go(-1)} className={`${btn} !hidden lg:!grid`}><ChevronLeft /></button>
+          <button aria-label="Scroll right" onClick={() => go(1)} className={`${btn} !hidden lg:!grid`}><ChevronRight /></button>
         </div>
       </div>
       <div ref={ref} className="no-scrollbar -mx-1 flex snap-x gap-4 overflow-x-auto px-1 pb-2">

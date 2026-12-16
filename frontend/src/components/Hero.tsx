@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight } from "./Icons";
 
 export type Slide = { title: string; text: string; cta: string; href: string; photo: string };
@@ -8,6 +8,20 @@ export type Slide = { title: string; text: string; cta: string; href: string; ph
 export function Hero({ slides }: { slides: Slide[] }) {
   const [i, setI] = useState(0);
   const [hover, setHover] = useState(false);
+  const [dx, setDx] = useState(0);
+  const [drag, setDrag] = useState(false);
+  const start = useRef<{ x: number; y: number; lock: boolean | null }>({ x: 0, y: 0, lock: null });
+  const go = (d: number) => setI((x) => (x + d + slides.length) % slides.length);
+  const onStart = (e: React.TouchEvent) => { const t = e.touches[0]; start.current = { x: t.clientX, y: t.clientY, lock: null }; setDrag(true); setHover(true); };
+  const onMove = (e: React.TouchEvent) => {
+    const t = e.touches[0]; const mx = t.clientX - start.current.x; const my = t.clientY - start.current.y;
+    if (start.current.lock === null && (Math.abs(mx) > 8 || Math.abs(my) > 8)) start.current.lock = Math.abs(mx) > Math.abs(my);
+    if (start.current.lock) setDx(mx);
+  };
+  const onEnd = () => {
+    if (Math.abs(dx) > 50) go(dx < 0 ? 1 : -1);
+    setDx(0); setDrag(false); setHover(false);
+  };
   useEffect(() => {
     if (hover) return;
     const t = setInterval(() => setI((x) => (x + 1) % slides.length), 6500);
@@ -16,8 +30,8 @@ export function Hero({ slides }: { slides: Slide[] }) {
   const circle = "focus-ring grid h-11 w-11 place-items-center rounded-full border border-white/25 bg-black/55 text-white backdrop-blur transition hover:border-lime hover:text-lime";
   return (
     <section onMouseEnter={() => setHover(true)} onMouseLeave={() => setHover(false)} aria-roledescription="carousel" aria-label="Featured">
-      <div className="relative overflow-hidden">
-        <div className="flex transition-transform duration-700 ease-out" style={{ transform: `translateX(-${i * 100}%)` }}>
+      <div className="relative overflow-hidden" style={{ touchAction: "pan-y" }} onTouchStart={onStart} onTouchMove={onMove} onTouchEnd={onEnd} onTouchCancel={onEnd}>
+        <div className={`flex ${drag ? "" : "transition-transform duration-700 ease-out"}`} style={{ transform: `translateX(calc(-${i * 100}% + ${dx}px))` }}>
           {slides.map((s, n) => (
             <div key={n} className="w-full shrink-0" aria-hidden={n !== i}>
               <div className="relative h-[58vh] min-h-[360px] md:h-[560px]">
@@ -40,7 +54,7 @@ export function Hero({ slides }: { slides: Slide[] }) {
             </div>
           ))}
         </div>
-        <div className="absolute right-4 top-[calc(58vh-3.5rem)] z-20 flex gap-2 md:bottom-6 md:right-8 md:top-auto">
+        <div className="absolute bottom-6 right-8 z-20 hidden gap-2 lg:flex">
           <button aria-label="Previous slide" className={circle} onClick={() => setI((i - 1 + slides.length) % slides.length)}><ChevronLeft /></button>
           <button aria-label="Next slide" className={circle} onClick={() => setI((i + 1) % slides.length)}><ChevronRight /></button>
         </div>

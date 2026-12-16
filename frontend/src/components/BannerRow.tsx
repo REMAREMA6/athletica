@@ -8,7 +8,7 @@ export function BannerRow({ tiles, big = false }: { tiles: Tile[]; big?: boolean
   const ref = useRef<HTMLDivElement>(null);
   const go = (d: number) => ref.current?.scrollBy({ left: d * ref.current.clientWidth * 0.85, behavior: "smooth" });
   const w = big ? "w-[85vw] md:w-[calc((100%-1rem)/2)]" : "w-[78vw] sm:w-[calc((100%-1rem)/2)] lg:w-[calc((100%-2rem)/3)]";
-  const arrow = "focus-ring absolute top-1/2 z-10 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/20 bg-black/70 text-white backdrop-blur transition hover:border-lime hover:text-lime md:grid";
+  const arrow = "focus-ring absolute top-1/2 z-10 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/20 bg-black/70 text-white backdrop-blur transition hover:border-lime hover:text-lime lg:grid";
   return (
     <section className="container-x group/b relative mt-10" aria-label="Featured categories">
       <div ref={ref} className="no-scrollbar flex snap-x gap-4 overflow-x-auto">

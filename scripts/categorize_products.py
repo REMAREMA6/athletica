@@ -8,7 +8,7 @@ PRODUCTS = f"{ROOT}/scrape-workspace/deliverables/products"
 DONE = f"{ROOT}/scrape-workspace/deliverables/translation/categorize-done.json"
 FAILED = f"{ROOT}/scrape-workspace/deliverables/translation/categorize-failed.json"
 KEY = os.environ["KILOGATE"]
-MODEL = os.environ.get("MODEL", "meta/muse-ember-1.1:free")
+MODEL = os.environ.get("MODEL", "z-ai/glm-5.3:free")
 COUNT = int(os.environ.get("COUNT", "10"))
 DEADLINE = float(os.environ.get("DEADLINE_MIN", "340")) * 60
 URL = "https://ai-gateway.kilo.ai/api/v1/chat/completions"
@@ -38,7 +38,7 @@ def slugify(s):
 
 
 def ask(item):
-    body = json.dumps({"model": MODEL, "temperature": 0, "max_tokens": 200, "messages": [
+    body = json.dumps({"model": MODEL, "temperature": 0, "max_tokens": 3000, "messages": [
         {"role": "system", "content": PROMPT}, {"role": "user", "content": json.dumps(item, ensure_ascii=False)}]}).encode()
     req = urllib.request.Request(URL, body, {"Authorization": f"Bearer {KEY}", "Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=180) as r:

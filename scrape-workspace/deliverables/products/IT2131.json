@@ -39,20 +39,20 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2131_mochila-color-negro-y-azul-adidas-city-xplorer_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2131_mochila-color-negro-y-azul-adidas-city-xplorer_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5156f194a76e633d5adf803c4ee94da4a9a5bd91-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5156f194a76e633d5adf803c4ee94da4a9a5bd91-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2131_mochila-negra--azul-marino-adidas-city-xplorer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2131_mochila-adidas-city-xplorer-color-negro-y-azul_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2131_mochila-adidas-city-xplorer-negra--azul-marino_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2131_mochila-color-negro-y-azul-adidas-city-xplorer_5_detalle-compartimento-exterior.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf4487590bac65c88f1bdee39d6f0180e56d22f4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/38fdd52f7c734bb6ae668915a5ffda7c91f142f8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b7d9f475e0a8600160db44ac52bee776ee88b04f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a83350b3f298ad180e8c9d1b0ce14d38332dbe2d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2131_mochila-color-negro-y-azul-adidas-city-xplorer_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2131_mochila-negra--azul-marino-adidas-city-xplorer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2131_mochila-adidas-city-xplorer-color-negro-y-azul_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2131_mochila-adidas-city-xplorer-negra--azul-marino_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2131_mochila-color-negro-y-azul-adidas-city-xplorer_5_detalle-compartimento-exterior.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5156f194a76e633d5adf803c4ee94da4a9a5bd91-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf4487590bac65c88f1bdee39d6f0180e56d22f4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/38fdd52f7c734bb6ae668915a5ffda7c91f142f8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b7d9f475e0a8600160db44ac52bee776ee88b04f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a83350b3f298ad180e8c9d1b0ce14d38332dbe2d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

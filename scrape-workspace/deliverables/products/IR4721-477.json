@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4721-477_bolsa-color-azul-nike-chelsea-heritage_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4721-477_bolsa-color-azul-nike-chelsea-heritage_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/bd79115d6c254959a209aa2412baafff4615eed0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/bd79115d6c254959a209aa2412baafff4615eed0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4721-477_bolsa-azul-nike-chelsea-heritage_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/beca39e9f3cb215cc8b4ef84a07154402a9cf790-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4721-477_bolsa-color-azul-nike-chelsea-heritage_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4721-477_bolsa-azul-nike-chelsea-heritage_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd79115d6c254959a209aa2412baafff4615eed0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/beca39e9f3cb215cc8b4ef84a07154402a9cf790-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

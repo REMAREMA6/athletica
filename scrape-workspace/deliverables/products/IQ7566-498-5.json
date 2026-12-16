@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7566-498-5_balon-de-futbol-color-azul-nike-francia-academy-t-5_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7566-498-5_balon-de-futbol-color-azul-nike-francia-academy-t-5_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d00aebcc213a98e52e3c007f05cce1da3fa1d1fb-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d00aebcc213a98e52e3c007f05cce1da3fa1d1fb-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7566-498-5_pelota-futbol-11-azul-marino-nike-francia-academy-t-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7566-498-5_pelota-futbol-nike-francia-academy-t-5-color-azul_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/27f01797f60f3db48c511d7648ebda147c7a1b13-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2e7a13b48ef77a77c375996d6aa0051fad9bcb72-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7566-498-5_balon-de-futbol-color-azul-nike-francia-academy-t-5_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7566-498-5_pelota-futbol-11-azul-marino-nike-francia-academy-t-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7566-498-5_pelota-futbol-nike-francia-academy-t-5-color-azul_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d00aebcc213a98e52e3c007f05cce1da3fa1d1fb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/27f01797f60f3db48c511d7648ebda147c7a1b13-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2e7a13b48ef77a77c375996d6aa0051fad9bcb72-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

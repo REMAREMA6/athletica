@@ -34,20 +34,20 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/S/IS7584_guantes-de-portero-color-purpura-adidas-copa-pro_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/S/IS7584_guantes-de-portero-color-purpura-adidas-copa-pro_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c10604767fe1af77311795cdc818c4d32d5ef0ad-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c10604767fe1af77311795cdc818c4d32d5ef0ad-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/S/IS7584_guantes-de-arquero-adidas-copa-pro-color-purpura_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/S/IS7584_guantes-de-futbol-adidas-copa-pro-purpuras_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/S/IS7584_guantes-guardameta-color-purpura-adidas-copa-pro_5_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/S/IS7584_guantes-portero-purpuras-adidas-copa-pro_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/088ff2d8fe9acb820efe29cf50b66977f1a3a4b1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b402ced1b596ea2641d1470804b955a05a3cb9e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d67bbdeff764c9bad0605c3118742da1d602837a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/870e18e27c8277426195fb3ab3eedf7a65768394-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/S/IS7584_guantes-de-portero-color-purpura-adidas-copa-pro_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/S/IS7584_guantes-de-arquero-adidas-copa-pro-color-purpura_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/S/IS7584_guantes-de-futbol-adidas-copa-pro-purpuras_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/S/IS7584_guantes-guardameta-color-purpura-adidas-copa-pro_5_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/S/IS7584_guantes-portero-purpuras-adidas-copa-pro_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c10604767fe1af77311795cdc818c4d32d5ef0ad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/088ff2d8fe9acb820efe29cf50b66977f1a3a4b1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b402ced1b596ea2641d1470804b955a05a3cb9e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d67bbdeff764c9bad0605c3118742da1d602837a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/870e18e27c8277426195fb3ab3eedf7a65768394-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4753-498_gorra-color-azul-nike-barcelona-nino-club-6-paneles-us_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4753-498_gorra-color-azul-nike-barcelona-nino-club-6-paneles-us_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cf0733d7bba6cbba4662b1ec8205a6c62c8eb7aa-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cf0733d7bba6cbba4662b1ec8205a6c62c8eb7aa-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4753-498_gorra-azul-marino-nike-barcelona-nino-club-6-paneles-us_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4753-498_gorra-nike-barcelona-nino-club-6-paneles-us-color-azul_3_frontal-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4753-498_gorra-nike-barcelona-nino-club-6-paneles-us-azul-marino_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ebb068ddf06c595195ca0eeb78e35a62345715d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2f8a34e6209a4e64b7b4cc621607ac7e3f8bb18-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bde418e0b3f3991ee4442723295eab4a387b0488-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4753-498_gorra-color-azul-nike-barcelona-nino-club-6-paneles-us_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4753-498_gorra-azul-marino-nike-barcelona-nino-club-6-paneles-us_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4753-498_gorra-nike-barcelona-nino-club-6-paneles-us-color-azul_3_frontal-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4753-498_gorra-nike-barcelona-nino-club-6-paneles-us-azul-marino_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf0733d7bba6cbba4662b1ec8205a6c62c8eb7aa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ebb068ddf06c595195ca0eeb78e35a62345715d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2f8a34e6209a4e64b7b4cc621607ac7e3f8bb18-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bde418e0b3f3991ee4442723295eab4a387b0488-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

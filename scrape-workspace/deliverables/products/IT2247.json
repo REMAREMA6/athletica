@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2247_camiseta-color-negro-adidas-2a-bayern-nino-2024-2025_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2247_camiseta-color-negro-adidas-2a-bayern-nino-2024-2025_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d48afadf18eb287afbf662fe2b78e8fe46cb2349-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d48afadf18eb287afbf662fe2b78e8fe46cb2349-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2247_camiseta-negra-adidas-2a-bayern-nino-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2247_camiseta-adidas-2a-bayern-nino-2024-2025-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ff5e4fac4609f3b006ed8f9aec86ed79a6d71f9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/edd3177cb974a8c73d25695a28e05d375a67fe82-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2247_camiseta-color-negro-adidas-2a-bayern-nino-2024-2025_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2247_camiseta-negra-adidas-2a-bayern-nino-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2247_camiseta-adidas-2a-bayern-nino-2024-2025-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d48afadf18eb287afbf662fe2b78e8fe46cb2349-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ff5e4fac4609f3b006ed8f9aec86ed79a6d71f9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/edd3177cb974a8c73d25695a28e05d375a67fe82-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7041-877_gorra-color-naranja-nike-holanda-club-5-paneles-us_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7041-877_gorra-color-naranja-nike-holanda-club-5-paneles-us_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/981fd4a5e10c550b4f2a0a4473797500ce281e35-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/981fd4a5e10c550b4f2a0a4473797500ce281e35-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7041-877_gorra-naranja-nike-holanda-club-5-paneles-us_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7041-877_gorra-nike-holanda-club-5-paneles-us-color-naranja_3_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7041-877_gorra-nike-holanda-club-5-paneles-us-naranja_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/123fc0d9e5b9bb9c3abc68a36d08a0927f0a3427-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f7f4af7a18c2c33b41822d6ab46be1b543fcb08-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/59c2db44aea494a3e727dec7c61b9e0f55eb9443-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7041-877_gorra-color-naranja-nike-holanda-club-5-paneles-us_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7041-877_gorra-naranja-nike-holanda-club-5-paneles-us_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7041-877_gorra-nike-holanda-club-5-paneles-us-color-naranja_3_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7041-877_gorra-nike-holanda-club-5-paneles-us-naranja_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/981fd4a5e10c550b4f2a0a4473797500ce281e35-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/123fc0d9e5b9bb9c3abc68a36d08a0927f0a3427-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f7f4af7a18c2c33b41822d6ab46be1b543fcb08-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/59c2db44aea494a3e727dec7c61b9e0f55eb9443-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

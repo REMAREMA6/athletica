@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7040-498_gorra-color-azul-nike-francia-club-5-paneles-us_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7040-498_gorra-color-azul-nike-francia-club-5-paneles-us_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0353307eab827b7cb06185f4288791184a155934-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0353307eab827b7cb06185f4288791184a155934-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7040-498_gorra-azul-marino-nike-francia-club-5-paneles-us_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7040-498_gorra-nike-francia-club-5-paneles-us-color-azul_3_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7040-498_gorra-nike-francia-club-5-paneles-us-azul-marino_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32ef6f6db3c205f78b1bb961eedb101b486790f3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/78353047e5179abbc8f2c810c9886297ebb8e0a5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d39be3d235e2af5711e663ec8d3ab49872c2bed0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7040-498_gorra-color-azul-nike-francia-club-5-paneles-us_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7040-498_gorra-azul-marino-nike-francia-club-5-paneles-us_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7040-498_gorra-nike-francia-club-5-paneles-us-color-azul_3_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7040-498_gorra-nike-francia-club-5-paneles-us-azul-marino_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0353307eab827b7cb06185f4288791184a155934-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32ef6f6db3c205f78b1bb961eedb101b486790f3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/78353047e5179abbc8f2c810c9886297ebb8e0a5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d39be3d235e2af5711e663ec8d3ab49872c2bed0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

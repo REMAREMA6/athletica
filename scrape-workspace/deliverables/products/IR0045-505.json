@@ -41,18 +41,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR0045-505_camiseta-manga-larga-color-purpura-y-negro-nike-2a-barcelona-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR0045-505_camiseta-manga-larga-color-purpura-y-negro-nike-2a-barcelona-26-27-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/513e17da6d63a12a98419fc4af00b309003c794d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/513e17da6d63a12a98419fc4af00b309003c794d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR0045-505_camiseta-manga-larga-negra--purpura-nike-2a-barcelona-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR0045-505_camiseta-manga-larga-nike-2a-barcelona-26-27-dri-fit-stadium-color-purpura-y-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR0045-505_camiseta-manga-larga-nike-2a-barcelona-26-27-dri-fit-stadium-negra--purpura_4_detalle-espalda-baja.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13e2f4bd2f0ca680032d2ce8388889d0a3828993-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ccb55e55d7eec834fba2f0732d6b6356fd7f755-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9cfe5a427de2c76a4d5e676a9fca38aeef3c198-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR0045-505_camiseta-manga-larga-color-purpura-y-negro-nike-2a-barcelona-26-27-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR0045-505_camiseta-manga-larga-negra--purpura-nike-2a-barcelona-26-27-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR0045-505_camiseta-manga-larga-nike-2a-barcelona-26-27-dri-fit-stadium-color-purpura-y-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR0045-505_camiseta-manga-larga-nike-2a-barcelona-26-27-dri-fit-stadium-negra--purpura_4_detalle-espalda-baja.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/513e17da6d63a12a98419fc4af00b309003c794d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13e2f4bd2f0ca680032d2ce8388889d0a3828993-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ccb55e55d7eec834fba2f0732d6b6356fd7f755-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9cfe5a427de2c76a4d5e676a9fca38aeef3c198-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

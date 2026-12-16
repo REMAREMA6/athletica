@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/U/IU1080-417_camiseta-color-azul-nike-2a-brasil-nino-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/U/IU1080-417_camiseta-color-azul-nike-2a-brasil-nino-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4bf05ae0b8ee6723feb2bc8637310ecf82db54aa-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4bf05ae0b8ee6723feb2bc8637310ecf82db54aa-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/U/IU1080-417_camiseta-azul-marino-nike-2a-brasil-nino-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/U/IU1080-417_camiseta-nike-2a-brasil-nino-26-dri-fit-stadium-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/U/IU1080-417_camiseta-nike-2a-brasil-nino-26-dri-fit-stadium-azul-marino_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f041f6e77fe278a310270ccd9694ff3464d00b67-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/23a26ff333e3190145e4e265efc0ff07e52ce1e8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e1c3d1a47cacee3f6e5d0619b7c1ad7e690fce6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/U/IU1080-417_camiseta-color-azul-nike-2a-brasil-nino-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/U/IU1080-417_camiseta-azul-marino-nike-2a-brasil-nino-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/U/IU1080-417_camiseta-nike-2a-brasil-nino-26-dri-fit-stadium-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/U/IU1080-417_camiseta-nike-2a-brasil-nino-26-dri-fit-stadium-azul-marino_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4bf05ae0b8ee6723feb2bc8637310ecf82db54aa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f041f6e77fe278a310270ccd9694ff3464d00b67-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/23a26ff333e3190145e4e265efc0ff07e52ce1e8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e1c3d1a47cacee3f6e5d0619b7c1ad7e690fce6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

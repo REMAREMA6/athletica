@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2025_pantalon-largo-color-azul-adidas-manchester-united-nino-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2025_pantalon-largo-color-azul-adidas-manchester-united-nino-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4d0a3118809ff0111ad60daa0f8dc3fa128dcb18-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4d0a3118809ff0111ad60daa0f8dc3fa128dcb18-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2025_pantalon-chandal-indigo-oscuro-adidas-manchester-united-nino-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2025_pantalon-chandal-adidas-manchester-united-nino-entrenamiento-color-azul_3_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2025_pantalon-largo-adidas-manchester-united-nino-entrenamiento-indigo-oscuro_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ef27547ce75c656e60c8ae6b33783314c86578ef-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0f71122a5b68dffea06e5e97060215612892ce1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d5d3033a8fe9bc46482987f03ca7ee0f82cdcab7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2025_pantalon-largo-color-azul-adidas-manchester-united-nino-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2025_pantalon-chandal-indigo-oscuro-adidas-manchester-united-nino-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2025_pantalon-chandal-adidas-manchester-united-nino-entrenamiento-color-azul_3_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT2025_pantalon-largo-adidas-manchester-united-nino-entrenamiento-indigo-oscuro_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4d0a3118809ff0111ad60daa0f8dc3fa128dcb18-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ef27547ce75c656e60c8ae6b33783314c86578ef-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0f71122a5b68dffea06e5e97060215612892ce1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d5d3033a8fe9bc46482987f03ca7ee0f82cdcab7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

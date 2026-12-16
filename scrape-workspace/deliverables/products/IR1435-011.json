@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR1435-011_camiseta-color-negro-nike-2a-atletico-match-26-27-aero-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR1435-011_camiseta-color-negro-nike-2a-atletico-match-26-27-aero-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8cc1555495ed948c8b1e278a0a6ea1158f9cceee-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8cc1555495ed948c8b1e278a0a6ea1158f9cceee-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR1435-011_camiseta-negra-nike-2a-atletico-match-26-27-aero-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR1435-011_camiseta-nike-2a-atletico-match-26-27-aero-fit-color-negro_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR1435-011_camiseta-nike-2a-atletico-match-26-27-aero-fit-negra_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/080b6b0da020192d62731a258f8df1e7c7a30ce7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/968702f7cdf0a8ca856375b968278001cd888f8e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c147e3b6fb65f1247dce7f5a074736410c9c6949-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR1435-011_camiseta-color-negro-nike-2a-atletico-match-26-27-aero-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR1435-011_camiseta-negra-nike-2a-atletico-match-26-27-aero-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR1435-011_camiseta-nike-2a-atletico-match-26-27-aero-fit-color-negro_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR1435-011_camiseta-nike-2a-atletico-match-26-27-aero-fit-negra_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8cc1555495ed948c8b1e278a0a6ea1158f9cceee-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/080b6b0da020192d62731a258f8df1e7c7a30ce7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/968702f7cdf0a8ca856375b968278001cd888f8e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c147e3b6fb65f1247dce7f5a074736410c9c6949-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

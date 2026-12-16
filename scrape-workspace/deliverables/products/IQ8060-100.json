@@ -40,16 +40,16 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ8060-100_medias-color-blanco-nike-brasil-vapor-fast_1_completa-lateral.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ8060-100_medias-color-blanco-nike-brasil-vapor-fast_1_completa-lateral.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d6e143b8e9185593ba7bde2e264f68255bb0c349-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d6e143b8e9185593ba7bde2e264f68255bb0c349-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ8060-100_medias-blancas-nike-brasil-vapor-fast_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ8060-100_medias-nike-brasil-vapor-fast-color-blanco_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0080dd84e27ebceb87bf5115c627c7820a47d620-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/36668f190bdcf715f67491f3a53c556ce9f76987-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ8060-100_medias-color-blanco-nike-brasil-vapor-fast_1_completa-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ8060-100_medias-blancas-nike-brasil-vapor-fast_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ8060-100_medias-nike-brasil-vapor-fast-color-blanco_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d6e143b8e9185593ba7bde2e264f68255bb0c349-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0080dd84e27ebceb87bf5115c627c7820a47d620-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/36668f190bdcf715f67491f3a53c556ce9f76987-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

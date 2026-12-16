@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR5160-477-5_balon-de-futbol-color-azul-nike-chelsea-academy-t-5_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR5160-477-5_balon-de-futbol-color-azul-nike-chelsea-academy-t-5_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/01a3c225082b3af878023f939d77cd176d3ecd79-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/01a3c225082b3af878023f939d77cd176d3ecd79-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR5160-477-5_pelota-futbol-11-azul-nike-chelsea-academy-t-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR5160-477-5_pelota-futbol-nike-chelsea-academy-t-5-color-azul_3_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR5160-477-5_balon-de-futbol-11-nike-chelsea-academy-t-5-azul_4_detalle-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9cf51d2fbbc954d38610203fb457f2d931861fd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63af1d3ca43f910600b58dd06a0ab08f4eb9d4c7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c8fd0a3280137e84d5619867ce3943c33bee047d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR5160-477-5_balon-de-futbol-color-azul-nike-chelsea-academy-t-5_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR5160-477-5_pelota-futbol-11-azul-nike-chelsea-academy-t-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR5160-477-5_pelota-futbol-nike-chelsea-academy-t-5-color-azul_3_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR5160-477-5_balon-de-futbol-11-nike-chelsea-academy-t-5-azul_4_detalle-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/01a3c225082b3af878023f939d77cd176d3ecd79-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9cf51d2fbbc954d38610203fb457f2d931861fd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63af1d3ca43f910600b58dd06a0ab08f4eb9d4c7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c8fd0a3280137e84d5619867ce3943c33bee047d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

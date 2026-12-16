@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4720-477_bolsa-color-azul-nike-barcelona-heritage_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4720-477_bolsa-color-azul-nike-barcelona-heritage_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9fb36a33bb108b90c669084cd483cbad52e8cf65-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9fb36a33bb108b90c669084cd483cbad52e8cf65-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4720-477_bolsa-azul-marino-nike-barcelona-heritage_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4720-477_bolsa-nike-barcelona-heritage-color-azul_3_detalle-logotipo-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/19ca1205ba1b5885f009ad308cdb09ef314e510e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8baecd77e8a5ce369aa00b1a6ef819ee90771c6a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4720-477_bolsa-color-azul-nike-barcelona-heritage_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4720-477_bolsa-azul-marino-nike-barcelona-heritage_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4720-477_bolsa-nike-barcelona-heritage-color-azul_3_detalle-logotipo-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9fb36a33bb108b90c669084cd483cbad52e8cf65-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/19ca1205ba1b5885f009ad308cdb09ef314e510e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8baecd77e8a5ce369aa00b1a6ef819ee90771c6a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

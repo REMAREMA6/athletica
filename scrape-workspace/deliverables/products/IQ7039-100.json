@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7039-100_gorra-color-blanco-nike-inglaterra-club-5-paneles-us_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7039-100_gorra-color-blanco-nike-inglaterra-club-5-paneles-us_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7f6a0e229638b14158d7bc593e7b2edd87285246-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7f6a0e229638b14158d7bc593e7b2edd87285246-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7039-100_gorra-blanca-nike-inglaterra-club-5-paneles-us_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7039-100_gorra-nike-inglaterra-club-5-paneles-us-color-blanco_3_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7039-100_gorra-nike-inglaterra-club-5-paneles-us-blanca_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d83574d7bdbb5580cf1affa5f1feaf56308059fa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2cfeec28c7a767495c43b6ed8327e7aedd5c9969-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/79231abf0cfc50172ed9b8d52040156006eaa451-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7039-100_gorra-color-blanco-nike-inglaterra-club-5-paneles-us_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7039-100_gorra-blanca-nike-inglaterra-club-5-paneles-us_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7039-100_gorra-nike-inglaterra-club-5-paneles-us-color-blanco_3_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ7039-100_gorra-nike-inglaterra-club-5-paneles-us-blanca_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7f6a0e229638b14158d7bc593e7b2edd87285246-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d83574d7bdbb5580cf1affa5f1feaf56308059fa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2cfeec28c7a767495c43b6ed8327e7aedd5c9969-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/79231abf0cfc50172ed9b8d52040156006eaa451-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

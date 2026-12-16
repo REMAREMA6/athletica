@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR5092-100-5_balon-de-futbol-color-blanco-nike-barcelona-pitch-t-5_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR5092-100-5_balon-de-futbol-color-blanco-nike-barcelona-pitch-t-5_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e91c7e0d7c37d0cd3a70c4c9d963dab8e40072b7-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e91c7e0d7c37d0cd3a70c4c9d963dab8e40072b7-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR5092-100-5_pelota-futbol-11-blanco-nike-barcelona-pitch-t-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR5092-100-5_pelota-futbol-nike-barcelona-pitch-t-5-color-blanco_3_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/06bf7b6850fcd1ad4ba3fccf00cc434587844dcf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ed2370c60a2b71432365fdbc571e43a40d5eda5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR5092-100-5_balon-de-futbol-color-blanco-nike-barcelona-pitch-t-5_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR5092-100-5_pelota-futbol-11-blanco-nike-barcelona-pitch-t-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR5092-100-5_pelota-futbol-nike-barcelona-pitch-t-5-color-blanco_3_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e91c7e0d7c37d0cd3a70c4c9d963dab8e40072b7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/06bf7b6850fcd1ad4ba3fccf00cc434587844dcf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ed2370c60a2b71432365fdbc571e43a40d5eda5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

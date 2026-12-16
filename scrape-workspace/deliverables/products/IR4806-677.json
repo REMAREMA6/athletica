@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4806-677_gorra-color-rojo-nike-barcelona-club-5-paneles-us_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4806-677_gorra-color-rojo-nike-barcelona-club-5-paneles-us_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/db654c36d872417c7136b72cedbd39f6f9f65f9f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/db654c36d872417c7136b72cedbd39f6f9f65f9f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4806-677_gorra-granate-nike-barcelona-club-5-paneles-us_2_frontal-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4806-677_gorra-nike-barcelona-club-5-paneles-us-color-rojo_3_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea10c1bd04b94bb1b88f21ef5e55ccf802f4d068-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/00c83c696008373b02c0a9b70c18f96e0a72f5a7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4806-677_gorra-color-rojo-nike-barcelona-club-5-paneles-us_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4806-677_gorra-granate-nike-barcelona-club-5-paneles-us_2_frontal-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/R/IR4806-677_gorra-nike-barcelona-club-5-paneles-us-color-rojo_3_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db654c36d872417c7136b72cedbd39f6f9f65f9f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea10c1bd04b94bb1b88f21ef5e55ccf802f4d068-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/00c83c696008373b02c0a9b70c18f96e0a72f5a7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,18 +34,18 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT5090_camiseta-color-negro-adidas-ajax-nino-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT5090_camiseta-color-negro-adidas-ajax-nino-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0b5effe3f08b16ee5f07143c035b35e45c8be3e0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0b5effe3f08b16ee5f07143c035b35e45c8be3e0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT5090_camiseta-negra-adidas-ajax-nino-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT5090_camiseta-adidas-ajax-nino-pre-match-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT5090_camiseta-adidas-ajax-nino-pre-match-negra_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f871aa9d83b60cc9200440a0c101088e7e52234-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/90c106cc23934cc221e7c0eda5f3a636459bb9d5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3cd40e7902a72b92a97efe2fe0511a44f2d427c8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT5090_camiseta-color-negro-adidas-ajax-nino-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT5090_camiseta-negra-adidas-ajax-nino-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT5090_camiseta-adidas-ajax-nino-pre-match-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/T/IT5090_camiseta-adidas-ajax-nino-pre-match-negra_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b5effe3f08b16ee5f07143c035b35e45c8be3e0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f871aa9d83b60cc9200440a0c101088e7e52234-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/90c106cc23934cc221e7c0eda5f3a636459bb9d5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3cd40e7902a72b92a97efe2fe0511a44f2d427c8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/U/IU1074-417_camiseta-color-azul-nike-2a-brasil-match-26-dfadv_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/U/IU1074-417_camiseta-color-azul-nike-2a-brasil-match-26-dfadv_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fe0079db6b8c05bab7043bcbc9b21be17cdac7a6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fe0079db6b8c05bab7043bcbc9b21be17cdac7a6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/U/IU1074-417_camiseta-azul-marino-nike-2a-brasil-match-26-dfadv_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/U/IU1074-417_camiseta-nike-2a-brasil-match-26-dfadv-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/U/IU1074-417_camiseta-nike-2a-brasil-match-26-dfadv-azul-marino_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/U/IU1074-417_camiseta-color-azul-nike-2a-brasil-match-26-dfadv_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/92c5ab731c4b64e84d1ffcdcb72e132926a094cb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f89d0160f340300139130686287a3765e91ba225-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c6b8eb26e58ba26f4d8a1c14fba03112a95748c5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/77d91e83d1a81bf0417374996138072fa6f6b35a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/U/IU1074-417_camiseta-color-azul-nike-2a-brasil-match-26-dfadv_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/U/IU1074-417_camiseta-azul-marino-nike-2a-brasil-match-26-dfadv_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/U/IU1074-417_camiseta-nike-2a-brasil-match-26-dfadv-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/U/IU1074-417_camiseta-nike-2a-brasil-match-26-dfadv-azul-marino_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/U/IU1074-417_camiseta-color-azul-nike-2a-brasil-match-26-dfadv_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fe0079db6b8c05bab7043bcbc9b21be17cdac7a6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/92c5ab731c4b64e84d1ffcdcb72e132926a094cb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f89d0160f340300139130686287a3765e91ba225-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c6b8eb26e58ba26f4d8a1c14fba03112a95748c5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/77d91e83d1a81bf0417374996138072fa6f6b35a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -4,8 +4,8 @@
   "name": "GloveGlu Clean Kick Duo Boot Cleaning Kit",
   "model": "",
   "brand": "Rinat",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "White / Blue",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/600308"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'guante'",
     "root_model": "Set",

@@ -4,8 +4,8 @@
   "name": "Macron Auxerre 2025/26 Home Jersey",
   "model": "",
   "brand": "Macron",
-  "category": "",
-  "category_slug": "",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -97,7 +97,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/700117670001"
   },
   "classification": {
-    "category": "boots",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Auxerre",

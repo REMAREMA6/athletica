@@ -4,8 +4,8 @@
   "name": "McDavid Sport Futsal Goalkeeper Knee Pads",
   "model": "",
   "brand": "Mc David",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Navy",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/601-nv"
   },
   "classification": {
-    "category": "indoor-shoes",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'sala'",
     "root_model": "Rodilleras",

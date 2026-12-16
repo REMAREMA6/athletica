@@ -4,8 +4,8 @@
   "name": "Reusch Attrakt Freegel Fusion",
   "model": "",
   "brand": "Reusch",
-  "category": "",
-  "category_slug": "",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Orange",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/5670015-2290"
   },
   "classification": {
-    "category": "accessories",
+    "category": "goalkeeper-gloves",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Attrakt",

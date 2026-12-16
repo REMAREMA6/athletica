@@ -1,32 +1,7 @@
-import type { Metadata } from "next";
-import { searchProducts } from "@/lib/products/product-service";
-import { toPageProductSummary } from "@/lib/products/product-adapter";
-import { getMainCategoryHref, getMainCategoryLabel } from "@/lib/content/content-service";
-import SearchResults from "./SearchResults";
-
-export const metadata: Metadata = {
-    title: "Search",
-};
-
-interface SearchPageProps {
-    searchParams: Promise<{
-        q?: string;
-    }>;
-}
-
-export default async function SearchPage({ searchParams }: SearchPageProps) {
-    const { q } = await searchParams;
-    const query = (q || "").trim();
-
-    const result = query
-        ? await searchProducts(query, { page: 1, pageSize: 100 })
-        : { items: [], total: 0, page: 1, pageSize: 100, totalPages: 0 };
-
-    const results = result.items.map(toPageProductSummary);
-
-    const [mainCategoryHref, mainCategoryLabel] = await Promise.all([
-        getMainCategoryHref(),
-        getMainCategoryLabel(),
-    ]);
-    return <SearchResults query={query} results={results} mainCategoryHref={mainCategoryHref} mainCategoryLabel={mainCategoryLabel} />;
+import { Listing } from "@/components/Listing";
+export const metadata = { title: "Search" };
+export default async function Page({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
+  const sp = await searchParams;
+  const q = (sp.q ?? "").trim();
+  return <Listing base="/search" fixed={{ q }} sp={sp} title={q ? `Results for “${q}”` : "Search"} crumbs={[["Search"]]} hide={["traction"]} />;
 }

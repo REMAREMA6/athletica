@@ -38,26 +38,26 @@
   "traction": "MG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108900-01_botas-de-futbol-para-cesped-artificial-color-rojo-puma-future-9-pro-mg_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108900-01_botas-de-futbol-para-cesped-artificial-color-rojo-puma-future-9-pro-mg_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b8144a9ea266fd2ad845877a079a0735e2140d0f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b8144a9ea266fd2ad845877a079a0735e2140d0f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108900-01_botas-de-futbol-cesped-artificial-rojas-puma-future-9-pro-mg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108900-01_botas-de-futbol-hierba-artificial-puma-future-9-pro-mg-color-rojo_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108900-01_zapatillas-de-futbol-para-hierba-sintetica-puma-future-9-pro-mg-rojas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108900-01_botas-de-futbol-con-tacos-color-rojo-puma-future-9-pro-mg_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108900-01_botas-de-futbol-para-cesped-artificial-rojas-puma-future-9-pro-mg_6_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108900-01_botas-de-futbol-cesped-artificial-puma-future-9-pro-mg-color-rojo_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108900-01_botas-de-futbol-hierba-artificial-puma-future-9-pro-mg-rojas_8_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2260a1a2fa96f9f13d5c7fe8c8ad78082b8d322-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7e74a0a6e4fd10b5c4bb643d9d95220a4f002d3f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/808771021fb9495f9033b9dc7cff97bc3ffa1577-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/538ccf3ba29fd17ec171db46147c55fb7b7f406e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0e17a5d53722e989d75a1366121b44724ca3c96-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7c31f4e4585548d33846e05e9bb466db8bcb96d5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/08158eac47a4d9f0218beea12651567c3fe84d24-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108900-01_botas-de-futbol-para-cesped-artificial-color-rojo-puma-future-9-pro-mg_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108900-01_botas-de-futbol-cesped-artificial-rojas-puma-future-9-pro-mg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108900-01_botas-de-futbol-hierba-artificial-puma-future-9-pro-mg-color-rojo_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108900-01_zapatillas-de-futbol-para-hierba-sintetica-puma-future-9-pro-mg-rojas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108900-01_botas-de-futbol-con-tacos-color-rojo-puma-future-9-pro-mg_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108900-01_botas-de-futbol-para-cesped-artificial-rojas-puma-future-9-pro-mg_6_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108900-01_botas-de-futbol-cesped-artificial-puma-future-9-pro-mg-color-rojo_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108900-01_botas-de-futbol-hierba-artificial-puma-future-9-pro-mg-rojas_8_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b8144a9ea266fd2ad845877a079a0735e2140d0f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2260a1a2fa96f9f13d5c7fe8c8ad78082b8d322-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7e74a0a6e4fd10b5c4bb643d9d95220a4f002d3f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/808771021fb9495f9033b9dc7cff97bc3ffa1577-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/538ccf3ba29fd17ec171db46147c55fb7b7f406e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0e17a5d53722e989d75a1366121b44724ca3c96-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7c31f4e4585548d33846e05e9bb466db8bcb96d5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/08158eac47a4d9f0218beea12651567c3fe84d24-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,26 +39,26 @@
   "traction": "FG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108695-01_botas-de-futbol-con-tacos-color-amarillo-y-verde-puma-ultra-6-play-velcro-fg-ag-rb-jr_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108695-01_botas-de-futbol-con-tacos-color-amarillo-y-verde-puma-ultra-6-play-velcro-fg-ag-rb-jr_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f8cb1b9635e787fb0162f6fa749f97923e2af8ab-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f8cb1b9635e787fb0162f6fa749f97923e2af8ab-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108695-01_botas-de-futbol-amarillo-fluor-puma-ultra-6-play-velcro-fg-ag-rb-jr_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108695-01_zapatillas-futbol-puma-ultra-6-play-velcro-fg-ag-rb-jr-color-amarillo-y-verde_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108695-01_zapatillas-de-futbol-puma-ultra-6-play-velcro-fg-ag-rb-jr-amarillo-fluor_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108695-01_botas-futbol-color-amarillo-y-verde-puma-ultra-6-play-velcro-fg-ag-rb-jr_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108695-01_botas-de-futbol-con-tacos-amarillo-fluor-puma-ultra-6-play-velcro-fg-ag-rb-jr_6_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108695-01_botas-de-futbol-puma-ultra-6-play-velcro-fg-ag-rb-jr-color-amarillo-y-verde_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108695-01_zapatillas-futbol-puma-ultra-6-play-velcro-fg-ag-rb-jr-amarillo-fluor_8_frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4d318d2ec5d97f0d882868ba4639c220de245d18-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/936e9ce7971f156c3b4f4a03daf70e907c3116e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61453218acaedc6c1a40df668c26d290d6793475-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc1a7640cebc75a1e843583dd33aa4796c3c1312-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/19d5e3eb99106be01a511b8dc19be87c35f35566-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/056645a427c67bcc30dc183765405f7c3ef82141-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d23445fb2a74814be06cf16372c30c6f83ecfbc1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108695-01_botas-de-futbol-con-tacos-color-amarillo-y-verde-puma-ultra-6-play-velcro-fg-ag-rb-jr_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108695-01_botas-de-futbol-amarillo-fluor-puma-ultra-6-play-velcro-fg-ag-rb-jr_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108695-01_zapatillas-futbol-puma-ultra-6-play-velcro-fg-ag-rb-jr-color-amarillo-y-verde_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108695-01_zapatillas-de-futbol-puma-ultra-6-play-velcro-fg-ag-rb-jr-amarillo-fluor_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108695-01_botas-futbol-color-amarillo-y-verde-puma-ultra-6-play-velcro-fg-ag-rb-jr_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108695-01_botas-de-futbol-con-tacos-amarillo-fluor-puma-ultra-6-play-velcro-fg-ag-rb-jr_6_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108695-01_botas-de-futbol-puma-ultra-6-play-velcro-fg-ag-rb-jr-color-amarillo-y-verde_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108695-01_zapatillas-futbol-puma-ultra-6-play-velcro-fg-ag-rb-jr-amarillo-fluor_8_frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f8cb1b9635e787fb0162f6fa749f97923e2af8ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4d318d2ec5d97f0d882868ba4639c220de245d18-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/936e9ce7971f156c3b4f4a03daf70e907c3116e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61453218acaedc6c1a40df668c26d290d6793475-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc1a7640cebc75a1e843583dd33aa4796c3c1312-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/19d5e3eb99106be01a511b8dc19be87c35f35566-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/056645a427c67bcc30dc183765405f7c3ef82141-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d23445fb2a74814be06cf16372c30c6f83ecfbc1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

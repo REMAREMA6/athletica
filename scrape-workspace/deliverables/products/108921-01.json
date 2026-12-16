@@ -38,26 +38,26 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108921-01_zapatillas-futbol-sala-color-rojo-puma-future-9-play-it_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108921-01_zapatillas-futbol-sala-color-rojo-puma-future-9-play-it_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cd31618e8fb788111a9950fa04f996d3e25ff48a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cd31618e8fb788111a9950fa04f996d3e25ff48a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108921-01_zapatillas-de-futbol-sala-rojas-puma-future-9-play-it_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108921-01_botas-futbol-sala-puma-future-9-play-it-color-rojo_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108921-01_bambas-futbol-sala-puma-future-9-play-it-rojas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108921-01_tenis-futbol-sala-color-rojo-puma-future-9-play-it_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108921-01_zapatillas-futbol-sala-rojas-puma-future-9-play-it_6_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108921-01_zapatillas-de-futbol-sala-puma-future-9-play-it-color-rojo_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108921-01_botas-futbol-sala-puma-future-9-play-it-rojas_8_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/517f1d5c7a2d467a5e9ff5730432d75b17eadbb8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f73794f8a2846094b793a3bfd9ed5ec9880ac81e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/adcaef604a6bd45cda8a04bb1f2493390bd0faac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/11ca684715d0388c5f57f104b289c600e300cb1c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/50da486b2829978333dfede629e6bd78c0765305-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/950144ab927788b2cbda4616747b3b59192db7ec-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee9270b2736f946d55b71c8ef9daa00b10d05f56-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108921-01_zapatillas-futbol-sala-color-rojo-puma-future-9-play-it_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108921-01_zapatillas-de-futbol-sala-rojas-puma-future-9-play-it_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108921-01_botas-futbol-sala-puma-future-9-play-it-color-rojo_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108921-01_bambas-futbol-sala-puma-future-9-play-it-rojas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108921-01_tenis-futbol-sala-color-rojo-puma-future-9-play-it_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108921-01_zapatillas-futbol-sala-rojas-puma-future-9-play-it_6_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108921-01_zapatillas-de-futbol-sala-puma-future-9-play-it-color-rojo_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108921-01_botas-futbol-sala-puma-future-9-play-it-rojas_8_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd31618e8fb788111a9950fa04f996d3e25ff48a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/517f1d5c7a2d467a5e9ff5730432d75b17eadbb8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f73794f8a2846094b793a3bfd9ed5ec9880ac81e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/adcaef604a6bd45cda8a04bb1f2493390bd0faac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/11ca684715d0388c5f57f104b289c600e300cb1c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/50da486b2829978333dfede629e6bd78c0765305-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/950144ab927788b2cbda4616747b3b59192db7ec-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee9270b2736f946d55b71c8ef9daa00b10d05f56-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

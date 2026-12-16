@@ -40,22 +40,22 @@
   "traction": "MG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108973-05_botas-de-futbol-para-cesped-artificial-color-rosa-puma-ultra-6-match-mg-jr_1_conjunto.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108973-05_botas-de-futbol-para-cesped-artificial-color-rosa-puma-ultra-6-match-mg-jr_1_conjunto.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1b4ff29347117c43308f2bf9a1456c0a70657ce5-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1b4ff29347117c43308f2bf9a1456c0a70657ce5-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108973-05_botas-de-futbol-cesped-artificial-rosas-puma-ultra-6-match-mg-jr_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108973-05_botas-de-futbol-hierba-artificial-puma-ultra-6-match-mg-jr-color-rosa_3_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108973-05_zapatillas-de-futbol-para-hierba-sintetica-puma-ultra-6-match-mg-jr-rosas_4_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108973-05_botas-de-futbol-con-tacos-color-rosa-puma-ultra-6-match-mg-jr_5_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108973-05_botas-de-futbol-para-cesped-artificial-rosas-puma-ultra-6-match-mg-jr_6_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/332c8248a99a83e78d38a393aa261c68cf75c51b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dd51f994b0af623f1ba929a78039ff3a46fa60d5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6d3f478e200c96536eb0a204f49dba6cee93c53b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/be0be7769f7c644a8e61579297b417d2ff8428ee-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72301ca16d2eb2719a9e7cb000cd17e83864fe2d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108973-05_botas-de-futbol-para-cesped-artificial-color-rosa-puma-ultra-6-match-mg-jr_1_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108973-05_botas-de-futbol-cesped-artificial-rosas-puma-ultra-6-match-mg-jr_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108973-05_botas-de-futbol-hierba-artificial-puma-ultra-6-match-mg-jr-color-rosa_3_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108973-05_zapatillas-de-futbol-para-hierba-sintetica-puma-ultra-6-match-mg-jr-rosas_4_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108973-05_botas-de-futbol-con-tacos-color-rosa-puma-ultra-6-match-mg-jr_5_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/108973-05_botas-de-futbol-para-cesped-artificial-rosas-puma-ultra-6-match-mg-jr_6_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b4ff29347117c43308f2bf9a1456c0a70657ce5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/332c8248a99a83e78d38a393aa261c68cf75c51b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dd51f994b0af623f1ba929a78039ff3a46fa60d5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6d3f478e200c96536eb0a204f49dba6cee93c53b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/be0be7769f7c644a8e61579297b417d2ff8428ee-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72301ca16d2eb2719a9e7cb000cd17e83864fe2d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

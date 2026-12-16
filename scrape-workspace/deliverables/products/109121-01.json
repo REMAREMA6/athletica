@@ -40,26 +40,26 @@
   "traction": "FG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109121-01_botas-de-futbol-color-marron-puma-future-9-ultimate-fg_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109121-01_botas-de-futbol-color-marron-puma-future-9-ultimate-fg_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6af3f01abcf8f3d2130da7748d5b946050dfcd24-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6af3f01abcf8f3d2130da7748d5b946050dfcd24-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109121-01_botas-de-futbol-con-tacos-beige-puma-future-9-ultimate-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109121-01_botas-futbol-puma-future-9-ultimate-fg-color-marron_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109121-01_botas-de-futbol-tacos-puma-future-9-ultimate-fg-beige_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109121-01_zapatillas-futbol-color-marron-puma-future-9-ultimate-fg_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109121-01_botas-de-futbol-beige-puma-future-9-ultimate-fg_6_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109121-01_botas-de-futbol-con-tacos-puma-future-9-ultimate-fg-color-marron_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109121-01_botas-futbol-puma-future-9-ultimate-fg-beige_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91d95a99fc177d81a80ff33325611e40b6379d09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9984563ab5baf269ed475417ed398993a852f39-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c59970ad0ca3a62eaac44ae417ab1e241253d317-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a22a26356f9689d8a168918102e00c33e95d9561-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/468ff2e552bd69edad90d23717f642657415308a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/633d1e4a93109eac4e0cc272ba615d8b56abf45a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb1f8e360b8125bd62cd0aec8630db833110db66-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109121-01_botas-de-futbol-color-marron-puma-future-9-ultimate-fg_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109121-01_botas-de-futbol-con-tacos-beige-puma-future-9-ultimate-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109121-01_botas-futbol-puma-future-9-ultimate-fg-color-marron_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109121-01_botas-de-futbol-tacos-puma-future-9-ultimate-fg-beige_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109121-01_zapatillas-futbol-color-marron-puma-future-9-ultimate-fg_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109121-01_botas-de-futbol-beige-puma-future-9-ultimate-fg_6_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109121-01_botas-de-futbol-con-tacos-puma-future-9-ultimate-fg-color-marron_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109121-01_botas-futbol-puma-future-9-ultimate-fg-beige_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6af3f01abcf8f3d2130da7748d5b946050dfcd24-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91d95a99fc177d81a80ff33325611e40b6379d09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9984563ab5baf269ed475417ed398993a852f39-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c59970ad0ca3a62eaac44ae417ab1e241253d317-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a22a26356f9689d8a168918102e00c33e95d9561-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/468ff2e552bd69edad90d23717f642657415308a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/633d1e4a93109eac4e0cc272ba615d8b56abf45a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb1f8e360b8125bd62cd0aec8630db833110db66-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

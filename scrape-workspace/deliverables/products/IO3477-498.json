@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3477-498_pantalon-largo-color-azul-nike-barcelona-nino-tech-woven_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3477-498_pantalon-largo-color-azul-nike-barcelona-nino-tech-woven_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ecfab0269de71591dfcab1474e631310d49229c1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ecfab0269de71591dfcab1474e631310d49229c1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3477-498_pantalon-chandal-azul-marino-nike-barcelona-nino-tech-woven_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3477-498_pantalon-chandal-nike-barcelona-nino-tech-woven-color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3477-498_pantalon-largo-nike-barcelona-nino-tech-woven-azul-marino_4_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3477-498_pantalon-chandal-color-azul-nike-barcelona-nino-tech-woven_5_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/00db6c1562645949a1877184698945bd49030cae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/45c148eb6e58e027cafc8fab5d56ca7de05d1ddd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/843a682c93b297a7b372888f314baa29b25be3dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1059be9186bd180eb7a434c9eb1d593c9035941-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3477-498_pantalon-largo-color-azul-nike-barcelona-nino-tech-woven_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3477-498_pantalon-chandal-azul-marino-nike-barcelona-nino-tech-woven_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3477-498_pantalon-chandal-nike-barcelona-nino-tech-woven-color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3477-498_pantalon-largo-nike-barcelona-nino-tech-woven-azul-marino_4_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3477-498_pantalon-chandal-color-azul-nike-barcelona-nino-tech-woven_5_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ecfab0269de71591dfcab1474e631310d49229c1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/00db6c1562645949a1877184698945bd49030cae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/45c148eb6e58e027cafc8fab5d56ca7de05d1ddd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/843a682c93b297a7b372888f314baa29b25be3dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1059be9186bd180eb7a434c9eb1d593c9035941-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

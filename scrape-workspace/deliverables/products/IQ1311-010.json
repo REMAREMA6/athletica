@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ1311-010_pantalon-largo-color-negro-nike-barcelona-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ1311-010_pantalon-largo-color-negro-nike-barcelona-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fc8bfcfba3b0194c722e2b8dfb93261c80b6cd2b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fc8bfcfba3b0194c722e2b8dfb93261c80b6cd2b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ1311-010_pantalon-chandal-negro-nike-barcelona-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ1311-010_pantalon-chandal-nike-barcelona-entrenamiento-dri-fit-strike-color-negro_3_detalle-lateral-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ1311-010_pantalon-chandal-color-negro-nike-barcelona-entrenamiento-dri-fit-strike_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ1311-010_pantalon-largo-negro-nike-barcelona-entrenamiento-dri-fit-strike_6_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ1311-010_pantalon-largo-nike-barcelona-entrenamiento-dri-fit-strike-negro_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48e86f223652b198775ba2b59ae48c03837f2525-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/50c9f174906e88ccad255f1325c1a14e3f25e7fd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dd7e7b6d51db37b90a666b0183a85bd7f6f8c815-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9741afd9e435e50df0f9d933bd8d2464ec639194-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e44d4148b98965f4154262ffb29376a1c3e2c16-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ1311-010_pantalon-largo-color-negro-nike-barcelona-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ1311-010_pantalon-chandal-negro-nike-barcelona-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ1311-010_pantalon-chandal-nike-barcelona-entrenamiento-dri-fit-strike-color-negro_3_detalle-lateral-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ1311-010_pantalon-chandal-color-negro-nike-barcelona-entrenamiento-dri-fit-strike_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ1311-010_pantalon-largo-negro-nike-barcelona-entrenamiento-dri-fit-strike_6_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ1311-010_pantalon-largo-nike-barcelona-entrenamiento-dri-fit-strike-negro_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc8bfcfba3b0194c722e2b8dfb93261c80b6cd2b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48e86f223652b198775ba2b59ae48c03837f2525-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/50c9f174906e88ccad255f1325c1a14e3f25e7fd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dd7e7b6d51db37b90a666b0183a85bd7f6f8c815-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9741afd9e435e50df0f9d933bd8d2464ec639194-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e44d4148b98965f4154262ffb29376a1c3e2c16-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ4040_espinilleras-color-blanco-adidas-tiro-league_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ4040_espinilleras-color-blanco-adidas-tiro-league_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e718fa93e2aff47e7a756d9b4f9e2542185a713b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e718fa93e2aff47e7a756d9b4f9e2542185a713b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ4040_canilleras-blancas-adidas-tiro-league_2_detalle-perfil-e-interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ4040_espinilleras-adidas-tiro-league-color-blanco_3_detalle-interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ4040_espinilleras-adidas-tiro-league-blancas_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf7d20e859fdd0f0df464afaba37067d0f5b3c18-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df50b049f3347d9e17fb9da4ba4cd648d4844730-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a49a5cfba2f05d2d6e49e7078c85b1ab67a13bac-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ4040_espinilleras-color-blanco-adidas-tiro-league_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ4040_canilleras-blancas-adidas-tiro-league_2_detalle-perfil-e-interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ4040_espinilleras-adidas-tiro-league-color-blanco_3_detalle-interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ4040_espinilleras-adidas-tiro-league-blancas_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e718fa93e2aff47e7a756d9b4f9e2542185a713b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf7d20e859fdd0f0df464afaba37067d0f5b3c18-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df50b049f3347d9e17fb9da4ba4cd648d4844730-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a49a5cfba2f05d2d6e49e7078c85b1ab67a13bac-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

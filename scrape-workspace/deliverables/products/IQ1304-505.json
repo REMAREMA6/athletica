@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/i/q/iq1304-505_1.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/i/q/iq1304-505_1.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e0446a45048614821a8ef52ec27db9811e7da0da-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e0446a45048614821a8ef52ec27db9811e7da0da-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ1304-505_camiseta-color-purpura-nike-barcelona-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ1304-505_camiseta-nike-barcelona-entrenamiento-dri-fit-strike-color-purpura_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ1304-505_camiseta-nike-barcelona-entrenamiento-dri-fit-strike-purpura_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ1304-505_camiseta-purpura-nike-barcelona-entrenamiento-dri-fit-strike_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14d419045304aacc57f36e66616b4b63a330d84c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0beaa280225d5cbdc8362fb2288e00f20efe0868-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d95b9e78fca65c0766ec03fc816d756228a6ac8b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a1c6822478d278cfb63938ee05ec160f3d11ba02-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/i/q/iq1304-505_1.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ1304-505_camiseta-color-purpura-nike-barcelona-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ1304-505_camiseta-nike-barcelona-entrenamiento-dri-fit-strike-color-purpura_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ1304-505_camiseta-nike-barcelona-entrenamiento-dri-fit-strike-purpura_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ1304-505_camiseta-purpura-nike-barcelona-entrenamiento-dri-fit-strike_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e0446a45048614821a8ef52ec27db9811e7da0da-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14d419045304aacc57f36e66616b4b63a330d84c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0beaa280225d5cbdc8362fb2288e00f20efe0868-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d95b9e78fca65c0766ec03fc816d756228a6ac8b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a1c6822478d278cfb63938ee05ec160f3d11ba02-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/P/IP4000_espinilleras-color-negro-y-oro-adidas-tiro-league_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/P/IP4000_espinilleras-color-negro-y-oro-adidas-tiro-league_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/52fb682b01f61777b9fdfd7cc6b7bf5b14217a4f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/52fb682b01f61777b9fdfd7cc6b7bf5b14217a4f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/P/IP4000_canilleras-negras-adidas-tiro-league_2_detalle-perfil-e-interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/P/IP4000_espinilleras-adidas-tiro-league-color-negro-y-oro_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/P/IP4000_espinilleras-adidas-tiro-league-negras_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c76bb4be23be6d8886193dcd7dfb956a4683706a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73261d410cb51aa09cb1526cee84c7ae67881c15-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e1c69adae07f2a2e055a866828b0b602927d4531-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/P/IP4000_espinilleras-color-negro-y-oro-adidas-tiro-league_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/P/IP4000_canilleras-negras-adidas-tiro-league_2_detalle-perfil-e-interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/P/IP4000_espinilleras-adidas-tiro-league-color-negro-y-oro_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/P/IP4000_espinilleras-adidas-tiro-league-negras_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/52fb682b01f61777b9fdfd7cc6b7bf5b14217a4f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c76bb4be23be6d8886193dcd7dfb956a4683706a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73261d410cb51aa09cb1526cee84c7ae67881c15-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e1c69adae07f2a2e055a866828b0b602927d4531-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

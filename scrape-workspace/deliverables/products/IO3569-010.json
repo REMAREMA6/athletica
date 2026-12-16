@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3569-010_pantalon-corto-color-negro-nike-2a-barcelona-nino-kobe-bryant-mamba-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3569-010_pantalon-corto-color-negro-nike-2a-barcelona-nino-kobe-bryant-mamba-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/29fb25d11ff98047f9dcc067ed0c6ff5e29d60e2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/29fb25d11ff98047f9dcc067ed0c6ff5e29d60e2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3569-010_short-negro-nike-2a-barcelona-nino-kobe-bryant-mamba-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3569-010_pantalon-corto-nike-2a-barcelona-nino-kobe-bryant-mamba-dri-fit-color-negro_3_detalle-cintura-y-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3569-010_short-nike-2a-barcelona-nino-kobe-bryant-mamba-dri-fit-negro_4_detalle-lateral-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5201ca009f7b0277c7903ad0fdeae53578738a6a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a688fa1e534abed30893eabc348ef34965290c61-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/237caac271890ca28ad9f749b30a453ccd470923-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3569-010_pantalon-corto-color-negro-nike-2a-barcelona-nino-kobe-bryant-mamba-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3569-010_short-negro-nike-2a-barcelona-nino-kobe-bryant-mamba-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3569-010_pantalon-corto-nike-2a-barcelona-nino-kobe-bryant-mamba-dri-fit-color-negro_3_detalle-cintura-y-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3569-010_short-nike-2a-barcelona-nino-kobe-bryant-mamba-dri-fit-negro_4_detalle-lateral-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/29fb25d11ff98047f9dcc067ed0c6ff5e29d60e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5201ca009f7b0277c7903ad0fdeae53578738a6a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a688fa1e534abed30893eabc348ef34965290c61-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/237caac271890ca28ad9f749b30a453ccd470923-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

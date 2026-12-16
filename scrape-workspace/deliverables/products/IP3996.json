@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/P/IP3996_espinilleras-con-tobillera-color-negro-y-oro-adidas-tiro-match-j_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/P/IP3996_espinilleras-con-tobillera-color-negro-y-oro-adidas-tiro-match-j_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d29f88ded4423bcf54a0e1bfba53153ce16c2213-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d29f88ded4423bcf54a0e1bfba53153ce16c2213-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/P/IP3996_canilleras-con-tobillera-negras-adidas-tiro-match-j_2_detalle-perfil-e-interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/P/IP3996_espinilleras-con-tobillera-adidas-tiro-match-j-color-negro-y-oro_3_detalle-colocacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/P/IP3996_canilleras-con-tobillera-adidas-tiro-match-j-negras_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d706b84d91d3c88a11f6cb980ac02b112653fd13-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c1a6bafed5b612cffb04ea17fbe97b1346e1256-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/19ed401570be8e0ce95afffb243ae3ae61b366bd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/P/IP3996_espinilleras-con-tobillera-color-negro-y-oro-adidas-tiro-match-j_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/P/IP3996_canilleras-con-tobillera-negras-adidas-tiro-match-j_2_detalle-perfil-e-interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/P/IP3996_espinilleras-con-tobillera-adidas-tiro-match-j-color-negro-y-oro_3_detalle-colocacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/P/IP3996_canilleras-con-tobillera-adidas-tiro-match-j-negras_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d29f88ded4423bcf54a0e1bfba53153ce16c2213-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d706b84d91d3c88a11f6cb980ac02b112653fd13-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c1a6bafed5b612cffb04ea17fbe97b1346e1256-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/19ed401570be8e0ce95afffb243ae3ae61b366bd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

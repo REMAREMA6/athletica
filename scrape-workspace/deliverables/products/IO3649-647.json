@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3649-647_sudadera-color-marron-nike-barcelona-pre-match-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3649-647_sudadera-color-marron-nike-barcelona-pre-match-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2b77014c76c6c3d601f6677790802e632e513e42-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2b77014c76c6c3d601f6677790802e632e513e42-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3649-647_sudadera-borgona-nike-barcelona-pre-match-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3649-647_sudadera-nike-barcelona-pre-match-dri-fit-strike-color-marron_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6de71fe98af085c42c6ebb4ce66b0e4581fae51e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e757d4bd7894a61bf1bc561f307010e54769d3c8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3649-647_sudadera-color-marron-nike-barcelona-pre-match-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3649-647_sudadera-borgona-nike-barcelona-pre-match-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3649-647_sudadera-nike-barcelona-pre-match-dri-fit-strike-color-marron_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2b77014c76c6c3d601f6677790802e632e513e42-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6de71fe98af085c42c6ebb4ce66b0e4581fae51e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e757d4bd7894a61bf1bc561f307010e54769d3c8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

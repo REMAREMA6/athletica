@@ -38,26 +38,26 @@
   "traction": "IC",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO1488-001_zapatillas-futbol-sala-color-negro-nike-jr-mercurial-vapor-17-club-ic_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO1488-001_zapatillas-futbol-sala-color-negro-nike-jr-mercurial-vapor-17-club-ic_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c5cf2b2acd2ec0af13e738c7be7c061090133b6c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c5cf2b2acd2ec0af13e738c7be7c061090133b6c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO1488-001_zapatillas-de-futbol-sala-negras-nike-jr-mercurial-vapor-17-club-ic_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO1488-001_botas-futbol-sala-nike-jr-mercurial-vapor-17-club-ic-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO1488-001_bambas-futbol-sala-nike-jr-mercurial-vapor-17-club-ic-negras_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO1488-001_tenis-futbol-sala-color-negro-nike-jr-mercurial-vapor-17-club-ic_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO1488-001_zapatillas-futbol-sala-negras-nike-jr-mercurial-vapor-17-club-ic_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO1488-001_zapatillas-de-futbol-sala-nike-jr-mercurial-vapor-17-club-ic-color-negro_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO1488-001_botas-futbol-sala-nike-jr-mercurial-vapor-17-club-ic-negras_8_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fad5e3eedb3327dbffe1daf60c2065275bc9175f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/60460ceb56b950581023081df6a639e43798e7b5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/604e9d70c756d3bee1eec0aa56744c8e7671d43e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9a6170cec467147f59c80f2e14986894f2afc648-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9e9efa71ff83fbcfa018c15b764d42f171a6a13-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f3d8d56f10a02546a5167dc9daa3c56f34887cfb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/323716e32162e8d82c79862c9f8484c8cbab792d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO1488-001_zapatillas-futbol-sala-color-negro-nike-jr-mercurial-vapor-17-club-ic_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO1488-001_zapatillas-de-futbol-sala-negras-nike-jr-mercurial-vapor-17-club-ic_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO1488-001_botas-futbol-sala-nike-jr-mercurial-vapor-17-club-ic-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO1488-001_bambas-futbol-sala-nike-jr-mercurial-vapor-17-club-ic-negras_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO1488-001_tenis-futbol-sala-color-negro-nike-jr-mercurial-vapor-17-club-ic_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO1488-001_zapatillas-futbol-sala-negras-nike-jr-mercurial-vapor-17-club-ic_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO1488-001_zapatillas-de-futbol-sala-nike-jr-mercurial-vapor-17-club-ic-color-negro_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO1488-001_botas-futbol-sala-nike-jr-mercurial-vapor-17-club-ic-negras_8_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c5cf2b2acd2ec0af13e738c7be7c061090133b6c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fad5e3eedb3327dbffe1daf60c2065275bc9175f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/60460ceb56b950581023081df6a639e43798e7b5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/604e9d70c756d3bee1eec0aa56744c8e7671d43e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9a6170cec467147f59c80f2e14986894f2afc648-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9e9efa71ff83fbcfa018c15b764d42f171a6a13-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f3d8d56f10a02546a5167dc9daa3c56f34887cfb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/323716e32162e8d82c79862c9f8484c8cbab792d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

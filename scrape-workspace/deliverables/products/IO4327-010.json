@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4327-010_chaqueta-color-negro-nike-barcelona-repel-i96-woven_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4327-010_chaqueta-color-negro-nike-barcelona-repel-i96-woven_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3cff178330c9e1f451899ca53a37d7a99ae0f17d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3cff178330c9e1f451899ca53a37d7a99ae0f17d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4327-010_chaqueta-chandal-negra-nike-barcelona-repel-i96-woven_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4327-010_chaqueta-entretiempo-nike-barcelona-repel-i96-woven-color-negro_3_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d1e9cfc2094c1c57f3654b67f13bc601e937c09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6ba0ec656727a16e8980ceff223f29edd26edf92-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4327-010_chaqueta-color-negro-nike-barcelona-repel-i96-woven_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4327-010_chaqueta-chandal-negra-nike-barcelona-repel-i96-woven_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4327-010_chaqueta-entretiempo-nike-barcelona-repel-i96-woven-color-negro_3_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3cff178330c9e1f451899ca53a37d7a99ae0f17d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d1e9cfc2094c1c57f3654b67f13bc601e937c09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6ba0ec656727a16e8980ceff223f29edd26edf92-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

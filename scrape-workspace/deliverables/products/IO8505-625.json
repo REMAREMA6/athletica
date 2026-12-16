@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO8505-625_camiseta-color-rojo-nike-2a-polonia-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO8505-625_camiseta-color-rojo-nike-2a-polonia-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/40d2077ac12602b05a13ee146f84eb9fcbe6116c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/40d2077ac12602b05a13ee146f84eb9fcbe6116c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO8505-625_camiseta-roja-nike-2a-polonia-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO8505-625_camiseta-nike-2a-polonia-26-dri-fit-stadium-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO8505-625_camiseta-nike-2a-polonia-26-dri-fit-stadium-roja_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c27f2842d2b3d650b8a625f41cacef976f780a5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9229c3aec17dee830fd4f3fe6b54c61d6e2393ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ad924aa72e79f545009b872e69b2998e62011627-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO8505-625_camiseta-color-rojo-nike-2a-polonia-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO8505-625_camiseta-roja-nike-2a-polonia-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO8505-625_camiseta-nike-2a-polonia-26-dri-fit-stadium-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO8505-625_camiseta-nike-2a-polonia-26-dri-fit-stadium-roja_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/40d2077ac12602b05a13ee146f84eb9fcbe6116c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c27f2842d2b3d650b8a625f41cacef976f780a5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9229c3aec17dee830fd4f3fe6b54c61d6e2393ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ad924aa72e79f545009b872e69b2998e62011627-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4328-010_pantalon-largo-color-negro-nike-barcelona-repel-i96_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4328-010_pantalon-largo-color-negro-nike-barcelona-repel-i96_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d711c513a383273971178fbbfc110cab7378ddbd-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d711c513a383273971178fbbfc110cab7378ddbd-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4328-010_pantalon-chandal-negro-nike-barcelona-repel-i96_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4328-010_pantalon-chandal-nike-barcelona-repel-i96-color-negro_3_detalle-cintura-bolsillo-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/45ce3e66332ec96be743938d8c360ece319255d0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/12ae10bf79247cb22fadd4e7c8d62e35eb8bbd1c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4328-010_pantalon-largo-color-negro-nike-barcelona-repel-i96_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4328-010_pantalon-chandal-negro-nike-barcelona-repel-i96_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4328-010_pantalon-chandal-nike-barcelona-repel-i96-color-negro_3_detalle-cintura-bolsillo-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d711c513a383273971178fbbfc110cab7378ddbd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/45ce3e66332ec96be743938d8c360ece319255d0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/12ae10bf79247cb22fadd4e7c8d62e35eb8bbd1c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

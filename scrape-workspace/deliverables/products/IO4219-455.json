@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4219-455_chaqueta-color-azul-nike-barcelona-himno-dri-fit-kmc_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4219-455_chaqueta-color-azul-nike-barcelona-himno-dri-fit-kmc_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7401bbcee8f39f38c323e3d88ceef4ec2874b0a7-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7401bbcee8f39f38c323e3d88ceef4ec2874b0a7-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4219-455_chaqueta-chandal-azul-nike-barcelona-himno-dri-fit-kmc_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4219-455_chaqueta-entretiempo-nike-barcelona-himno-dri-fit-kmc-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4219-455_chaqueta-chandal-color-azul-nike-barcelona-himno-dri-fit-kmc_5_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4219-455_chaqueta-nike-barcelona-himno-dri-fit-kmc-azul_4_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f116a128c7e5f6d98555479c2a1361813f0190bd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c3b0de4c4438e0b8d82da6b7f0eda7c2b5c236d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/342f031c18a7a4997f8630da3728023e926df573-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/90e1f730b1d8f9446e3dd14453f38b429c35233e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4219-455_chaqueta-color-azul-nike-barcelona-himno-dri-fit-kmc_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4219-455_chaqueta-chandal-azul-nike-barcelona-himno-dri-fit-kmc_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4219-455_chaqueta-entretiempo-nike-barcelona-himno-dri-fit-kmc-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4219-455_chaqueta-chandal-color-azul-nike-barcelona-himno-dri-fit-kmc_5_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4219-455_chaqueta-nike-barcelona-himno-dri-fit-kmc-azul_4_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7401bbcee8f39f38c323e3d88ceef4ec2874b0a7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f116a128c7e5f6d98555479c2a1361813f0190bd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c3b0de4c4438e0b8d82da6b7f0eda7c2b5c236d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/342f031c18a7a4997f8630da3728023e926df573-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/90e1f730b1d8f9446e3dd14453f38b429c35233e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

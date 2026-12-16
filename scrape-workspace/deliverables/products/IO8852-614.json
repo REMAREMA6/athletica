@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/i/o/io8852-614_1.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/i/o/io8852-614_1.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/79ea539ccfd0c50f88c5179d12c078b9d54beb4f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/79ea539ccfd0c50f88c5179d12c078b9d54beb4f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/i/o/io8852-614_2.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/i/o/io8852-614_3.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/i/o/io8852-614_4.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fa6bb5b54df6b2dcc016ab4bf6638ae59953e11e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e93e7dd3b0f81ac0d0f05cde366e92e297728e9f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7d4a31efba3ccc14dbe83ca22028c3a5a1116643-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/i/o/io8852-614_1.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/i/o/io8852-614_2.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/i/o/io8852-614_3.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/i/o/io8852-614_4.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/79ea539ccfd0c50f88c5179d12c078b9d54beb4f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fa6bb5b54df6b2dcc016ab4bf6638ae59953e11e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e93e7dd3b0f81ac0d0f05cde366e92e297728e9f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7d4a31efba3ccc14dbe83ca22028c3a5a1116643-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

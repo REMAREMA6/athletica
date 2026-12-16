@@ -38,16 +38,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO5794-410_pantalon-largo-color-azul-nike-nino-dri-fit-energy-woven_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO5794-410_pantalon-largo-color-azul-nike-nino-dri-fit-energy-woven_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5b046e1f7ad62a77557d89ff4162c4253f8a52ea-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5b046e1f7ad62a77557d89ff4162c4253f8a52ea-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO5794-410_pantalon-chandal-azul-marino-nike-nino-dri-fit-energy-woven_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO5794-410_pantalon-chandal-nike-nino-dri-fit-energy-woven-color-azul_3_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5b386965356217e0d16be9630d653375b1244133-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a4d20cef0c3d8e89f25bb6754745cc50ef70a37-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO5794-410_pantalon-largo-color-azul-nike-nino-dri-fit-energy-woven_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO5794-410_pantalon-chandal-azul-marino-nike-nino-dri-fit-energy-woven_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO5794-410_pantalon-chandal-nike-nino-dri-fit-energy-woven-color-azul_3_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5b046e1f7ad62a77557d89ff4162c4253f8a52ea-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5b386965356217e0d16be9630d653375b1244133-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a4d20cef0c3d8e89f25bb6754745cc50ef70a37-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3426-010_pantalon-corto-color-negro-nike-2a-barcelona-kobe-bryant-mamba_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3426-010_pantalon-corto-color-negro-nike-2a-barcelona-kobe-bryant-mamba_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fc6f68df178a9c5ae9da2d8b1d0ed155851a5893-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fc6f68df178a9c5ae9da2d8b1d0ed155851a5893-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3426-010_short-negro-nike-2a-barcelona-kobe-bryant-mamba_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3426-010_pantalon-corto-nike-2a-barcelona-kobe-bryant-mamba-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3426-010_short-nike-2a-barcelona-kobe-bryant-mamba-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2432d11abf4bcfa664eea70396b97efdc22c34f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/738b6fd355446475eef585a3083a409c95f6c1b1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b3474acb479571ea69e81101343b2d97a30b2951-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3426-010_pantalon-corto-color-negro-nike-2a-barcelona-kobe-bryant-mamba_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3426-010_short-negro-nike-2a-barcelona-kobe-bryant-mamba_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3426-010_pantalon-corto-nike-2a-barcelona-kobe-bryant-mamba-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO3426-010_short-nike-2a-barcelona-kobe-bryant-mamba-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc6f68df178a9c5ae9da2d8b1d0ed155851a5893-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2432d11abf4bcfa664eea70396b97efdc22c34f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/738b6fd355446475eef585a3083a409c95f6c1b1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b3474acb479571ea69e81101343b2d97a30b2951-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ0824_pantalon-largo-color-negro-adidas-argentina-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ0824_pantalon-largo-color-negro-adidas-argentina-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ed2b590b8537031d907477b8ee0d427d3a5d8fd8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ed2b590b8537031d907477b8ee0d427d3a5d8fd8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ0824_pantalon-chandal-negro-adidas-argentina-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ0824_pantalon-chandal-adidas-argentina-entrenamiento-color-negro_3_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ0824_pantalon-largo-adidas-argentina-entrenamiento-negro_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/08296b4dbedca30a5a318f78f67fd99d82a40406-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f031b710b4519a439fdc1dabb944f4ae574c4043-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c05dd372b8d2718777cd4fe5f1510beb670dd8c4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ0824_pantalon-largo-color-negro-adidas-argentina-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ0824_pantalon-chandal-negro-adidas-argentina-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ0824_pantalon-chandal-adidas-argentina-entrenamiento-color-negro_3_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Q/IQ0824_pantalon-largo-adidas-argentina-entrenamiento-negro_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ed2b590b8537031d907477b8ee0d427d3a5d8fd8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/08296b4dbedca30a5a318f78f67fd99d82a40406-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f031b710b4519a439fdc1dabb944f4ae574c4043-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c05dd372b8d2718777cd4fe5f1510beb670dd8c4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

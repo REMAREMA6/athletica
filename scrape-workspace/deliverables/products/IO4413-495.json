@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4413-495_pantalon-largo-color-azul-nike-chelsea-repel-i96_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4413-495_pantalon-largo-color-azul-nike-chelsea-repel-i96_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ab3d0ed6d166875c4f8a32779023a41f1d1417ab-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ab3d0ed6d166875c4f8a32779023a41f1d1417ab-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4413-495_pantalon-chandal-azul-nike-chelsea-repel-i96_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4413-495_pantalon-chandal-nike-chelsea-repel-i96-color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4413-495_pantalon-largo-nike-chelsea-repel-i96-azul_4_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4413-495_pantalon-chandal-color-azul-nike-chelsea-repel-i96_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f98a4231c492bce01275b684e7527713c427d97-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/40a90d85363768c2cd08b5767f136b1dcbbfdf67-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bbcc4c203172ce464830be7cdfa1a98274603c29-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c2da64b545ae1b43e47db1c1d28b8e4f288ec67-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4413-495_pantalon-largo-color-azul-nike-chelsea-repel-i96_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4413-495_pantalon-chandal-azul-nike-chelsea-repel-i96_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4413-495_pantalon-chandal-nike-chelsea-repel-i96-color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4413-495_pantalon-largo-nike-chelsea-repel-i96-azul_4_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/O/IO4413-495_pantalon-chandal-color-azul-nike-chelsea-repel-i96_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab3d0ed6d166875c4f8a32779023a41f1d1417ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f98a4231c492bce01275b684e7527713c427d97-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/40a90d85363768c2cd08b5767f136b1dcbbfdf67-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bbcc4c203172ce464830be7cdfa1a98274603c29-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c2da64b545ae1b43e47db1c1d28b8e4f288ec67-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

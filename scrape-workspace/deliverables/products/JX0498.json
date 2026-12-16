@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0498_botellin-agua-color-rojo-adidas-bayern_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0498_botellin-agua-color-rojo-adidas-bayern_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5747c79a27977f858055b22cdbe804d8a747d31c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5747c79a27977f858055b22cdbe804d8a747d31c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0498_botellin-agua-rojo-adidas-bayern_2_detalle-boquilla-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0498_botellin-agua-adidas-bayern-color-rojo_3_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8887d7857834f85ab0c511f3d4148383c4888f69-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a083d321dd9c8e74acc9467c2886c3998cb55ef-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0498_botellin-agua-color-rojo-adidas-bayern_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0498_botellin-agua-rojo-adidas-bayern_2_detalle-boquilla-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0498_botellin-agua-adidas-bayern-color-rojo_3_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5747c79a27977f858055b22cdbe804d8a747d31c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8887d7857834f85ab0c511f3d4148383c4888f69-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a083d321dd9c8e74acc9467c2886c3998cb55ef-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

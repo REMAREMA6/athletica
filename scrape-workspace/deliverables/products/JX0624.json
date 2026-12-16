@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0624_bufanda-color-rojo-y-blanco-adidas-bayern_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0624_bufanda-color-rojo-y-blanco-adidas-bayern_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1f86ae8c828d4932cf879054f4b5081cdf057f43-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1f86ae8c828d4932cf879054f4b5081cdf057f43-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0624_bufanda-roja--blanca-adidas-bayern_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0624_bufanda-adidas-bayern-color-rojo-y-blanco_3_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f59f7bf557ef1458c86e73d9d77b93fd8c871397-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/03fe0e13df917f67c8e97b717b412d2bbe6bdd25-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0624_bufanda-color-rojo-y-blanco-adidas-bayern_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0624_bufanda-roja--blanca-adidas-bayern_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0624_bufanda-adidas-bayern-color-rojo-y-blanco_3_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1f86ae8c828d4932cf879054f4b5081cdf057f43-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f59f7bf557ef1458c86e73d9d77b93fd8c871397-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/03fe0e13df917f67c8e97b717b412d2bbe6bdd25-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

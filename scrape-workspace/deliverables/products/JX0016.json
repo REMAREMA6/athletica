@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0016_zapatillero-color-azul-adidas-real-madrid_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0016_zapatillero-color-azul-adidas-real-madrid_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/63dd4b7424b268008cecd37d9fdd1590d766272a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/63dd4b7424b268008cecd37d9fdd1590d766272a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0016_porta-botas-azul-marino-adidas-real-madrid_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0016_bolsa-calzado-adidas-real-madrid-color-azul_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0016_botero-adidas-real-madrid-azul-marino_4_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0016_portabotas-color-azul-adidas-real-madrid_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/52ca3190d6ad5d8f6f198ae895030b63c8ae823f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5fc7f68445678be0f077754bbfa096192984a94f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81150f6e811024b56f2d980790f8eb01380c93e6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c7f7ce272d4bfe15f8ac85038f2dc257bb121325-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0016_zapatillero-color-azul-adidas-real-madrid_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0016_porta-botas-azul-marino-adidas-real-madrid_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0016_bolsa-calzado-adidas-real-madrid-color-azul_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0016_botero-adidas-real-madrid-azul-marino_4_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0016_portabotas-color-azul-adidas-real-madrid_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63dd4b7424b268008cecd37d9fdd1590d766272a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/52ca3190d6ad5d8f6f198ae895030b63c8ae823f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5fc7f68445678be0f077754bbfa096192984a94f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81150f6e811024b56f2d980790f8eb01380c93e6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c7f7ce272d4bfe15f8ac85038f2dc257bb121325-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

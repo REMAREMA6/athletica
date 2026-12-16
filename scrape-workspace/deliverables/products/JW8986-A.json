@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW8986-A_gorra-color-verde-adidas-real-madrid-sb_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW8986-A_gorra-color-verde-adidas-real-madrid-sb_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e2f45f0a93aba926bab40bb3571fbca4838cd085-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e2f45f0a93aba926bab40bb3571fbca4838cd085-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW8986-A_gorra-verde-claro-adidas-real-madrid-sb_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW8986-A_gorra-adidas-real-madrid-sb-color-verde_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW8986-A_gorra-adidas-real-madrid-sb-verde-claro_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df67aa9715a5bec09fbee2d76db6538e75448c29-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/08d577e5965edb15fda57004cd09fa1432f7a28b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/edb37987e06f617e9379e9b96ed1ce9a72feb2cb-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW8986-A_gorra-color-verde-adidas-real-madrid-sb_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW8986-A_gorra-verde-claro-adidas-real-madrid-sb_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW8986-A_gorra-adidas-real-madrid-sb-color-verde_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW8986-A_gorra-adidas-real-madrid-sb-verde-claro_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e2f45f0a93aba926bab40bb3571fbca4838cd085-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df67aa9715a5bec09fbee2d76db6538e75448c29-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/08d577e5965edb15fda57004cd09fa1432f7a28b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/edb37987e06f617e9379e9b96ed1ce9a72feb2cb-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

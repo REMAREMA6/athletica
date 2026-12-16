@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW7900_pantalon-largo-color-negro-adidas-liverpool-ubp_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW7900_pantalon-largo-color-negro-adidas-liverpool-ubp_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/31b6f95535e29c971978dcb2d5ee243fd21a2cc6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/31b6f95535e29c971978dcb2d5ee243fd21a2cc6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW7900_pantalon-chandal-negro-adidas-liverpool-ubp_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW7900_pantalon-chandal-adidas-liverpool-ubp-color-negro_3_detalle-bolsillo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW7900_pantalon-largo-adidas-liverpool-ubp-negro_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf2d92cb1cecb18b07d786004b546a8efc6a2f5f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e99d66a090021ccf1b7e6b892442a152cf0e680-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bc829efd472ecc8231b364cbe0c9b6c89fc9450d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW7900_pantalon-largo-color-negro-adidas-liverpool-ubp_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW7900_pantalon-chandal-negro-adidas-liverpool-ubp_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW7900_pantalon-chandal-adidas-liverpool-ubp-color-negro_3_detalle-bolsillo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW7900_pantalon-largo-adidas-liverpool-ubp-negro_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/31b6f95535e29c971978dcb2d5ee243fd21a2cc6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf2d92cb1cecb18b07d786004b546a8efc6a2f5f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e99d66a090021ccf1b7e6b892442a152cf0e680-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bc829efd472ecc8231b364cbe0c9b6c89fc9450d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

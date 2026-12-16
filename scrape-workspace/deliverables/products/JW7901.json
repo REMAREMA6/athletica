@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW7901_sudadera-con-capucha-color-negro-adidas-liverpool-ubp_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW7901_sudadera-con-capucha-color-negro-adidas-liverpool-ubp_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/bf29c05627a07f906c37c39f58a28a9994472f63-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/bf29c05627a07f906c37c39f58a28a9994472f63-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW7901_sudadera-con-capucha-negra-adidas-liverpool-ubp_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW7901_sudadera-con-capucha-adidas-liverpool-ubp-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW7901_sudadera-con-capucha-adidas-liverpool-ubp-negra_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc48ca46cc9fc8f1caa3dca1acc411f08d09feb7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff190a7accdfa90ee7cbe3777fa4c092c411dd7f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eea132ba2b4c044d1e7992b1db26b3e112c36f1a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW7901_sudadera-con-capucha-color-negro-adidas-liverpool-ubp_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW7901_sudadera-con-capucha-negra-adidas-liverpool-ubp_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW7901_sudadera-con-capucha-adidas-liverpool-ubp-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW7901_sudadera-con-capucha-adidas-liverpool-ubp-negra_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf29c05627a07f906c37c39f58a28a9994472f63-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc48ca46cc9fc8f1caa3dca1acc411f08d09feb7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff190a7accdfa90ee7cbe3777fa4c092c411dd7f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eea132ba2b4c044d1e7992b1db26b3e112c36f1a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

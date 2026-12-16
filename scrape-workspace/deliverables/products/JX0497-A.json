@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0497-A_gorra-color-rojo-adidas-bayern-bb_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0497-A_gorra-color-rojo-adidas-bayern-bb_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cbfd0d6d5df9da2e8584bbad9ac3210f9e8b6b7a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cbfd0d6d5df9da2e8584bbad9ac3210f9e8b6b7a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0497-A_gorra-roja-adidas-bayern-bb_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0497-A_gorra-adidas-bayern-bb-color-rojo_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0497-A_gorra-adidas-bayern-bb-roja_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9e602e63cf0873397bd7c22818c0fa31164cc49-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/939d00b5a023051a36f006696faae7d2b324c705-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c7ff3a7f1734e23d95881b696c666687cb2681e4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0497-A_gorra-color-rojo-adidas-bayern-bb_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0497-A_gorra-roja-adidas-bayern-bb_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0497-A_gorra-adidas-bayern-bb-color-rojo_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0497-A_gorra-adidas-bayern-bb-roja_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cbfd0d6d5df9da2e8584bbad9ac3210f9e8b6b7a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9e602e63cf0873397bd7c22818c0fa31164cc49-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/939d00b5a023051a36f006696faae7d2b324c705-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c7ff3a7f1734e23d95881b696c666687cb2681e4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

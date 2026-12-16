@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1085_pantalon-largo-color-azul-adidas-real-madrid-nino-icon_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1085_pantalon-largo-color-azul-adidas-real-madrid-nino-icon_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/582f8ffa03467248fae91e084b0d8c3bcaf184eb-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/582f8ffa03467248fae91e084b0d8c3bcaf184eb-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1085_pantalon-chandal-azul-adidas-real-madrid-nino-icon_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1085_pantalon-chandal-adidas-real-madrid-nino-icon-color-azul_3_detalle-logotipo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1085_pantalon-largo-adidas-real-madrid-nino-icon-azul_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c8fb0163325e0a98aaff105fdcdba54b5d74f7df-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4b86462c28878317c66b71382b796c4845e7b6c6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb44374b99ba23fe54a7c9807fd4d0a572dc502c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1085_pantalon-largo-color-azul-adidas-real-madrid-nino-icon_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1085_pantalon-chandal-azul-adidas-real-madrid-nino-icon_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1085_pantalon-chandal-adidas-real-madrid-nino-icon-color-azul_3_detalle-logotipo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1085_pantalon-largo-adidas-real-madrid-nino-icon-azul_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/582f8ffa03467248fae91e084b0d8c3bcaf184eb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c8fb0163325e0a98aaff105fdcdba54b5d74f7df-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4b86462c28878317c66b71382b796c4845e7b6c6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb44374b99ba23fe54a7c9807fd4d0a572dc502c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX1130_camiseta-color-negro-adidas-real-madrid-szn_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX1130_camiseta-color-negro-adidas-real-madrid-szn_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4cc9e8c7a844b7b1d6ae44707bf6a402be41c32b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4cc9e8c7a844b7b1d6ae44707bf6a402be41c32b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX1130_camiseta-negra-adidas-real-madrid-szn_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX1130_camiseta-adidas-real-madrid-szn-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX1130_camiseta-adidas-real-madrid-szn-negra_4_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2501b8bf15bceaa9bd22c4f7c83242b08735397-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b7f68e8ec1f50261e46471cb5255728a9dbddad9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/68d3ae230596e9d8534f248f6638e109cd906cf3-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX1130_camiseta-color-negro-adidas-real-madrid-szn_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX1130_camiseta-negra-adidas-real-madrid-szn_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX1130_camiseta-adidas-real-madrid-szn-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX1130_camiseta-adidas-real-madrid-szn-negra_4_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4cc9e8c7a844b7b1d6ae44707bf6a402be41c32b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2501b8bf15bceaa9bd22c4f7c83242b08735397-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b7f68e8ec1f50261e46471cb5255728a9dbddad9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/68d3ae230596e9d8534f248f6638e109cd906cf3-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

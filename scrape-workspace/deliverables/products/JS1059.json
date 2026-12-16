@@ -38,26 +38,26 @@
   "traction": "AG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS1059_botas-de-futbol-para-cesped-artificial-color-gris-adidas-predator-elite-ft-ag_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS1059_botas-de-futbol-para-cesped-artificial-color-gris-adidas-predator-elite-ft-ag_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5da0c2c3dfa92629e79075bb19d43d7d013c1a0c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5da0c2c3dfa92629e79075bb19d43d7d013c1a0c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS1059_botas-de-futbol-cesped-artificial-grises-adidas-predator-elite-ft-ag_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS1059_botas-de-futbol-hierba-artificial-adidas-predator-elite-ft-ag-color-gris_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS1059_zapatillas-de-futbol-para-hierba-sintetica-adidas-predator-elite-ft-ag-grises_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS1059_botas-de-futbol-con-tacos-color-gris-adidas-predator-elite-ft-ag_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS1059_botas-de-futbol-para-cesped-artificial-grises-adidas-predator-elite-ft-ag_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS1059_botas-de-futbol-cesped-artificial-adidas-predator-elite-ft-ag-color-gris_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS1059_botas-de-futbol-hierba-artificial-adidas-predator-elite-ft-ag-grises_8_detalle-forntal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6c2fb181f6b00e0e2b6a684603d5e439bdad6718-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/be269e47499d0e820150ad01d777b945760d0ada-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a038f0db3d13fb70ccc23ac26a3c99b0b2bcb74-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/764101935eb76fb762980d133c4ede873c32218d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9850a7dbe43226840a8095bc3ccdf0267726cd8f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/624c6abae63124faf8aaf24e7c821398d29955d6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/411662b20e3fa7dc3752c4835146e463db6baa3f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS1059_botas-de-futbol-para-cesped-artificial-color-gris-adidas-predator-elite-ft-ag_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS1059_botas-de-futbol-cesped-artificial-grises-adidas-predator-elite-ft-ag_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS1059_botas-de-futbol-hierba-artificial-adidas-predator-elite-ft-ag-color-gris_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS1059_zapatillas-de-futbol-para-hierba-sintetica-adidas-predator-elite-ft-ag-grises_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS1059_botas-de-futbol-con-tacos-color-gris-adidas-predator-elite-ft-ag_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS1059_botas-de-futbol-para-cesped-artificial-grises-adidas-predator-elite-ft-ag_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS1059_botas-de-futbol-cesped-artificial-adidas-predator-elite-ft-ag-color-gris_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS1059_botas-de-futbol-hierba-artificial-adidas-predator-elite-ft-ag-grises_8_detalle-forntal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5da0c2c3dfa92629e79075bb19d43d7d013c1a0c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6c2fb181f6b00e0e2b6a684603d5e439bdad6718-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/be269e47499d0e820150ad01d777b945760d0ada-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a038f0db3d13fb70ccc23ac26a3c99b0b2bcb74-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/764101935eb76fb762980d133c4ede873c32218d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9850a7dbe43226840a8095bc3ccdf0267726cd8f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/624c6abae63124faf8aaf24e7c821398d29955d6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/411662b20e3fa7dc3752c4835146e463db6baa3f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6488_camiseta-color-marron-adidas-2a-liverpool-authentic-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6488_camiseta-color-marron-adidas-2a-liverpool-authentic-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6469cfc2c5e6514c6871f11eea89705bc15d3d34-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6469cfc2c5e6514c6871f11eea89705bc15d3d34-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6488_camiseta-beige-adidas-2a-liverpool-authentic-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6488_camiseta-adidas-2a-liverpool-authentic-25-26-color-marron_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6488_camiseta-adidas-2a-liverpool-authentic-25-26-beige_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/04b77c97b332b4d1495035d7c89cc530f742f6a4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c762a168bc60105d443649f2cc0058f01dfe73ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66a238f0013922bd54605022c35037ddc2328e43-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6488_camiseta-color-marron-adidas-2a-liverpool-authentic-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6488_camiseta-beige-adidas-2a-liverpool-authentic-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6488_camiseta-adidas-2a-liverpool-authentic-25-26-color-marron_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6488_camiseta-adidas-2a-liverpool-authentic-25-26-beige_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6469cfc2c5e6514c6871f11eea89705bc15d3d34-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/04b77c97b332b4d1495035d7c89cc530f742f6a4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c762a168bc60105d443649f2cc0058f01dfe73ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66a238f0013922bd54605022c35037ddc2328e43-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -38,20 +38,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV5747_guantes-termicos-color-negro-adidas-essentials_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV5747_guantes-termicos-color-negro-adidas-essentials_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b36d2a48b478518f5b36aa72c25e34bb81b8b844-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b36d2a48b478518f5b36aa72c25e34bb81b8b844-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV5747_guantes-frio-negros-adidas-essentials_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV5747_guantes-adidas-essentials-color-negro_3_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV5747_guantes-invierno-adidas-essentials-negros_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV5747_guantes-de-frio-color-negro-adidas-essentials_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f48b6de8a4855941321302f912b13e16c47e1dab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1ff9aefc2ef6866cebff2c3b14ff30b9e8610a97-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1839e406b8d080a091fe78a314ea0922c77e176c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c371c6d5cfccf515b5143e9fd79116c2786b5908-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV5747_guantes-termicos-color-negro-adidas-essentials_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV5747_guantes-frio-negros-adidas-essentials_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV5747_guantes-adidas-essentials-color-negro_3_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV5747_guantes-invierno-adidas-essentials-negros_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV5747_guantes-de-frio-color-negro-adidas-essentials_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b36d2a48b478518f5b36aa72c25e34bb81b8b844-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f48b6de8a4855941321302f912b13e16c47e1dab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1ff9aefc2ef6866cebff2c3b14ff30b9e8610a97-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1839e406b8d080a091fe78a314ea0922c77e176c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c371c6d5cfccf515b5143e9fd79116c2786b5908-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

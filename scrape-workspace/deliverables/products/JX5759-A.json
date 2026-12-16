@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX5759-A_gorra-color-azul-adidas-arsenal-us_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX5759-A_gorra-color-azul-adidas-arsenal-us_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/325047c423a5546e53360c90cfb8bcb8ee404661-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/325047c423a5546e53360c90cfb8bcb8ee404661-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX5759-A_gorra-azul-marino-adidas-arsenal-us_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX5759-A_gorra-adidas-arsenal-us-color-azul_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX5759-A_gorra-adidas-arsenal-us-azul-marino_4_detalle-frontal-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ddf0998fce09cdc4fa7b0abcc8f77147a6c0bdf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/efa86e16e9f236a3839e865f1111d2a12ca3e7f9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9f53699298da8e9da40196bfa808ec23d574c43-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX5759-A_gorra-color-azul-adidas-arsenal-us_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX5759-A_gorra-azul-marino-adidas-arsenal-us_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX5759-A_gorra-adidas-arsenal-us-color-azul_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX5759-A_gorra-adidas-arsenal-us-azul-marino_4_detalle-frontal-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/325047c423a5546e53360c90cfb8bcb8ee404661-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ddf0998fce09cdc4fa7b0abcc8f77147a6c0bdf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/efa86e16e9f236a3839e865f1111d2a12ca3e7f9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9f53699298da8e9da40196bfa808ec23d574c43-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

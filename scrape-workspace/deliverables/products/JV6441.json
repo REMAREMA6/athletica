@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6441_pantalon-corto-color-rojo-adidas-liverpool-nino-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6441_pantalon-corto-color-rojo-adidas-liverpool-nino-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/49ce01a4fb3cce3ca4c0c6716ab45ea80c1322ca-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/49ce01a4fb3cce3ca4c0c6716ab45ea80c1322ca-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6441_short-roja-adidas-liverpool-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6441_pantalon-corto-adidas-liverpool-nino-25-26-color-rojo_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6441_short-adidas-liverpool-nino-25-26-roja_4_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a04562bf94966edecd23a766e4326ee67c7f8f58-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/04f47aec0ba8844dcca3943ff297998d455d3c16-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c92fec0d99f919e71bb08bc403f24a7b0f0c8eb6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6441_pantalon-corto-color-rojo-adidas-liverpool-nino-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6441_short-roja-adidas-liverpool-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6441_pantalon-corto-adidas-liverpool-nino-25-26-color-rojo_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6441_short-adidas-liverpool-nino-25-26-roja_4_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/49ce01a4fb3cce3ca4c0c6716ab45ea80c1322ca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a04562bf94966edecd23a766e4326ee67c7f8f58-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/04f47aec0ba8844dcca3943ff297998d455d3c16-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c92fec0d99f919e71bb08bc403f24a7b0f0c8eb6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

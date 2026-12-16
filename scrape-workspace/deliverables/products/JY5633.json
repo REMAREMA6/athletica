@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY5633_camiseta-color-blanco-adidas-italia-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY5633_camiseta-color-blanco-adidas-italia-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5e057ffd2f121dc558ff5f8de8ad19ecddd38271-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5e057ffd2f121dc558ff5f8de8ad19ecddd38271-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY5633_camiseta-blanca-adidas-italia-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY5633_camiseta-adidas-italia-pre-match-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY5633_camiseta-adidas-italia-pre-match-blanca_4_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6c20087f3213e50a8372c900dea94573ad5658fd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/06b8a9f863aa2ba674c46961dccfb304e6d9e670-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e6a344626f27f95880cb2550120673999e5e1345-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY5633_camiseta-color-blanco-adidas-italia-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY5633_camiseta-blanca-adidas-italia-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY5633_camiseta-adidas-italia-pre-match-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY5633_camiseta-adidas-italia-pre-match-blanca_4_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5e057ffd2f121dc558ff5f8de8ad19ecddd38271-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6c20087f3213e50a8372c900dea94573ad5658fd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/06b8a9f863aa2ba674c46961dccfb304e6d9e670-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e6a344626f27f95880cb2550120673999e5e1345-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

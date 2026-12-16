@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6435_camiseta-color-rojo-adidas-liverpool-mujer-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6435_camiseta-color-rojo-adidas-liverpool-mujer-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ff21e2649187d5589d69c63be12fea837e64341e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ff21e2649187d5589d69c63be12fea837e64341e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6435_camiseta-roja-adidas-liverpool-mujer-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6435_camiseta-adidas-liverpool-mujer-25-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6435_camiseta-adidas-liverpool-mujer-25-26-roja_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4cefd2f390998c4dd24a3190d97b03563b212048-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3a5613b1cc8b8d172367365aef007f7e4096256d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2738922f0d27d88cabc734edb62d045b48fa317b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6435_camiseta-color-rojo-adidas-liverpool-mujer-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6435_camiseta-roja-adidas-liverpool-mujer-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6435_camiseta-adidas-liverpool-mujer-25-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6435_camiseta-adidas-liverpool-mujer-25-26-roja_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff21e2649187d5589d69c63be12fea837e64341e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4cefd2f390998c4dd24a3190d97b03563b212048-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3a5613b1cc8b8d172367365aef007f7e4096256d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2738922f0d27d88cabc734edb62d045b48fa317b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

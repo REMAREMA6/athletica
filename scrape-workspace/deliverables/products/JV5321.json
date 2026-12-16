@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV5321_pantalon-largo-color-gris-adidas-real-madrid-vis-tech_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV5321_pantalon-largo-color-gris-adidas-real-madrid-vis-tech_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0ec7d209bc895aa4d61e045c07920ae9d701c686-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0ec7d209bc895aa4d61e045c07920ae9d701c686-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV5321_pantalon-chandal-gris-adidas-real-madrid-vis-tech_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV5321_pantalon-chandal-adidas-real-madrid-vis-tech-color-gris_3_detalle-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV5321_pantalon-largo-adidas-real-madrid-vis-tech-gris_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/64e84972abd4435838b2171faf70f95c199e46fe-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c20b05644233464fa9e1a354c9dae2287aad8051-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9a5cec59ad17aa4940335b5e4a24feb9b714e7c6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV5321_pantalon-largo-color-gris-adidas-real-madrid-vis-tech_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV5321_pantalon-chandal-gris-adidas-real-madrid-vis-tech_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV5321_pantalon-chandal-adidas-real-madrid-vis-tech-color-gris_3_detalle-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV5321_pantalon-largo-adidas-real-madrid-vis-tech-gris_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0ec7d209bc895aa4d61e045c07920ae9d701c686-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/64e84972abd4435838b2171faf70f95c199e46fe-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c20b05644233464fa9e1a354c9dae2287aad8051-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9a5cec59ad17aa4940335b5e4a24feb9b714e7c6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

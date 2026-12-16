@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6425_pantalon-corto-color-rojo-adidas-liverpool-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6425_pantalon-corto-color-rojo-adidas-liverpool-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c174fbc0b5a577a1847f65c062ff15121ad52ab6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c174fbc0b5a577a1847f65c062ff15121ad52ab6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6425_short-rojo-adidas-liverpool-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6425_pantalon-corto-adidas-liverpool-25-26-color-rojo_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6425_short-adidas-liverpool-25-26-rojo_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1cb1112429df7bc74cb40239046d96b79d3f966d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0239df6a63fd6f1c8b8825dc14d7ca1c39969add-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0bf0f370e4dfbf88ed3af9357fc51d536ac611b0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6425_pantalon-corto-color-rojo-adidas-liverpool-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6425_short-rojo-adidas-liverpool-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6425_pantalon-corto-adidas-liverpool-25-26-color-rojo_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6425_short-adidas-liverpool-25-26-rojo_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c174fbc0b5a577a1847f65c062ff15121ad52ab6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1cb1112429df7bc74cb40239046d96b79d3f966d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0239df6a63fd6f1c8b8825dc14d7ca1c39969add-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0bf0f370e4dfbf88ed3af9357fc51d536ac611b0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

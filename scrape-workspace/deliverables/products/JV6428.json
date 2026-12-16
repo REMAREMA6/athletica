@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6428_camiseta-color-azul-adidas-3a-liverpool-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6428_camiseta-color-azul-adidas-3a-liverpool-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/58c9cd08fde548e14254e877acf3ad1ad4a348d4-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/58c9cd08fde548e14254e877acf3ad1ad4a348d4-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6428_camiseta-turquesa-adidas-3a-liverpool-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6428_camiseta-adidas-3a-liverpool-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6428_camiseta-adidas-3a-liverpool-25-26-turquesa_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fff9a1538069e87124db99da7879ca48dbd93804-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c7a356cf7b36d90c08fe0b22bf6ff0ea8535ab83-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2467a121a71238eda8690da7f81c4d4e7d5ae6de-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6428_camiseta-color-azul-adidas-3a-liverpool-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6428_camiseta-turquesa-adidas-3a-liverpool-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6428_camiseta-adidas-3a-liverpool-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6428_camiseta-adidas-3a-liverpool-25-26-turquesa_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/58c9cd08fde548e14254e877acf3ad1ad4a348d4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fff9a1538069e87124db99da7879ca48dbd93804-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c7a356cf7b36d90c08fe0b22bf6ff0ea8535ab83-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2467a121a71238eda8690da7f81c4d4e7d5ae6de-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

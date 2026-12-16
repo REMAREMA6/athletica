@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY0245_mini-balon-color-blanco-adidas-alemania-mini_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY0245_mini-balon-color-blanco-adidas-alemania-mini_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2ad8abbdf4a4863bf1a1cbc069d3f13ba3d9cc98-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2ad8abbdf4a4863bf1a1cbc069d3f13ba3d9cc98-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY0245_mini-pelota-blanco-adidas-alemania-mini_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY0245_balon-mini-adidas-alemania-mini-color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY0245_mini-balon-adidas-alemania-mini-blanco_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ebeb2d442b723f3cd525af3dded4c3d6814dad5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7cca0199a86b6d563679891351dcba21b8e2b069-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48ba582e964c64ee1bd21d7ca8222a9151568870-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY0245_mini-balon-color-blanco-adidas-alemania-mini_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY0245_mini-pelota-blanco-adidas-alemania-mini_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY0245_balon-mini-adidas-alemania-mini-color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY0245_mini-balon-adidas-alemania-mini-blanco_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ad8abbdf4a4863bf1a1cbc069d3f13ba3d9cc98-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ebeb2d442b723f3cd525af3dded4c3d6814dad5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7cca0199a86b6d563679891351dcba21b8e2b069-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48ba582e964c64ee1bd21d7ca8222a9151568870-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV9013_camiseta-color-negro-y-rojo-adidas-liverpool-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV9013_camiseta-color-negro-y-rojo-adidas-liverpool-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f800e1e71978bc36a9931f1da6733d5046b46c7a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f800e1e71978bc36a9931f1da6733d5046b46c7a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV9013_camiseta-negra--roja-adidas-liverpool-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV9013_camiseta-adidas-liverpool-pre-match-color-negro-y-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV9013_camiseta-adidas-liverpool-pre-match-negra--roja_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f4bbd305a501cd2227eeaa36f8b8ec4248c0434b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/914d9bf4214bbec7c18a7f997eb5130e3732e796-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ee44f267914a11c4858604d971268dd95858079-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV9013_camiseta-color-negro-y-rojo-adidas-liverpool-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV9013_camiseta-negra--roja-adidas-liverpool-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV9013_camiseta-adidas-liverpool-pre-match-color-negro-y-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV9013_camiseta-adidas-liverpool-pre-match-negra--roja_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f800e1e71978bc36a9931f1da6733d5046b46c7a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f4bbd305a501cd2227eeaa36f8b8ec4248c0434b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/914d9bf4214bbec7c18a7f997eb5130e3732e796-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ee44f267914a11c4858604d971268dd95858079-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

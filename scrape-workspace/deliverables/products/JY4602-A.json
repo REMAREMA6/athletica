@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY4602-A_gorra-color-blanco-adidas-arsenal-bb_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY4602-A_gorra-color-blanco-adidas-arsenal-bb_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9e07132f25dd4c6a5309e225ed15b93ddf022946-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9e07132f25dd4c6a5309e225ed15b93ddf022946-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY4602-A_gorra-blanca-adidas-arsenal-bb_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY4602-A_gorra-adidas-arsenal-bb-color-blanco_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY4602-A_gorra-adidas-arsenal-bb-blanca_4_detalle-frontal-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4a221cf4a987874183ad2e2cb3af723d6879410a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6ba005e97077c285ddc2111320ba494c99682e3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4de42acc75037130accef5f30b2ce0d582e531a6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY4602-A_gorra-color-blanco-adidas-arsenal-bb_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY4602-A_gorra-blanca-adidas-arsenal-bb_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY4602-A_gorra-adidas-arsenal-bb-color-blanco_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY4602-A_gorra-adidas-arsenal-bb-blanca_4_detalle-frontal-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e07132f25dd4c6a5309e225ed15b93ddf022946-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4a221cf4a987874183ad2e2cb3af723d6879410a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6ba005e97077c285ddc2111320ba494c99682e3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4de42acc75037130accef5f30b2ce0d582e531a6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

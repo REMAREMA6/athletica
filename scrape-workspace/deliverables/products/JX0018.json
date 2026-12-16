@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0018_guantes-termicos-color-azul-adidas-real-madrid_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0018_guantes-termicos-color-azul-adidas-real-madrid_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1427acd56d488f400f9c3614de2702de3e667790-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1427acd56d488f400f9c3614de2702de3e667790-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0018_guantes-frio-azul-marino-adidas-real-madrid_2_detalle-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0018_guantes-adidas-real-madrid-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0018_guantes-invierno-adidas-real-madrid-azul-marino_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1dd7ba17aa2aba1736bb661ca9103aa785d61954-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4f9f0c83767175f71a68b993848482292d2d3c49-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/041b88bbcb83ea6a4be9fcebf87a130038062bba-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0018_guantes-termicos-color-azul-adidas-real-madrid_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0018_guantes-frio-azul-marino-adidas-real-madrid_2_detalle-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0018_guantes-adidas-real-madrid-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0018_guantes-invierno-adidas-real-madrid-azul-marino_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1427acd56d488f400f9c3614de2702de3e667790-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1dd7ba17aa2aba1736bb661ca9103aa785d61954-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4f9f0c83767175f71a68b993848482292d2d3c49-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/041b88bbcb83ea6a4be9fcebf87a130038062bba-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

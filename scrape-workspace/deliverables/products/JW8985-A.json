@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW8985-A_gorra-color-azul-adidas-real-madrid-sb_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW8985-A_gorra-color-azul-adidas-real-madrid-sb_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d3053f11c3a16a61a45b9ee06a10be3e9729ead6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d3053f11c3a16a61a45b9ee06a10be3e9729ead6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW8985-A_gorra-azul-marino-adidas-real-madrid-sb_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW8985-A_gorra-adidas-real-madrid-sb-color-azul_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW8985-A_gorra-adidas-real-madrid-sb-azul-marino_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b985e0edc84f35e02e480416ec5d67762fd122a2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1f212f245773ac6612ab1292a037f49d01084d32-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd525adf9ca6d77f1faba79084e6396099f37f01-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW8985-A_gorra-color-azul-adidas-real-madrid-sb_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW8985-A_gorra-azul-marino-adidas-real-madrid-sb_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW8985-A_gorra-adidas-real-madrid-sb-color-azul_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW8985-A_gorra-adidas-real-madrid-sb-azul-marino_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3053f11c3a16a61a45b9ee06a10be3e9729ead6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b985e0edc84f35e02e480416ec5d67762fd122a2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1f212f245773ac6612ab1292a037f49d01084d32-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd525adf9ca6d77f1faba79084e6396099f37f01-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

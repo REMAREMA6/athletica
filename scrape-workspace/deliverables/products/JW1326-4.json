@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW1326-4_balon-de-futbol-color-blanco-y-rojo-adidas-final-women-s-ucl-25-26-league-t-4_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW1326-4_balon-de-futbol-color-blanco-y-rojo-adidas-final-women-s-ucl-25-26-league-t-4_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fd53cd5b84244afccd5c100a214d2f98ea80cb7a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fd53cd5b84244afccd5c100a214d2f98ea80cb7a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW1326-4_pelota-futbol-7-blanco--rojo-adidas-final-women-s-ucl-25-26-league-t-4_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW1326-4_pelota-de-futbol-adidas-final-women-s-ucl-25-26-league-t-4-color-blanco-y-rojo_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW1326-4_balon-futbol-7-adidas-final-women-s-ucl-25-26-league-t-4-blanco--rojo_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf91072ef281446b7f6fa33ec01078425f79d366-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3fb424f87176b128b069e595976d2180d2054f04-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/58a1687e0c3d5ea374759bb79f735463640e61e7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW1326-4_balon-de-futbol-color-blanco-y-rojo-adidas-final-women-s-ucl-25-26-league-t-4_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW1326-4_pelota-futbol-7-blanco--rojo-adidas-final-women-s-ucl-25-26-league-t-4_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW1326-4_pelota-de-futbol-adidas-final-women-s-ucl-25-26-league-t-4-color-blanco-y-rojo_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/W/JW1326-4_balon-futbol-7-adidas-final-women-s-ucl-25-26-league-t-4-blanco--rojo_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fd53cd5b84244afccd5c100a214d2f98ea80cb7a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf91072ef281446b7f6fa33ec01078425f79d366-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3fb424f87176b128b069e595976d2180d2054f04-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/58a1687e0c3d5ea374759bb79f735463640e61e7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1802_polo-color-rojo-adidas-sevilla_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1802_polo-color-rojo-adidas-sevilla_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/db5c96a69f4cb161b51b8272e7a97110b6068210-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/db5c96a69f4cb161b51b8272e7a97110b6068210-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1802_niqui-rojo-adidas-sevilla_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1802_polo-adidas-sevilla-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1802_niqui-adidas-sevilla-rojo_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f478b36109297605c9104764a5bd43a7270613e5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/182e2615ffded3a6c2349b6afbe70f13aeaebaad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fd42daf27128f930325e6f1b910f1567052cb4e8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1802_polo-color-rojo-adidas-sevilla_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1802_niqui-rojo-adidas-sevilla_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1802_polo-adidas-sevilla-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1802_niqui-adidas-sevilla-rojo_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db5c96a69f4cb161b51b8272e7a97110b6068210-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f478b36109297605c9104764a5bd43a7270613e5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/182e2615ffded3a6c2349b6afbe70f13aeaebaad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fd42daf27128f930325e6f1b910f1567052cb4e8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

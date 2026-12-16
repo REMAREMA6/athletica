@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1321_pantalon-corto-color-negro-adidas-alemania-125-aniversario_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1321_pantalon-corto-color-negro-adidas-alemania-125-aniversario_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2b7a74d501545ad43af38cd767caf44f4488fc50-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2b7a74d501545ad43af38cd767caf44f4488fc50-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1321_short-negro-adidas-alemania-125-aniversario_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1321_pantalon-corto-adidas-alemania-125-aniversario-color-negro_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1321_short-adidas-alemania-125-aniversario-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca9e1e76df2aedfa86f97a1637996cae2ae48342-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1194149c2669cfc3348f1598a1d6c936a8a1b319-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/982cb3b1d5f2aafa41dcc43e63d83c81bed49371-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1321_pantalon-corto-color-negro-adidas-alemania-125-aniversario_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1321_short-negro-adidas-alemania-125-aniversario_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1321_pantalon-corto-adidas-alemania-125-aniversario-color-negro_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY1321_short-adidas-alemania-125-aniversario-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2b7a74d501545ad43af38cd767caf44f4488fc50-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca9e1e76df2aedfa86f97a1637996cae2ae48342-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1194149c2669cfc3348f1598a1d6c936a8a1b319-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/982cb3b1d5f2aafa41dcc43e63d83c81bed49371-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

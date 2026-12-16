@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0626-A_gorra-color-negro-adidas-3a-bayern_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0626-A_gorra-color-negro-adidas-3a-bayern_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c9dc8b437f5e68244b632f45905f0851ae82a9e2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c9dc8b437f5e68244b632f45905f0851ae82a9e2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0626-A_gorra-negra-adidas-3a-bayern_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0626-A_gorra-adidas-3a-bayern-color-negro_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0626-A_gorra-adidas-3a-bayern-negra_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5474f472a4978f22a771c15a79f95a12f330bb5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/986b8b7b8f788acc8138b0a77bfa5fe4a9a3f9ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a97a0777fc0c57725912c76fe5716aa19db7aca-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0626-A_gorra-color-negro-adidas-3a-bayern_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0626-A_gorra-negra-adidas-3a-bayern_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0626-A_gorra-adidas-3a-bayern-color-negro_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX0626-A_gorra-adidas-3a-bayern-negra_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c9dc8b437f5e68244b632f45905f0851ae82a9e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5474f472a4978f22a771c15a79f95a12f330bb5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/986b8b7b8f788acc8138b0a77bfa5fe4a9a3f9ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a97a0777fc0c57725912c76fe5716aa19db7aca-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

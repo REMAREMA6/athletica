@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6751_espinilleras-color-blanco-adidas-tiro-club_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6751_espinilleras-color-blanco-adidas-tiro-club_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1b0c84d49766b640ed797390db1da8146a5153da-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1b0c84d49766b640ed797390db1da8146a5153da-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6751_canilleras-blancas-adidas-tiro-club_2_detalle-perfil.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6751_espinilleras-adidas-tiro-club-color-blanco_3_detalle-cintas.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c76f42298219a0b92c0e7aafaa884c4bc4a04919-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8bb5f630bf8f87f80186d4d96fbad35403d30c89-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6751_espinilleras-color-blanco-adidas-tiro-club_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6751_canilleras-blancas-adidas-tiro-club_2_detalle-perfil.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6751_espinilleras-adidas-tiro-club-color-blanco_3_detalle-cintas.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b0c84d49766b640ed797390db1da8146a5153da-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c76f42298219a0b92c0e7aafaa884c4bc4a04919-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8bb5f630bf8f87f80186d4d96fbad35403d30c89-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

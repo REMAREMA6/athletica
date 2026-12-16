@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY0246_camiseta-color-blanco-adidas-alemania-nino-125-aniversario_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY0246_camiseta-color-blanco-adidas-alemania-nino-125-aniversario_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fca036563dd8f35f032ca50b79bad69f0176ec99-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fca036563dd8f35f032ca50b79bad69f0176ec99-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY0246_camiseta-blanca-adidas-alemania-nino-125-aniversario_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY0246_camiseta-adidas-alemania-nino-125-aniversario-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY0246_camiseta-adidas-alemania-nino-125-aniversario-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34bbbfbdf646b646119832064ef948f77e674e0e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a69ba012aecd7245b469d9ca9c67c79a5eb289dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9634bb7430a718dc72e2829dd9c2bc60c7b4b4a4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY0246_camiseta-color-blanco-adidas-alemania-nino-125-aniversario_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY0246_camiseta-blanca-adidas-alemania-nino-125-aniversario_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY0246_camiseta-adidas-alemania-nino-125-aniversario-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Y/JY0246_camiseta-adidas-alemania-nino-125-aniversario-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fca036563dd8f35f032ca50b79bad69f0176ec99-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34bbbfbdf646b646119832064ef948f77e674e0e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a69ba012aecd7245b469d9ca9c67c79a5eb289dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9634bb7430a718dc72e2829dd9c2bc60c7b4b4a4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

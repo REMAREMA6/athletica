@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6573_camiseta-color-negro-adidas-liverpool-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6573_camiseta-color-negro-adidas-liverpool-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d3962b6085440c239719ccb1f64e20a3496f3b3f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d3962b6085440c239719ccb1f64e20a3496f3b3f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6573_camiseta-negra-adidas-liverpool-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6573_camiseta-adidas-liverpool-entrenamiento-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6573_camiseta-adidas-liverpool-entrenamiento-negra_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc662bcc94d61eb857405fe79df4d6f54e90db98-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7e1d1ab9a069db46f5438b082b64e1549e0b90c9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd1751752b1dee6f920a090fccf3e1d003221a75-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6573_camiseta-color-negro-adidas-liverpool-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6573_camiseta-negra-adidas-liverpool-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6573_camiseta-adidas-liverpool-entrenamiento-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6573_camiseta-adidas-liverpool-entrenamiento-negra_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3962b6085440c239719ccb1f64e20a3496f3b3f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc662bcc94d61eb857405fe79df4d6f54e90db98-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7e1d1ab9a069db46f5438b082b64e1549e0b90c9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd1751752b1dee6f920a090fccf3e1d003221a75-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

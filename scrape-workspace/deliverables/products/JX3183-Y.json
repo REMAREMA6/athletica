@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX3183-Y_gorra-color-blanco-adidas-real-madrid-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX3183-Y_gorra-color-blanco-adidas-real-madrid-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/797055bf19a5df1d8a255b5976af8b8821fdd72f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/797055bf19a5df1d8a255b5976af8b8821fdd72f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX3183-Y_gorra-blanca-adidas-real-madrid-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX3183-Y_gorra-adidas-real-madrid-nino-color-blanco_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX3183-Y_gorra-adidas-real-madrid-nino-blanca_4_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6bc6539ac03cab2e57c3732047c5f24c223df589-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ab39d3c7765f8961d3b915b3b2bac23b73efe15-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2d1389dd43c12f8b6daa468e6abc9d6c3cad75d8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX3183-Y_gorra-color-blanco-adidas-real-madrid-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX3183-Y_gorra-blanca-adidas-real-madrid-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX3183-Y_gorra-adidas-real-madrid-nino-color-blanco_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/X/JX3183-Y_gorra-adidas-real-madrid-nino-blanca_4_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/797055bf19a5df1d8a255b5976af8b8821fdd72f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6bc6539ac03cab2e57c3732047c5f24c223df589-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ab39d3c7765f8961d3b915b3b2bac23b73efe15-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2d1389dd43c12f8b6daa468e6abc9d6c3cad75d8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

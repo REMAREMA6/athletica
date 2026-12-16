@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6456_camiseta-manga-larga-color-rojo-adidas-liverpool-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6456_camiseta-manga-larga-color-rojo-adidas-liverpool-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/38d4841a78dd21b4a26c138c24205e60a1021e7a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/38d4841a78dd21b4a26c138c24205e60a1021e7a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6456_camiseta-manga-larga-roja-adidas-liverpool-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6456_camiseta-manga-larga-adidas-liverpool-25-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6456_camiseta-manga-larga-adidas-liverpool-25-26-roja_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ffbf4318b4b182b4a7a31fa83870e5abb72e6f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/077856172b5fbbf6cd537ac7aab122e46410f6df-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c758edb66cee25ef62938532473177acd4271f00-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6456_camiseta-manga-larga-color-rojo-adidas-liverpool-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6456_camiseta-manga-larga-roja-adidas-liverpool-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6456_camiseta-manga-larga-adidas-liverpool-25-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6456_camiseta-manga-larga-adidas-liverpool-25-26-roja_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/38d4841a78dd21b4a26c138c24205e60a1021e7a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ffbf4318b4b182b4a7a31fa83870e5abb72e6f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/077856172b5fbbf6cd537ac7aab122e46410f6df-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c758edb66cee25ef62938532473177acd4271f00-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

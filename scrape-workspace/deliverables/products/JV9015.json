@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV9015_camiseta-color-negro-y-rojo-adidas-liverpool-nino-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV9015_camiseta-color-negro-y-rojo-adidas-liverpool-nino-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/de6805d3e24701a5834bf98f0f9b19c13143e622-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/de6805d3e24701a5834bf98f0f9b19c13143e622-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV9015_camiseta-negra--roja-adidas-liverpool-nino-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV9015_camiseta-adidas-liverpool-nino-pre-match-color-negro-y-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV9015_camiseta-adidas-liverpool-nino-pre-match-negra--roja_4_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c991fcd24dd6ce69c3977f5526499189107773d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/28b9581be45719af520e904f77cb1cf33b79a540-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eaf045d80c23524f16313b7e819a3ebd34c6fdb0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV9015_camiseta-color-negro-y-rojo-adidas-liverpool-nino-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV9015_camiseta-negra--roja-adidas-liverpool-nino-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV9015_camiseta-adidas-liverpool-nino-pre-match-color-negro-y-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV9015_camiseta-adidas-liverpool-nino-pre-match-negra--roja_4_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/de6805d3e24701a5834bf98f0f9b19c13143e622-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c991fcd24dd6ce69c3977f5526499189107773d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/28b9581be45719af520e904f77cb1cf33b79a540-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eaf045d80c23524f16313b7e819a3ebd34c6fdb0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS4863_chanclas-color-blanco-adidas-adilette-real-madrid_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS4863_chanclas-color-blanco-adidas-adilette-real-madrid_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3dc210a8f66e8359db9bc7e23179ed1367b90a9b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3dc210a8f66e8359db9bc7e23179ed1367b90a9b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS4863_sandalias-ducha-blancas-adidas-adilette-real-madrid_2_superior-ambos-pies.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS4863_chancletas-adidas-adilette-real-madrid-color-blanco_3_interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS4863_chanclas-adidas-adilette-real-madrid-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS4863_sandalias-ducha-color-blanco-adidas-adilette-real-madrid_5_perspectiva-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS4863_chanclas-blancas-adidas-adilette-real-madrid_6_detalle-suela.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5c89f89cdaca5180acbb48d8827c5c54a8444198-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb181a9729bb3131d72402491d3b45a1e8d026e5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1793ed8603c151c301e0ac9107b09919b46f09f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0534295bbd922c6f4d2226238e86ca36cce7e17b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c08eb6e1d271410968e43ac8c054074b1cedff74-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS4863_chanclas-color-blanco-adidas-adilette-real-madrid_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS4863_sandalias-ducha-blancas-adidas-adilette-real-madrid_2_superior-ambos-pies.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS4863_chancletas-adidas-adilette-real-madrid-color-blanco_3_interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS4863_chanclas-adidas-adilette-real-madrid-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS4863_sandalias-ducha-color-blanco-adidas-adilette-real-madrid_5_perspectiva-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/S/JS4863_chanclas-blancas-adidas-adilette-real-madrid_6_detalle-suela.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3dc210a8f66e8359db9bc7e23179ed1367b90a9b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5c89f89cdaca5180acbb48d8827c5c54a8444198-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb181a9729bb3131d72402491d3b45a1e8d026e5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1793ed8603c151c301e0ac9107b09919b46f09f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0534295bbd922c6f4d2226238e86ca36cce7e17b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c08eb6e1d271410968e43ac8c054074b1cedff74-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

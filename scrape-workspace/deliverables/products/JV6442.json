@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6442_conjunto-color-rojo-adidas-liverpool-nino-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6442_conjunto-color-rojo-adidas-liverpool-nino-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b1c616ebb2fc8edfd09e44fa48edfd5e42f43c11-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b1c616ebb2fc8edfd09e44fa48edfd5e42f43c11-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6442_equipacion-rojo-adidas-liverpool-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6442_uniforme-adidas-liverpool-nino-25-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6442_kit-adidas-liverpool-nino-25-26-rojo_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c3b6debb2598af5b3fdf02961fd602d7a99d183-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5c113b5326ab7de18c2f2d735837e146a7b0122f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d20289987e1833d3d8c58ab827866adc50f5c969-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6442_conjunto-color-rojo-adidas-liverpool-nino-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6442_equipacion-rojo-adidas-liverpool-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6442_uniforme-adidas-liverpool-nino-25-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/V/JV6442_kit-adidas-liverpool-nino-25-26-rojo_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b1c616ebb2fc8edfd09e44fa48edfd5e42f43c11-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c3b6debb2598af5b3fdf02961fd602d7a99d183-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5c113b5326ab7de18c2f2d735837e146a7b0122f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d20289987e1833d3d8c58ab827866adc50f5c969-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8125_camiseta-color-blanco-y-azul-adidas-argentina-mujer-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8125_camiseta-color-blanco-y-azul-adidas-argentina-mujer-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4071a99d1a51ad4e5779f4b938df64a6cb800fda-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4071a99d1a51ad4e5779f4b938df64a6cb800fda-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8125_camiseta-albiceleste-adidas-argentina-mujer-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8125_camiseta-adidas-argentina-mujer-26-color-blanco-y-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8125_camiseta-adidas-argentina-mujer-26-albiceleste_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/06d03322f3f14db11d0d96497b2967ee6822bfb1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b60cf6ce4fa9a12e67f131ddd8f6b0b1c73a73de-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4734bc870fd98e31156dfbc06213ad4a8dfe1c95-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8125_camiseta-color-blanco-y-azul-adidas-argentina-mujer-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8125_camiseta-albiceleste-adidas-argentina-mujer-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8125_camiseta-adidas-argentina-mujer-26-color-blanco-y-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8125_camiseta-adidas-argentina-mujer-26-albiceleste_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4071a99d1a51ad4e5779f4b938df64a6cb800fda-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/06d03322f3f14db11d0d96497b2967ee6822bfb1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b60cf6ce4fa9a12e67f131ddd8f6b0b1c73a73de-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4734bc870fd98e31156dfbc06213ad4a8dfe1c95-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8935_pantalon-largo-color-purpura-adidas-manchester-united-nino-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8935_pantalon-largo-color-purpura-adidas-manchester-united-nino-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/aa287abab82970c9784d4a70b937f4d4920b5aeb-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/aa287abab82970c9784d4a70b937f4d4920b5aeb-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8935_pantalon-chandal-purpura-adidas-manchester-united-nino-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8935_pantalon-chandal-adidas-manchester-united-nino-entrenamiento-color-purpura_3_detalle-bolsillo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8935_pantalon-largo-adidas-manchester-united-nino-entrenamiento-purpura_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ea7207e9e89d917275cf690e83ea503e88fc559-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e035f700006603acbab8dad26e9366448f943f4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/020993be9a040aae45d23d084d23574059339a67-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8935_pantalon-largo-color-purpura-adidas-manchester-united-nino-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8935_pantalon-chandal-purpura-adidas-manchester-united-nino-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8935_pantalon-chandal-adidas-manchester-united-nino-entrenamiento-color-purpura_3_detalle-bolsillo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8935_pantalon-largo-adidas-manchester-united-nino-entrenamiento-purpura_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aa287abab82970c9784d4a70b937f4d4920b5aeb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ea7207e9e89d917275cf690e83ea503e88fc559-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e035f700006603acbab8dad26e9366448f943f4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/020993be9a040aae45d23d084d23574059339a67-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8126_camiseta-manga-larga-color-blanco-y-azul-adidas-argentina-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8126_camiseta-manga-larga-color-blanco-y-azul-adidas-argentina-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/378ea373d92ff13d3cfd0c7ef419bde1ab890c99-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/378ea373d92ff13d3cfd0c7ef419bde1ab890c99-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8126_camiseta-manga-larga-albiceleste-adidas-argentina-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8126_camiseta-manga-larga-adidas-argentina-26-color-blanco-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8126_camiseta-manga-larga-adidas-argentina-26-albiceleste_4_detalle-acabado-mangas-y-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea0bba0a2c2f83579120606f8948196a02fb7fca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cb37b9da9476b66aaf37031a0fdc3dc5d96ab453-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/28fbe7f1dcc7fc525db289c29b43c545d280f4d9-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8126_camiseta-manga-larga-color-blanco-y-azul-adidas-argentina-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8126_camiseta-manga-larga-albiceleste-adidas-argentina-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8126_camiseta-manga-larga-adidas-argentina-26-color-blanco-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8126_camiseta-manga-larga-adidas-argentina-26-albiceleste_4_detalle-acabado-mangas-y-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/378ea373d92ff13d3cfd0c7ef419bde1ab890c99-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea0bba0a2c2f83579120606f8948196a02fb7fca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cb37b9da9476b66aaf37031a0fdc3dc5d96ab453-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/28fbe7f1dcc7fc525db289c29b43c545d280f4d9-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

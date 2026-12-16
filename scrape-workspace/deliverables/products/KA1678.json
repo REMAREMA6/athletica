@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA1678_camiseta-manga-larga-color-negro-adidas-nino-gk-padded_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA1678_camiseta-manga-larga-color-negro-adidas-nino-gk-padded_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2ed5577f7efef90dce1fac6f715c2b929c8f0665-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2ed5577f7efef90dce1fac6f715c2b929c8f0665-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA1678_camiseta-manga-larga-negra-adidas-nino-gk-padded_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA1678_camiseta-manga-larga-adidas-nino-gk-padded-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA1678_camiseta-manga-larga-adidas-nino-gk-padded-negra_4_detalle-lateral-y-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ccdf2d3e5bc834e241668d3571181936924494b8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3e9d286bc734ffac9307a0fd224a7751d0a2a913-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1d9ff5558ede5e019a82ce48025cd65648b46cab-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA1678_camiseta-manga-larga-color-negro-adidas-nino-gk-padded_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA1678_camiseta-manga-larga-negra-adidas-nino-gk-padded_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA1678_camiseta-manga-larga-adidas-nino-gk-padded-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA1678_camiseta-manga-larga-adidas-nino-gk-padded-negra_4_detalle-lateral-y-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ed5577f7efef90dce1fac6f715c2b929c8f0665-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ccdf2d3e5bc834e241668d3571181936924494b8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3e9d286bc734ffac9307a0fd224a7751d0a2a913-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1d9ff5558ede5e019a82ce48025cd65648b46cab-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

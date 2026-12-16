@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8255_camiseta-color-rojo-adidas-liverpool-nino-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8255_camiseta-color-rojo-adidas-liverpool-nino-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/42ac3f6875f11e8977db237585b14f8ee08d3493-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/42ac3f6875f11e8977db237585b14f8ee08d3493-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8255_camiseta-roja-adidas-liverpool-nino-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8255_camiseta-adidas-liverpool-nino-26-27-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8255_camiseta-adidas-liverpool-nino-26-27-roja_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cda7b1123a5770b5c3d4bbec84f9dc723f22a30f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/516c76af2b0305f118c0bfd91e3e95a527d2ec74-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab75f93f1e645ca4c677f9f50c9c978a91d8baaf-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8255_camiseta-color-rojo-adidas-liverpool-nino-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8255_camiseta-roja-adidas-liverpool-nino-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8255_camiseta-adidas-liverpool-nino-26-27-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8255_camiseta-adidas-liverpool-nino-26-27-roja_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/42ac3f6875f11e8977db237585b14f8ee08d3493-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cda7b1123a5770b5c3d4bbec84f9dc723f22a30f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/516c76af2b0305f118c0bfd91e3e95a527d2ec74-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab75f93f1e645ca4c677f9f50c9c978a91d8baaf-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

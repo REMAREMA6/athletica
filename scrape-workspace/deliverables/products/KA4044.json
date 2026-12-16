@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA4044_camiseta-color-azul-adidas-2a-costa-rica-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA4044_camiseta-color-azul-adidas-2a-costa-rica-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/030867ba632ecc473cc472cf2c45d79699cb8e67-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/030867ba632ecc473cc472cf2c45d79699cb8e67-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA4044_camiseta-azul-claro-adidas-2a-costa-rica-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA4044_camiseta-adidas-2a-costa-rica-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA4044_camiseta-adidas-2a-costa-rica-26-azul-claro_4_detalle-cuello.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fad7def64de563d957999a8425d8b70cd9677280-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c7ae215b71aaba873c60526c2bf10eb7afc0600a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/95e8da597cccc2b92d08b9114403298265cf20c7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA4044_camiseta-color-azul-adidas-2a-costa-rica-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA4044_camiseta-azul-claro-adidas-2a-costa-rica-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA4044_camiseta-adidas-2a-costa-rica-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA4044_camiseta-adidas-2a-costa-rica-26-azul-claro_4_detalle-cuello.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/030867ba632ecc473cc472cf2c45d79699cb8e67-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fad7def64de563d957999a8425d8b70cd9677280-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c7ae215b71aaba873c60526c2bf10eb7afc0600a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/95e8da597cccc2b92d08b9114403298265cf20c7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

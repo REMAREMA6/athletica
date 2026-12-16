@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8169_pantalon-largo-color-azul-adidas-espana-presentacion_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8169_pantalon-largo-color-azul-adidas-espana-presentacion_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/554730ab5d8daed3c38dec5977ac92a9d2119ec9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/554730ab5d8daed3c38dec5977ac92a9d2119ec9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8169_pantalon-chandal-azul-marino-adidas-espana-presentacion_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8169_pantalon-chandal-adidas-espana-presentacion-color-azul_3_detalle-lateral-bolsillo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8169_pantalon-largo-adidas-espana-presentacion-azul-marino_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7fe414bc07b471826104f332e262bd194cc8987d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f325dbc84ca7daa2be169cf6cfbb2432cad5b874-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/52b1f910e23ee47ddb9bd520499dfdda325f7edc-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8169_pantalon-largo-color-azul-adidas-espana-presentacion_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8169_pantalon-chandal-azul-marino-adidas-espana-presentacion_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8169_pantalon-chandal-adidas-espana-presentacion-color-azul_3_detalle-lateral-bolsillo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8169_pantalon-largo-adidas-espana-presentacion-azul-marino_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/554730ab5d8daed3c38dec5977ac92a9d2119ec9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7fe414bc07b471826104f332e262bd194cc8987d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f325dbc84ca7daa2be169cf6cfbb2432cad5b874-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/52b1f910e23ee47ddb9bd520499dfdda325f7edc-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6872_pantalon-corto-color-blanco-adidas-manchester-united-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6872_pantalon-corto-color-blanco-adidas-manchester-united-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/59c2c918d5dd5b8443cbcd63133a390e053880ca-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/59c2c918d5dd5b8443cbcd63133a390e053880ca-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6872_short-blanco-adidas-manchester-united-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6872_pantalon-corto-adidas-manchester-united-26-27-color-blanco_3_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6872_short-adidas-manchester-united-26-27-blanco_4_detalle-uso.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e7c70dbd42e58457809116062454fb65efe228e9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f388802e1cb90b96d0e8894a860cc00592956821-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c203d289d1c12dc8e2e702f694078a62601d6fec-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6872_pantalon-corto-color-blanco-adidas-manchester-united-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6872_short-blanco-adidas-manchester-united-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6872_pantalon-corto-adidas-manchester-united-26-27-color-blanco_3_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6872_short-adidas-manchester-united-26-27-blanco_4_detalle-uso.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/59c2c918d5dd5b8443cbcd63133a390e053880ca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e7c70dbd42e58457809116062454fb65efe228e9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f388802e1cb90b96d0e8894a860cc00592956821-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c203d289d1c12dc8e2e702f694078a62601d6fec-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

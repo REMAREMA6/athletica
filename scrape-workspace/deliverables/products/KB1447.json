@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1447_camiseta-color-negro-adidas-liverpool-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1447_camiseta-color-negro-adidas-liverpool-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4e3c73b0d06b0586478bbf18e6b216c561d99a37-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4e3c73b0d06b0586478bbf18e6b216c561d99a37-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1447_camiseta-adidas-liverpool-pre-match-color-negro_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1447_camiseta-adidas-liverpool-pre-match-negra_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1447_camiseta-negra-adidas-liverpool-pre-match_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/99d1c75bde9c50ecc596ac37075421fb14f1438a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5e5a1abf5ba75c390f6ac8145f7b60a01d1ff64c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a33f553c60c2c5e5472a4ab4fdff983b3f6a52f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1447_camiseta-color-negro-adidas-liverpool-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1447_camiseta-adidas-liverpool-pre-match-color-negro_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1447_camiseta-adidas-liverpool-pre-match-negra_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1447_camiseta-negra-adidas-liverpool-pre-match_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4e3c73b0d06b0586478bbf18e6b216c561d99a37-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/99d1c75bde9c50ecc596ac37075421fb14f1438a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5e5a1abf5ba75c390f6ac8145f7b60a01d1ff64c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a33f553c60c2c5e5472a4ab4fdff983b3f6a52f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

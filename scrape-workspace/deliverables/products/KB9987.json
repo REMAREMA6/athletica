@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB9987_camiseta-color-azul-adidas-arsenal-entrenamiento-ucl_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB9987_camiseta-color-azul-adidas-arsenal-entrenamiento-ucl_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/464059aec2fa19e24bc4d02d5f23481f9ca37ca8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/464059aec2fa19e24bc4d02d5f23481f9ca37ca8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB9987_camiseta-azul-marino-adidas-arsenal-entrenamiento-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB9987_camiseta-adidas-arsenal-entrenamiento-ucl-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB9987_camiseta-adidas-arsenal-entrenamiento-ucl-azul-marino_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a0154e0371ede51aca9995c68355472cbb262ac0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f21d8b7e295ce726f211c18da7db1a74a6a455a9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6d7ef5288b01ec11a418b74193a87a136a049bd5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB9987_camiseta-color-azul-adidas-arsenal-entrenamiento-ucl_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB9987_camiseta-azul-marino-adidas-arsenal-entrenamiento-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB9987_camiseta-adidas-arsenal-entrenamiento-ucl-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB9987_camiseta-adidas-arsenal-entrenamiento-ucl-azul-marino_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/464059aec2fa19e24bc4d02d5f23481f9ca37ca8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a0154e0371ede51aca9995c68355472cbb262ac0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f21d8b7e295ce726f211c18da7db1a74a6a455a9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6d7ef5288b01ec11a418b74193a87a136a049bd5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

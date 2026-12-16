@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB6343_sudadera-color-verde-adidas-real-madrid-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB6343_sudadera-color-verde-adidas-real-madrid-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d863739bcb5f79af7f353fda859b2f7b2658859f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d863739bcb5f79af7f353fda859b2f7b2658859f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB6343_sudadera-verde-adidas-real-madrid-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB6343_sudadera-adidas-real-madrid-entrenamiento-color-verde_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB6343_sudadera-adidas-real-madrid-entrenamiento-verde_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3db78ec4d25f3bb4cc178a9c2458718b7641ec76-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a6f7188b8a32038401c8459602e746caf613bd6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2245f743105a2cd0b251631cd0e3b4f6b6ac9721-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB6343_sudadera-color-verde-adidas-real-madrid-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB6343_sudadera-verde-adidas-real-madrid-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB6343_sudadera-adidas-real-madrid-entrenamiento-color-verde_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB6343_sudadera-adidas-real-madrid-entrenamiento-verde_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d863739bcb5f79af7f353fda859b2f7b2658859f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3db78ec4d25f3bb4cc178a9c2458718b7641ec76-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a6f7188b8a32038401c8459602e746caf613bd6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2245f743105a2cd0b251631cd0e3b4f6b6ac9721-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

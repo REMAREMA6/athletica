@@ -38,14 +38,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8931_camiseta-color-purpura-adidas-manchester-united-entrenamiento-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8931_camiseta-color-purpura-adidas-manchester-united-entrenamiento-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/92ebb73e2b5ea8327e4a5b9b1af98e5cda1abc12-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/92ebb73e2b5ea8327e4a5b9b1af98e5cda1abc12-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8931_camiseta-malva-adidas-manchester-united-entrenamiento-nino_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7f89bc873f3bb22ac10dcbe92d0822b2878dfda7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8931_camiseta-color-purpura-adidas-manchester-united-entrenamiento-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8931_camiseta-malva-adidas-manchester-united-entrenamiento-nino_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/92ebb73e2b5ea8327e4a5b9b1af98e5cda1abc12-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7f89bc873f3bb22ac10dcbe92d0822b2878dfda7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

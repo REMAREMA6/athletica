@@ -38,22 +38,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8068_camiseta-manga-larga-color-blanco-y-azul-adidas-argentina-authentic-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8068_camiseta-manga-larga-color-blanco-y-azul-adidas-argentina-authentic-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d71af6a40b8d0502cd81d5933eae3ab326de8f5e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d71af6a40b8d0502cd81d5933eae3ab326de8f5e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8068_camiseta-manga-larga-albiceleste-adidas-argentina-authentic-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8068_camiseta-manga-larga-adidas-argentina-authentic-26-color-blanco-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8068_camiseta-manga-larga-adidas-argentina-authentic-26-albiceleste_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8068_camiseta-manga-larga-albiceleste-adidas-argentina-authentic-26_6_detalle-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8068_camiseta-manga-larga-adidas-argentina-authentic-26-color-blanco-y-azul_7_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/68c3bb43ddd66b53b22a3c10293d51b9bec6ac43-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/24ff22f26d1c55430bd68df8333b5884f3bbb713-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4d20b4bdff9f2d54b1d12cab1c6dd957f90f3b5a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ae08d0165902387c42fa6b17e532c6aeec380f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e44bdbd514c190b04e8bcb349b6bcdc220195c50-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8068_camiseta-manga-larga-color-blanco-y-azul-adidas-argentina-authentic-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8068_camiseta-manga-larga-albiceleste-adidas-argentina-authentic-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8068_camiseta-manga-larga-adidas-argentina-authentic-26-color-blanco-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8068_camiseta-manga-larga-adidas-argentina-authentic-26-albiceleste_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8068_camiseta-manga-larga-albiceleste-adidas-argentina-authentic-26_6_detalle-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8068_camiseta-manga-larga-adidas-argentina-authentic-26-color-blanco-y-azul_7_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d71af6a40b8d0502cd81d5933eae3ab326de8f5e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/68c3bb43ddd66b53b22a3c10293d51b9bec6ac43-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/24ff22f26d1c55430bd68df8333b5884f3bbb713-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4d20b4bdff9f2d54b1d12cab1c6dd957f90f3b5a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ae08d0165902387c42fa6b17e532c6aeec380f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e44bdbd514c190b04e8bcb349b6bcdc220195c50-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

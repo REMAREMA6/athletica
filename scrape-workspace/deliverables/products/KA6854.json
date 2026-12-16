@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6854_pantalon-corto-color-rojo-adidas-liverpool-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6854_pantalon-corto-color-rojo-adidas-liverpool-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/255b36e882012aa6869c811c3a478a082c7a54ab-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/255b36e882012aa6869c811c3a478a082c7a54ab-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6854_short-rojo-adidas-liverpool-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6854_pantalon-corto-adidas-liverpool-26-27-color-rojo_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6854_short-adidas-liverpool-26-27-rojo_4_detalle-lateral-y-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6d447db74cb3b5f6a5aca290ba3f77d0cb4a5652-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7135c809d89f21b8c38ce557a68538aa9f3d3ada-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cfc5ab726c9ded74f9f76f38f5207ad976def5e3-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6854_pantalon-corto-color-rojo-adidas-liverpool-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6854_short-rojo-adidas-liverpool-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6854_pantalon-corto-adidas-liverpool-26-27-color-rojo_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6854_short-adidas-liverpool-26-27-rojo_4_detalle-lateral-y-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/255b36e882012aa6869c811c3a478a082c7a54ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6d447db74cb3b5f6a5aca290ba3f77d0cb4a5652-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7135c809d89f21b8c38ce557a68538aa9f3d3ada-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cfc5ab726c9ded74f9f76f38f5207ad976def5e3-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

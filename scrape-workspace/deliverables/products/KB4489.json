@@ -38,14 +38,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB4489_chaqueta-color-negro-adidas-alemania-all-weather_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB4489_chaqueta-color-negro-adidas-alemania-all-weather_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2dd9d2ac1c738f85270744763a96c54fc9d7cccf-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2dd9d2ac1c738f85270744763a96c54fc9d7cccf-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB4489_chaqueta-chandal-negra-adidas-alemania-all-weather_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/89524725553a8209805cf07972e0141ac4c751de-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB4489_chaqueta-color-negro-adidas-alemania-all-weather_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB4489_chaqueta-chandal-negra-adidas-alemania-all-weather_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2dd9d2ac1c738f85270744763a96c54fc9d7cccf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/89524725553a8209805cf07972e0141ac4c751de-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB9768-A_cuello-color-negro-adidas-real-madrid_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB9768-A_cuello-color-negro-adidas-real-madrid_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b3652f0140f7255c41da11d415f17a308887cd3f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b3652f0140f7255c41da11d415f17a308887cd3f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB9768-A_braga-negra-adidas-real-madrid_2_detalle-cierre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB9768-A_tubular-cuello-adidas-real-madrid-color-negro_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f04bfe9e9bac806ed8155b4cc4be564efc26e70e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4b7260ce0b7c8e2d3d2779f04ee94bf6f32ee7ad-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB9768-A_cuello-color-negro-adidas-real-madrid_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB9768-A_braga-negra-adidas-real-madrid_2_detalle-cierre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB9768-A_tubular-cuello-adidas-real-madrid-color-negro_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b3652f0140f7255c41da11d415f17a308887cd3f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f04bfe9e9bac806ed8155b4cc4be564efc26e70e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4b7260ce0b7c8e2d3d2779f04ee94bf6f32ee7ad-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

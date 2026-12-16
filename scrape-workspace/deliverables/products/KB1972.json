@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1972_camiseta-color-azul-adidas-2a-copenhague-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1972_camiseta-color-azul-adidas-2a-copenhague-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/926bb99703d646a9682bede787372f7062ba57fe-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/926bb99703d646a9682bede787372f7062ba57fe-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1972_camiseta-azul-adidas-2a-copenhague-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1972_camiseta-adidas-2a-copenhague-26-27-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1972_camiseta-adidas-2a-copenhague-26-27-azul_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a5c12250a84189538eaf768321581056abace1fc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9840844ab6d78cdb3225fd7aad98252d9ba5c9ec-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f494c09f44f2504f388c4aca3452f1ff82c5bd59-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1972_camiseta-color-azul-adidas-2a-copenhague-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1972_camiseta-azul-adidas-2a-copenhague-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1972_camiseta-adidas-2a-copenhague-26-27-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1972_camiseta-adidas-2a-copenhague-26-27-azul_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/926bb99703d646a9682bede787372f7062ba57fe-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a5c12250a84189538eaf768321581056abace1fc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9840844ab6d78cdb3225fd7aad98252d9ba5c9ec-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f494c09f44f2504f388c4aca3452f1ff82c5bd59-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

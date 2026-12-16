@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6868_camiseta-color-rojo-adidas-manchester-united-authentic-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6868_camiseta-color-rojo-adidas-manchester-united-authentic-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fe5ec823618948bab5aa877a3828e561f3982de8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fe5ec823618948bab5aa877a3828e561f3982de8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6868_camiseta-roja-adidas-manchester-united-authentic-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6868_camiseta-adidas-manchester-united-authentic-26-27-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6868_camiseta-adidas-manchester-united-authentic-26-27-roja_4_detalle-espalda-y-cuello.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6868_camiseta-color-rojo-adidas-manchester-united-authentic-26-27_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/82f2d308b9fd30a9884df94b3889e7406ed90458-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/39934f97ce3b2abed449854b052224b99df0388f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7810442cf69ba666078afe780eec60cd83387840-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/85a296ec3026368a7bcf046e81f6e63f95f01ced-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6868_camiseta-color-rojo-adidas-manchester-united-authentic-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6868_camiseta-roja-adidas-manchester-united-authentic-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6868_camiseta-adidas-manchester-united-authentic-26-27-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6868_camiseta-adidas-manchester-united-authentic-26-27-roja_4_detalle-espalda-y-cuello.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6868_camiseta-color-rojo-adidas-manchester-united-authentic-26-27_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fe5ec823618948bab5aa877a3828e561f3982de8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/82f2d308b9fd30a9884df94b3889e7406ed90458-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/39934f97ce3b2abed449854b052224b99df0388f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7810442cf69ba666078afe780eec60cd83387840-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/85a296ec3026368a7bcf046e81f6e63f95f01ced-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

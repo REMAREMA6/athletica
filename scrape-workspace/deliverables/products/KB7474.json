@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB7474_camiseta-color-negro-adidas-2a-jamaica-authentic-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB7474_camiseta-color-negro-adidas-2a-jamaica-authentic-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/272d185b7dd40d0a5367752bf4825f20b9588004-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/272d185b7dd40d0a5367752bf4825f20b9588004-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB7474_camiseta-negra-adidas-2a-jamaica-authentic-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB7474_camiseta-adidas-2a-jamaica-authentic-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB7474_camiseta-adidas-2a-jamaica-authentic-26-negra_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/16e6120edb79943fdc9864d56e63e24f3a663940-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d5e166ab0b0c05329226434ce757d69d3a7883f4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5670a262cff1aa21efb09ad94d61f728b7052c90-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB7474_camiseta-color-negro-adidas-2a-jamaica-authentic-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB7474_camiseta-negra-adidas-2a-jamaica-authentic-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB7474_camiseta-adidas-2a-jamaica-authentic-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB7474_camiseta-adidas-2a-jamaica-authentic-26-negra_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/272d185b7dd40d0a5367752bf4825f20b9588004-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/16e6120edb79943fdc9864d56e63e24f3a663940-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d5e166ab0b0c05329226434ce757d69d3a7883f4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5670a262cff1aa21efb09ad94d61f728b7052c90-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

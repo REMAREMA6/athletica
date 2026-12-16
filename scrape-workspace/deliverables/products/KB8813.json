@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8813_camiseta-color-rosa-adidas-2a-juventus-mujer-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8813_camiseta-color-rosa-adidas-2a-juventus-mujer-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1afc086c2abcce93bdc7158cd35d73342b645298-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1afc086c2abcce93bdc7158cd35d73342b645298-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8813_camiseta-rosa-adidas-2a-juventus-mujer-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8813_camiseta-adidas-2a-juventus-mujer-26-27-color-rosa_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8813_camiseta-adidas-2a-juventus-mujer-26-27-rosa_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/94baca47a01b9782a2b92c10660a8212eac16a05-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6acbf7bdf8658ea2077d88c497acd5e6f1db4970-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a2d4442d3b58d0b0982018e7715447c76d9106e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8813_camiseta-color-rosa-adidas-2a-juventus-mujer-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8813_camiseta-rosa-adidas-2a-juventus-mujer-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8813_camiseta-adidas-2a-juventus-mujer-26-27-color-rosa_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8813_camiseta-adidas-2a-juventus-mujer-26-27-rosa_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1afc086c2abcce93bdc7158cd35d73342b645298-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/94baca47a01b9782a2b92c10660a8212eac16a05-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6acbf7bdf8658ea2077d88c497acd5e6f1db4970-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a2d4442d3b58d0b0982018e7715447c76d9106e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

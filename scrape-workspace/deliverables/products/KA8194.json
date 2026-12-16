@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8194_camiseta-color-azul-adidas-espana-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8194_camiseta-color-azul-adidas-espana-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cf6f86b809abddc8565d880cb3bee6d481bdbdc0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cf6f86b809abddc8565d880cb3bee6d481bdbdc0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8194_camiseta-azul-marino-adidas-espana-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8194_camiseta-adidas-espana-entrenamiento-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8194_camiseta-adidas-espana-entrenamiento-azul-marino_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/521dc41bebabd8be4a35cabe9aa6ab987c52b6d4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac14631d9d0a677f64f9b34e82ad21191c39475e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fd84c055f3d5960ceaee51cc4d06fe134d6c7be7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8194_camiseta-color-azul-adidas-espana-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8194_camiseta-azul-marino-adidas-espana-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8194_camiseta-adidas-espana-entrenamiento-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8194_camiseta-adidas-espana-entrenamiento-azul-marino_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf6f86b809abddc8565d880cb3bee6d481bdbdc0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/521dc41bebabd8be4a35cabe9aa6ab987c52b6d4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac14631d9d0a677f64f9b34e82ad21191c39475e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fd84c055f3d5960ceaee51cc4d06fe134d6c7be7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

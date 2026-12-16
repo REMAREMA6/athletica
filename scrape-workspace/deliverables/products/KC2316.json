@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2316_camiseta-color-rosa-adidas-2a-olympique-lyon-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2316_camiseta-color-rosa-adidas-2a-olympique-lyon-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8aac959ac437fd1266b45ecd25b51b0b75e1f0e2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8aac959ac437fd1266b45ecd25b51b0b75e1f0e2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2316_camiseta-rosada-adidas-2a-olympique-lyon-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2316_camiseta-adidas-2a-olympique-lyon-26-27-color-rosa_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2316_camiseta-adidas-2a-olympique-lyon-26-27-rosada_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c019c9ee0b6d4bff6513c3cab2ff63adcd324c95-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d72aecf9aae5000232e7859c907d36c593fecc7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c61550151a0e5435a9eb51cbca12155c3b9d31b3-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2316_camiseta-color-rosa-adidas-2a-olympique-lyon-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2316_camiseta-rosada-adidas-2a-olympique-lyon-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2316_camiseta-adidas-2a-olympique-lyon-26-27-color-rosa_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2316_camiseta-adidas-2a-olympique-lyon-26-27-rosada_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8aac959ac437fd1266b45ecd25b51b0b75e1f0e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c019c9ee0b6d4bff6513c3cab2ff63adcd324c95-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d72aecf9aae5000232e7859c907d36c593fecc7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c61550151a0e5435a9eb51cbca12155c3b9d31b3-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8150_camiseta-color-azul-adidas-espana-entrenamiento-pro_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8150_camiseta-color-azul-adidas-espana-entrenamiento-pro_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4a9bcc102dd2c7caad5e590408533815e80749f9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4a9bcc102dd2c7caad5e590408533815e80749f9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8150_camiseta-azul-turquesa-adidas-espana-entrenamiento-pro_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8150_camiseta-adidas-espana-entrenamiento-pro-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8150_camiseta-adidas-espana-entrenamiento-pro-azul-turquesa_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/790a447fefc17fd0faebcad805d6f63dc818f808-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1ab2417eaa389c6ec6b477127360997baf5ef01f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd0cae3ecd657513348e83e6bff20153c0d59e09-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8150_camiseta-color-azul-adidas-espana-entrenamiento-pro_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8150_camiseta-azul-turquesa-adidas-espana-entrenamiento-pro_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8150_camiseta-adidas-espana-entrenamiento-pro-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8150_camiseta-adidas-espana-entrenamiento-pro-azul-turquesa_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4a9bcc102dd2c7caad5e590408533815e80749f9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/790a447fefc17fd0faebcad805d6f63dc818f808-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1ab2417eaa389c6ec6b477127360997baf5ef01f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd0cae3ecd657513348e83e6bff20153c0d59e09-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

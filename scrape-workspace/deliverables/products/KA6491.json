@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6491_camiseta-color-marron-adidas-2a-espana-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6491_camiseta-color-marron-adidas-2a-espana-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/956406c4f78510f80292e980ef185e8f8706e8b2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/956406c4f78510f80292e980ef185e8f8706e8b2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6491_camiseta-borgona-adidas-2a-espana-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6491_camiseta-adidas-2a-espana-pre-match-color-marron_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6491_camiseta-adidas-2a-espana-pre-match-borgona_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/924ba2d6b4863e36f122e544d4c0ee97e3b65a7b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/47b94f1d74a02ecb467878dfac11e37286e0a621-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fd0e701d5ff5b6da62e8e473201b0a41ccbb81bb-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6491_camiseta-color-marron-adidas-2a-espana-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6491_camiseta-borgona-adidas-2a-espana-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6491_camiseta-adidas-2a-espana-pre-match-color-marron_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6491_camiseta-adidas-2a-espana-pre-match-borgona_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/956406c4f78510f80292e980ef185e8f8706e8b2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/924ba2d6b4863e36f122e544d4c0ee97e3b65a7b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/47b94f1d74a02ecb467878dfac11e37286e0a621-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fd0e701d5ff5b6da62e8e473201b0a41ccbb81bb-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

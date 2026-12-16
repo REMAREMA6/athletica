@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA1909_camiseta-color-negro-adidas-2a-jamaica-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA1909_camiseta-color-negro-adidas-2a-jamaica-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7b21563e21c5b62d4d6f6baf2472598b27846df5-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7b21563e21c5b62d4d6f6baf2472598b27846df5-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA1909_camiseta-negra-adidas-2a-jamaica-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA1909_camiseta-adidas-2a-jamaica-pre-match-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA1909_camiseta-adidas-2a-jamaica-pre-match-negra_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fd27a80e3104afb7f7188c4fdab6adc1d77f3ead-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b1f2d7f2fcfa8449dad650ccccc8a856beef055c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f3428a232d30dee7b4b3018c8c1823fdf729fb3c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA1909_camiseta-color-negro-adidas-2a-jamaica-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA1909_camiseta-negra-adidas-2a-jamaica-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA1909_camiseta-adidas-2a-jamaica-pre-match-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA1909_camiseta-adidas-2a-jamaica-pre-match-negra_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b21563e21c5b62d4d6f6baf2472598b27846df5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fd27a80e3104afb7f7188c4fdab6adc1d77f3ead-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b1f2d7f2fcfa8449dad650ccccc8a856beef055c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f3428a232d30dee7b4b3018c8c1823fdf729fb3c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

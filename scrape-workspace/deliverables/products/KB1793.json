@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1793_chaqueta-color-rojo-adidas-arsenal-originals_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1793_chaqueta-color-rojo-adidas-arsenal-originals_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4c9ec6558078d951d0075b6ce3d546bcca50c6ac-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4c9ec6558078d951d0075b6ce3d546bcca50c6ac-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1793_chaqueta-chandal-roja-adidas-arsenal-originals_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1793_chaqueta-entretiempo-adidas-arsenal-originals-color-rojo_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1793_chaqueta-adidas-arsenal-originals-roja_4_detalle-perfil.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1fa11f54e78f6607b211aeba960c528c907cd881-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/40d9634aea2fe024178286e4d34220688cda7eee-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f7142328955912b03e0e0d1b183d2bf280d96bc-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1793_chaqueta-color-rojo-adidas-arsenal-originals_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1793_chaqueta-chandal-roja-adidas-arsenal-originals_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1793_chaqueta-entretiempo-adidas-arsenal-originals-color-rojo_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB1793_chaqueta-adidas-arsenal-originals-roja_4_detalle-perfil.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4c9ec6558078d951d0075b6ce3d546bcca50c6ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1fa11f54e78f6607b211aeba960c528c907cd881-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/40d9634aea2fe024178286e4d34220688cda7eee-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f7142328955912b03e0e0d1b183d2bf280d96bc-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

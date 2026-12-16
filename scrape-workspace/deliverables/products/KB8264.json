@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8264_pantalon-corto-color-rojo-adidas-liverpool-nino-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8264_pantalon-corto-color-rojo-adidas-liverpool-nino-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ca4887f931a9eec1519532c6adfa1a4b35f1fb35-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ca4887f931a9eec1519532c6adfa1a4b35f1fb35-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8264_short-rojo-adidas-liverpool-nino-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8264_pantalon-corto-adidas-liverpool-nino-26-27-color-rojo_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8264_short-adidas-liverpool-nino-26-27-rojo_4_detalle-trasero-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ef8bf5fb32f656f6603b28722292aa1d9a2132fc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f7aaeeba71591b604390c3fd432307a6a7fdcbc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1958e7797ba3038ed2aadf4e770bbf49cde9b9eb-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8264_pantalon-corto-color-rojo-adidas-liverpool-nino-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8264_short-rojo-adidas-liverpool-nino-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8264_pantalon-corto-adidas-liverpool-nino-26-27-color-rojo_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8264_short-adidas-liverpool-nino-26-27-rojo_4_detalle-trasero-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca4887f931a9eec1519532c6adfa1a4b35f1fb35-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ef8bf5fb32f656f6603b28722292aa1d9a2132fc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f7aaeeba71591b604390c3fd432307a6a7fdcbc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1958e7797ba3038ed2aadf4e770bbf49cde9b9eb-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

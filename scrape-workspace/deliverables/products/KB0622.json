@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB0622_chaqueta-invierno-color-azul-adidas-espana_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB0622_chaqueta-invierno-color-azul-adidas-espana_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/82cf732b2c5c054d4a268b570195abee9e6a50e9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/82cf732b2c5c054d4a268b570195abee9e6a50e9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB0622_abrigo-azul-marino-adidas-espana_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB0622_chaqueta-invierno-adidas-espana-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB0622_chaqueton-adidas-espana-azul-marino_4_detalle-acabado-mangas.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2287cdb2bb64d70f31e167c1559a4a9f7129074f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/96e50c1e64eb2de02c706fa02c2bc045e54f9eb0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ec87e92001db9b8fa5b4b927c75ddcefbe00754-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB0622_chaqueta-invierno-color-azul-adidas-espana_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB0622_abrigo-azul-marino-adidas-espana_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB0622_chaqueta-invierno-adidas-espana-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB0622_chaqueton-adidas-espana-azul-marino_4_detalle-acabado-mangas.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/82cf732b2c5c054d4a268b570195abee9e6a50e9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2287cdb2bb64d70f31e167c1559a4a9f7129074f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/96e50c1e64eb2de02c706fa02c2bc045e54f9eb0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ec87e92001db9b8fa5b4b927c75ddcefbe00754-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB0639_camiseta-color-negro-adidas-2a-argentina-mujer-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB0639_camiseta-color-negro-adidas-2a-argentina-mujer-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2d6a101b2949962b76a0107f2bbab85ed66c90cf-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2d6a101b2949962b76a0107f2bbab85ed66c90cf-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB0639_camiseta-negra-adidas-2a-argentina-mujer-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB0639_camiseta-adidas-2a-argentina-mujer-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB0639_camiseta-adidas-2a-argentina-mujer-26-negra_4_detalle-cuello.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1b75d2644b5b8bc3f5183726e19aadc2fd9a0f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66396618bbc49e0461ae1578a717f64f420ef668-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab12b2d32f72e3f0105852eea62451dbdd442960-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB0639_camiseta-color-negro-adidas-2a-argentina-mujer-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB0639_camiseta-negra-adidas-2a-argentina-mujer-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB0639_camiseta-adidas-2a-argentina-mujer-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB0639_camiseta-adidas-2a-argentina-mujer-26-negra_4_detalle-cuello.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2d6a101b2949962b76a0107f2bbab85ed66c90cf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1b75d2644b5b8bc3f5183726e19aadc2fd9a0f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66396618bbc49e0461ae1578a717f64f420ef668-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab12b2d32f72e3f0105852eea62451dbdd442960-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

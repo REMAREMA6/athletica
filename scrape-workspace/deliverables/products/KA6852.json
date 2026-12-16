@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6852_camiseta-color-rojo-adidas-liverpool-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6852_camiseta-color-rojo-adidas-liverpool-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3ebd818b7c85e2b95f998ed7e630220cf568ad82-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3ebd818b7c85e2b95f998ed7e630220cf568ad82-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6852_camiseta-roja-adidas-liverpool-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6852_camiseta-adidas-liverpool-26-27-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6852_camiseta-adidas-liverpool-26-27-roja_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6852_camiseta-color-rojo-adidas-liverpool-26-27_5_detalle-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dcbedb42392cf588507f0b5a701c18c6cb207eb4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/037ba6c8eabfa5f2467bb1de79e73cb43e13608e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b17f3ea899153568819b3ce8c49a0b8264fef7b4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a99c75e3a78072105a24678f3eb18e46c9ef411-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6852_camiseta-color-rojo-adidas-liverpool-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6852_camiseta-roja-adidas-liverpool-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6852_camiseta-adidas-liverpool-26-27-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6852_camiseta-adidas-liverpool-26-27-roja_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA6852_camiseta-color-rojo-adidas-liverpool-26-27_5_detalle-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ebd818b7c85e2b95f998ed7e630220cf568ad82-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dcbedb42392cf588507f0b5a701c18c6cb207eb4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/037ba6c8eabfa5f2467bb1de79e73cb43e13608e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b17f3ea899153568819b3ce8c49a0b8264fef7b4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a99c75e3a78072105a24678f3eb18e46c9ef411-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

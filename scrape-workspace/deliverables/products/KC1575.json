@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC1575_camiseta-color-blanco-adidas-river-plate-125-aniversario_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC1575_camiseta-color-blanco-adidas-river-plate-125-aniversario_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9d3b86d48b3f3cb7580d593523e630ebfbf8ad64-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9d3b86d48b3f3cb7580d593523e630ebfbf8ad64-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC1575_camiseta-blanca-adidas-river-plate-125-aniversario_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC1575_camiseta-adidas-river-plate-125-aniversario-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC1575_camiseta-adidas-river-plate-125-aniversario-blanca_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/68a3e49c908f6efa608f894b509adb7e551f02b6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c4fa842354802ac08e91d11cdb026e0c70e78e6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d23783076f5828237dab7da468d1d1bcb19b4f62-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC1575_camiseta-color-blanco-adidas-river-plate-125-aniversario_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC1575_camiseta-blanca-adidas-river-plate-125-aniversario_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC1575_camiseta-adidas-river-plate-125-aniversario-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC1575_camiseta-adidas-river-plate-125-aniversario-blanca_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d3b86d48b3f3cb7580d593523e630ebfbf8ad64-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/68a3e49c908f6efa608f894b509adb7e551f02b6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c4fa842354802ac08e91d11cdb026e0c70e78e6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d23783076f5828237dab7da468d1d1bcb19b4f62-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

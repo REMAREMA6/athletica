@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB5806_pantalon-corto-color-gris-adidas-liverpool-entrenamiento-ucl_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB5806_pantalon-corto-color-gris-adidas-liverpool-entrenamiento-ucl_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/01353271685e89b6f18912e250baa080d60e7ee6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/01353271685e89b6f18912e250baa080d60e7ee6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB5806_short-gris-adidas-liverpool-entrenamiento-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB5806_pantalon-corto-adidas-liverpool-entrenamiento-ucl-color-gris_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB5806_short-adidas-liverpool-entrenamiento-ucl-gris_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9f1d5283b84482b12000d4f831555c2d0faffdc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4b35a0c4a72302cf02a9371799358763e1d1f3f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1985aeb3fd57c60f6ef1b1ec34829c34a23fa032-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB5806_pantalon-corto-color-gris-adidas-liverpool-entrenamiento-ucl_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB5806_short-gris-adidas-liverpool-entrenamiento-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB5806_pantalon-corto-adidas-liverpool-entrenamiento-ucl-color-gris_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB5806_short-adidas-liverpool-entrenamiento-ucl-gris_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/01353271685e89b6f18912e250baa080d60e7ee6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9f1d5283b84482b12000d4f831555c2d0faffdc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4b35a0c4a72302cf02a9371799358763e1d1f3f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1985aeb3fd57c60f6ef1b1ec34829c34a23fa032-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

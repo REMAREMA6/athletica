@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8164_pantalon-largo-color-azul-adidas-espana-entrenamiento-pro_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8164_pantalon-largo-color-azul-adidas-espana-entrenamiento-pro_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d18ccb294b81683cc6783c495be4c901c0a216d6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d18ccb294b81683cc6783c495be4c901c0a216d6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8164_pantalon-chandal-azul-marino-adidas-espana-entrenamiento-pro_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8164_pantalon-chandal-adidas-espana-entrenamiento-pro-color-azul_3_detalle-lateral-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8164_pantalon-largo-adidas-espana-entrenamiento-pro-azul-marino_4_detalle-lateral-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66867d81a58a124fcd474196c49c531b34dd546d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c4f39744c6c845a4183f71310e3836e3845379cd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f0efde30c0ad5698146ae1f8a73842fba6ad280-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8164_pantalon-largo-color-azul-adidas-espana-entrenamiento-pro_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8164_pantalon-chandal-azul-marino-adidas-espana-entrenamiento-pro_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8164_pantalon-chandal-adidas-espana-entrenamiento-pro-color-azul_3_detalle-lateral-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8164_pantalon-largo-adidas-espana-entrenamiento-pro-azul-marino_4_detalle-lateral-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d18ccb294b81683cc6783c495be4c901c0a216d6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66867d81a58a124fcd474196c49c531b34dd546d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c4f39744c6c845a4183f71310e3836e3845379cd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f0efde30c0ad5698146ae1f8a73842fba6ad280-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

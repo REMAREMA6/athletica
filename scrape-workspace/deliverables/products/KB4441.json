@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB4441_camiseta-color-blanco-adidas-alemania-nino-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB4441_camiseta-color-blanco-adidas-alemania-nino-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fe1bf6f1bf861941c77d11e0b93a3e96c5d012e9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fe1bf6f1bf861941c77d11e0b93a3e96c5d012e9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB4441_camiseta-blanca-adidas-alemania-nino-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB4441_camiseta-adidas-alemania-nino-entrenamiento-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB4441_camiseta-adidas-alemania-nino-entrenamiento-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b2d3b1137942209fae9bb387233b06a05fca6556-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d9c66feba2485bed4afc47c879c3d610e01655f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/be230adceb70d9300f45eb221b690f6d25c811be-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB4441_camiseta-color-blanco-adidas-alemania-nino-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB4441_camiseta-blanca-adidas-alemania-nino-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB4441_camiseta-adidas-alemania-nino-entrenamiento-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB4441_camiseta-adidas-alemania-nino-entrenamiento-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fe1bf6f1bf861941c77d11e0b93a3e96c5d012e9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b2d3b1137942209fae9bb387233b06a05fca6556-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d9c66feba2485bed4afc47c879c3d610e01655f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/be230adceb70d9300f45eb221b690f6d25c811be-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

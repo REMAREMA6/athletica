@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2282_camiseta-color-blanco-y-negro-adidas-juventus-authentic-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2282_camiseta-color-blanco-y-negro-adidas-juventus-authentic-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a15a12d21d00cfe5897e2f5b6749ea2082fef451-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a15a12d21d00cfe5897e2f5b6749ea2082fef451-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2282_camiseta-blanca--negra-adidas-juventus-authentic-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2282_camiseta-adidas-juventus-authentic-26-27-color-blanco-y-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2282_camiseta-adidas-juventus-authentic-26-27-blanca--negra_4_detalle-hombro.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cb696b02f0e30d419b2d108a086ae55bcf752252-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/15cc45dda541ca998a8c4f76398a7f425ee797ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67bf67b7f311932273c09bb4f26e917b30d91875-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2282_camiseta-color-blanco-y-negro-adidas-juventus-authentic-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2282_camiseta-blanca--negra-adidas-juventus-authentic-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2282_camiseta-adidas-juventus-authentic-26-27-color-blanco-y-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2282_camiseta-adidas-juventus-authentic-26-27-blanca--negra_4_detalle-hombro.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a15a12d21d00cfe5897e2f5b6749ea2082fef451-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cb696b02f0e30d419b2d108a086ae55bcf752252-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/15cc45dda541ca998a8c4f76398a7f425ee797ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67bf67b7f311932273c09bb4f26e917b30d91875-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

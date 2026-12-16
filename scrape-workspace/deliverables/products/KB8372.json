@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8372_camiseta-color-azul-adidas-espana-nino-portero_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8372_camiseta-color-azul-adidas-espana-nino-portero_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0564a08cc3ce4fd3f04ad4c73fd29641fb7f061c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0564a08cc3ce4fd3f04ad4c73fd29641fb7f061c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8372_camiseta-azul-turquesa-adidas-espana-nino-portero_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8372_camiseta-adidas-espana-nino-portero-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8372_camiseta-adidas-espana-nino-portero-azul-turquesa_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6200fb2a1cbd61bb5761cd7afd2d5925f7cf47ef-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f5ddfb4291332e25ddc2ecf63266e667c74883f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/26b4baf70e530d54b27c5bf58aca58d1624ddcf8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8372_camiseta-color-azul-adidas-espana-nino-portero_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8372_camiseta-azul-turquesa-adidas-espana-nino-portero_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8372_camiseta-adidas-espana-nino-portero-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/B/KB8372_camiseta-adidas-espana-nino-portero-azul-turquesa_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0564a08cc3ce4fd3f04ad4c73fd29641fb7f061c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6200fb2a1cbd61bb5761cd7afd2d5925f7cf47ef-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f5ddfb4291332e25ddc2ecf63266e667c74883f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/26b4baf70e530d54b27c5bf58aca58d1624ddcf8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

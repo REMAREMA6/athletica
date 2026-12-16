@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2420_camiseta-color-negro-adidas-arsenal-mujer-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2420_camiseta-color-negro-adidas-arsenal-mujer-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6aff37c4c2c6ed3a0584f24f98cf67336eb6e036-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6aff37c4c2c6ed3a0584f24f98cf67336eb6e036-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2420_camiseta-negra-adidas-arsenal-mujer-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2420_camiseta-adidas-arsenal-mujer-entrenamiento-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2420_camiseta-adidas-arsenal-mujer-entrenamiento-negra_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/de4f02275c18f2be38cd77966d5d0748c7ceb3ea-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7fa7aaaab17ffb476c53d0a5095b4f487def6802-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dd147a324cce5da788068ac7e3d4a599524a6d8b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2420_camiseta-color-negro-adidas-arsenal-mujer-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2420_camiseta-negra-adidas-arsenal-mujer-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2420_camiseta-adidas-arsenal-mujer-entrenamiento-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC2420_camiseta-adidas-arsenal-mujer-entrenamiento-negra_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6aff37c4c2c6ed3a0584f24f98cf67336eb6e036-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/de4f02275c18f2be38cd77966d5d0748c7ceb3ea-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7fa7aaaab17ffb476c53d0a5095b4f487def6802-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dd147a324cce5da788068ac7e3d4a599524a6d8b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

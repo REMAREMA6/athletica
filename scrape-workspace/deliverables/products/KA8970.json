@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8970_sudadera-color-purpura-adidas-manchester-united-nino-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8970_sudadera-color-purpura-adidas-manchester-united-nino-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/33e45e98d287d6aa2a6fe9354605c94b4fd406d2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/33e45e98d287d6aa2a6fe9354605c94b4fd406d2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8970_sudadera-malva-adidas-manchester-united-nino-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8970_sudadera-adidas-manchester-united-nino-entrenamiento-color-purpura_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8970_sudadera-adidas-manchester-united-nino-entrenamiento-malva_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/703a064a06b25531a8c0fd2ab60ddcc22e093785-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb16ec00ac6e4d00cd3b9a5858ec86b1f5cfb3ee-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1858ae2043dc6f382db80d0588d5e3e021c4e62-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8970_sudadera-color-purpura-adidas-manchester-united-nino-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8970_sudadera-malva-adidas-manchester-united-nino-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8970_sudadera-adidas-manchester-united-nino-entrenamiento-color-purpura_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/A/KA8970_sudadera-adidas-manchester-united-nino-entrenamiento-malva_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/33e45e98d287d6aa2a6fe9354605c94b4fd406d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/703a064a06b25531a8c0fd2ab60ddcc22e093785-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb16ec00ac6e4d00cd3b9a5858ec86b1f5cfb3ee-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1858ae2043dc6f382db80d0588d5e3e021c4e62-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

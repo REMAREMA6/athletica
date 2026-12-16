@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7805_chaqueta-color-negro-adidas-real-madrid-tiro-travel_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7805_chaqueta-color-negro-adidas-real-madrid-tiro-travel_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3852d467e664dedf750d44232827f17ecff1ba3f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3852d467e664dedf750d44232827f17ecff1ba3f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7805_chaqueta-chandal-negra-adidas-real-madrid-tiro-travel_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7805_chaqueta-entretiempo-adidas-real-madrid-tiro-travel-color-negro_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7805_chaqueta-adidas-real-madrid-tiro-travel-negra_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73fa3c429a491e8cd4457048ab965de72a893cd5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/714c93b2eab16117fdd7a2aa482ac828c6db04c3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac44d217f428391f3fac98990c49524819bcce83-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7805_chaqueta-color-negro-adidas-real-madrid-tiro-travel_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7805_chaqueta-chandal-negra-adidas-real-madrid-tiro-travel_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7805_chaqueta-entretiempo-adidas-real-madrid-tiro-travel-color-negro_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7805_chaqueta-adidas-real-madrid-tiro-travel-negra_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3852d467e664dedf750d44232827f17ecff1ba3f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73fa3c429a491e8cd4457048ab965de72a893cd5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/714c93b2eab16117fdd7a2aa482ac828c6db04c3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac44d217f428391f3fac98990c49524819bcce83-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

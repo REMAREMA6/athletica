@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5124_mini-balon-color-blanco-adidas-real-madrid-mini_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5124_mini-balon-color-blanco-adidas-real-madrid-mini_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1e269ed6a2805f8447f7dbfaf4ddc1f8efb18420-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1e269ed6a2805f8447f7dbfaf4ddc1f8efb18420-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5124_mini-pelota-blanco-adidas-real-madrid-mini_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5124_balon-mini-adidas-real-madrid-mini-color-blanco_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5124_mini-balon-adidas-real-madrid-mini-blanco_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b1000f3fbff9639c74d3204f20292b907116832-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/033ee0d9ea4de3e5bcbb13c13c763c2036dff316-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1d31cab536d07ed6b79fd1706c1f066e5c96d9c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5124_mini-balon-color-blanco-adidas-real-madrid-mini_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5124_mini-pelota-blanco-adidas-real-madrid-mini_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5124_balon-mini-adidas-real-madrid-mini-color-blanco_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5124_mini-balon-adidas-real-madrid-mini-blanco_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1e269ed6a2805f8447f7dbfaf4ddc1f8efb18420-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b1000f3fbff9639c74d3204f20292b907116832-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/033ee0d9ea4de3e5bcbb13c13c763c2036dff316-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1d31cab536d07ed6b79fd1706c1f066e5c96d9c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

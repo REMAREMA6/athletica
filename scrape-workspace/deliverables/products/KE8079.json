@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE8079_camiseta-color-rojo-adidas-espana-mujer-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE8079_camiseta-color-rojo-adidas-espana-mujer-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6aa8c3b78afee2aa2d0e9474313b6ae3ddb1a47a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6aa8c3b78afee2aa2d0e9474313b6ae3ddb1a47a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE8079_camiseta-roja-adidas-espana-mujer-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE8079_camiseta-adidas-espana-mujer-26-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE8079_camiseta-adidas-espana-mujer-26-roja_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d85296b5511f8a963f42e33c73d91fbe3efec415-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d6cd8ef384ff4ef8a3362a27660228c57785f0c4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ed7a6e4aca41c8001653354ad58e16d3b268daa2-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE8079_camiseta-color-rojo-adidas-espana-mujer-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE8079_camiseta-roja-adidas-espana-mujer-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE8079_camiseta-adidas-espana-mujer-26-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE8079_camiseta-adidas-espana-mujer-26-roja_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6aa8c3b78afee2aa2d0e9474313b6ae3ddb1a47a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d85296b5511f8a963f42e33c73d91fbe3efec415-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d6cd8ef384ff4ef8a3362a27660228c57785f0c4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ed7a6e4aca41c8001653354ad58e16d3b268daa2-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

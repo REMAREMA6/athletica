@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD0959_camiseta-color-amarillo-adidas-jamaica-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD0959_camiseta-color-amarillo-adidas-jamaica-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b51ba9ad92d1db79b1fa9cbc0526bd0e39fa3456-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b51ba9ad92d1db79b1fa9cbc0526bd0e39fa3456-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD0959_camiseta-amarilla-adidas-jamaica-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD0959_camiseta-adidas-jamaica-26-color-amarillo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD0959_camiseta-adidas-jamaica-26-amarilla_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1d4ccc3a4dceae715d897f8d92367fa7ac2120ca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a01b42575090a954708c51b2b93f884ff1d62c66-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/733f05f18621bc16c75f28b14ddeb4fb7872a046-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD0959_camiseta-color-amarillo-adidas-jamaica-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD0959_camiseta-amarilla-adidas-jamaica-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD0959_camiseta-adidas-jamaica-26-color-amarillo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD0959_camiseta-adidas-jamaica-26-amarilla_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b51ba9ad92d1db79b1fa9cbc0526bd0e39fa3456-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1d4ccc3a4dceae715d897f8d92367fa7ac2120ca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a01b42575090a954708c51b2b93f884ff1d62c66-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/733f05f18621bc16c75f28b14ddeb4fb7872a046-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3958_camiseta-color-rosa-adidas-3a-real-madrid-mujer-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3958_camiseta-color-rosa-adidas-3a-real-madrid-mujer-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/14d3f0cbe280eebf9041b62ec0c9610beb5d5938-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/14d3f0cbe280eebf9041b62ec0c9610beb5d5938-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3958_camiseta-adidas-3a-real-madrid-mujer-26-27-color-rosa_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3958_camiseta-adidas-3a-real-madrid-mujer-26-27-rosa_4_detalle-cuello.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3958_camiseta-rosa-adidas-3a-real-madrid-mujer-26-27_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4893f81b5ac6c5188f3f07b345b57397deca7a07-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c1d099940af7df017b52631c3b053256bfb5ac5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1bd3e463c87bc831e7e8f950212bc54356274393-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3958_camiseta-color-rosa-adidas-3a-real-madrid-mujer-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3958_camiseta-adidas-3a-real-madrid-mujer-26-27-color-rosa_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3958_camiseta-adidas-3a-real-madrid-mujer-26-27-rosa_4_detalle-cuello.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3958_camiseta-rosa-adidas-3a-real-madrid-mujer-26-27_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14d3f0cbe280eebf9041b62ec0c9610beb5d5938-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4893f81b5ac6c5188f3f07b345b57397deca7a07-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c1d099940af7df017b52631c3b053256bfb5ac5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1bd3e463c87bc831e7e8f950212bc54356274393-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

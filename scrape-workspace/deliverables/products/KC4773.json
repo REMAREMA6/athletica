@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4773_camiseta-manga-larga-color-rojo-adidas-manchester-united-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4773_camiseta-manga-larga-color-rojo-adidas-manchester-united-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/513f7b4e206eb13702dcd35eb002e0c67142d74e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/513f7b4e206eb13702dcd35eb002e0c67142d74e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4773_camiseta-manga-larga-roja-adidas-manchester-united-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4773_camiseta-manga-larga-adidas-manchester-united-26-27-color-rojo_3_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4773_camiseta-manga-larga-adidas-manchester-united-26-27-roja_4_detalle-acabado-manga-y-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72f90ff9e05d5d4882562fd1a591a8db1e639e07-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6666630b3a259662f0f6ce7d40c862dfcdd33980-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7ba24b9c954965f3d08c61c4e3d7131af3456434-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4773_camiseta-manga-larga-color-rojo-adidas-manchester-united-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4773_camiseta-manga-larga-roja-adidas-manchester-united-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4773_camiseta-manga-larga-adidas-manchester-united-26-27-color-rojo_3_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4773_camiseta-manga-larga-adidas-manchester-united-26-27-roja_4_detalle-acabado-manga-y-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/513f7b4e206eb13702dcd35eb002e0c67142d74e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72f90ff9e05d5d4882562fd1a591a8db1e639e07-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6666630b3a259662f0f6ce7d40c862dfcdd33980-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7ba24b9c954965f3d08c61c4e3d7131af3456434-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

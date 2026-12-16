@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD1149_camiseta-color-negro-adidas-2a-jamaica-26-bob-marley_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD1149_camiseta-color-negro-adidas-2a-jamaica-26-bob-marley_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/76cbb0d4a2c9b3c0df4d69c6557b747d9448ed25-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/76cbb0d4a2c9b3c0df4d69c6557b747d9448ed25-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD1149_camiseta-negra-adidas-2a-jamaica-26-bob-marley_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD1149_camiseta-adidas-2a-jamaica-26-bob-marley-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD1149_camiseta-adidas-2a-jamaica-26-bob-marley-negra_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fda5ff0a7dbda564cb0d7115e8a7ad2ae2bce702-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/be53eb12cbb3d090b467d513cce62e04e8bdbc92-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f8df4045287beffc58f23bc14c1139d30defd2f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD1149_camiseta-color-negro-adidas-2a-jamaica-26-bob-marley_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD1149_camiseta-negra-adidas-2a-jamaica-26-bob-marley_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD1149_camiseta-adidas-2a-jamaica-26-bob-marley-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD1149_camiseta-adidas-2a-jamaica-26-bob-marley-negra_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/76cbb0d4a2c9b3c0df4d69c6557b747d9448ed25-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fda5ff0a7dbda564cb0d7115e8a7ad2ae2bce702-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/be53eb12cbb3d090b467d513cce62e04e8bdbc92-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f8df4045287beffc58f23bc14c1139d30defd2f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

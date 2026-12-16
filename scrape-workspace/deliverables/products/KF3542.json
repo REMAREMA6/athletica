@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF3542_camiseta-color-blanco-adidas-grecia-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF3542_camiseta-color-blanco-adidas-grecia-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1133db54013d11d60ff5ea885d22444e022e721b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1133db54013d11d60ff5ea885d22444e022e721b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF3542_camiseta-blanca-adidas-grecia-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF3542_camiseta-adidas-grecia-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF3542_camiseta-adidas-grecia-26-blanca_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/06bbef5d70a6e3d072006c11dea7e7fa2a31d7ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0cd710e64ccc48a7e3f73b39382d95b38f1a6fce-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6d3455ead731ea44d0f8d339dec7f4e4ab8b8ada-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF3542_camiseta-color-blanco-adidas-grecia-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF3542_camiseta-blanca-adidas-grecia-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF3542_camiseta-adidas-grecia-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF3542_camiseta-adidas-grecia-26-blanca_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1133db54013d11d60ff5ea885d22444e022e721b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/06bbef5d70a6e3d072006c11dea7e7fa2a31d7ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0cd710e64ccc48a7e3f73b39382d95b38f1a6fce-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6d3455ead731ea44d0f8d339dec7f4e4ab8b8ada-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3944_camiseta-color-blanco-adidas-real-madrid-authentic-mujer-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3944_camiseta-color-blanco-adidas-real-madrid-authentic-mujer-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/07eb467022acc7f22f57782c7183040af06726f4-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/07eb467022acc7f22f57782c7183040af06726f4-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3944_camiseta-blanca-adidas-real-madrid-authentic-mujer-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3944_camiseta-adidas-real-madrid-authentic-mujer-26-27-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3944_camiseta-adidas-real-madrid-authentic-mujer-26-27-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/22ab4d3fa75b36ec670e0482003c193ab3342e60-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ab29614a4962e7cb17b38a4de0064ef1f3bf418-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/12155023aa8a621385c6d5fea62b848057f75a82-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3944_camiseta-color-blanco-adidas-real-madrid-authentic-mujer-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3944_camiseta-blanca-adidas-real-madrid-authentic-mujer-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3944_camiseta-adidas-real-madrid-authentic-mujer-26-27-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3944_camiseta-adidas-real-madrid-authentic-mujer-26-27-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/07eb467022acc7f22f57782c7183040af06726f4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/22ab4d3fa75b36ec670e0482003c193ab3342e60-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ab29614a4962e7cb17b38a4de0064ef1f3bf418-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/12155023aa8a621385c6d5fea62b848057f75a82-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

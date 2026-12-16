@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3497_camiseta-color-negro-adidas-3a-juventus-nino-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3497_camiseta-color-negro-adidas-3a-juventus-nino-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/bcecf100f11372a9fc034e8f4ec48b3cfe04f142-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/bcecf100f11372a9fc034e8f4ec48b3cfe04f142-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3497_camiseta-negra-adidas-3a-juventus-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3497_camiseta-adidas-3a-juventus-nino-25-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3497_camiseta-adidas-3a-juventus-nino-25-26-negra_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/105e7e564fb66c9ace09c162f82b2d6c0bb1ed8e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/055f5d3261d8a696256274b808ca41ef55c59a69-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32b692cdc3a1232dfdc9c5220224e52b6744165e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3497_camiseta-color-negro-adidas-3a-juventus-nino-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3497_camiseta-negra-adidas-3a-juventus-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3497_camiseta-adidas-3a-juventus-nino-25-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3497_camiseta-adidas-3a-juventus-nino-25-26-negra_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bcecf100f11372a9fc034e8f4ec48b3cfe04f142-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/105e7e564fb66c9ace09c162f82b2d6c0bb1ed8e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/055f5d3261d8a696256274b808ca41ef55c59a69-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32b692cdc3a1232dfdc9c5220224e52b6744165e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

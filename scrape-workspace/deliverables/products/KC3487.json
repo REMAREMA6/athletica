@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3487_camiseta-color-negro-adidas-3a-juventus-authentic-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3487_camiseta-color-negro-adidas-3a-juventus-authentic-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/363d995eb5ffcc85c1091570a14c4e1151379ea9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/363d995eb5ffcc85c1091570a14c4e1151379ea9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3487_camiseta-negra-adidas-3a-juventus-authentic-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3487_camiseta-adidas-3a-juventus-authentic-25-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3487_camiseta-adidas-3a-juventus-authentic-25-26-negra_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a074dcc744c43f5c478d569b12af81d4525e4865-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/02cf13e34b5ec10897084e12237a5a43abe1b7fb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d03511f8b4c3b081163e30db42c3fef4f57d2a5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3487_camiseta-color-negro-adidas-3a-juventus-authentic-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3487_camiseta-negra-adidas-3a-juventus-authentic-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3487_camiseta-adidas-3a-juventus-authentic-25-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3487_camiseta-adidas-3a-juventus-authentic-25-26-negra_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/363d995eb5ffcc85c1091570a14c4e1151379ea9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a074dcc744c43f5c478d569b12af81d4525e4865-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/02cf13e34b5ec10897084e12237a5a43abe1b7fb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d03511f8b4c3b081163e30db42c3fef4f57d2a5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

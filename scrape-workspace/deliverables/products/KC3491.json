@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3491_camiseta-color-negro-adidas-3a-juventus-mujer-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3491_camiseta-color-negro-adidas-3a-juventus-mujer-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f1eb00dbd0cd5db8ae1b6cd880695d59acd64cfb-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f1eb00dbd0cd5db8ae1b6cd880695d59acd64cfb-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3491_camiseta-negra-adidas-3a-juventus-mujer-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3491_camiseta-adidas-3a-juventus-mujer-25-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3491_camiseta-adidas-3a-juventus-mujer-25-26-negra_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91b7b73a6a70bb3c01647f6dafdd6d137c784698-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8d0ff134a9bc6a5a6d5cf6b970b014670d5cdffd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ea631b04b136c907464f210364fb39b0d53c158-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3491_camiseta-color-negro-adidas-3a-juventus-mujer-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3491_camiseta-negra-adidas-3a-juventus-mujer-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3491_camiseta-adidas-3a-juventus-mujer-25-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3491_camiseta-adidas-3a-juventus-mujer-25-26-negra_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1eb00dbd0cd5db8ae1b6cd880695d59acd64cfb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91b7b73a6a70bb3c01647f6dafdd6d137c784698-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8d0ff134a9bc6a5a6d5cf6b970b014670d5cdffd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ea631b04b136c907464f210364fb39b0d53c158-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

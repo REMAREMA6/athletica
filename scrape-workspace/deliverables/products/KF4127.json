@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4127_botellin-agua-color-blanco-adidas-alemania-600-ml_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4127_botellin-agua-color-blanco-adidas-alemania-600-ml_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2d2cae2179ef54b710fbc8c531cf94fe720fe4ba-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2d2cae2179ef54b710fbc8c531cf94fe720fe4ba-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4127_botellin-agua-blanca-adidas-alemania-600-ml_2_detalle-logotipo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4127_botellin-agua-adidas-alemania-600-ml-color-blanco_3_detalle-boquilla.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8cefd0224f266afde33aadafd379f1c2e99ba558-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ed7761f2716fc90c958256b2419ef52c60cb2ed2-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4127_botellin-agua-color-blanco-adidas-alemania-600-ml_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4127_botellin-agua-blanca-adidas-alemania-600-ml_2_detalle-logotipo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4127_botellin-agua-adidas-alemania-600-ml-color-blanco_3_detalle-boquilla.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2d2cae2179ef54b710fbc8c531cf94fe720fe4ba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8cefd0224f266afde33aadafd379f1c2e99ba558-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ed7761f2716fc90c958256b2419ef52c60cb2ed2-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF1037_sudadera-color-azul-y-gris-adidas-bayern-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF1037_sudadera-color-azul-y-gris-adidas-bayern-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0e0f99955cb175f106bd8b88d8f7583e10497dc7-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0e0f99955cb175f106bd8b88d8f7583e10497dc7-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF1037_sudadera-azul--gris-adidas-bayern-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF1037_sudadera-adidas-bayern-entrenamiento-color-azul-y-gris_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF1037_sudadera-adidas-bayern-entrenamiento-azul--gris_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/788ea9bf830b4f1fd6e634d16f9048cb01d3b25e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3480c3b7ba9e139d32956f3ac92be8929d44cee1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c81bde7f9d9049d4cf7a39d65cd3af6fd8a33b55-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF1037_sudadera-color-azul-y-gris-adidas-bayern-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF1037_sudadera-azul--gris-adidas-bayern-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF1037_sudadera-adidas-bayern-entrenamiento-color-azul-y-gris_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF1037_sudadera-adidas-bayern-entrenamiento-azul--gris_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e0f99955cb175f106bd8b88d8f7583e10497dc7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/788ea9bf830b4f1fd6e634d16f9048cb01d3b25e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3480c3b7ba9e139d32956f3ac92be8929d44cee1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c81bde7f9d9049d4cf7a39d65cd3af6fd8a33b55-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

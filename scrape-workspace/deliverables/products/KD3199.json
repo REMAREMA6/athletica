@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3199_bufanda-color-rojo-adidas-espana_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3199_bufanda-color-rojo-adidas-espana_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2fae44619093e660994df2684476fcd6d6519ca5-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2fae44619093e660994df2684476fcd6d6519ca5-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3199_bufanda-roja-adidas-espana_2_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3199_bufanda-adidas-espana-color-rojo_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a3c111428c7d0040a7d3bdd0fa9fb492dc01ac31-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3b328e5ad2f310bfc6fd039bfe1eff3ff7cb663a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3199_bufanda-color-rojo-adidas-espana_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3199_bufanda-roja-adidas-espana_2_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3199_bufanda-adidas-espana-color-rojo_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2fae44619093e660994df2684476fcd6d6519ca5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a3c111428c7d0040a7d3bdd0fa9fb492dc01ac31-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3b328e5ad2f310bfc6fd039bfe1eff3ff7cb663a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

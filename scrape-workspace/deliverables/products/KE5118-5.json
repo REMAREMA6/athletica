@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5118-5_balon-de-futbol-color-rojo-adidas-manchester-united-club-t-5_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5118-5_balon-de-futbol-color-rojo-adidas-manchester-united-club-t-5_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2c4a3b58fd5089ec4407340e0fbaad962c35cddd-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2c4a3b58fd5089ec4407340e0fbaad962c35cddd-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5118-5_pelota-futbol-11-rojo-adidas-manchester-united-club-t-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5118-5_pelota-futbol-adidas-manchester-united-club-t-5-color-rojo_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34136ad64284504cccc5a1f89629fb4f7b1e964d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f8edf5d60ee784e27df950b237ca096703e3492-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5118-5_balon-de-futbol-color-rojo-adidas-manchester-united-club-t-5_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5118-5_pelota-futbol-11-rojo-adidas-manchester-united-club-t-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5118-5_pelota-futbol-adidas-manchester-united-club-t-5-color-rojo_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c4a3b58fd5089ec4407340e0fbaad962c35cddd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34136ad64284504cccc5a1f89629fb4f7b1e964d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f8edf5d60ee784e27df950b237ca096703e3492-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

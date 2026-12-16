@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3993_camiseta-color-blanco-adidas-real-madrid-nino-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3993_camiseta-color-blanco-adidas-real-madrid-nino-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/abfda4eca512f7614c9fa498df57243786bc304a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/abfda4eca512f7614c9fa498df57243786bc304a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3993_camiseta-blanca-adidas-real-madrid-nino-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3993_camiseta-adidas-real-madrid-nino-26-27-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3993_camiseta-adidas-real-madrid-nino-26-27-blanca_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3993_camiseta-color-blanco-adidas-real-madrid-nino-26-27_5_detalle-utilizacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fdf82c055ded81da441bd57e82dabd9ab9019ae8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8563504c910c297fa62bbf0212d8aebdc0726122-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/860ef20dc9ce83efdaffe7ca3a814e29c359d198-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6bba15814d0035381793ae20fbe75cd3e1ce2d1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3993_camiseta-color-blanco-adidas-real-madrid-nino-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3993_camiseta-blanca-adidas-real-madrid-nino-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3993_camiseta-adidas-real-madrid-nino-26-27-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3993_camiseta-adidas-real-madrid-nino-26-27-blanca_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3993_camiseta-color-blanco-adidas-real-madrid-nino-26-27_5_detalle-utilizacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/abfda4eca512f7614c9fa498df57243786bc304a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fdf82c055ded81da441bd57e82dabd9ab9019ae8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8563504c910c297fa62bbf0212d8aebdc0726122-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/860ef20dc9ce83efdaffe7ca3a814e29c359d198-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6bba15814d0035381793ae20fbe75cd3e1ce2d1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

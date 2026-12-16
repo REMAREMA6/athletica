@@ -40,14 +40,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD5819-A_gorra-color-blanco-adidas-espana_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD5819-A_gorra-color-blanco-adidas-espana_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6da9f5adba7613eaa3bb567c5d8796ae5d2302a9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6da9f5adba7613eaa3bb567c5d8796ae5d2302a9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD5819-A_gorra-blanca-adidas-espana_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/281c84122ab89048d4e931a467fc329880987d2e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD5819-A_gorra-color-blanco-adidas-espana_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD5819-A_gorra-blanca-adidas-espana_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6da9f5adba7613eaa3bb567c5d8796ae5d2302a9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/281c84122ab89048d4e931a467fc329880987d2e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

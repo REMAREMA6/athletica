@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC8704_camiseta-color-azul-adidas-2a-italia-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC8704_camiseta-color-azul-adidas-2a-italia-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1316d92c1d84d7bb7bd6f4b19d2cd003502ca8e2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1316d92c1d84d7bb7bd6f4b19d2cd003502ca8e2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC8704_camiseta-azul-claro-adidas-2a-italia-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC8704_camiseta-adidas-2a-italia-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC8704_camiseta-adidas-2a-italia-26-azul-claro_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d2cac6fae7a7835719f4605ae8129e3ab608f0a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/40093f671ae44d1f5b1ae03f7dab5f8883b44184-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a7181a8428efd0b3bb15c6bfa34b6a433b2c5a6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC8704_camiseta-color-azul-adidas-2a-italia-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC8704_camiseta-azul-claro-adidas-2a-italia-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC8704_camiseta-adidas-2a-italia-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC8704_camiseta-adidas-2a-italia-26-azul-claro_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1316d92c1d84d7bb7bd6f4b19d2cd003502ca8e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d2cac6fae7a7835719f4605ae8129e3ab608f0a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/40093f671ae44d1f5b1ae03f7dab5f8883b44184-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a7181a8428efd0b3bb15c6bfa34b6a433b2c5a6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

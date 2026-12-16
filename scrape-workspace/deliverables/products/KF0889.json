@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0889_camiseta-color-blanco-adidas-emiratos-arabes-unidos-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0889_camiseta-color-blanco-adidas-emiratos-arabes-unidos-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c2a09f1dfca1e1255109e0c27a70290433efd642-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c2a09f1dfca1e1255109e0c27a70290433efd642-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0889_camiseta-blanca-adidas-emiratos-arabes-unidos-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0889_camiseta-adidas-emiratos-arabes-unidos-26-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0889_camiseta-adidas-emiratos-arabes-unidos-26-blanca_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/348e29d99f7e6a68c5a5fe574efb8a17f967e3b9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3dddd662d43972b0eea3512e0c6a3807bce7891-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bb40f3a482e2e705111e76f88976eba733947ee9-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0889_camiseta-color-blanco-adidas-emiratos-arabes-unidos-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0889_camiseta-blanca-adidas-emiratos-arabes-unidos-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0889_camiseta-adidas-emiratos-arabes-unidos-26-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0889_camiseta-adidas-emiratos-arabes-unidos-26-blanca_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2a09f1dfca1e1255109e0c27a70290433efd642-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/348e29d99f7e6a68c5a5fe574efb8a17f967e3b9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3dddd662d43972b0eea3512e0c6a3807bce7891-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bb40f3a482e2e705111e76f88976eba733947ee9-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

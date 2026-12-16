@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC6096_camiseta-color-rojo-adidas-hungria-authentic-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC6096_camiseta-color-rojo-adidas-hungria-authentic-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4e6cc8bc7bea47f27b3dbbb9ef4f635ef447d856-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4e6cc8bc7bea47f27b3dbbb9ef4f635ef447d856-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC6096_camiseta-roja-adidas-hungria-authentic-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC6096_camiseta-adidas-hungria-authentic-26-color-rojo_3_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC6096_camiseta-adidas-hungria-authentic-26-roja_4_detalle-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d49d871303950b6402fcca0d3be4376085c1880d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cca565cf64c0e3f7f12e763c894ea97eab15ab49-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32bcaecccf0c6bfb42871e3f547b04b9893fbd29-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC6096_camiseta-color-rojo-adidas-hungria-authentic-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC6096_camiseta-roja-adidas-hungria-authentic-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC6096_camiseta-adidas-hungria-authentic-26-color-rojo_3_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC6096_camiseta-adidas-hungria-authentic-26-roja_4_detalle-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4e6cc8bc7bea47f27b3dbbb9ef4f635ef447d856-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d49d871303950b6402fcca0d3be4376085c1880d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cca565cf64c0e3f7f12e763c894ea97eab15ab49-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32bcaecccf0c6bfb42871e3f547b04b9893fbd29-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

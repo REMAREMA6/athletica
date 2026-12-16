@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC8785_camiseta-color-amarillo-adidas-jamaica-26-bob-marley_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC8785_camiseta-color-amarillo-adidas-jamaica-26-bob-marley_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5056cb63f097688577c79fe1b80616b1341f372d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5056cb63f097688577c79fe1b80616b1341f372d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC8785_camiseta-amarilla-adidas-jamaica-26-bob-marley_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC8785_camiseta-adidas-jamaica-26-bob-marley-color-amarillo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC8785_camiseta-adidas-jamaica-26-bob-marley-amarilla_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/15b8a0fe8b79c6dad8fd7005b9163155c75c6dce-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ec0c8fcd677f5e92ab2c1d23139b234e333153a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8f7e793d1d64becdc15ab40ed880bedce34dcae2-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC8785_camiseta-color-amarillo-adidas-jamaica-26-bob-marley_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC8785_camiseta-amarilla-adidas-jamaica-26-bob-marley_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC8785_camiseta-adidas-jamaica-26-bob-marley-color-amarillo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC8785_camiseta-adidas-jamaica-26-bob-marley-amarilla_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5056cb63f097688577c79fe1b80616b1341f372d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/15b8a0fe8b79c6dad8fd7005b9163155c75c6dce-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ec0c8fcd677f5e92ab2c1d23139b234e333153a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8f7e793d1d64becdc15ab40ed880bedce34dcae2-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD8363-17W_camiseta-color-blanco-adidas-alemania-wirtz-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD8363-17W_camiseta-color-blanco-adidas-alemania-wirtz-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9b46ee9acd0781547cf78b3b3de10b675127cc00-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9b46ee9acd0781547cf78b3b3de10b675127cc00-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD8363-17W_camiseta-blanca-adidas-alemania-wirtz-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD8363-17W_camiseta-adidas-alemania-wirtz-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD8363-17W_camiseta-adidas-alemania-wirtz-26-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/19e09b7067485df5a7dc1a2e7ecd06f524128984-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/615cb47e66b049a3496e6f9fe433d5708c2239ca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9f7d94204c3be541283a0e9cc021a5832ea6613-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD8363-17W_camiseta-color-blanco-adidas-alemania-wirtz-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD8363-17W_camiseta-blanca-adidas-alemania-wirtz-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD8363-17W_camiseta-adidas-alemania-wirtz-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD8363-17W_camiseta-adidas-alemania-wirtz-26-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9b46ee9acd0781547cf78b3b3de10b675127cc00-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/19e09b7067485df5a7dc1a2e7ecd06f524128984-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/615cb47e66b049a3496e6f9fe433d5708c2239ca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9f7d94204c3be541283a0e9cc021a5832ea6613-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

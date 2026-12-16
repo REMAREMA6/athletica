@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD1518_camiseta-color-blanco-y-azul-adidas-2a-boca-juniors-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD1518_camiseta-color-blanco-y-azul-adidas-2a-boca-juniors-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/72632052b161761646def1f1e415042fe52f38f0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/72632052b161761646def1f1e415042fe52f38f0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD1518_camiseta-blanca--azul-marino-adidas-2a-boca-juniors-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD1518_camiseta-adidas-2a-boca-juniors-26-27-color-blanco-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD1518_camiseta-adidas-2a-boca-juniors-26-27-blanca--azul-marino_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/43952d51ff98cdd5a08cc6129bc425931cf5475b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3cf38d4316e55370a18a0fbf03ab968530b7f851-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4aada42aa85611e1b31788141cdae077673c25db-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD1518_camiseta-color-blanco-y-azul-adidas-2a-boca-juniors-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD1518_camiseta-blanca--azul-marino-adidas-2a-boca-juniors-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD1518_camiseta-adidas-2a-boca-juniors-26-27-color-blanco-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD1518_camiseta-adidas-2a-boca-juniors-26-27-blanca--azul-marino_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72632052b161761646def1f1e415042fe52f38f0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/43952d51ff98cdd5a08cc6129bc425931cf5475b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3cf38d4316e55370a18a0fbf03ab968530b7f851-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4aada42aa85611e1b31788141cdae077673c25db-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

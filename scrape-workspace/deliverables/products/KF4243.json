@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4243_camiseta-color-negro-adidas-3a-real-madrid-2014_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4243_camiseta-color-negro-adidas-3a-real-madrid-2014_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a4496a851ff6a7b787601c40218621d91dcd0be3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a4496a851ff6a7b787601c40218621d91dcd0be3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4243_camiseta-negra-adidas-3a-real-madrid-2014_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4243_camiseta-adidas-3a-real-madrid-2014-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4243_camiseta-adidas-3a-real-madrid-2014-negra_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4243_camiseta-color-negro-adidas-3a-real-madrid-2014_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/01b962c3184161526cca581510cfc020658e3f4e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/03c417a9c228510b4106a503b982168be6745c40-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c385403c0c1e07f4408e7fc470d0365d3240499c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/89b8b43588ceafcf62e93d3527c23833ab4fec89-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4243_camiseta-color-negro-adidas-3a-real-madrid-2014_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4243_camiseta-negra-adidas-3a-real-madrid-2014_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4243_camiseta-adidas-3a-real-madrid-2014-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4243_camiseta-adidas-3a-real-madrid-2014-negra_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4243_camiseta-color-negro-adidas-3a-real-madrid-2014_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a4496a851ff6a7b787601c40218621d91dcd0be3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/01b962c3184161526cca581510cfc020658e3f4e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/03c417a9c228510b4106a503b982168be6745c40-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c385403c0c1e07f4408e7fc470d0365d3240499c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/89b8b43588ceafcf62e93d3527c23833ab4fec89-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

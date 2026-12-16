@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0896_camiseta-color-rojo-adidas-2a-emiratos-arabes-unidos-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0896_camiseta-color-rojo-adidas-2a-emiratos-arabes-unidos-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/49f7cd17ec38f37db59b58acda904fae76e1e4dd-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/49f7cd17ec38f37db59b58acda904fae76e1e4dd-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0896_camiseta-adidas-2a-emiratos-arabes-unidos-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0896_camiseta-adidas-2a-emiratos-arabes-unidos-26-roja_4_detalle-cuello.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0896_camiseta-roja-adidas-2a-emiratos-arabes-unidos-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32e6ce9d2e68447fe500179b07593b611a958dbd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a0d54ce308eb73e0edac7138db7e35e1d9f1230-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/04d19690e0c35c123eef490b179813ea553b4802-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0896_camiseta-color-rojo-adidas-2a-emiratos-arabes-unidos-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0896_camiseta-adidas-2a-emiratos-arabes-unidos-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0896_camiseta-adidas-2a-emiratos-arabes-unidos-26-roja_4_detalle-cuello.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0896_camiseta-roja-adidas-2a-emiratos-arabes-unidos-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/49f7cd17ec38f37db59b58acda904fae76e1e4dd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32e6ce9d2e68447fe500179b07593b611a958dbd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a0d54ce308eb73e0edac7138db7e35e1d9f1230-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/04d19690e0c35c123eef490b179813ea553b4802-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

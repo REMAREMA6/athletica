@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE3846_chaqueta-color-azul-adidas-real-madrid-originals_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE3846_chaqueta-color-azul-adidas-real-madrid-originals_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8fa2a2b0d650abe3c96c55608ee6c9684bd1cac8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8fa2a2b0d650abe3c96c55608ee6c9684bd1cac8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE3846_chaqueta-chandal-azul-marino-adidas-real-madrid-originals_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE3846_chaqueta-entretiempo-adidas-real-madrid-originals-color-azul_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE3846_chaqueta-adidas-real-madrid-originals-azul-marino_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/46767cb7de3804a8ffc659a0e6a4bbbe5cb681f8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/23f551dca5ef26aa7beac7d3c37e31495c922df1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/60013cf9c1b1985d57203518aee606b31c27debb-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE3846_chaqueta-color-azul-adidas-real-madrid-originals_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE3846_chaqueta-chandal-azul-marino-adidas-real-madrid-originals_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE3846_chaqueta-entretiempo-adidas-real-madrid-originals-color-azul_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE3846_chaqueta-adidas-real-madrid-originals-azul-marino_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8fa2a2b0d650abe3c96c55608ee6c9684bd1cac8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/46767cb7de3804a8ffc659a0e6a4bbbe5cb681f8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/23f551dca5ef26aa7beac7d3c37e31495c922df1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/60013cf9c1b1985d57203518aee606b31c27debb-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

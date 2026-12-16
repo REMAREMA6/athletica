@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3739_sudadera-con-capucha-color-negro-adidas-real-madrid-himno_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3739_sudadera-con-capucha-color-negro-adidas-real-madrid-himno_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/24f4ad903e37351b96387a1217d3a52d3937cf8c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/24f4ad903e37351b96387a1217d3a52d3937cf8c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3739_chaqueta-chandal-azul-marino-adidas-real-madrid-himno_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3739_chaqueta-color-azul-adidas-real-madrid-himno_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3739_chaqueta-adidas-real-madrid-himno-azul-marino_4_detalle-capucha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3739_chaqueta-entretiempo-adidas-real-madrid-himno-color-azul_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2027a59debfbdb27c5a98b3f4f7cf223909c0a7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/24f4ad903e37351b96387a1217d3a52d3937cf8c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac17c54cbf85ad882072d6e5b74543c63ef2bfdd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e39ede07cf654eb3e7611f8a587f994c7987adc8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3739_sudadera-con-capucha-color-negro-adidas-real-madrid-himno_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3739_chaqueta-chandal-azul-marino-adidas-real-madrid-himno_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3739_chaqueta-color-azul-adidas-real-madrid-himno_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3739_chaqueta-adidas-real-madrid-himno-azul-marino_4_detalle-capucha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3739_chaqueta-entretiempo-adidas-real-madrid-himno-color-azul_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/24f4ad903e37351b96387a1217d3a52d3937cf8c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2027a59debfbdb27c5a98b3f4f7cf223909c0a7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/24f4ad903e37351b96387a1217d3a52d3937cf8c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac17c54cbf85ad882072d6e5b74543c63ef2bfdd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e39ede07cf654eb3e7611f8a587f994c7987adc8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

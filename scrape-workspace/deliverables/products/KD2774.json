@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD2774_botellin-agua-color-naranja-adidas-performance-750-ml_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD2774_botellin-agua-color-naranja-adidas-performance-750-ml_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6b4f0bb481faf1d8dd28a5c11b4bdc9d3842f8bb-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6b4f0bb481faf1d8dd28a5c11b4bdc9d3842f8bb-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD2774_botellin-agua-naranja-adidas-performance-750-ml_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD2774_botellin-agua-adidas-performance-750-ml-color-naranja_3_detalle-boquilla.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD2774_botellin-agua-adidas-performance-750-ml-naranja_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0817f1e344107d4043d540e54e848957ad9c9fb2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fcf54760adb32350100a34dc4842ff92c9d71c09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/33d422f7379713477dbbd7f807478b53a8d26141-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD2774_botellin-agua-color-naranja-adidas-performance-750-ml_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD2774_botellin-agua-naranja-adidas-performance-750-ml_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD2774_botellin-agua-adidas-performance-750-ml-color-naranja_3_detalle-boquilla.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD2774_botellin-agua-adidas-performance-750-ml-naranja_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b4f0bb481faf1d8dd28a5c11b4bdc9d3842f8bb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0817f1e344107d4043d540e54e848957ad9c9fb2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fcf54760adb32350100a34dc4842ff92c9d71c09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/33d422f7379713477dbbd7f807478b53a8d26141-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

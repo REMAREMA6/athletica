@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3949_pantalon-corto-color-blanco-adidas-real-madrid-nino-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3949_pantalon-corto-color-blanco-adidas-real-madrid-nino-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/93ac2e0dcfb36f725b4b2afa3eff171640b6ec71-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/93ac2e0dcfb36f725b4b2afa3eff171640b6ec71-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3949_short-blanco-adidas-real-madrid-nino-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3949_pantalon-corto-adidas-real-madrid-nino-26-27-color-blanco_3_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3949_short-adidas-real-madrid-nino-26-27-blanco_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d19244533110d812f43acfe9ac492b6ac0070ed0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ec8cda8c67c2d419c3eeb5a7ea70d99ee90bc16-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ff1bbcdebffc5e0a5454d4fdb5bc6edae264ad5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3949_pantalon-corto-color-blanco-adidas-real-madrid-nino-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3949_short-blanco-adidas-real-madrid-nino-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3949_pantalon-corto-adidas-real-madrid-nino-26-27-color-blanco_3_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3949_short-adidas-real-madrid-nino-26-27-blanco_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/93ac2e0dcfb36f725b4b2afa3eff171640b6ec71-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d19244533110d812f43acfe9ac492b6ac0070ed0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ec8cda8c67c2d419c3eeb5a7ea70d99ee90bc16-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ff1bbcdebffc5e0a5454d4fdb5bc6edae264ad5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE6797_camiseta-color-negro-adidas-3a-bayern-nino-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE6797_camiseta-color-negro-adidas-3a-bayern-nino-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/977f3d502f18981a712e281d5a9083469c5f50d2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/977f3d502f18981a712e281d5a9083469c5f50d2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE6797_camiseta-negra-adidas-3a-bayern-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE6797_camiseta-adidas-3a-bayern-nino-25-26-color-negro_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE6797_camiseta-adidas-3a-bayern-nino-25-26-negra_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE6797_camiseta-color-negro-adidas-3a-bayern-nino-25-26_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b69db5f3e52a6de669109fa753c75154bb099247-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/41dd6aa81cf2fea8aff6f171073062cd9804a4ea-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8e04fb064cc2040c650b26806edd07760bafd91e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3589f623800c99aa0d8104357162630e0a4b198a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE6797_camiseta-color-negro-adidas-3a-bayern-nino-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE6797_camiseta-negra-adidas-3a-bayern-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE6797_camiseta-adidas-3a-bayern-nino-25-26-color-negro_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE6797_camiseta-adidas-3a-bayern-nino-25-26-negra_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE6797_camiseta-color-negro-adidas-3a-bayern-nino-25-26_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/977f3d502f18981a712e281d5a9083469c5f50d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b69db5f3e52a6de669109fa753c75154bb099247-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/41dd6aa81cf2fea8aff6f171073062cd9804a4ea-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8e04fb064cc2040c650b26806edd07760bafd91e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3589f623800c99aa0d8104357162630e0a4b198a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

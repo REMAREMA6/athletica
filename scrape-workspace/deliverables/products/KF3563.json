@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF3563_camiseta-color-azul-adidas-2a-grecia-authentic-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF3563_camiseta-color-azul-adidas-2a-grecia-authentic-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6e314f02f9b6e2c4bd4c76754373eb8f27adb83c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6e314f02f9b6e2c4bd4c76754373eb8f27adb83c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF3563_camiseta-trullo-adidas-2a-grecia-authentic-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF3563_camiseta-adidas-2a-grecia-authentic-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF3563_camiseta-adidas-2a-grecia-authentic-26-trullo_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4af54923ee8c6b192a929147b1cec2c6cc3b1b63-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d266ed1e0042d37232508929ce7bc1522cca696-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8319f7d51b3947be649c5b2d82469574c864e5c2-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF3563_camiseta-color-azul-adidas-2a-grecia-authentic-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF3563_camiseta-trullo-adidas-2a-grecia-authentic-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF3563_camiseta-adidas-2a-grecia-authentic-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF3563_camiseta-adidas-2a-grecia-authentic-26-trullo_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e314f02f9b6e2c4bd4c76754373eb8f27adb83c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4af54923ee8c6b192a929147b1cec2c6cc3b1b63-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d266ed1e0042d37232508929ce7bc1522cca696-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8319f7d51b3947be649c5b2d82469574c864e5c2-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

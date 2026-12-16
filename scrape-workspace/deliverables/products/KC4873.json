@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4873_camiseta-color-negro-adidas-manchester-united-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4873_camiseta-color-negro-adidas-manchester-united-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/55273b338a4f3e110f6fc06227e3fbe6b7836a0d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/55273b338a4f3e110f6fc06227e3fbe6b7836a0d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4873_camiseta-negra-adidas-manchester-united-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4873_camiseta-adidas-manchester-united-entrenamiento-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4873_camiseta-adidas-manchester-united-entrenamiento-negra_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4873_camiseta-color-negro-adidas-manchester-united-entrenamiento_5_detalle-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9c204eea80b613282f38d412c55fdfe2733afdf0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0408389083665c22d3457d43190184a3210243db-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/243138d2ef106529b8ca385cf1ce98c4f14c44f8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/294c6f86249d0898b49a9807545965019f17e5b4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4873_camiseta-color-negro-adidas-manchester-united-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4873_camiseta-negra-adidas-manchester-united-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4873_camiseta-adidas-manchester-united-entrenamiento-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4873_camiseta-adidas-manchester-united-entrenamiento-negra_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4873_camiseta-color-negro-adidas-manchester-united-entrenamiento_5_detalle-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/55273b338a4f3e110f6fc06227e3fbe6b7836a0d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9c204eea80b613282f38d412c55fdfe2733afdf0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0408389083665c22d3457d43190184a3210243db-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/243138d2ef106529b8ca385cf1ce98c4f14c44f8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/294c6f86249d0898b49a9807545965019f17e5b4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

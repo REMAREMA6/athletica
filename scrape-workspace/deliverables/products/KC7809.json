@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7809_camiseta-color-negro-adidas-real-madrid-tiro-travel_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7809_camiseta-color-negro-adidas-real-madrid-tiro-travel_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/62f639a4d00e406c73b87675adf1c496570db9a6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/62f639a4d00e406c73b87675adf1c496570db9a6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7809_camiseta-negra-adidas-real-madrid-tiro-travel_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7809_camiseta-adidas-real-madrid-tiro-travel-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7809_camiseta-adidas-real-madrid-tiro-travel-negra_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb73894d5891d7d7cd14c4ef18f1e671e7f77da9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e24d876327bbe25fb81d7b429e2c3473b22aed97-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e7fdd1e8b6985447b7f5a0606a41ea87c5b1352c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7809_camiseta-color-negro-adidas-real-madrid-tiro-travel_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7809_camiseta-negra-adidas-real-madrid-tiro-travel_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7809_camiseta-adidas-real-madrid-tiro-travel-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7809_camiseta-adidas-real-madrid-tiro-travel-negra_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/62f639a4d00e406c73b87675adf1c496570db9a6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb73894d5891d7d7cd14c4ef18f1e671e7f77da9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e24d876327bbe25fb81d7b429e2c3473b22aed97-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e7fdd1e8b6985447b7f5a0606a41ea87c5b1352c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

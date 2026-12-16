@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5123-5_balon-de-futbol-color-verde-adidas-real-madrid-club-t-5_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5123-5_balon-de-futbol-color-verde-adidas-real-madrid-club-t-5_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/092125922642bdc419f06194db24a4f5cd6482b9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/092125922642bdc419f06194db24a4f5cd6482b9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5123-5_pelota-futbol-11-verde-adidas-real-madrid-club-t-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5123-5_pelota-futbol-adidas-real-madrid-club-t-5-color-verde_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5123-5_balon-de-futbol-11-adidas-real-madrid-club-t-5-verde_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b90caca1ef3ba285654c369c6483d58c5da9cf3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/88e48bff7404e3dccd0d70f526240afa5b35dc13-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4cf854cf4f825268505dd28698552c7d5bb5a8c7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5123-5_balon-de-futbol-color-verde-adidas-real-madrid-club-t-5_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5123-5_pelota-futbol-11-verde-adidas-real-madrid-club-t-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5123-5_pelota-futbol-adidas-real-madrid-club-t-5-color-verde_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5123-5_balon-de-futbol-11-adidas-real-madrid-club-t-5-verde_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/092125922642bdc419f06194db24a4f5cd6482b9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b90caca1ef3ba285654c369c6483d58c5da9cf3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/88e48bff7404e3dccd0d70f526240afa5b35dc13-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4cf854cf4f825268505dd28698552c7d5bb5a8c7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

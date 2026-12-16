@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5141-5_balon-de-futbol-color-blanco-adidas-women-s-ucl-26-27-pro-t-5_1_conjunto.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5141-5_balon-de-futbol-color-blanco-adidas-women-s-ucl-26-27-pro-t-5_1_conjunto.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9ec2877b0a209fed2bfb7f55fb145fbcbd9551e9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9ec2877b0a209fed2bfb7f55fb145fbcbd9551e9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5141-5_pelota-futbol-11-blanco-adidas-women-s-ucl-26-27-pro-t-5_2_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5141-5_pelota-futbol-adidas-women-s-ucl-26-27-pro-t-5-color-blanco_3_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5141-5_balon-de-futbol-11-adidas-women-s-ucl-26-27-pro-t-5-blanco_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5141-5_balon-futbol-campo-color-blanco-adidas-women-s-ucl-26-27-pro-t-5_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b37be2d1ddd0397ac85ab99b53248f4425b5b7f4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/119cfb7031c799bdec9eb71fd245e539c380342e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/87b437ef205c24ab896d8dbb5f5aec0dd0c35a79-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/afef6548995a97b72f5dd2d2459c31504f63a959-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5141-5_balon-de-futbol-color-blanco-adidas-women-s-ucl-26-27-pro-t-5_1_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5141-5_pelota-futbol-11-blanco-adidas-women-s-ucl-26-27-pro-t-5_2_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5141-5_pelota-futbol-adidas-women-s-ucl-26-27-pro-t-5-color-blanco_3_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5141-5_balon-de-futbol-11-adidas-women-s-ucl-26-27-pro-t-5-blanco_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5141-5_balon-futbol-campo-color-blanco-adidas-women-s-ucl-26-27-pro-t-5_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ec2877b0a209fed2bfb7f55fb145fbcbd9551e9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b37be2d1ddd0397ac85ab99b53248f4425b5b7f4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/119cfb7031c799bdec9eb71fd245e539c380342e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/87b437ef205c24ab896d8dbb5f5aec0dd0c35a79-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/afef6548995a97b72f5dd2d2459c31504f63a959-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

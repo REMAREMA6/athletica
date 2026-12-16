@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4782_pantalon-corto-color-blanco-adidas-manchester-united-nino-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4782_pantalon-corto-color-blanco-adidas-manchester-united-nino-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/47a8b2d1f3e627961c5560668c836f2c83dcb0d5-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/47a8b2d1f3e627961c5560668c836f2c83dcb0d5-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4782_short-blanco-adidas-manchester-united-nino-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4782_pantalon-corto-adidas-manchester-united-nino-26-27-color-blanco_3_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/819b5ac9e37624c83c7384c9f107a899bc38e48b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ae104283cad34ee072beb27311f80d3f3f335ad6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4782_pantalon-corto-color-blanco-adidas-manchester-united-nino-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4782_short-blanco-adidas-manchester-united-nino-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC4782_pantalon-corto-adidas-manchester-united-nino-26-27-color-blanco_3_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/47a8b2d1f3e627961c5560668c836f2c83dcb0d5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/819b5ac9e37624c83c7384c9f107a899bc38e48b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ae104283cad34ee072beb27311f80d3f3f335ad6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD4225_camiseta-color-negro-adidas-3a-manchester-united-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD4225_camiseta-color-negro-adidas-3a-manchester-united-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/faa335d6bd6f58a5fe79834048688e2a3e3bf18e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/faa335d6bd6f58a5fe79834048688e2a3e3bf18e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD4225_camiseta-negra-adidas-3a-manchester-united-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD4225_camiseta-adidas-3a-manchester-united-25-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD4225_camiseta-adidas-3a-manchester-united-25-26-negra_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9defb420fb9197f0ac7513e7bb62315b4debd549-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e8a790d1ffbda076cbf22a6611198d6206f8432-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9accbc44ac1a32969c99f7287c0419ac88d08722-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD4225_camiseta-color-negro-adidas-3a-manchester-united-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD4225_camiseta-negra-adidas-3a-manchester-united-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD4225_camiseta-adidas-3a-manchester-united-25-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD4225_camiseta-adidas-3a-manchester-united-25-26-negra_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/faa335d6bd6f58a5fe79834048688e2a3e3bf18e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9defb420fb9197f0ac7513e7bb62315b4debd549-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e8a790d1ffbda076cbf22a6611198d6206f8432-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9accbc44ac1a32969c99f7287c0419ac88d08722-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

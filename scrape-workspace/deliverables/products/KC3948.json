@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3948_conjunto-color-blanco-adidas-real-madrid-bebe-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3948_conjunto-color-blanco-adidas-real-madrid-bebe-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c371560fefe6a76bcb012064fcfa5c043f5dc1c3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c371560fefe6a76bcb012064fcfa5c043f5dc1c3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3948_equipacion-blanco-adidas-real-madrid-bebe-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3948_uniforme-adidas-real-madrid-bebe-26-27-color-blanco_3_detalle-cuello-y-pecho-con-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3948_kit-adidas-real-madrid-bebe-26-27-blanco_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3948_traje-color-blanco-adidas-real-madrid-bebe-26-27_5_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/751697d59cc56897166a99ecb27d8502204a5891-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/77487c448e4cd3fa01293ea68eeed5a87daa3a68-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8424b3da8505f6dd9542aeda15ea69045fa2f20b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/58080784d1d8377d30e3ffec45eac73dc873d8d6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3948_conjunto-color-blanco-adidas-real-madrid-bebe-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3948_equipacion-blanco-adidas-real-madrid-bebe-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3948_uniforme-adidas-real-madrid-bebe-26-27-color-blanco_3_detalle-cuello-y-pecho-con-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3948_kit-adidas-real-madrid-bebe-26-27-blanco_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3948_traje-color-blanco-adidas-real-madrid-bebe-26-27_5_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c371560fefe6a76bcb012064fcfa5c043f5dc1c3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/751697d59cc56897166a99ecb27d8502204a5891-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/77487c448e4cd3fa01293ea68eeed5a87daa3a68-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8424b3da8505f6dd9542aeda15ea69045fa2f20b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/58080784d1d8377d30e3ffec45eac73dc873d8d6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

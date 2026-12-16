@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3198-A_gorra-color-azul-adidas-espana_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3198-A_gorra-color-azul-adidas-espana_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ac9acb66d1edd6c7b8031e7743f18a310e893a95-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ac9acb66d1edd6c7b8031e7743f18a310e893a95-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3198-A_gorra-azul-adidas-espana_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3198-A_gorra-adidas-espana-color-azul_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3198-A_gorra-adidas-espana-azul_4_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ef020c04ffa2f2ab4b610ae7052b1536bcd5eb60-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc2b4869ff618575e01a588b35b23aa66265f6c4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b760eca606e67da4cefbdcf87ad3f9e06660ed3-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3198-A_gorra-color-azul-adidas-espana_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3198-A_gorra-azul-adidas-espana_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3198-A_gorra-adidas-espana-color-azul_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3198-A_gorra-adidas-espana-azul_4_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac9acb66d1edd6c7b8031e7743f18a310e893a95-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ef020c04ffa2f2ab4b610ae7052b1536bcd5eb60-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc2b4869ff618575e01a588b35b23aa66265f6c4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b760eca606e67da4cefbdcf87ad3f9e06660ed3-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3952_camiseta-manga-larga-color-blanco-adidas-real-madrid-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3952_camiseta-manga-larga-color-blanco-adidas-real-madrid-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/231e6510d4acc3f591ea67dda7088147b15e63bd-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/231e6510d4acc3f591ea67dda7088147b15e63bd-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3952_camiseta-manga-larga-blanca-adidas-real-madrid-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3952_camiseta-manga-larga-adidas-real-madrid-26-27-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3952_camiseta-manga-larga-adidas-real-madrid-26-27-blanca_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca509dfe3f234c5c8463d3454eab2007ccc0286c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1d86bdf35c4e6530beb271f95151d22682d5ca0f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1f0cb7ee231f701f9dc4c4d0febea6170490b838-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3952_camiseta-manga-larga-color-blanco-adidas-real-madrid-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3952_camiseta-manga-larga-blanca-adidas-real-madrid-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3952_camiseta-manga-larga-adidas-real-madrid-26-27-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC3952_camiseta-manga-larga-adidas-real-madrid-26-27-blanca_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/231e6510d4acc3f591ea67dda7088147b15e63bd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca509dfe3f234c5c8463d3454eab2007ccc0286c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1d86bdf35c4e6530beb271f95151d22682d5ca0f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1f0cb7ee231f701f9dc4c4d0febea6170490b838-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

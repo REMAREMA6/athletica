@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF2645_camiseta-color-amarillo-y-rojo-adidas-lens-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF2645_camiseta-color-amarillo-y-rojo-adidas-lens-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fb1f6243f997beffd3b3c02f398b639b4f73a0dd-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fb1f6243f997beffd3b3c02f398b639b4f73a0dd-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF2645_camiseta-amarilla--roja-adidas-lens-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF2645_camiseta-adidas-lens-26-27-color-amarillo-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF2645_camiseta-adidas-lens-26-27-amarilla--roja_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c643868d64f60017082edb55363cd62859f6d810-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/828a63cc7e8aa5a67a6748026d6d593de154622c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e3a0eb4ebe26bc754ba219613ff9e9e810c3618-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF2645_camiseta-color-amarillo-y-rojo-adidas-lens-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF2645_camiseta-amarilla--roja-adidas-lens-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF2645_camiseta-adidas-lens-26-27-color-amarillo-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF2645_camiseta-adidas-lens-26-27-amarilla--roja_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb1f6243f997beffd3b3c02f398b639b4f73a0dd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c643868d64f60017082edb55363cd62859f6d810-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/828a63cc7e8aa5a67a6748026d6d593de154622c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e3a0eb4ebe26bc754ba219613ff9e9e810c3618-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

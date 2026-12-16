@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE8081_camiseta-color-azul-adidas-italia-mujer-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE8081_camiseta-color-azul-adidas-italia-mujer-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4e0aa51468824fd17ed29785597ad7e24371d5a3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4e0aa51468824fd17ed29785597ad7e24371d5a3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE8081_camiseta-azul-adidas-italia-mujer-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE8081_camiseta-adidas-italia-mujer-26-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE8081_camiseta-adidas-italia-mujer-26-azul_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4fa3f17705547fadc44daebef6a8364e2dd50c2e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/36ef0b083cab97fdb7af20a31a4d317b78266511-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a4ef0b13f9ab61512cba8d31b10d9f745abf3105-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE8081_camiseta-color-azul-adidas-italia-mujer-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE8081_camiseta-azul-adidas-italia-mujer-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE8081_camiseta-adidas-italia-mujer-26-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE8081_camiseta-adidas-italia-mujer-26-azul_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4e0aa51468824fd17ed29785597ad7e24371d5a3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4fa3f17705547fadc44daebef6a8364e2dd50c2e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/36ef0b083cab97fdb7af20a31a4d317b78266511-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a4ef0b13f9ab61512cba8d31b10d9f745abf3105-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

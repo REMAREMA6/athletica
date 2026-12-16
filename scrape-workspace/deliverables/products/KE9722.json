@@ -40,22 +40,22 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE9722_guantes-de-portero-color-negro-y-verde-adidas-predator-pro-strap_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE9722_guantes-de-portero-color-negro-y-verde-adidas-predator-pro-strap_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5eedd60a1a854ac6ae3d8da5f6a547647cea1650-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5eedd60a1a854ac6ae3d8da5f6a547647cea1650-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE9722_guantes-portero-negros--verde-claro-adidas-predator-pro-strap_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE9722_guantes-de-arquero-adidas-predator-pro-strap-color-negro-y-verde_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE9722_guantes-de-futbol-adidas-predator-pro-strap-negros--verde-claro_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE9722_guantes-guardameta-color-negro-y-verde-adidas-predator-pro-strap_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE9722_guantes-de-portero-negros--verde-claro-adidas-predator-pro-strap_6_detalle-agarre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/41274102d0d0d9785485ae2e5cd5b11c17cb4d3a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/18a71b2ca029bdb7b5054b13a69112c7aba29b11-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af3341394b77997eca44c9fa6c78981d1a214ad1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ff575bbc12ea6ae21e09579c926cd1c7ba6923d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/efe1a189787cfc646b040951c49bc4a831ad5f5b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE9722_guantes-de-portero-color-negro-y-verde-adidas-predator-pro-strap_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE9722_guantes-portero-negros--verde-claro-adidas-predator-pro-strap_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE9722_guantes-de-arquero-adidas-predator-pro-strap-color-negro-y-verde_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE9722_guantes-de-futbol-adidas-predator-pro-strap-negros--verde-claro_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE9722_guantes-guardameta-color-negro-y-verde-adidas-predator-pro-strap_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE9722_guantes-de-portero-negros--verde-claro-adidas-predator-pro-strap_6_detalle-agarre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5eedd60a1a854ac6ae3d8da5f6a547647cea1650-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/41274102d0d0d9785485ae2e5cd5b11c17cb4d3a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/18a71b2ca029bdb7b5054b13a69112c7aba29b11-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af3341394b77997eca44c9fa6c78981d1a214ad1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ff575bbc12ea6ae21e09579c926cd1c7ba6923d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/efe1a189787cfc646b040951c49bc4a831ad5f5b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

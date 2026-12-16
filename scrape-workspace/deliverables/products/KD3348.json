@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3348_camiseta-color-blanco-adidas-2a-japon-authentic-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3348_camiseta-color-blanco-adidas-2a-japon-authentic-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/613e6a7c1c9234964b30b6aa4cf90f6326fedb49-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/613e6a7c1c9234964b30b6aa4cf90f6326fedb49-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3348_camiseta-blanca-adidas-2a-japon-authentic-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3348_camiseta-adidas-2a-japon-authentic-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3348_camiseta-adidas-2a-japon-authentic-26-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7afdcd4d9b8d74c071e2825160314327f7082294-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f4e4aeb48afe1a8b425ba126959b9731289391c7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9dc7b57cd24e3757efe09f83447375ef489b3ec-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3348_camiseta-color-blanco-adidas-2a-japon-authentic-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3348_camiseta-blanca-adidas-2a-japon-authentic-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3348_camiseta-adidas-2a-japon-authentic-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3348_camiseta-adidas-2a-japon-authentic-26-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/613e6a7c1c9234964b30b6aa4cf90f6326fedb49-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7afdcd4d9b8d74c071e2825160314327f7082294-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f4e4aeb48afe1a8b425ba126959b9731289391c7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9dc7b57cd24e3757efe09f83447375ef489b3ec-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

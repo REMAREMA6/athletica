@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KEA117_conjunto-color-negro-rinat-pro_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KEA117_conjunto-color-negro-rinat-pro_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0fa4ff5e4f94f37b96f419de379b91442f1b2d48-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0fa4ff5e4f94f37b96f419de379b91442f1b2d48-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KEA117_equipacion-negro-rinat-pro_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KEA117_uniforme-rinat-pro-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KEA117_kit-rinat-pro-negro_4_detalle-manga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KEA117_traje-color-negro-rinat-pro_5_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a2e25ca8ac7d828a3401e00566cc601d39bc0814-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d47ce709ed573cfe8c4e06cf9d542970289435a4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/423e07be2f288b0ccfffadf631940a2b42b5643b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/07ae521a103ffc0da9bc9cc54503b4782efcd931-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KEA117_conjunto-color-negro-rinat-pro_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KEA117_equipacion-negro-rinat-pro_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KEA117_uniforme-rinat-pro-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KEA117_kit-rinat-pro-negro_4_detalle-manga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KEA117_traje-color-negro-rinat-pro_5_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0fa4ff5e4f94f37b96f419de379b91442f1b2d48-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a2e25ca8ac7d828a3401e00566cc601d39bc0814-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d47ce709ed573cfe8c4e06cf9d542970289435a4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/423e07be2f288b0ccfffadf631940a2b42b5643b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/07ae521a103ffc0da9bc9cc54503b4782efcd931-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

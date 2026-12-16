@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7808_pantalon-corto-color-negro-adidas-real-madrid-tiro-travel_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7808_pantalon-corto-color-negro-adidas-real-madrid-tiro-travel_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/520271ed5b09775c8e3c9f48586e7249890af6d3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/520271ed5b09775c8e3c9f48586e7249890af6d3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7808_short-negro-adidas-real-madrid-tiro-travel_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7808_pantalon-corto-adidas-real-madrid-tiro-travel-color-negro_3_detalle-lateral-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7808_short-adidas-real-madrid-tiro-travel-negro_4_detalle-lateral-bolsillo-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b8a192f1f328e70a396ea51166c34ce0f3596d1a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2df1d05f2f56e02bd976122936708b8651ae145a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b12519b5414e0016ff1cc9eecf9516af7debc7ba-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7808_pantalon-corto-color-negro-adidas-real-madrid-tiro-travel_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7808_short-negro-adidas-real-madrid-tiro-travel_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7808_pantalon-corto-adidas-real-madrid-tiro-travel-color-negro_3_detalle-lateral-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/C/KC7808_short-adidas-real-madrid-tiro-travel-negro_4_detalle-lateral-bolsillo-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/520271ed5b09775c8e3c9f48586e7249890af6d3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b8a192f1f328e70a396ea51166c34ce0f3596d1a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2df1d05f2f56e02bd976122936708b8651ae145a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b12519b5414e0016ff1cc9eecf9516af7debc7ba-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

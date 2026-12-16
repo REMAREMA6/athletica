@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5082-5_balon-de-futbol-color-blanco-adidas-rfef-pro-t-5_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5082-5_balon-de-futbol-color-blanco-adidas-rfef-pro-t-5_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d5edcbae24c885e3d41c16a0d22e252ecff44093-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d5edcbae24c885e3d41c16a0d22e252ecff44093-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5082-5_pelota-futbol-11-blanco-adidas-rfef-pro-t-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5082-5_pelota-futbol-adidas-rfef-pro-t-5-color-blanco_3_detalle-diseno.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5082-5_balon-de-futbol-11-adidas-rfef-pro-t-5-blanco_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df79cf81817dea9de5531daa92188c0078a4cd24-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba01e7e08c985d52437afa46dc6c44341fe06943-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/10a0c956f985b9420ca334989452fbed7a648506-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5082-5_balon-de-futbol-color-blanco-adidas-rfef-pro-t-5_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5082-5_pelota-futbol-11-blanco-adidas-rfef-pro-t-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5082-5_pelota-futbol-adidas-rfef-pro-t-5-color-blanco_3_detalle-diseno.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5082-5_balon-de-futbol-11-adidas-rfef-pro-t-5-blanco_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d5edcbae24c885e3d41c16a0d22e252ecff44093-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df79cf81817dea9de5531daa92188c0078a4cd24-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba01e7e08c985d52437afa46dc6c44341fe06943-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/10a0c956f985b9420ca334989452fbed7a648506-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

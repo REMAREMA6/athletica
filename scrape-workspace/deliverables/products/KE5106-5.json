@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5106-5_balon-de-futbol-color-rojo-adidas-arsenal-club-t-5_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5106-5_balon-de-futbol-color-rojo-adidas-arsenal-club-t-5_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/27b3ad07b70a03f72d1160e0df18d8e912a69e8e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/27b3ad07b70a03f72d1160e0df18d8e912a69e8e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5106-5_pelota-futbol-11-rojo-adidas-arsenal-club-t-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5106-5_pelota-futbol-adidas-arsenal-club-t-5-color-rojo_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5106-5_balon-de-futbol-11-adidas-arsenal-club-t-5-rojo_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f062162d33ee7c99d29289c612606078f6e7476f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c0f42cd92299b87381dfcb3e2eb25d96b9025ee5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a661911fe6b16f38a450d436d4e625e3b392ceec-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5106-5_balon-de-futbol-color-rojo-adidas-arsenal-club-t-5_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5106-5_pelota-futbol-11-rojo-adidas-arsenal-club-t-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5106-5_pelota-futbol-adidas-arsenal-club-t-5-color-rojo_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE5106-5_balon-de-futbol-11-adidas-arsenal-club-t-5-rojo_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/27b3ad07b70a03f72d1160e0df18d8e912a69e8e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f062162d33ee7c99d29289c612606078f6e7476f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c0f42cd92299b87381dfcb3e2eb25d96b9025ee5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a661911fe6b16f38a450d436d4e625e3b392ceec-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

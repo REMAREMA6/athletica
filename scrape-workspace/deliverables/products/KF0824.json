@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0824_camiseta-color-rojo-adidas-qatar-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0824_camiseta-color-rojo-adidas-qatar-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b19694490e16c5d9f08e0dc775561a56cf8ac2de-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b19694490e16c5d9f08e0dc775561a56cf8ac2de-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0824_camiseta-adidas-qatar-26-color-rojo_3_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0824_camiseta-adidas-qatar-26-granate_4_detalle-lateral-y-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0824_camiseta-granate-adidas-qatar-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba63ca5811b73a337d1bfd8753d50c2b86957dea-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b13d2f0f69a5590361a2789c45da7ca34d3fd744-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72650cf2ed00c350eb0292094e24d3ea6df51985-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0824_camiseta-color-rojo-adidas-qatar-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0824_camiseta-adidas-qatar-26-color-rojo_3_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0824_camiseta-adidas-qatar-26-granate_4_detalle-lateral-y-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF0824_camiseta-granate-adidas-qatar-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b19694490e16c5d9f08e0dc775561a56cf8ac2de-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba63ca5811b73a337d1bfd8753d50c2b86957dea-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b13d2f0f69a5590361a2789c45da7ca34d3fd744-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72650cf2ed00c350eb0292094e24d3ea6df51985-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

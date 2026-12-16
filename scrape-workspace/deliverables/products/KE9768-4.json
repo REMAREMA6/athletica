@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE9768-4_balon-de-futbol-color-blanco-adidas-ucl-26-27-jr-350g-league-t-4_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE9768-4_balon-de-futbol-color-blanco-adidas-ucl-26-27-jr-350g-league-t-4_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/92d1e5cc480617e3d2e62a993a15d65896a82db5-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/92d1e5cc480617e3d2e62a993a15d65896a82db5-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE9768-4_pelota-futbol-7-blanco-adidas-ucl-26-27-jr-350g-league-t-4_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE9768-4_pelota-de-futbol-adidas-ucl-26-27-jr-350g-league-t-4-color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE9768-4_balon-futbol-7-adidas-ucl-26-27-jr-350g-league-t-4-blanco_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a502df9cd35ef1cdf1bac958b73a97faafe996f7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1ac6473a4cdd49159dd0de57a65a9ca4aeb07f49-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9195cea706e422ee392075b1e54dc6468e33768-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE9768-4_balon-de-futbol-color-blanco-adidas-ucl-26-27-jr-350g-league-t-4_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE9768-4_pelota-futbol-7-blanco-adidas-ucl-26-27-jr-350g-league-t-4_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE9768-4_pelota-de-futbol-adidas-ucl-26-27-jr-350g-league-t-4-color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/E/KE9768-4_balon-futbol-7-adidas-ucl-26-27-jr-350g-league-t-4-blanco_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/92d1e5cc480617e3d2e62a993a15d65896a82db5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a502df9cd35ef1cdf1bac958b73a97faafe996f7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1ac6473a4cdd49159dd0de57a65a9ca4aeb07f49-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9195cea706e422ee392075b1e54dc6468e33768-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

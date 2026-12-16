@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3345_camiseta-color-azul-adidas-japon-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3345_camiseta-color-azul-adidas-japon-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/61a6fcfbef504c9da5d07aff0909eb17dd4040de-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/61a6fcfbef504c9da5d07aff0909eb17dd4040de-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3345_camiseta-azul-adidas-japon-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3345_camiseta-adidas-japon-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3345_camiseta-adidas-japon-26-azul_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/20aaf2afa1c0124349896f8f298f01d0ead1f5e4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9fedfc602fb486bed400e5ceb3cbd1091057f5f9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71fbee35741bd86ebbc6f2ab94908a0f8ca1e248-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3345_camiseta-color-azul-adidas-japon-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3345_camiseta-azul-adidas-japon-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3345_camiseta-adidas-japon-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/D/KD3345_camiseta-adidas-japon-26-azul_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61a6fcfbef504c9da5d07aff0909eb17dd4040de-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/20aaf2afa1c0124349896f8f298f01d0ead1f5e4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9fedfc602fb486bed400e5ceb3cbd1091057f5f9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71fbee35741bd86ebbc6f2ab94908a0f8ca1e248-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

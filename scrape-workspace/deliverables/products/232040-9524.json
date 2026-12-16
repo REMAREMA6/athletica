@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232040-9524_camiseta-color-marron-hummel-celta-de-vigo-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232040-9524_camiseta-color-marron-hummel-celta-de-vigo-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/07828563a84aaea462475d142f55a7d49c1332f2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/07828563a84aaea462475d142f55a7d49c1332f2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232040-9524_camiseta-beige-hummel-celta-de-vigo-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232040-9524_camiseta-hummel-celta-de-vigo-entrenamiento-color-marron_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232040-9524_camiseta-hummel-celta-de-vigo-entrenamiento-beige_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/94b10ef32a78722eaebd0db6bb1888db321663e5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c63abca67d13b5c834b583c0c9aa9c228b953ef-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/89e7de0545936eb0d8ad68beb14cfe5c05d92906-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232040-9524_camiseta-color-marron-hummel-celta-de-vigo-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232040-9524_camiseta-beige-hummel-celta-de-vigo-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232040-9524_camiseta-hummel-celta-de-vigo-entrenamiento-color-marron_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232040-9524_camiseta-hummel-celta-de-vigo-entrenamiento-beige_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/07828563a84aaea462475d142f55a7d49c1332f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/94b10ef32a78722eaebd0db6bb1888db321663e5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c63abca67d13b5c834b583c0c9aa9c228b953ef-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/89e7de0545936eb0d8ad68beb14cfe5c05d92906-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

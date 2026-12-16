@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/4/1431171_zapatillas-futbol-sala-color-blanco-munich-one-kid-velcro_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/4/1431171_zapatillas-futbol-sala-color-blanco-munich-one-kid-velcro_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2030f56ffbbacc4567b500ae2797d555cbd4811e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2030f56ffbbacc4567b500ae2797d555cbd4811e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/4/1431171_zapatillas-de-futbol-sala-blancas-munich-one-kid-velcro_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/4/1431171_botas-futbol-sala-munich-one-kid-velcro-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/4/1431171_bambas-futbol-sala-munich-one-kid-velcro-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/4/1431171_tenis-futbol-sala-color-blanco-munich-one-kid-velcro_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8a47c1a191f1cab9aa28991da6a07df6ff7622e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ef45ddf95b6235ab9e44258033839fd1ecca838-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/05024be2f39d258d0328aebaef5053d70aad0771-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5251aa14ac4ff1b91fdc20a12bcd286eb43887ac-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/4/1431171_zapatillas-futbol-sala-color-blanco-munich-one-kid-velcro_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/4/1431171_zapatillas-de-futbol-sala-blancas-munich-one-kid-velcro_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/4/1431171_botas-futbol-sala-munich-one-kid-velcro-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/4/1431171_bambas-futbol-sala-munich-one-kid-velcro-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/4/1431171_tenis-futbol-sala-color-blanco-munich-one-kid-velcro_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2030f56ffbbacc4567b500ae2797d555cbd4811e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8a47c1a191f1cab9aa28991da6a07df6ff7622e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ef45ddf95b6235ab9e44258033839fd1ecca838-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/05024be2f39d258d0328aebaef5053d70aad0771-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5251aa14ac4ff1b91fdc20a12bcd286eb43887ac-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

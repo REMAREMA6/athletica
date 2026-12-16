@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/2210995_camiseta-color-rojo-le-coq-sportif-camerun_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/2210995_camiseta-color-rojo-le-coq-sportif-camerun_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/450c67ae7aded953634569da3ef6d974a49ea2a0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/450c67ae7aded953634569da3ef6d974a49ea2a0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/2210995_camiseta-roja-le-coq-sportif-camerun_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/2210995_camiseta-le-coq-sportif-camerun-color-rojo_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9418df53c909e3b455ac004d198497518884d604-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ddae3d137705a801340f172f14faf0079ef0053f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/2210995_camiseta-color-rojo-le-coq-sportif-camerun_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/2210995_camiseta-roja-le-coq-sportif-camerun_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/2210995_camiseta-le-coq-sportif-camerun-color-rojo_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/450c67ae7aded953634569da3ef6d974a49ea2a0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9418df53c909e3b455ac004d198497518884d604-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ddae3d137705a801340f172f14faf0079ef0053f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

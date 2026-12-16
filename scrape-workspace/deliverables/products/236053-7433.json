@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/236053-7433_camiseta-color-azul-y-blanco-hummel-malaga-nino-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/236053-7433_camiseta-color-azul-y-blanco-hummel-malaga-nino-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5ae9bf3cb415206ea1db4b539dc085752701eaaa-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5ae9bf3cb415206ea1db4b539dc085752701eaaa-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/236053-7433_camiseta-azul-claro--blanca-hummel-malaga-nino-26-27_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bc33ddfcaecfec123e9459e2759439af591d1def-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/236053-7433_camiseta-color-azul-y-blanco-hummel-malaga-nino-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/236053-7433_camiseta-azul-claro--blanca-hummel-malaga-nino-26-27_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ae9bf3cb415206ea1db4b539dc085752701eaaa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bc33ddfcaecfec123e9459e2759439af591d1def-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

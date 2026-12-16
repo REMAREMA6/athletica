@@ -34,22 +34,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227954-5120_camiseta-color-naranja-hummel-3a-celta-de-vigo-2024-2025_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227954-5120_camiseta-color-naranja-hummel-3a-celta-de-vigo-2024-2025_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d236678fb9b7c4d92c0f1a33429ed730aafede35-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d236678fb9b7c4d92c0f1a33429ed730aafede35-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227954-5120_camiseta-hummel-3a-celta-de-vigo-2024-2025-color-naranja_3_detalle-cuello-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227954-5120_camiseta-hummel-3a-celta-de-vigo-2024-2025-naranja_4_detalle-logo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227954-5120_camiseta-color-naranja-hummel-3a-celta-de-vigo-2024-2025_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227954-5120_camiseta-naranja-hummel-3a-celta-de-vigo-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227954-5120_camiseta-naranja-hummel-3a-celta-de-vigo-2024-2025_6_detalle-parche-la-liga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c42ea9b02d2742b7f01bff576705005676304e80-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/315bcff23320703fba64ef2e8f5a2f9ec0e3752d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a0235c831d482b771059abb0637871f499165c1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bfef92557419be99664b7ece4e0d8e5247c461ff-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1259a1cd2cc2e4f594953277f7483bf5e6b6293-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227954-5120_camiseta-color-naranja-hummel-3a-celta-de-vigo-2024-2025_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227954-5120_camiseta-hummel-3a-celta-de-vigo-2024-2025-color-naranja_3_detalle-cuello-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227954-5120_camiseta-hummel-3a-celta-de-vigo-2024-2025-naranja_4_detalle-logo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227954-5120_camiseta-color-naranja-hummel-3a-celta-de-vigo-2024-2025_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227954-5120_camiseta-naranja-hummel-3a-celta-de-vigo-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227954-5120_camiseta-naranja-hummel-3a-celta-de-vigo-2024-2025_6_detalle-parche-la-liga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d236678fb9b7c4d92c0f1a33429ed730aafede35-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c42ea9b02d2742b7f01bff576705005676304e80-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/315bcff23320703fba64ef2e8f5a2f9ec0e3752d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a0235c831d482b771059abb0637871f499165c1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bfef92557419be99664b7ece4e0d8e5247c461ff-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1259a1cd2cc2e4f594953277f7483bf5e6b6293-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

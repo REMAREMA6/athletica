@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231282-5136_camiseta-color-amarillo-hummel-las-palmas-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231282-5136_camiseta-color-amarillo-hummel-las-palmas-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c8f48373ebe0d157d3eed3c4e2ad6e6c0b7b47db-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c8f48373ebe0d157d3eed3c4e2ad6e6c0b7b47db-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231282-5136_camiseta-amarilla-hummel-las-palmas-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231282-5136_camiseta-hummel-las-palmas-25-26-amarilla_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231282-5136_camiseta-color-amarillo-hummel-las-palmas-25-26_5_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231282-5136_camiseta-amarilla-hummel-las-palmas-25-26_6_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231282-5136_camiseta-hummel-las-palmas-25-26-color-amarillo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c28b15471dd99931f3e1fc8c5dfd40aa569ce207-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee0474a4aa4ccad1720fe8ab271e6591e8742858-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72736691242b40e8f1b95516d93e479c87b1a8cc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8fc4667742b9108938753f8c1137a633f8daaa04-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a994baaebe7163da950f0d6e8aba71942dbeec5e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231282-5136_camiseta-color-amarillo-hummel-las-palmas-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231282-5136_camiseta-amarilla-hummel-las-palmas-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231282-5136_camiseta-hummel-las-palmas-25-26-amarilla_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231282-5136_camiseta-color-amarillo-hummel-las-palmas-25-26_5_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231282-5136_camiseta-amarilla-hummel-las-palmas-25-26_6_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231282-5136_camiseta-hummel-las-palmas-25-26-color-amarillo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c8f48373ebe0d157d3eed3c4e2ad6e6c0b7b47db-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c28b15471dd99931f3e1fc8c5dfd40aa569ce207-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee0474a4aa4ccad1720fe8ab271e6591e8742858-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72736691242b40e8f1b95516d93e479c87b1a8cc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8fc4667742b9108938753f8c1137a633f8daaa04-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a994baaebe7163da950f0d6e8aba71942dbeec5e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

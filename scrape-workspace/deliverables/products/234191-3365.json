@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/234191-3365_camiseta-color-rojo-hummel-dinamarca-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/234191-3365_camiseta-color-rojo-hummel-dinamarca-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3aaba015ce36569fce12e8f8771a19f0850ee906-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3aaba015ce36569fce12e8f8771a19f0850ee906-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/234191-3365_camiseta-roja-hummel-dinamarca-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/234191-3365_camiseta-hummel-dinamarca-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/234191-3365_camiseta-hummel-dinamarca-26-roja_4_detalle-cuello-espalda-y-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/334197301cf5f61c548dad1cb9597d57dccafe83-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce0aa23ac57e8c214df23a94da14ce40db1f731f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f03365f634a0c515e428e40bb31d2a5e34bdae4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/234191-3365_camiseta-color-rojo-hummel-dinamarca-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/234191-3365_camiseta-roja-hummel-dinamarca-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/234191-3365_camiseta-hummel-dinamarca-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/234191-3365_camiseta-hummel-dinamarca-26-roja_4_detalle-cuello-espalda-y-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3aaba015ce36569fce12e8f8771a19f0850ee906-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/334197301cf5f61c548dad1cb9597d57dccafe83-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce0aa23ac57e8c214df23a94da14ce40db1f731f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f03365f634a0c515e428e40bb31d2a5e34bdae4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

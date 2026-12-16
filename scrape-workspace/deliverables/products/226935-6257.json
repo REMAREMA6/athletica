@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/226935-6257_camiseta-color-verde-hummel-3a-las-palmas-2024-2025_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/226935-6257_camiseta-color-verde-hummel-3a-las-palmas-2024-2025_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f1476f5d4b8b657e4f821b02239705946215a991-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f1476f5d4b8b657e4f821b02239705946215a991-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/226935-6257_camiseta-hummel-3a-las-palmas-2024-2025-color-verde_3_detalle-cuello-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/226935-6257_camiseta-hummel-3a-las-palmas-2024-2025-verde-claro_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/226935-6257_camiseta-color-verde-hummel-3a-las-palmas-2024-2025_5_detalle-parche-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/226935-6257_camiseta-verde-claro-hummel-3a-las-palmas-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/226935-6257_camiseta-verde-claro-hummel-3a-las-palmas-2024-2025_6_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b5c0818b4985ac8dbc1583c50690cc5ef54d1d7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/28076c5336861bef1b3cdbf94c6c9f92f168513c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e3761df51ece7406e9a6fdcc6fa97dc21b8e2378-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2d6a90d145763ed37aa355d87a3df7e180e8480d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b73f015253640dde8e16d0a90cd659eb3a8ef23f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/226935-6257_camiseta-color-verde-hummel-3a-las-palmas-2024-2025_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/226935-6257_camiseta-hummel-3a-las-palmas-2024-2025-color-verde_3_detalle-cuello-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/226935-6257_camiseta-hummel-3a-las-palmas-2024-2025-verde-claro_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/226935-6257_camiseta-color-verde-hummel-3a-las-palmas-2024-2025_5_detalle-parche-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/226935-6257_camiseta-verde-claro-hummel-3a-las-palmas-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/226935-6257_camiseta-verde-claro-hummel-3a-las-palmas-2024-2025_6_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1476f5d4b8b657e4f821b02239705946215a991-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b5c0818b4985ac8dbc1583c50690cc5ef54d1d7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/28076c5336861bef1b3cdbf94c6c9f92f168513c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e3761df51ece7406e9a6fdcc6fa97dc21b8e2378-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2d6a90d145763ed37aa355d87a3df7e180e8480d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b73f015253640dde8e16d0a90cd659eb3a8ef23f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231221-7770_camiseta-color-azul-hummel-2a-betis-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231221-7770_camiseta-color-azul-hummel-2a-betis-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/28fac6d4721830c26cb7cb07c38cecf3dac1a933-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/28fac6d4721830c26cb7cb07c38cecf3dac1a933-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231221-7770_camiseta-azul-claro-hummel-2a-betis-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231221-7770_camiseta-hummel-2a-betis-25-26-azul-claro_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231221-7770_camiseta-color-azul-hummel-2a-betis-25-26_5_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231221-7770_camiseta-azul-claro-hummel-2a-betis-25-26_6_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231221-7770_camiseta-hummel-2a-betis-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72377cfd4be42512733756e58227925261a07917-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1da48edc299be2b323250620c5784f16a315e0c4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/882239653384626a6afcadedd102e322032f42b5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/168bf38efe9bc934ec642e4cd06bc3c97ef4d7b9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7e78a6c845c55fb4bd5989b9d108311274553ec8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231221-7770_camiseta-color-azul-hummel-2a-betis-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231221-7770_camiseta-azul-claro-hummel-2a-betis-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231221-7770_camiseta-hummel-2a-betis-25-26-azul-claro_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231221-7770_camiseta-color-azul-hummel-2a-betis-25-26_5_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231221-7770_camiseta-azul-claro-hummel-2a-betis-25-26_6_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231221-7770_camiseta-hummel-2a-betis-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/28fac6d4721830c26cb7cb07c38cecf3dac1a933-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72377cfd4be42512733756e58227925261a07917-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1da48edc299be2b323250620c5784f16a315e0c4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/882239653384626a6afcadedd102e322032f42b5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/168bf38efe9bc934ec642e4cd06bc3c97ef4d7b9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7e78a6c845c55fb4bd5989b9d108311274553ec8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

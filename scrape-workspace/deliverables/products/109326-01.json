@@ -39,26 +39,26 @@
   "traction": "AG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109326-01_botas-de-futbol-para-cesped-artificial-color-blanco-y-rojo-puma-ultra-nitro-7-match-ag_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109326-01_botas-de-futbol-para-cesped-artificial-color-blanco-y-rojo-puma-ultra-nitro-7-match-ag_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/bb64b938496b47a8d97b2b2beb6ff6a1fd58ab09-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/bb64b938496b47a8d97b2b2beb6ff6a1fd58ab09-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109326-01_botas-de-futbol-cesped-artificial-blancas--rojas-puma-ultra-nitro-7-match-ag_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109326-01_botas-de-futbol-hierba-artificial-puma-ultra-nitro-7-match-ag-color-blanco-y-rojo_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109326-01_zapatillas-de-futbol-para-hierba-sintetica-puma-ultra-nitro-7-match-ag-blancas--rojas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109326-01_botas-de-futbol-con-tacos-color-blanco-y-rojo-puma-ultra-nitro-7-match-ag_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109326-01_botas-de-futbol-para-cesped-artificial-blancas--rojas-puma-ultra-nitro-7-match-ag_6_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109326-01_botas-de-futbol-cesped-artificial-puma-ultra-nitro-7-match-ag-color-blanco-y-rojo_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109326-01_botas-de-futbol-hierba-artificial-puma-ultra-nitro-7-match-ag-blancas--rojas_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f92a246fb61dc6c38ec16ca238a702b22d42e29d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f46ab34b7104c6e8127acbf2ccf8e207c905c78d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1e6f647657ab7d05c3467047ebe2ba070dbb49e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ed287af3452c91db8ee8805e3e7b141194552c33-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6cc3c4c171b6753b377ea6f4b88a8515a5a5d3c7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3768047fdfe029c64a120962415488893ddbfdae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f0c1f60639099af8b57bccc93dd4b7e8b9732c9-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109326-01_botas-de-futbol-para-cesped-artificial-color-blanco-y-rojo-puma-ultra-nitro-7-match-ag_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109326-01_botas-de-futbol-cesped-artificial-blancas--rojas-puma-ultra-nitro-7-match-ag_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109326-01_botas-de-futbol-hierba-artificial-puma-ultra-nitro-7-match-ag-color-blanco-y-rojo_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109326-01_zapatillas-de-futbol-para-hierba-sintetica-puma-ultra-nitro-7-match-ag-blancas--rojas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109326-01_botas-de-futbol-con-tacos-color-blanco-y-rojo-puma-ultra-nitro-7-match-ag_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109326-01_botas-de-futbol-para-cesped-artificial-blancas--rojas-puma-ultra-nitro-7-match-ag_6_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109326-01_botas-de-futbol-cesped-artificial-puma-ultra-nitro-7-match-ag-color-blanco-y-rojo_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109326-01_botas-de-futbol-hierba-artificial-puma-ultra-nitro-7-match-ag-blancas--rojas_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bb64b938496b47a8d97b2b2beb6ff6a1fd58ab09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f92a246fb61dc6c38ec16ca238a702b22d42e29d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f46ab34b7104c6e8127acbf2ccf8e207c905c78d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1e6f647657ab7d05c3467047ebe2ba070dbb49e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ed287af3452c91db8ee8805e3e7b141194552c33-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6cc3c4c171b6753b377ea6f4b88a8515a5a5d3c7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3768047fdfe029c64a120962415488893ddbfdae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f0c1f60639099af8b57bccc93dd4b7e8b9732c9-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/218-WH_porta-coquilleras-color-blanco-shock-doctor-core_1_general.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/218-WH_porta-coquilleras-color-blanco-shock-doctor-core_1_general.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cdc81bba493a9d13ed89eeec98d8325404079364-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cdc81bba493a9d13ed89eeec98d8325404079364-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/218-WH_porta-coquilleras-blanco-shock-doctor-core_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/218-WH_porta-coquilleras-shock-doctor-core-color-blanco_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d2fd782ad6870f226eaa386dd59150fd57814089-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32490652fafc66a22e85f95aefb1113e9fa22c72-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/218-WH_porta-coquilleras-color-blanco-shock-doctor-core_1_general.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/218-WH_porta-coquilleras-blanco-shock-doctor-core_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/218-WH_porta-coquilleras-shock-doctor-core-color-blanco_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cdc81bba493a9d13ed89eeec98d8325404079364-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d2fd782ad6870f226eaa386dd59150fd57814089-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32490652fafc66a22e85f95aefb1113e9fa22c72-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

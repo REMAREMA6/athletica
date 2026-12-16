@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231214-6029_medias-color-verde-hummel-betis-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231214-6029_medias-color-verde-hummel-betis-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/972a6c85c11ae08cfc7261110d5ff23f5f4a8c2d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/972a6c85c11ae08cfc7261110d5ff23f5f4a8c2d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231214-6029_medias-verdes-hummel-betis-25-26_2_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c0cba0f2eacb86d243a3022794517df1395cf98b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231214-6029_medias-color-verde-hummel-betis-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231214-6029_medias-verdes-hummel-betis-25-26_2_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/972a6c85c11ae08cfc7261110d5ff23f5f4a8c2d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c0cba0f2eacb86d243a3022794517df1395cf98b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

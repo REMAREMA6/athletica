@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/235042-2001_pantalon-largo-color-negro-hummel-betis-travel_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/235042-2001_pantalon-largo-color-negro-hummel-betis-travel_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/aa039e4ec080b909cafcd2c0dae3b2cac16f8cb1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/aa039e4ec080b909cafcd2c0dae3b2cac16f8cb1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/235042-2001_pantalon-chandal-negro-hummel-betis-travel_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/235042-2001_pantalon-chandal-hummel-betis-travel-color-negro_3_detalle-cintura-bolsillo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/235042-2001_pantalon-chandal-color-negro-hummel-betis-travel_5_detalle-cierre-bajos.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/235042-2001_pantalon-largo-hummel-betis-travel-negro_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d5e5f1e5e1d6c51de1b5f3e0d9f3d285a2a7971-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7cfc096a0704ebd15741acf219209ea195729a21-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9be7bcd906eedb5a955bbb03eaabd23b6d66090c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ed4d5a7be41dd31f1464884c2bf5e636349691aa-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/235042-2001_pantalon-largo-color-negro-hummel-betis-travel_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/235042-2001_pantalon-chandal-negro-hummel-betis-travel_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/235042-2001_pantalon-chandal-hummel-betis-travel-color-negro_3_detalle-cintura-bolsillo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/235042-2001_pantalon-chandal-color-negro-hummel-betis-travel_5_detalle-cierre-bajos.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/235042-2001_pantalon-largo-hummel-betis-travel-negro_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aa039e4ec080b909cafcd2c0dae3b2cac16f8cb1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d5e5f1e5e1d6c51de1b5f3e0d9f3d285a2a7971-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7cfc096a0704ebd15741acf219209ea195729a21-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9be7bcd906eedb5a955bbb03eaabd23b6d66090c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ed4d5a7be41dd31f1464884c2bf5e636349691aa-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

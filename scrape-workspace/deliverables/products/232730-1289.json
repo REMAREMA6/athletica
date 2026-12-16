@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232730-1289_pantalon-largo-color-gris-hummel-betis-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232730-1289_pantalon-largo-color-gris-hummel-betis-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/de2f4003c5fb824a80fc0c5db69815480d87dc05-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/de2f4003c5fb824a80fc0c5db69815480d87dc05-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232730-1289_pantalon-chandal-gris-hummel-betis-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232730-1289_pantalon-chandal-hummel-betis-entrenamiento-color-gris_3_detalle-bolsillo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232730-1289_pantalon-largo-hummel-betis-entrenamiento-gris_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/06380de092d51092aa4f407de022569f7b3214a9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cfa7efd62a8fd896bb843be6f3ec71828edc80c7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9506b408d2b363e574ae8fb65ce485991ab682be-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232730-1289_pantalon-largo-color-gris-hummel-betis-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232730-1289_pantalon-chandal-gris-hummel-betis-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232730-1289_pantalon-chandal-hummel-betis-entrenamiento-color-gris_3_detalle-bolsillo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232730-1289_pantalon-largo-hummel-betis-entrenamiento-gris_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/de2f4003c5fb824a80fc0c5db69815480d87dc05-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/06380de092d51092aa4f407de022569f7b3214a9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cfa7efd62a8fd896bb843be6f3ec71828edc80c7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9506b408d2b363e574ae8fb65ce485991ab682be-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

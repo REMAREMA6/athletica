@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/2210723_pantalon-largo-color-verde-le-coq-sportif-camerun-presentation_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/2210723_pantalon-largo-color-verde-le-coq-sportif-camerun-presentation_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c21b414525e3e41c6f79aa61d9534c4117b076b2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c21b414525e3e41c6f79aa61d9534c4117b076b2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/2210723_pantalon-chandal-verde-le-coq-sportif-camerun-presentation_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/2210723_pantalon-chandal-le-coq-sportif-camerun-presentation-color-verde_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/2210723_pantalon-largo-le-coq-sportif-camerun-presentation-verde_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0cacc584ab793f1ceb4e50e13e4e13010286f3c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bfef7d6294bd33f9c3f5eb1af903021b908780b5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e055260696ba09392229876411e7d0ec4c370302-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/2210723_pantalon-largo-color-verde-le-coq-sportif-camerun-presentation_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/2210723_pantalon-chandal-verde-le-coq-sportif-camerun-presentation_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/2210723_pantalon-chandal-le-coq-sportif-camerun-presentation-color-verde_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/2210723_pantalon-largo-le-coq-sportif-camerun-presentation-verde_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c21b414525e3e41c6f79aa61d9534c4117b076b2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0cacc584ab793f1ceb4e50e13e4e13010286f3c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bfef7d6294bd33f9c3f5eb1af903021b908780b5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e055260696ba09392229876411e7d0ec4c370302-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

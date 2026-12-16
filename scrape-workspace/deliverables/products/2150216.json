@@ -34,20 +34,20 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150216_imagen-de-las-botas-de-futbol-munich-mundial-u-blanco-negro_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150216_imagen-de-las-botas-de-futbol-munich-mundial-u-blanco-negro_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3c5b4d70358e058a19da976111658248a7b323c1-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3c5b4d70358e058a19da976111658248a7b323c1-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150216_imagen-de-las-botas-de-futbol-munich-mundial-u-blanco-negro_2_suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150216_imagen-de-las-botas-de-futbol-munich-mundial-u-blanco-negro_3_interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150216_imagen-de-las-botas-de-futbol-munich-mundial-u-blanco-negro_5_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150216_imagen-de-las-botas-de-futbol-munich-mundial-u-blanco-negro_6_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/59432b4bd5017b550d0b32d710284d5db93f1825-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c5bdfbfc6321672bc79b4ec6f4dea54ba410e993-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0ae637802b5df43c62ac6ed2cf6b876ad2f08276-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0fcdb900abceb3fa612b9117d1a69cfbdc1b7653-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150216_imagen-de-las-botas-de-futbol-munich-mundial-u-blanco-negro_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150216_imagen-de-las-botas-de-futbol-munich-mundial-u-blanco-negro_2_suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150216_imagen-de-las-botas-de-futbol-munich-mundial-u-blanco-negro_3_interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150216_imagen-de-las-botas-de-futbol-munich-mundial-u-blanco-negro_5_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150216_imagen-de-las-botas-de-futbol-munich-mundial-u-blanco-negro_6_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c5b4d70358e058a19da976111658248a7b323c1-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/59432b4bd5017b550d0b32d710284d5db93f1825-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c5bdfbfc6321672bc79b4ec6f4dea54ba410e993-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0ae637802b5df43c62ac6ed2cf6b876ad2f08276-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0fcdb900abceb3fa612b9117d1a69cfbdc1b7653-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

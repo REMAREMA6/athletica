@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/223225-2001_gorra-color-negro-hummel-real-betis-balompie-logo_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/223225-2001_gorra-color-negro-hummel-real-betis-balompie-logo_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f3cc0af7cf8bf1bac29ec54ab506e9d036127846-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f3cc0af7cf8bf1bac29ec54ab506e9d036127846-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/223225-2001_gorra-negra-hummel-real-betis-balompie-logo_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/223225-2001_gorra-hummel-real-betis-balompie-logo-color-negro_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/77e99a0c1c581b76a4f336842bc753c2b5b8dfbc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d53b91cfe238cba386ba1be3ee978182db867a3-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/223225-2001_gorra-color-negro-hummel-real-betis-balompie-logo_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/223225-2001_gorra-negra-hummel-real-betis-balompie-logo_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/223225-2001_gorra-hummel-real-betis-balompie-logo-color-negro_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f3cc0af7cf8bf1bac29ec54ab506e9d036127846-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/77e99a0c1c581b76a4f336842bc753c2b5b8dfbc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d53b91cfe238cba386ba1be3ee978182db867a3-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/5/1511438_zapatillas-futbol-sala-color-azul-munich-g3-kid_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/5/1511438_zapatillas-futbol-sala-color-azul-munich-g3-kid_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0ccaf2501da5bd7f75c6175195182b14f9815ab7-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0ccaf2501da5bd7f75c6175195182b14f9815ab7-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/5/1511438_zapatillas-de-futbol-sala-azules-munich-g3-kid_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/5/1511438_botas-futbol-sala-munich-g3-kid-color-azul_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/5/1511438_bambas-futbol-sala-munich-g3-kid-azules_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/5/1511438_tenis-futbol-sala-color-azul-munich-g3-kid_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6535d59e8979f0bec76fcedc353cecdac614a1d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/651f0192078ee6db54364a606cfe298c61e225e6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b5b40e2f5b733cbdf6617bb9fecbb6c1d3325243-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e4a1a893b68674b8b802720fc806b058e94439e7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/5/1511438_zapatillas-futbol-sala-color-azul-munich-g3-kid_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/5/1511438_zapatillas-de-futbol-sala-azules-munich-g3-kid_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/5/1511438_botas-futbol-sala-munich-g3-kid-color-azul_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/5/1511438_bambas-futbol-sala-munich-g3-kid-azules_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/5/1511438_tenis-futbol-sala-color-azul-munich-g3-kid_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0ccaf2501da5bd7f75c6175195182b14f9815ab7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6535d59e8979f0bec76fcedc353cecdac614a1d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/651f0192078ee6db54364a606cfe298c61e225e6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b5b40e2f5b733cbdf6617bb9fecbb6c1d3325243-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e4a1a893b68674b8b802720fc806b058e94439e7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

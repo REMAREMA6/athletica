@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232211-7431_camiseta-color-blanco-y-azul-hummel-celta-de-vigo-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232211-7431_camiseta-color-blanco-y-azul-hummel-celta-de-vigo-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/67137754c9807460765dcc950ff9b1bdb9e3260b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/67137754c9807460765dcc950ff9b1bdb9e3260b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232211-7431_camiseta-blanca--azul-claro-hummel-celta-de-vigo-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232211-7431_camiseta-hummel-celta-de-vigo-pre-match-blanca--azul-claro_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232211-7431_camiseta-hummel-celta-de-vigo-pre-match-color-blanco-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f8dc604236fd9e08cb53d40b8696ac6f6bbc4f59-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/507ce2762f6897e553ff3a9500f6a57f9067eb70-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b64a6ca38c8c289bd6cdb4b51280c9e90b732100-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232211-7431_camiseta-color-blanco-y-azul-hummel-celta-de-vigo-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232211-7431_camiseta-blanca--azul-claro-hummel-celta-de-vigo-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232211-7431_camiseta-hummel-celta-de-vigo-pre-match-blanca--azul-claro_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232211-7431_camiseta-hummel-celta-de-vigo-pre-match-color-blanco-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67137754c9807460765dcc950ff9b1bdb9e3260b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f8dc604236fd9e08cb53d40b8696ac6f6bbc4f59-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/507ce2762f6897e553ff3a9500f6a57f9067eb70-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b64a6ca38c8c289bd6cdb4b51280c9e90b732100-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

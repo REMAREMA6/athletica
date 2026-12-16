@@ -39,24 +39,24 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227047-4333_camiseta-color-rojo-hummel-eibar-2024-2025_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227047-4333_camiseta-color-rojo-hummel-eibar-2024-2025_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c33b0823d75cab5c1be5208799116e176344c96f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c33b0823d75cab5c1be5208799116e176344c96f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227047-4333_camiseta-granate-hummel-eibar-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227047-4333_camiseta-hummel-eibar-2024-2025-color-rojo-y-azul_3_detalle-de-cuello-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227047-4333_camiseta-color-rojo-y-azul-hummel-eibar-2024-2025_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227047-4333_camiseta-granate--azul-hummel-eibar-2024-2025_6_detalle-parche-la-liga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227047-4333_camiseta-hummel-eibar-2024-2025-color-rojo-y-azul_7_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227047-4333_camiseta-hummel-eibar-2024-2025-granate--azul_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32f4c2b7e1746c3a21931b2d46bc532615c72331-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/230342fa5a7cf4961f8facb61bc0df4c2ec718c3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a41ac1c1a95ec45e7b224f6fd546f7a8df680af8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea1f4d28f0ab54a7cc49b6258489bc6002ca8e74-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4b993e6610205ca3e727dfb61bd8abffd16eb792-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6c031727537d7fec3530deb3e7c391e41267c8a0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227047-4333_camiseta-color-rojo-hummel-eibar-2024-2025_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227047-4333_camiseta-granate-hummel-eibar-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227047-4333_camiseta-hummel-eibar-2024-2025-color-rojo-y-azul_3_detalle-de-cuello-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227047-4333_camiseta-color-rojo-y-azul-hummel-eibar-2024-2025_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227047-4333_camiseta-granate--azul-hummel-eibar-2024-2025_6_detalle-parche-la-liga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227047-4333_camiseta-hummel-eibar-2024-2025-color-rojo-y-azul_7_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/227047-4333_camiseta-hummel-eibar-2024-2025-granate--azul_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c33b0823d75cab5c1be5208799116e176344c96f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32f4c2b7e1746c3a21931b2d46bc532615c72331-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/230342fa5a7cf4961f8facb61bc0df4c2ec718c3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a41ac1c1a95ec45e7b224f6fd546f7a8df680af8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea1f4d28f0ab54a7cc49b6258489bc6002ca8e74-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4b993e6610205ca3e727dfb61bd8abffd16eb792-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6c031727537d7fec3530deb3e7c391e41267c8a0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232054-7850_pantalon-corto-color-verde-hummel-celta-de-vigo-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232054-7850_pantalon-corto-color-verde-hummel-celta-de-vigo-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a0fb660370ac31fe7fb963413bb5527492501057-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a0fb660370ac31fe7fb963413bb5527492501057-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232054-7850_pantalon-corto-hummel-celta-de-vigo-entrenamiento-color-verde_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232054-7850_short-hummel-celta-de-vigo-entrenamiento-verde-oliva_4_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232054-7850_pantalon-corto-color-verde-hummel-celta-de-vigo-entrenamiento_5_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232054-7850_short-verde-oliva-hummel-celta-de-vigo-entrenamiento_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/28760463a81f3e28c505fc7f43295bd0949f1a1a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d4abd26e5a74ca5437fdfa7c04ee700210e1f45-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/94e7d3b0d16c44c9c6b9e3236283258ea10ff8be-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1669e528405b561216e9409818455e3a1d70e98-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232054-7850_pantalon-corto-color-verde-hummel-celta-de-vigo-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232054-7850_pantalon-corto-hummel-celta-de-vigo-entrenamiento-color-verde_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232054-7850_short-hummel-celta-de-vigo-entrenamiento-verde-oliva_4_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232054-7850_pantalon-corto-color-verde-hummel-celta-de-vigo-entrenamiento_5_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232054-7850_short-verde-oliva-hummel-celta-de-vigo-entrenamiento_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a0fb660370ac31fe7fb963413bb5527492501057-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/28760463a81f3e28c505fc7f43295bd0949f1a1a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d4abd26e5a74ca5437fdfa7c04ee700210e1f45-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/94e7d3b0d16c44c9c6b9e3236283258ea10ff8be-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1669e528405b561216e9409818455e3a1d70e98-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

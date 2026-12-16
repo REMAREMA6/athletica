@@ -40,26 +40,26 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109201-01_zapatillas-futbol-sala-color-marron-puma-future-9-play-it-velcro-jr_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109201-01_zapatillas-futbol-sala-color-marron-puma-future-9-play-it-velcro-jr_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4057095e9eff1991efd71a2f71da61c151b400a8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4057095e9eff1991efd71a2f71da61c151b400a8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109201-01_zapatillas-de-futbol-sala-beige-puma-future-9-play-it-velcro-jr_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109201-01_botas-futbol-sala-puma-future-9-play-it-velcro-jr-color-marron_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109201-01_bambas-futbol-sala-puma-future-9-play-it-velcro-jr-beige_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109201-01_tenis-futbol-sala-color-marron-puma-future-9-play-it-velcro-jr_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109201-01_zapatillas-futbol-sala-beige-puma-future-9-play-it-velcro-jr_6_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109201-01_zapatillas-de-futbol-sala-puma-future-9-play-it-velcro-jr-color-marron_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109201-01_botas-futbol-sala-puma-future-9-play-it-velcro-jr-beige_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5ae6917c6485ce380059fe0a4f42227dba331ba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8bd599b9963f85c7086252d2a4722ed921fb604c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3684d822789af0f99113a93d04e98d1f03a72b8f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b8a0463e5499d1557ea3ed402834997d1979088-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce764030e2d6742ca7b6e95eff8aab75463c0bbc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4d3b81f1c745e8edc0f74f8ae4de045a904a66d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0316e98532f39b871ec6212e3ef8d2dd21d23dc4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109201-01_zapatillas-futbol-sala-color-marron-puma-future-9-play-it-velcro-jr_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109201-01_zapatillas-de-futbol-sala-beige-puma-future-9-play-it-velcro-jr_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109201-01_botas-futbol-sala-puma-future-9-play-it-velcro-jr-color-marron_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109201-01_bambas-futbol-sala-puma-future-9-play-it-velcro-jr-beige_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109201-01_tenis-futbol-sala-color-marron-puma-future-9-play-it-velcro-jr_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109201-01_zapatillas-futbol-sala-beige-puma-future-9-play-it-velcro-jr_6_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109201-01_zapatillas-de-futbol-sala-puma-future-9-play-it-velcro-jr-color-marron_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109201-01_botas-futbol-sala-puma-future-9-play-it-velcro-jr-beige_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4057095e9eff1991efd71a2f71da61c151b400a8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5ae6917c6485ce380059fe0a4f42227dba331ba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8bd599b9963f85c7086252d2a4722ed921fb604c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3684d822789af0f99113a93d04e98d1f03a72b8f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b8a0463e5499d1557ea3ed402834997d1979088-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce764030e2d6742ca7b6e95eff8aab75463c0bbc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4d3b81f1c745e8edc0f74f8ae4de045a904a66d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0316e98532f39b871ec6212e3ef8d2dd21d23dc4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

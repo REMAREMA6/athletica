@@ -34,18 +34,18 @@
   "traction": "SG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150407_botas-de-futbol-color-negro-munich-mundial-sg_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150407_botas-de-futbol-color-negro-munich-mundial-sg_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d69fad87288137bf0390e94821475a929b9dcbf2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d69fad87288137bf0390e94821475a929b9dcbf2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150407_botas-de-futbol-aluminio-negras-munich-mundial-sg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150407_zapatillas-futbol-color-negro-munich-mundial-sg_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150407_botas-de-futbol-aluminio-munich-mundial-sg-color-negro_7_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/90bfef79a1de08dd42c884434b2d06c279ea7ee3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f354ae22373cd48fe03c8d3d00673ea0be97a1da-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d257c9d3b8b35f2ce4a138caf92f6bc39f2f0f1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150407_botas-de-futbol-color-negro-munich-mundial-sg_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150407_botas-de-futbol-aluminio-negras-munich-mundial-sg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150407_zapatillas-futbol-color-negro-munich-mundial-sg_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150407_botas-de-futbol-aluminio-munich-mundial-sg-color-negro_7_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d69fad87288137bf0390e94821475a929b9dcbf2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/90bfef79a1de08dd42c884434b2d06c279ea7ee3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f354ae22373cd48fe03c8d3d00673ea0be97a1da-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d257c9d3b8b35f2ce4a138caf92f6bc39f2f0f1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

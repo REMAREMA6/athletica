@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/0/20260R-BK_mallas-largas-color-negro-mc-david-portero-acolchadas-3-4-_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/0/20260R-BK_mallas-largas-color-negro-mc-david-portero-acolchadas-3-4-_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5f0e197eecd9b5f659dfa8dc195c733acf8cd89c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5f0e197eecd9b5f659dfa8dc195c733acf8cd89c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/0/20260R-BK_pantalon-pirata-color-negro-mc-david-portero-acolchadas-3-4-_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/0/20260R-BK_mallas-largas-color-negro-mc-david-portero-acolchadas-3-4-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/0/20260R-BK_mallas-largas-color-negro-mc-david-portero-acolchadas-3-4-_3_detalle-protecciones.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/0/20260R-BK_pirata-negro-mc-david-portero-acolchadas-3-4-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/0/20260R-BK_mallas-largas-color-negro-mc-david-portero-acolchadas-3-4-_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f0e197eecd9b5f659dfa8dc195c733acf8cd89c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/308e04f012ec2cf26268f1b2b6e33fd993bf0cc5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4e5b240adcaca9eb4e140ad88c08df2470cc442d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/308e04f012ec2cf26268f1b2b6e33fd993bf0cc5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/919954aff85a1d9da598306fb02c698c062c7a50-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/0/20260R-BK_mallas-largas-color-negro-mc-david-portero-acolchadas-3-4-_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/0/20260R-BK_pantalon-pirata-color-negro-mc-david-portero-acolchadas-3-4-_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/0/20260R-BK_mallas-largas-color-negro-mc-david-portero-acolchadas-3-4-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/0/20260R-BK_mallas-largas-color-negro-mc-david-portero-acolchadas-3-4-_3_detalle-protecciones.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/0/20260R-BK_pirata-negro-mc-david-portero-acolchadas-3-4-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/0/20260R-BK_mallas-largas-color-negro-mc-david-portero-acolchadas-3-4-_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f0e197eecd9b5f659dfa8dc195c733acf8cd89c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f0e197eecd9b5f659dfa8dc195c733acf8cd89c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/308e04f012ec2cf26268f1b2b6e33fd993bf0cc5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4e5b240adcaca9eb4e140ad88c08df2470cc442d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/308e04f012ec2cf26268f1b2b6e33fd993bf0cc5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/919954aff85a1d9da598306fb02c698c062c7a50-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

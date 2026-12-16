@@ -40,26 +40,26 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109166-01_zapatillas-futbol-sala-color-blanco-y-rojo-puma-ultra-7-play-it-jr_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109166-01_zapatillas-futbol-sala-color-blanco-y-rojo-puma-ultra-7-play-it-jr_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/11390f8d98daf12e55ee1f665ea748335af6fa88-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/11390f8d98daf12e55ee1f665ea748335af6fa88-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109166-01_zapatillas-de-futbol-sala-blancas--rojas-puma-ultra-7-play-it-jr_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109166-01_botas-futbol-sala-puma-ultra-7-play-it-jr-color-blanco-y-rojo_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109166-01_bambas-futbol-sala-puma-ultra-7-play-it-jr-blancas--rojas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109166-01_tenis-futbol-sala-color-blanco-y-rojo-puma-ultra-7-play-it-jr_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109166-01_zapatillas-futbol-sala-blancas--rojas-puma-ultra-7-play-it-jr_6_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109166-01_zapatillas-de-futbol-sala-puma-ultra-7-play-it-jr-color-blanco-y-rojo_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109166-01_botas-futbol-sala-puma-ultra-7-play-it-jr-blancas--rojas_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/97fea649f27879b326190a5f4c4bbe899980ab33-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/045ea8f1cb0045684e9d2a75b535c3f4a4f0051e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e43e2635614582ec49c18f10e9eda52832800158-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3bcd0b968c0e3d31baa1f846b93c9980e06cdab7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ba1d4301020de42e18238e61c37c178e2f33551-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/457361c96aa7aac3c2630fa3e5fa60e61128b034-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fa68c534d96091a694836dfda491e449b2d65b03-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109166-01_zapatillas-futbol-sala-color-blanco-y-rojo-puma-ultra-7-play-it-jr_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109166-01_zapatillas-de-futbol-sala-blancas--rojas-puma-ultra-7-play-it-jr_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109166-01_botas-futbol-sala-puma-ultra-7-play-it-jr-color-blanco-y-rojo_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109166-01_bambas-futbol-sala-puma-ultra-7-play-it-jr-blancas--rojas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109166-01_tenis-futbol-sala-color-blanco-y-rojo-puma-ultra-7-play-it-jr_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109166-01_zapatillas-futbol-sala-blancas--rojas-puma-ultra-7-play-it-jr_6_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109166-01_zapatillas-de-futbol-sala-puma-ultra-7-play-it-jr-color-blanco-y-rojo_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109166-01_botas-futbol-sala-puma-ultra-7-play-it-jr-blancas--rojas_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/11390f8d98daf12e55ee1f665ea748335af6fa88-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/97fea649f27879b326190a5f4c4bbe899980ab33-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/045ea8f1cb0045684e9d2a75b535c3f4a4f0051e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e43e2635614582ec49c18f10e9eda52832800158-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3bcd0b968c0e3d31baa1f846b93c9980e06cdab7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ba1d4301020de42e18238e61c37c178e2f33551-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/457361c96aa7aac3c2630fa3e5fa60e61128b034-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fa68c534d96091a694836dfda491e449b2d65b03-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

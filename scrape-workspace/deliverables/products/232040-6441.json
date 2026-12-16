@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232040-6441_camiseta-color-verde-hummel-celta-de-vigo-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232040-6441_camiseta-color-verde-hummel-celta-de-vigo-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c17e6bbaf6ad91002742c7021a9a6da2da174339-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c17e6bbaf6ad91002742c7021a9a6da2da174339-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232040-6441_camiseta-hummel-celta-de-vigo-entrenamiento-color-verde_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232040-6441_camiseta-hummel-celta-de-vigo-entrenamiento-verde-oliva_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232040-6441_camiseta-verde-oliva-hummel-celta-de-vigo-entrenamiento_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba14efaa68390cfd4573ef286188ceec2bcf2546-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4de75321b8a28ed92400141f9e7c83ef812f2b52-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6bcbacb7196120c89bbb6c75ce9bb4d97de860d9-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232040-6441_camiseta-color-verde-hummel-celta-de-vigo-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232040-6441_camiseta-hummel-celta-de-vigo-entrenamiento-color-verde_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232040-6441_camiseta-hummel-celta-de-vigo-entrenamiento-verde-oliva_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232040-6441_camiseta-verde-oliva-hummel-celta-de-vigo-entrenamiento_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c17e6bbaf6ad91002742c7021a9a6da2da174339-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba14efaa68390cfd4573ef286188ceec2bcf2546-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4de75321b8a28ed92400141f9e7c83ef812f2b52-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6bcbacb7196120c89bbb6c75ce9bb4d97de860d9-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

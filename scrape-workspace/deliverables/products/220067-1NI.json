@@ -34,22 +34,22 @@
   "traction": "FG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/220067-1NI_botas-de-futbol-color-negro-lotto-stadio-200-3-fg-50_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/220067-1NI_botas-de-futbol-color-negro-lotto-stadio-200-3-fg-50_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2751d9cb1862d097a7f531682f372565c5ffdce6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2751d9cb1862d097a7f531682f372565c5ffdce6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/220067-1NI_botas-de-futbol-con-tacos-negras--verdes-lotto-stadio-200-3-fg-50_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/220067-1NI_botas-futbol-lotto-stadio-200-3-fg-50-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/220067-1NI_botas-de-futbol-tacos-lotto-stadio-200-3-fg-50-negras--verdes_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/220067-1NI_zapatillas-futbol-color-negro-lotto-stadio-200-3-fg-50_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/220067-1NI_botas-de-futbol-con-tacos-lotto-stadio-200-3-fg-50-color-negro_7_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/512838407da997874d20b8f72d70da0f2cc5f786-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1533677c764d3618b75e0de2074660aabc4ee7e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8cb209a7fad288a1462691344b497d742ae6e133-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b17bad07d23790edef43756cd3e27ca37c3c453d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48501249dff76dc66b7d86e8640c5956c2546cd0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/220067-1NI_botas-de-futbol-color-negro-lotto-stadio-200-3-fg-50_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/220067-1NI_botas-de-futbol-con-tacos-negras--verdes-lotto-stadio-200-3-fg-50_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/220067-1NI_botas-futbol-lotto-stadio-200-3-fg-50-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/220067-1NI_botas-de-futbol-tacos-lotto-stadio-200-3-fg-50-negras--verdes_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/220067-1NI_zapatillas-futbol-color-negro-lotto-stadio-200-3-fg-50_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/2/220067-1NI_botas-de-futbol-con-tacos-lotto-stadio-200-3-fg-50-color-negro_7_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2751d9cb1862d097a7f531682f372565c5ffdce6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/512838407da997874d20b8f72d70da0f2cc5f786-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1533677c764d3618b75e0de2074660aabc4ee7e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8cb209a7fad288a1462691344b497d742ae6e133-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b17bad07d23790edef43756cd3e27ca37c3c453d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48501249dff76dc66b7d86e8640c5956c2546cd0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

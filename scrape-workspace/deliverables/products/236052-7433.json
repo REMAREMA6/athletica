@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/236052-7433_camiseta-color-azul-y-blanco-hummel-malaga-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/236052-7433_camiseta-color-azul-y-blanco-hummel-malaga-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/aecd695fa6eb8390238253892639133700b93852-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/aecd695fa6eb8390238253892639133700b93852-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/236052-7433_camiseta-azul-claro--blanca-hummel-malaga-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/236052-7433_camiseta-hummel-malaga-26-27-color-azul-y-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/236052-7433_camiseta-hummel-malaga-26-27-azul-claro--blanca_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/236052-7433_camiseta-color-azul-y-blanco-hummel-malaga-26-27_5_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/236052-7433_camiseta-azul-claro--blanca-hummel-malaga-26-27_6_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eaa721898c6f108742bb40ff36d0915331a44ee7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86b9c2365007cc2c222f5d852d32d67d14d3a51d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/200a49507172121af49f9807eaf097a336ea34e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ec29c20869666531e9457393bbf5ecaabeaf6e7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d8d34ff692e2b7bd1b0f24ef8efa1e1e8c4b4d6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/236052-7433_camiseta-color-azul-y-blanco-hummel-malaga-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/236052-7433_camiseta-azul-claro--blanca-hummel-malaga-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/236052-7433_camiseta-hummel-malaga-26-27-color-azul-y-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/236052-7433_camiseta-hummel-malaga-26-27-azul-claro--blanca_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/236052-7433_camiseta-color-azul-y-blanco-hummel-malaga-26-27_5_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/236052-7433_camiseta-azul-claro--blanca-hummel-malaga-26-27_6_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aecd695fa6eb8390238253892639133700b93852-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eaa721898c6f108742bb40ff36d0915331a44ee7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86b9c2365007cc2c222f5d852d32d67d14d3a51d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/200a49507172121af49f9807eaf097a336ea34e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ec29c20869666531e9457393bbf5ecaabeaf6e7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d8d34ff692e2b7bd1b0f24ef8efa1e1e8c4b4d6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

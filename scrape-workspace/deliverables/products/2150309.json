@@ -34,18 +34,18 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150309_imagen-de-las-botas-de-futbol-munich-mundial-u25-ag-negro-amarillo_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150309_imagen-de-las-botas-de-futbol-munich-mundial-u25-ag-negro-amarillo_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1ff50b8e8bc582268f5d6c1ce0d39c5a00dc5207-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1ff50b8e8bc582268f5d6c1ce0d39c5a00dc5207-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150309_imagen-de-las-botas-de-futbol-munich-mundial-u25-ag-negro-amarillo_2_suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150309_imagen-de-las-botas-de-futbol-munich-mundial-u25-ag-negro-amarillo_5_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150309_imagen-de-las-botas-de-futbol-munich-mundial-u25-ag-negro-amarillo_6_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86eb35727e00115ef13d05ee2ef463be457b2225-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0aeca421856935f35732dcaf5961b9956f0ee78c-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/921161b5538d5d24ed00c14013f185f0d1d056c7-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150309_imagen-de-las-botas-de-futbol-munich-mundial-u25-ag-negro-amarillo_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150309_imagen-de-las-botas-de-futbol-munich-mundial-u25-ag-negro-amarillo_2_suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150309_imagen-de-las-botas-de-futbol-munich-mundial-u25-ag-negro-amarillo_5_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/1/2150309_imagen-de-las-botas-de-futbol-munich-mundial-u25-ag-negro-amarillo_6_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1ff50b8e8bc582268f5d6c1ce0d39c5a00dc5207-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86eb35727e00115ef13d05ee2ef463be457b2225-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0aeca421856935f35732dcaf5961b9956f0ee78c-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/921161b5538d5d24ed00c14013f185f0d1d056c7-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

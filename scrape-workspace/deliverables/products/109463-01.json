@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109463-01_chanclas-color-rojo-puma-portugal-leadcat-2-0_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109463-01_chanclas-color-rojo-puma-portugal-leadcat-2-0_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b0b39e7b625fcc1ae58e31aa4209f0012c8c58a0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b0b39e7b625fcc1ae58e31aa4209f0012c8c58a0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109463-01_sandalias-ducha-rojas-puma-portugal-leadcat-2-0_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109463-01_chancletas-puma-portugal-leadcat-2-0-color-rojo_3_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109463-01_chanclas-puma-portugal-leadcat-2-0-rojas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109463-01_sandalias-ducha-color-rojo-puma-portugal-leadcat-2-0_5_detalle-talon.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/52decb07a4527a90155b0a95ddb0204ffbe00954-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2f408d683f954cce08897c69202b635ea277140-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/52c8a744b9f73e5593cb8cbfc62346859994ff03-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/589dd2ef232724ab7e0c0df024bdb72350f94874-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109463-01_chanclas-color-rojo-puma-portugal-leadcat-2-0_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109463-01_sandalias-ducha-rojas-puma-portugal-leadcat-2-0_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109463-01_chancletas-puma-portugal-leadcat-2-0-color-rojo_3_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109463-01_chanclas-puma-portugal-leadcat-2-0-rojas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109463-01_sandalias-ducha-color-rojo-puma-portugal-leadcat-2-0_5_detalle-talon.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b0b39e7b625fcc1ae58e31aa4209f0012c8c58a0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/52decb07a4527a90155b0a95ddb0204ffbe00954-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2f408d683f954cce08897c69202b635ea277140-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/52c8a744b9f73e5593cb8cbfc62346859994ff03-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/589dd2ef232724ab7e0c0df024bdb72350f94874-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

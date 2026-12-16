@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231435-7666_camiseta-color-azul-hummel-2a-celta-de-vigo-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231435-7666_camiseta-color-azul-hummel-2a-celta-de-vigo-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9e39fccda6695161900f98b80bdf6bf521cce524-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9e39fccda6695161900f98b80bdf6bf521cce524-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231435-7666_camiseta-azul-hummel-2a-celta-de-vigo-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231435-7666_camiseta-hummel-2a-celta-de-vigo-25-26-azul-marino_4_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231435-7666_camiseta-color-azul-hummel-2a-celta-de-vigo-25-26_5_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231435-7666_camiseta-azul-marino-hummel-2a-celta-de-vigo-25-26_6_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231435-7666_camiseta-hummel-2a-celta-de-vigo-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e34f756c84d8153626a5eab53795ebd5c5cdede-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc68926ca91da63bbf12ff79d5374fed15f4b5a5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1c0dbd18421a7797e0346db3f2423c28c404d83f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/44d8cba9279e55d39c1e188d0903a99547737bf1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67e677b14b289dde4bdd7c358d68d0cad4e9b6ea-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231435-7666_camiseta-color-azul-hummel-2a-celta-de-vigo-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231435-7666_camiseta-azul-hummel-2a-celta-de-vigo-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231435-7666_camiseta-hummel-2a-celta-de-vigo-25-26-azul-marino_4_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231435-7666_camiseta-color-azul-hummel-2a-celta-de-vigo-25-26_5_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231435-7666_camiseta-azul-marino-hummel-2a-celta-de-vigo-25-26_6_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/231435-7666_camiseta-hummel-2a-celta-de-vigo-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e39fccda6695161900f98b80bdf6bf521cce524-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e34f756c84d8153626a5eab53795ebd5c5cdede-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc68926ca91da63bbf12ff79d5374fed15f4b5a5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1c0dbd18421a7797e0346db3f2423c28c404d83f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/44d8cba9279e55d39c1e188d0903a99547737bf1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67e677b14b289dde4bdd7c358d68d0cad4e9b6ea-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

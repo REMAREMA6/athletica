@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232085-1289_chaqueta-invierno-color-gris-hummel-betis-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232085-1289_chaqueta-invierno-color-gris-hummel-betis-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/195e44e71ef9d63303b0c11be37f270a670d55ac-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/195e44e71ef9d63303b0c11be37f270a670d55ac-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232085-1289_abrigo-gris-hummel-betis-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232085-1289_chaqueta-invierno-hummel-betis-entrenamiento-color-gris_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232085-1289_chaqueton-hummel-betis-entrenamiento-gris_4_detalle-manga-y-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232085-1289_abrigo-color-gris-hummel-betis-entrenamiento_5_detalle-interior.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d26225c95a9ec2f9d97be5fb025577b1073a269d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/deb70b4f552a5edb069166f3510f4e9cab54b655-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2b133112b8cda4fbe7b96cf61f4363bbc0b8aef3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81725d9313ed6619c48bcdd216fd44c3e2cee4a2-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232085-1289_chaqueta-invierno-color-gris-hummel-betis-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232085-1289_abrigo-gris-hummel-betis-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232085-1289_chaqueta-invierno-hummel-betis-entrenamiento-color-gris_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232085-1289_chaqueton-hummel-betis-entrenamiento-gris_4_detalle-manga-y-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232085-1289_abrigo-color-gris-hummel-betis-entrenamiento_5_detalle-interior.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/195e44e71ef9d63303b0c11be37f270a670d55ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d26225c95a9ec2f9d97be5fb025577b1073a269d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/deb70b4f552a5edb069166f3510f4e9cab54b655-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2b133112b8cda4fbe7b96cf61f4363bbc0b8aef3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81725d9313ed6619c48bcdd216fd44c3e2cee4a2-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

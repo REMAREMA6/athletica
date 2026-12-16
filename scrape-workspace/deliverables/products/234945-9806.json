@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/234945-9806_camiseta-color-marron-hummel-celta-de-vigo-travel_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/234945-9806_camiseta-color-marron-hummel-celta-de-vigo-travel_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a6d67f97cde5c75a1f6794b1c159310cc3338f48-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a6d67f97cde5c75a1f6794b1c159310cc3338f48-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/234945-9806_camiseta-beige-hummel-celta-de-vigo-travel_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/234945-9806_camiseta-hummel-celta-de-vigo-travel-color-marron_3_detalle-cuello-pecho-escudo-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73cc3ecf340f7bb5b860406714ac345c10c08208-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2e565c5f3180d43bb4857a1611a2a8d12c1cc80b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/234945-9806_camiseta-color-marron-hummel-celta-de-vigo-travel_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/234945-9806_camiseta-beige-hummel-celta-de-vigo-travel_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/234945-9806_camiseta-hummel-celta-de-vigo-travel-color-marron_3_detalle-cuello-pecho-escudo-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a6d67f97cde5c75a1f6794b1c159310cc3338f48-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73cc3ecf340f7bb5b860406714ac345c10c08208-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2e565c5f3180d43bb4857a1611a2a8d12c1cc80b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

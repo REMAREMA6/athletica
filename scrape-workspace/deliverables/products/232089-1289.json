@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232089-1289_pantalon-corto-color-gris-hummel-betis-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232089-1289_pantalon-corto-color-gris-hummel-betis-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d56d8cb292c04e809119b7e7fa8e61447b2705ea-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d56d8cb292c04e809119b7e7fa8e61447b2705ea-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232089-1289_short-gris-hummel-betis-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232089-1289_pantalon-corto-hummel-betis-entrenamiento-color-gris_3_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8f97726bd53380efe0d7d6bf3f9fe3cdf410ff73-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c1b1aceceeafb5b911f1cd1db4d84f6fcef220f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232089-1289_pantalon-corto-color-gris-hummel-betis-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232089-1289_short-gris-hummel-betis-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/232089-1289_pantalon-corto-hummel-betis-entrenamiento-color-gris_3_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d56d8cb292c04e809119b7e7fa8e61447b2705ea-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8f97726bd53380efe0d7d6bf3f9fe3cdf410ff73-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c1b1aceceeafb5b911f1cd1db4d84f6fcef220f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

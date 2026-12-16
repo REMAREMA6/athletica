@@ -40,26 +40,26 @@
   "traction": "FG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109372-01_botas-de-futbol-color-blanco-y-purpura-puma-ultra-nitro-7-ultimate-ll-hyper-rush-fg_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109372-01_botas-de-futbol-color-blanco-y-purpura-puma-ultra-nitro-7-ultimate-ll-hyper-rush-fg_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/840f040325b791729af695b28be028d2b079aa29-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/840f040325b791729af695b28be028d2b079aa29-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109372-01_botas-de-futbol-con-tacos-blancas--lilas-puma-ultra-nitro-7-ultimate-ll-hyper-rush-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109372-01_botas-futbol-puma-ultra-nitro-7-ultimate-ll-hyper-rush-fg-color-blanco-y-purpura_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109372-01_botas-de-futbol-tacos-puma-ultra-nitro-7-ultimate-ll-hyper-rush-fg-blancas--lilas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109372-01_zapatillas-futbol-color-blanco-y-purpura-puma-ultra-nitro-7-ultimate-ll-hyper-rush-fg_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109372-01_botas-de-futbol-blancas--lilas-puma-ultra-nitro-7-ultimate-ll-hyper-rush-fg_6_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109372-01_botas-de-futbol-con-tacos-puma-ultra-nitro-7-ultimate-ll-hyper-rush-fg-color-blanco-y-purpura_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109372-01_botas-futbol-puma-ultra-nitro-7-ultimate-ll-hyper-rush-fg-blancas--lilas_8_frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/822c53cec4467eed2bbc8ff78f557c90c788233f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34b4f01678766629aa7ae2d91e05b686a108c6bc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/41698582528719be77757813884b5161186544d3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9396bc91167687352a85120b48422b0153920762-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f82837a42f37bdcab1aa5213c103cce4776776e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4b02eeaf8166fefeae946b78010070ab9a97a3f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a43e7528b751a72f7a75babcb14e5d30fad86a9-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109372-01_botas-de-futbol-color-blanco-y-purpura-puma-ultra-nitro-7-ultimate-ll-hyper-rush-fg_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109372-01_botas-de-futbol-con-tacos-blancas--lilas-puma-ultra-nitro-7-ultimate-ll-hyper-rush-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109372-01_botas-futbol-puma-ultra-nitro-7-ultimate-ll-hyper-rush-fg-color-blanco-y-purpura_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109372-01_botas-de-futbol-tacos-puma-ultra-nitro-7-ultimate-ll-hyper-rush-fg-blancas--lilas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109372-01_zapatillas-futbol-color-blanco-y-purpura-puma-ultra-nitro-7-ultimate-ll-hyper-rush-fg_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109372-01_botas-de-futbol-blancas--lilas-puma-ultra-nitro-7-ultimate-ll-hyper-rush-fg_6_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109372-01_botas-de-futbol-con-tacos-puma-ultra-nitro-7-ultimate-ll-hyper-rush-fg-color-blanco-y-purpura_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/109372-01_botas-futbol-puma-ultra-nitro-7-ultimate-ll-hyper-rush-fg-blancas--lilas_8_frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/840f040325b791729af695b28be028d2b079aa29-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/822c53cec4467eed2bbc8ff78f557c90c788233f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34b4f01678766629aa7ae2d91e05b686a108c6bc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/41698582528719be77757813884b5161186544d3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9396bc91167687352a85120b48422b0153920762-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f82837a42f37bdcab1aa5213c103cce4776776e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4b02eeaf8166fefeae946b78010070ab9a97a3f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a43e7528b751a72f7a75babcb14e5d30fad86a9-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

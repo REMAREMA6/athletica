@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6481-451_pantalon-largo-color-z-purpura-oscuro-nike-portugal-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6481-451_pantalon-largo-color-z-purpura-oscuro-nike-portugal-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/346ec5aaf8e67a0ee277581a872f7e138679d90e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/346ec5aaf8e67a0ee277581a872f7e138679d90e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6481-451_pantalon-chandal-azul-marino-nike-portugal-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6481-451_pantalon-chandal-nike-portugal-entrenamiento-dri-fit-strike-color-z-purpura-oscuro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6481-451_pantalon-largo-nike-portugal-entrenamiento-dri-fit-strike-azul-marino_4_detalle-bolsillo-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6481-451_pantalon-chandal-color-z-purpura-oscuro-nike-portugal-entrenamiento-dri-fit-strike_5_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86656e47c3253b99d2ae6f5093d526c155421f7e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1adf6f0e885cccc677e1c1ca69f2bff1812c1ff8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b6623828d7a83204486616ae83c1ceec65d3c72-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4f7f2f46d3dcd6664976311b484af921fcddfe21-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6481-451_pantalon-largo-color-z-purpura-oscuro-nike-portugal-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6481-451_pantalon-chandal-azul-marino-nike-portugal-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6481-451_pantalon-chandal-nike-portugal-entrenamiento-dri-fit-strike-color-z-purpura-oscuro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6481-451_pantalon-largo-nike-portugal-entrenamiento-dri-fit-strike-azul-marino_4_detalle-bolsillo-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6481-451_pantalon-chandal-color-z-purpura-oscuro-nike-portugal-entrenamiento-dri-fit-strike_5_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/346ec5aaf8e67a0ee277581a872f7e138679d90e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86656e47c3253b99d2ae6f5093d526c155421f7e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1adf6f0e885cccc677e1c1ca69f2bff1812c1ff8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b6623828d7a83204486616ae83c1ceec65d3c72-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4f7f2f46d3dcd6664976311b484af921fcddfe21-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

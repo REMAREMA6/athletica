@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH4989-410_pantalon-largo-color-z-purpura-oscuro-nike-francia-fleece_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH4989-410_pantalon-largo-color-z-purpura-oscuro-nike-francia-fleece_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9a3b3aa6837e6f204e62d6b40dc38fda1b6a3ba6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9a3b3aa6837e6f204e62d6b40dc38fda1b6a3ba6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH4989-410_pantalon-chandal-azul-marino-nike-francia-fleece_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH4989-410_pantalon-chandal-nike-francia-fleece-color-z-purpura-oscuro_3_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/23ceb5fda34d4aa57bea302759b020f9d9a3d447-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9996ca0734722600c211bffdeb14f88b9617e8c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH4989-410_pantalon-largo-color-z-purpura-oscuro-nike-francia-fleece_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH4989-410_pantalon-chandal-azul-marino-nike-francia-fleece_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH4989-410_pantalon-chandal-nike-francia-fleece-color-z-purpura-oscuro_3_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9a3b3aa6837e6f204e62d6b40dc38fda1b6a3ba6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/23ceb5fda34d4aa57bea302759b020f9d9a3d447-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9996ca0734722600c211bffdeb14f88b9617e8c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

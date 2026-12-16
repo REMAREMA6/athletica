@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH8327-010_mallas-cortas-color-negro-nike-pro-mujer-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH8327-010_mallas-cortas-color-negro-nike-pro-mujer-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b837b4ccdfabc963cb085d3bf733f8762d72a266-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b837b4ccdfabc963cb085d3bf733f8762d72a266-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH8327-010_licras-cortas-negras-nike-pro-mujer-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH8327-010_calentadores-nike-pro-mujer-dri-fit-strike-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH8327-010_mallas-cortas-nike-pro-mujer-dri-fit-strike-negras_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d2ccb4344720e6f76fa57fd4f27e6a5af71d7434-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48104047f053e9e294848081eb2eb67002d354ca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/519ebf7247b66d7636474ced2ebe82a6565ad109-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH8327-010_mallas-cortas-color-negro-nike-pro-mujer-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH8327-010_licras-cortas-negras-nike-pro-mujer-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH8327-010_calentadores-nike-pro-mujer-dri-fit-strike-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH8327-010_mallas-cortas-nike-pro-mujer-dri-fit-strike-negras_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b837b4ccdfabc963cb085d3bf733f8762d72a266-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d2ccb4344720e6f76fa57fd4f27e6a5af71d7434-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48104047f053e9e294848081eb2eb67002d354ca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/519ebf7247b66d7636474ced2ebe82a6565ad109-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

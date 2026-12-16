@@ -39,18 +39,18 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6613-100_calcetines-antideslizantes-color-blanco-nike-grip-vapor-strike-crew_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6613-100_calcetines-antideslizantes-color-blanco-nike-grip-vapor-strike-crew_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c4f2f7063a52d3bc021598e5746f52ee119a1034-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c4f2f7063a52d3bc021598e5746f52ee119a1034-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6613-100_calcetines-antideslizantes-blancos-nike-grip-vapor-strike-crew_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6613-100_calcetines-antideslizantes-nike-grip-vapor-strike-crew-color-blanco_3_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6613-100_calcetines-antideslizantes-nike-grip-vapor-strike-crew-blancos_4_detalle-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91572ccc4c02c0e8e07b4436966235204ee5d947-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8996a5c5678192d23fb27bf5a78c1089b5a42624-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db95066ba03e6466f8729d55a13655d8baf10cba-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6613-100_calcetines-antideslizantes-color-blanco-nike-grip-vapor-strike-crew_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6613-100_calcetines-antideslizantes-blancos-nike-grip-vapor-strike-crew_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6613-100_calcetines-antideslizantes-nike-grip-vapor-strike-crew-color-blanco_3_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6613-100_calcetines-antideslizantes-nike-grip-vapor-strike-crew-blancos_4_detalle-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c4f2f7063a52d3bc021598e5746f52ee119a1034-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91572ccc4c02c0e8e07b4436966235204ee5d947-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8996a5c5678192d23fb27bf5a78c1089b5a42624-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db95066ba03e6466f8729d55a13655d8baf10cba-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

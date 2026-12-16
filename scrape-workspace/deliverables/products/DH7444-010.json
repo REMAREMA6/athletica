@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH7444-010_camiseta-color-negro-nike-fc-seasonal-block_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH7444-010_camiseta-color-negro-nike-fc-seasonal-block_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f8f776b2bd1d02aed65f3502d644dc9922cc7eff-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f8f776b2bd1d02aed65f3502d644dc9922cc7eff-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH7444-010_camiseta-negra-nike-fc-seasonal-block_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH7444-010_camiseta-nike-fc-seasonal-block-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH7444-010_camiseta-nike-fc-seasonal-block-negra_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b4798faf6984d2d64c3f0edb8d4a79f101a2c3e8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8acbb968016824f2e7161af6ac0ea8925d866983-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/93469f0db1bed6e9a2e1c2ce20bcb2d58e715db3-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH7444-010_camiseta-color-negro-nike-fc-seasonal-block_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH7444-010_camiseta-negra-nike-fc-seasonal-block_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH7444-010_camiseta-nike-fc-seasonal-block-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH7444-010_camiseta-nike-fc-seasonal-block-negra_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f8f776b2bd1d02aed65f3502d644dc9922cc7eff-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b4798faf6984d2d64c3f0edb8d4a79f101a2c3e8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8acbb968016824f2e7161af6ac0ea8925d866983-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/93469f0db1bed6e9a2e1c2ce20bcb2d58e715db3-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

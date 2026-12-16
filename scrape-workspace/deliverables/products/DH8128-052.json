@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH8128-052_mallas-cortas-color-gris-nike-pro-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH8128-052_mallas-cortas-color-gris-nike-pro-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2aecfe960622271e4b0ea32810801e647539ff18-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2aecfe960622271e4b0ea32810801e647539ff18-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH8128-052_licras-cortas-grises-nike-pro-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH8128-052_mallas-cortas-nike-pro-dri-fit-strike-grises_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1bd4bf6f92ccf2612540a078af91aacfc47e758-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32a355b76be89ca15eeace095f56145c3d375e0f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH8128-052_mallas-cortas-color-gris-nike-pro-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH8128-052_licras-cortas-grises-nike-pro-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH8128-052_mallas-cortas-nike-pro-dri-fit-strike-grises_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2aecfe960622271e4b0ea32810801e647539ff18-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1bd4bf6f92ccf2612540a078af91aacfc47e758-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32a355b76be89ca15eeace095f56145c3d375e0f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

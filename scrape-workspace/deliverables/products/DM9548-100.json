@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/M/DM9548-100_camiseta-color-blanco-nike-francia-dri-fit-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/M/DM9548-100_camiseta-color-blanco-nike-francia-dri-fit-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2f2470163fe6e54c80e310efbf284cc56b9bd048-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2f2470163fe6e54c80e310efbf284cc56b9bd048-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/M/DM9548-100_camiseta-blanca-nike-francia-dri-fit-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/M/DM9548-100_camiseta-nike-francia-dri-fit-pre-match-color-blanco_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7c99a8561166be7a3a8f0fd7103f37965514260c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/15f119f37c1177f37b97893eb521a9be7a3dd3d5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/M/DM9548-100_camiseta-color-blanco-nike-francia-dri-fit-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/M/DM9548-100_camiseta-blanca-nike-francia-dri-fit-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/M/DM9548-100_camiseta-nike-francia-dri-fit-pre-match-color-blanco_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f2470163fe6e54c80e310efbf284cc56b9bd048-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7c99a8561166be7a3a8f0fd7103f37965514260c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/15f119f37c1177f37b97893eb521a9be7a3dd3d5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

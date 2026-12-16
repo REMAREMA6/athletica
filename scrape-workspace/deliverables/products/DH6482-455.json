@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6482-455_pantalon-largo-color-azul-nike-holanda-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6482-455_pantalon-largo-color-azul-nike-holanda-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b30c1e5dee624ea56d92298b0f078f31ecc8d8ed-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b30c1e5dee624ea56d92298b0f078f31ecc8d8ed-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6482-455_pantalon-chandal-azul-nike-holanda-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6482-455_pantalon-chandal-nike-holanda-entrenamiento-dri-fit-strike-color-azul_3_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/31fae8ad5e94f525114d1c8a4797f4d0f91806ee-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/58a0e6f918870c190d40afe2e4da49cac31cf708-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6482-455_pantalon-largo-color-azul-nike-holanda-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6482-455_pantalon-chandal-azul-nike-holanda-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/H/DH6482-455_pantalon-chandal-nike-holanda-entrenamiento-dri-fit-strike-color-azul_3_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b30c1e5dee624ea56d92298b0f078f31ecc8d8ed-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/31fae8ad5e94f525114d1c8a4797f4d0f91806ee-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/58a0e6f918870c190d40afe2e4da49cac31cf708-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

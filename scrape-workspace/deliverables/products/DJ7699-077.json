@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/J/DJ7699-077_pantalon-corto-color-gris-nike-2a-psg-2022-2023-dri-fit-adv-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/J/DJ7699-077_pantalon-corto-color-gris-nike-2a-psg-2022-2023-dri-fit-adv-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1f09d9f81ee70deb7cca036f5c6b92f0cd328afd-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1f09d9f81ee70deb7cca036f5c6b92f0cd328afd-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/J/DJ7699-077_short-gris-nike-2a-psg-2022-2023-dri-fit-adv-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/J/DJ7699-077_pantalon-corto-nike-2a-psg-2022-2023-dri-fit-adv-match-color-gris_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/J/DJ7699-077_short-nike-2a-psg-2022-2023-dri-fit-adv-match-gris_4_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/83201c30082b5feb42ceb94f07debdf978374d8c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/59ced4ae1475e36e128429c7dfe0c28ed8ae9b09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce001ab21abea930a1d9b957aebc273a3191c7da-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/J/DJ7699-077_pantalon-corto-color-gris-nike-2a-psg-2022-2023-dri-fit-adv-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/J/DJ7699-077_short-gris-nike-2a-psg-2022-2023-dri-fit-adv-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/J/DJ7699-077_pantalon-corto-nike-2a-psg-2022-2023-dri-fit-adv-match-color-gris_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/J/DJ7699-077_short-nike-2a-psg-2022-2023-dri-fit-adv-match-gris_4_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1f09d9f81ee70deb7cca036f5c6b92f0cd328afd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/83201c30082b5feb42ceb94f07debdf978374d8c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/59ced4ae1475e36e128429c7dfe0c28ed8ae9b09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce001ab21abea930a1d9b957aebc273a3191c7da-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

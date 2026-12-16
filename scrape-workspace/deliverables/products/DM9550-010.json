@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/M/DM9550-010_camiseta-color-negro-nike-holanda-dri-fit-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/M/DM9550-010_camiseta-color-negro-nike-holanda-dri-fit-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/39816327a1b8108d56949a3a3eb063a89a6d3b10-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/39816327a1b8108d56949a3a3eb063a89a6d3b10-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/M/DM9550-010_camiseta-negra-nike-holanda-dri-fit-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/M/DM9550-010_camiseta-nike-holanda-dri-fit-pre-match-color-negro_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc366f4ab3f5f4c948dc676cd54e8e58126dd7cf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bb00839ccf59d1890a10e6a8b7df83fa5189b7b3-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/M/DM9550-010_camiseta-color-negro-nike-holanda-dri-fit-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/M/DM9550-010_camiseta-negra-nike-holanda-dri-fit-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/M/DM9550-010_camiseta-nike-holanda-dri-fit-pre-match-color-negro_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/39816327a1b8108d56949a3a3eb063a89a6d3b10-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc366f4ab3f5f4c948dc676cd54e8e58126dd7cf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bb00839ccf59d1890a10e6a8b7df83fa5189b7b3-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

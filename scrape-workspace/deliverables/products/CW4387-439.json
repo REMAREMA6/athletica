@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4387-439_pantalon-largo-color-azul-nike-francia-mujer-entrenamiento-dri-fit-academy-pro_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4387-439_pantalon-largo-color-azul-nike-francia-mujer-entrenamiento-dri-fit-academy-pro_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b08e96130a114202b692681f4ae1e2e6a7485a24-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b08e96130a114202b692681f4ae1e2e6a7485a24-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4387-439_pantalon-chandal-azul-nike-francia-mujer-entrenamiento-dri-fit-academy-pro_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4387-439_pantalon-chandal-nike-francia-mujer-entrenamiento-dri-fit-academy-pro-color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4387-439_pantalon-largo-nike-francia-mujer-entrenamiento-dri-fit-academy-pro-azul_4_detalle-bajos.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4387-439_pantalon-chandal-color-azul-nike-francia-mujer-entrenamiento-dri-fit-academy-pro_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8df1a2c076cab8c44d72de0cd20f9b10bc56e55c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f84e01a38f98a3c475ce85371ad479cdc66c5c3e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/da8fc07458be11bdeb707b72e96b0eb8e21e1101-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/44b1f030fbac9377528177eda1d5a903b38e7f28-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4387-439_pantalon-largo-color-azul-nike-francia-mujer-entrenamiento-dri-fit-academy-pro_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4387-439_pantalon-chandal-azul-nike-francia-mujer-entrenamiento-dri-fit-academy-pro_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4387-439_pantalon-chandal-nike-francia-mujer-entrenamiento-dri-fit-academy-pro-color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4387-439_pantalon-largo-nike-francia-mujer-entrenamiento-dri-fit-academy-pro-azul_4_detalle-bajos.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4387-439_pantalon-chandal-color-azul-nike-francia-mujer-entrenamiento-dri-fit-academy-pro_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b08e96130a114202b692681f4ae1e2e6a7485a24-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8df1a2c076cab8c44d72de0cd20f9b10bc56e55c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f84e01a38f98a3c475ce85371ad479cdc66c5c3e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/da8fc07458be11bdeb707b72e96b0eb8e21e1101-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/44b1f030fbac9377528177eda1d5a903b38e7f28-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

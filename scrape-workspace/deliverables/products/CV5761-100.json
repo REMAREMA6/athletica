@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV5761-100_camiseta-color-blanco-nike-2a-francia-mujer-2022-2023-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV5761-100_camiseta-color-blanco-nike-2a-francia-mujer-2022-2023-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7b60bd25241376825e947e9f76a527f494a48aec-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7b60bd25241376825e947e9f76a527f494a48aec-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV5761-100_camiseta-blanca-nike-2a-francia-mujer-2022-2023-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV5761-100_camiseta-nike-2a-francia-mujer-2022-2023-dri-fit-stadium-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV5761-100_camiseta-nike-2a-francia-mujer-2022-2023-dri-fit-stadium-blanca_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV5761-100_camiseta-blanca-nike-2a-francia-mujer-2022-2023-dri-fit-stadium_6_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d2ebfe6a6e0f733fb5896414945c65768bd78f69-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/225ea5239d8ecdacb15882a51a435017277fada8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9da588fe2888bf959874d9089ae29ebc9a6dd34a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aa72ec5eb8360d2651a0532db628578b9af77799-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV5761-100_camiseta-color-blanco-nike-2a-francia-mujer-2022-2023-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV5761-100_camiseta-blanca-nike-2a-francia-mujer-2022-2023-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV5761-100_camiseta-nike-2a-francia-mujer-2022-2023-dri-fit-stadium-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV5761-100_camiseta-nike-2a-francia-mujer-2022-2023-dri-fit-stadium-blanca_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV5761-100_camiseta-blanca-nike-2a-francia-mujer-2022-2023-dri-fit-stadium_6_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b60bd25241376825e947e9f76a527f494a48aec-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d2ebfe6a6e0f733fb5896414945c65768bd78f69-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/225ea5239d8ecdacb15882a51a435017277fada8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9da588fe2888bf959874d9089ae29ebc9a6dd34a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aa72ec5eb8360d2651a0532db628578b9af77799-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

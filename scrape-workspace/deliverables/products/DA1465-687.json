@@ -34,14 +34,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/d/a/da1465-687_imagen-de-las-medias-de-futbol-primera-equipacion-liverpool-fc-rojo_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/d/a/da1465-687_imagen-de-las-medias-de-futbol-primera-equipacion-liverpool-fc-rojo_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8183fb6d6e0cbb3e313dd403a8e9a4332aaed563-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8183fb6d6e0cbb3e313dd403a8e9a4332aaed563-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/d/a/da1465-687_imagen-de-las-medias-de-futbol-primera-equipacion-liverpool-fc-rojo_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b8dc0ef1fac491e2385127ec9adf4efae3b15e5a-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/d/a/da1465-687_imagen-de-las-medias-de-futbol-primera-equipacion-liverpool-fc-rojo_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/d/a/da1465-687_imagen-de-las-medias-de-futbol-primera-equipacion-liverpool-fc-rojo_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8183fb6d6e0cbb3e313dd403a8e9a4332aaed563-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b8dc0ef1fac491e2385127ec9adf4efae3b15e5a-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ7836-600_chanclas-color-rosa-nike-mujer-victori-one_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ7836-600_chanclas-color-rosa-nike-mujer-victori-one_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4e24d5a8f583ffd163c0c490bcac64d1a2bea30a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4e24d5a8f583ffd163c0c490bcac64d1a2bea30a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ7836-600_sandalias-ducha-rosa-pastel-nike-mujer-victori-one_2_superior-ambos-pies.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ7836-600_chancletas-nike-mujer-victori-one-color-rosa_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ7836-600_chancletas-nike-mujer-victori-one-color-rosa_4_suela.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/94e6df118bb8f651f9294e02b4f14de2802316ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9541100aaf702463a7acb52824a26f0d8494686d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ece64d416d04e206bfff951d434fa79a973bca80-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ7836-600_chanclas-color-rosa-nike-mujer-victori-one_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ7836-600_sandalias-ducha-rosa-pastel-nike-mujer-victori-one_2_superior-ambos-pies.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ7836-600_chancletas-nike-mujer-victori-one-color-rosa_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ7836-600_chancletas-nike-mujer-victori-one-color-rosa_4_suela.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4e24d5a8f583ffd163c0c490bcac64d1a2bea30a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/94e6df118bb8f651f9294e02b4f14de2802316ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9541100aaf702463a7acb52824a26f0d8494686d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ece64d416d04e206bfff951d434fa79a973bca80-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

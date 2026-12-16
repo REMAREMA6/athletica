@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/U/CU3746-451_gafas-color-azul-nike-maverick-free_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/U/CU3746-451_gafas-color-azul-nike-maverick-free_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1e797576833a9e89ea0878799c484aa4bae36411-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1e797576833a9e89ea0878799c484aa4bae36411-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/U/CU3746-451_gafas-azules--purpuras-nike-maverick-free_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/U/CU3746-451_gafas-nike-maverick-free-color-azul_3_lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/U/CU3746-451_gafas-color-azul-nike-maverick-free_5_patilla.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/U/CU3746-451_gafas-azules--purpuras-nike-maverick-free_6_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86339ee2a8b48619474db4d9040848ca5175d0f3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0ffee74a05973220f4ae1f6ad263f30b240cfa97-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b1ca42a1b21c99cf1eb3eb384fd5c0e2e4d9159-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca391f262ac546c2f28e4f9f0132f4f4e068a511-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/U/CU3746-451_gafas-color-azul-nike-maverick-free_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/U/CU3746-451_gafas-azules--purpuras-nike-maverick-free_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/U/CU3746-451_gafas-nike-maverick-free-color-azul_3_lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/U/CU3746-451_gafas-color-azul-nike-maverick-free_5_patilla.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/U/CU3746-451_gafas-azules--purpuras-nike-maverick-free_6_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1e797576833a9e89ea0878799c484aa4bae36411-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86339ee2a8b48619474db4d9040848ca5175d0f3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0ffee74a05973220f4ae1f6ad263f30b240cfa97-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b1ca42a1b21c99cf1eb3eb384fd5c0e2e4d9159-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca391f262ac546c2f28e4f9f0132f4f4e068a511-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

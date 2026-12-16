@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/N/CN9675-100_chanclas-color-blanco-nike-victori-one_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/N/CN9675-100_chanclas-color-blanco-nike-victori-one_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/aab0f93dc5dee7c54e5b71ff2b2f3d224b5370bd-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/aab0f93dc5dee7c54e5b71ff2b2f3d224b5370bd-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/N/CN9675-100_sandalias-ducha-blancas-nike-victori-one_2_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/N/CN9675-100_chancletas-nike-victori-one-color-blanco_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66fcda962ff82dcaccb61fc605e4bc11807ace79-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca2d5eeef5c368b7e3cc7b8f74b45f5dd97c62db-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/N/CN9675-100_chanclas-color-blanco-nike-victori-one_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/N/CN9675-100_sandalias-ducha-blancas-nike-victori-one_2_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/N/CN9675-100_chancletas-nike-victori-one-color-blanco_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aab0f93dc5dee7c54e5b71ff2b2f3d224b5370bd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66fcda962ff82dcaccb61fc605e4bc11807ace79-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca2d5eeef5c368b7e3cc7b8f74b45f5dd97c62db-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

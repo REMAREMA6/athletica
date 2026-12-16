@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC9161-328_cuello-color-azul-nike-dri-fit-winter-warrior_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC9161-328_cuello-color-azul-nike-dri-fit-winter-warrior_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8b08018160922517030badd62b3e0534ef58f193-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8b08018160922517030badd62b3e0534ef58f193-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC9161-328_braga-verde-oscuro-nike-dri-fit-winter-warrior_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC9161-328_tubular-cuello-nike-dri-fit-winter-warrior-color-azul_3_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1813443e1fa3f53ca417c590f803f14765cd48e5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/acfbe953e2a2e28758b9fe51baf89c2474c6f1f7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC9161-328_cuello-color-azul-nike-dri-fit-winter-warrior_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC9161-328_braga-verde-oscuro-nike-dri-fit-winter-warrior_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC9161-328_tubular-cuello-nike-dri-fit-winter-warrior-color-azul_3_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8b08018160922517030badd62b3e0534ef58f193-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1813443e1fa3f53ca417c590f803f14765cd48e5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/acfbe953e2a2e28758b9fe51baf89c2474c6f1f7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

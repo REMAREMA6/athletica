@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV2653-273_sudadera-color-marron-nike-dri-fit-academy-21-mujer_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV2653-273_sudadera-color-marron-nike-dri-fit-academy-21-mujer_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f19a454858b2e7b53c1ea3641529ec02cfb61570-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f19a454858b2e7b53c1ea3641529ec02cfb61570-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV2653-273_sudadera-bronce-nike-dri-fit-academy-21-mujer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV2653-273_sudadera-nike-dri-fit-academy-21-mujer-color-marron_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV2653-273_sudadera-nike-dri-fit-academy-21-mujer-bronce_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a10fbd6b9fb037e37bd17ce339b483cb132cb2b6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c35750a0007a01bb8173f7e9b67f52bb3bff61df-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/790c6429fdc8cb5da0ae12d41132d54631d1f506-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV2653-273_sudadera-color-marron-nike-dri-fit-academy-21-mujer_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV2653-273_sudadera-bronce-nike-dri-fit-academy-21-mujer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV2653-273_sudadera-nike-dri-fit-academy-21-mujer-color-marron_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV2653-273_sudadera-nike-dri-fit-academy-21-mujer-bronce_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f19a454858b2e7b53c1ea3641529ec02cfb61570-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a10fbd6b9fb037e37bd17ce339b483cb132cb2b6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c35750a0007a01bb8173f7e9b67f52bb3bff61df-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/790c6429fdc8cb5da0ae12d41132d54631d1f506-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

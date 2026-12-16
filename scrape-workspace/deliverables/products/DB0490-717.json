@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB0490-717_rinonera-color-amarillo-nike-heritage-waistpack_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB0490-717_rinonera-color-amarillo-nike-heritage-waistpack_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9661ea00449878f3a6066dded1f27bb848183e42-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9661ea00449878f3a6066dded1f27bb848183e42-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB0490-717_bolsa-cintura-amarilla-mostaza-nike-heritage-waistpack_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB0490-717_rinonera-nike-heritage-waistpack-color-amarillo_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB0490-717_bolsa-cintura-nike-heritage-waistpack-amarilla-mostaza_4_detalle-compartimento-interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB0490-717_rinonera-color-amarillo-nike-heritage-waistpack_5_detalle-cierre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB0490-717_rinonera-amarilla-mostaza-nike-heritage-waistpack_6_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3b98360f0d363e0dbd812c5dc11e80fab96cd648-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a15028c76aad664e047046a885c385d03d88aeec-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/191f1d4267b879b5e1549a70594be9c898deae2a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca25951eaeefba2c265db66c5803d721a64e2aa7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3df40d14ab304f4bd1211848ef18aadb523a0afd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB0490-717_rinonera-color-amarillo-nike-heritage-waistpack_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB0490-717_bolsa-cintura-amarilla-mostaza-nike-heritage-waistpack_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB0490-717_rinonera-nike-heritage-waistpack-color-amarillo_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB0490-717_bolsa-cintura-nike-heritage-waistpack-amarilla-mostaza_4_detalle-compartimento-interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB0490-717_rinonera-color-amarillo-nike-heritage-waistpack_5_detalle-cierre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB0490-717_rinonera-amarilla-mostaza-nike-heritage-waistpack_6_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9661ea00449878f3a6066dded1f27bb848183e42-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3b98360f0d363e0dbd812c5dc11e80fab96cd648-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a15028c76aad664e047046a885c385d03d88aeec-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/191f1d4267b879b5e1549a70594be9c898deae2a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca25951eaeefba2c265db66c5803d721a64e2aa7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3df40d14ab304f4bd1211848ef18aadb523a0afd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

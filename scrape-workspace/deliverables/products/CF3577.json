@@ -34,14 +34,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/F/CF3577_imagen-de-las-medias-de-futbol-entrenamiento-adidas-adisock-18-rojo_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/F/CF3577_imagen-de-las-medias-de-futbol-entrenamiento-adidas-adisock-18-rojo_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2ce95f310cf835f94fb1ec224be91953beb37e08-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2ce95f310cf835f94fb1ec224be91953beb37e08-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/F/CF3577_imagen-de-las-medias-de-futbol-entrenamiento-adidas-adisock-18-rojo_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/046fb30384754ad28b22e1017301e3e49a4d1f70-300x300.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/F/CF3577_imagen-de-las-medias-de-futbol-entrenamiento-adidas-adisock-18-rojo_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/F/CF3577_imagen-de-las-medias-de-futbol-entrenamiento-adidas-adisock-18-rojo_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ce95f310cf835f94fb1ec224be91953beb37e08-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/046fb30384754ad28b22e1017301e3e49a4d1f70-300x300.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Q/CQ7799-637_guantes-de-portero-color-rojo-nike-gk-match_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Q/CQ7799-637_guantes-de-portero-color-rojo-nike-gk-match_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0653303ace2ea36f620c452cfb2003701e98402b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0653303ace2ea36f620c452cfb2003701e98402b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Q/CQ7799-637_guantes-portero-rojos--blancos-nike-gk-match_2_completa-palma-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Q/CQ7799-637_guantes-de-arquero-nike-gk-match-color-rojo_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Q/CQ7799-637_guantes-de-futbol-nike-gk-match-rojos--blancos_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8899d16194d8bd006cd33f88d722afc92cdf5fb1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/534a5327d18a62776400af61d5955e4860554b7f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/be2694acc4e55ae810e13108b5d7a19ade08f884-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Q/CQ7799-637_guantes-de-portero-color-rojo-nike-gk-match_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Q/CQ7799-637_guantes-portero-rojos--blancos-nike-gk-match_2_completa-palma-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Q/CQ7799-637_guantes-de-arquero-nike-gk-match-color-rojo_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Q/CQ7799-637_guantes-de-futbol-nike-gk-match-rojos--blancos_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0653303ace2ea36f620c452cfb2003701e98402b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8899d16194d8bd006cd33f88d722afc92cdf5fb1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/534a5327d18a62776400af61d5955e4860554b7f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/be2694acc4e55ae810e13108b5d7a19ade08f884-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

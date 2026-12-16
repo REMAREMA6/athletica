@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-739_pantalon-corto-color-z-oro-nike-nino-dri-fit-park-3_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-739_pantalon-corto-color-z-oro-nike-nino-dri-fit-park-3_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f32d3efa63aacf12a37207d0015148bc8e1988d9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f32d3efa63aacf12a37207d0015148bc8e1988d9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-739_pantalon-corto-nike-nino-dri-fit-park-3-color-oro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-739_short-dorado-nike-nino-dri-fit-park-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-739_short-nike-nino-dri-fit-park-3-dorado_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d4b85e183e2f0549af7d7b9f5ca4409b9dc2b53f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c9b931f02624165916edc84e9a23d3b1d49fb88-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63c379fe7a7473622f8c9c7061b2ed2c340637bb-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-739_pantalon-corto-color-z-oro-nike-nino-dri-fit-park-3_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-739_pantalon-corto-nike-nino-dri-fit-park-3-color-oro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-739_short-dorado-nike-nino-dri-fit-park-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-739_short-nike-nino-dri-fit-park-3-dorado_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f32d3efa63aacf12a37207d0015148bc8e1988d9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d4b85e183e2f0549af7d7b9f5ca4409b9dc2b53f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c9b931f02624165916edc84e9a23d3b1d49fb88-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63c379fe7a7473622f8c9c7061b2ed2c340637bb-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

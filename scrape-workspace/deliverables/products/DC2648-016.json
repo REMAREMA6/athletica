@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC2648-016_zapatillero-color-negro-y-verde-nike-academy_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC2648-016_zapatillero-color-negro-y-verde-nike-academy_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/599538e51c49aff56c9dddeaec48ebd6b24a1bf2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/599538e51c49aff56c9dddeaec48ebd6b24a1bf2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC2648-016_porta-botas-negro--verde-claro-nike-academy_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC2648-016_bolsa-calzado-nike-academy-color-negro-y-verde_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC2648-016_botero-nike-academy-negro--verde-claro_4_detalle-cierre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC2648-016_portabotas-color-negro-y-verde-nike-academy_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC2648-016_zapatillero-negro--verde-claro-nike-academy_6_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dbca2210e1e4a1beb1254f2c85c48eb6b2e852a2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9dbc10637f639b0afefc6846d855089e6feb6426-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b77350128f3c6d1b8eb4fa04804abc10742b4bd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7824ebf8118f1dd296f59ff60c72a98bae560219-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5a9a8df17537f4b36b2b7b6f3f2a17661fde98d4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC2648-016_zapatillero-color-negro-y-verde-nike-academy_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC2648-016_porta-botas-negro--verde-claro-nike-academy_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC2648-016_bolsa-calzado-nike-academy-color-negro-y-verde_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC2648-016_botero-nike-academy-negro--verde-claro_4_detalle-cierre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC2648-016_portabotas-color-negro-y-verde-nike-academy_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC2648-016_zapatillero-negro--verde-claro-nike-academy_6_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/599538e51c49aff56c9dddeaec48ebd6b24a1bf2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dbca2210e1e4a1beb1254f2c85c48eb6b2e852a2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9dbc10637f639b0afefc6846d855089e6feb6426-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b77350128f3c6d1b8eb4fa04804abc10742b4bd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7824ebf8118f1dd296f59ff60c72a98bae560219-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5a9a8df17537f4b36b2b7b6f3f2a17661fde98d4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

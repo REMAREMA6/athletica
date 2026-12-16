@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ3779-439_medias-color-azul-nike-atletico-2021-2022-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ3779-439_medias-color-azul-nike-atletico-2021-2022-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e2e56e631bc59fedadf575bd35d5329feb2be6fa-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e2e56e631bc59fedadf575bd35d5329feb2be6fa-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ3779-439_medias-azul-nike-atletico-2021-2022-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ3779-439_medias-nike-atletico-2021-2022-stadium-color-azul_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aa8bc1d690b1e37006f379ab13e411cdde52fd88-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fd42c027e5119a8e6c1d5cf4f03b05c8d4e96ff5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ3779-439_medias-color-azul-nike-atletico-2021-2022-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ3779-439_medias-azul-nike-atletico-2021-2022-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ3779-439_medias-nike-atletico-2021-2022-stadium-color-azul_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e2e56e631bc59fedadf575bd35d5329feb2be6fa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aa8bc1d690b1e37006f379ab13e411cdde52fd88-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fd42c027e5119a8e6c1d5cf4f03b05c8d4e96ff5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

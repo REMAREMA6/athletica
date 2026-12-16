@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW6095-100_pantalon-corto-color-blanco-nike-dri-fit-strike-21-mujer_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW6095-100_pantalon-corto-color-blanco-nike-dri-fit-strike-21-mujer_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/505fe00c5c5b2766880df4e0f73ec7e2967a3b59-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/505fe00c5c5b2766880df4e0f73ec7e2967a3b59-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW6095-100_short-blanco-nike-dri-fit-strike-21-mujer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW6095-100_pantalon-corto-nike-dri-fit-strike-21-mujer-color-blanco_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW6095-100_short-nike-dri-fit-strike-21-mujer-blanco_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/185094ba0efe013324e9c4c4cda6e45e9347b56f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5991e8ba348fccef5cf7f23b287971f2c229ceeb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c1ba4856d6b307c4be5a5ffeac4c1cf03d35787-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW6095-100_pantalon-corto-color-blanco-nike-dri-fit-strike-21-mujer_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW6095-100_short-blanco-nike-dri-fit-strike-21-mujer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW6095-100_pantalon-corto-nike-dri-fit-strike-21-mujer-color-blanco_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW6095-100_short-nike-dri-fit-strike-21-mujer-blanco_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/505fe00c5c5b2766880df4e0f73ec7e2967a3b59-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/185094ba0efe013324e9c4c4cda6e45e9347b56f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5991e8ba348fccef5cf7f23b287971f2c229ceeb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c1ba4856d6b307c4be5a5ffeac4c1cf03d35787-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-657_pantalon-corto-color-rojo-nike-nino-dri-fit-park-3_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-657_pantalon-corto-color-rojo-nike-nino-dri-fit-park-3_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2ed97444d0bb9fa9b82e0174b11165b31e5c510c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2ed97444d0bb9fa9b82e0174b11165b31e5c510c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-657_short-rojo-nike-nino-dri-fit-park-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-657_pantalon-corto-nike-nino-dri-fit-park-3-color-rojo_3_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/666a5ec8bbb249cb6fd03236001f91a110fb7850-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fe8d0789fe0f7a7183be7df3fc85362a9dcf0f4c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-657_pantalon-corto-color-rojo-nike-nino-dri-fit-park-3_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-657_short-rojo-nike-nino-dri-fit-park-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-657_pantalon-corto-nike-nino-dri-fit-park-3-color-rojo_3_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ed97444d0bb9fa9b82e0174b11165b31e5c510c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/666a5ec8bbb249cb6fd03236001f91a110fb7850-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fe8d0789fe0f7a7183be7df3fc85362a9dcf0f4c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

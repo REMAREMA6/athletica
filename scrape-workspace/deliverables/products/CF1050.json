@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/F/CF1050_camiseta-color-rojo-adidas-entrada-18-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/F/CF1050_camiseta-color-rojo-adidas-entrada-18-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7825b3d7685a339c4e6045bab58b1597b4256adc-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7825b3d7685a339c4e6045bab58b1597b4256adc-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/F/CF1050_camiseta-roja-adidas-entrada-18-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/F/CF1050_camiseta-adidas-entrada-18-nino-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/F/CF1050_camiseta-adidas-entrada-18-nino-roja_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/060d07cc6276bc31c1baf93fbd9dca81bc1d17f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f3350f5813d945abdcd05dbf2d5da75935337ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d24ef682a3ff640dc75eb1344db6b81eb494fed5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/F/CF1050_camiseta-color-rojo-adidas-entrada-18-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/F/CF1050_camiseta-roja-adidas-entrada-18-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/F/CF1050_camiseta-adidas-entrada-18-nino-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/F/CF1050_camiseta-adidas-entrada-18-nino-roja_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7825b3d7685a339c4e6045bab58b1597b4256adc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/060d07cc6276bc31c1baf93fbd9dca81bc1d17f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f3350f5813d945abdcd05dbf2d5da75935337ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d24ef682a3ff640dc75eb1344db6b81eb494fed5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

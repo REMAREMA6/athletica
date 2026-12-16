@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-702_pantalon-corto-color-amarillo-nike-nino-dri-fit-park-3_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-702_pantalon-corto-color-amarillo-nike-nino-dri-fit-park-3_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/db5db8e47c8117708954302d2ef5cbedad353122-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/db5db8e47c8117708954302d2ef5cbedad353122-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-702_short-amarillo-fluor-nike-nino-dri-fit-park-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-702_pantalon-corto-nike-nino-dri-fit-park-3-color-amarillo_3_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0fdce00e9a6e207e76fde3238fc47489ecc4adc9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1e4b7654174435a2662327add73df805fdfecd9-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-702_pantalon-corto-color-amarillo-nike-nino-dri-fit-park-3_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-702_short-amarillo-fluor-nike-nino-dri-fit-park-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-702_pantalon-corto-nike-nino-dri-fit-park-3-color-amarillo_3_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db5db8e47c8117708954302d2ef5cbedad353122-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0fdce00e9a6e207e76fde3238fc47489ecc4adc9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1e4b7654174435a2662327add73df805fdfecd9-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/U/CU8089-657_bolsa-deporte-color-rojo-nike-academy-team-grande_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/U/CU8089-657_bolsa-deporte-color-rojo-nike-academy-team-grande_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/13eb50abcc1492f5f89dd185b8b103766ecb692a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/13eb50abcc1492f5f89dd185b8b103766ecb692a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/U/CU8089-657_bolsa-roja-nike-academy-team-grande_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/U/CU8089-657_bolsa-para-deporte-nike-academy-team-grande-color-rojo_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/U/CU8089-657_bolsa-deporte-nike-academy-team-grande-roja_4_detalle-compartimento-interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/U/CU8089-657_bolsa-color-rojo-nike-academy-team-grande_5_detalle-enganche-asa.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dcf47a083807e91867d862a3f5c03d0ddc41efe9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5e1dd6f4b1c4bc94a4cb98c4ff41a9cc29d1d56a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/31941c7ca994f28477f2d8094e7f62af0d65e259-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b410cb1762c0f2c7370e07b6ab3c85400ae7ca2b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/U/CU8089-657_bolsa-deporte-color-rojo-nike-academy-team-grande_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/U/CU8089-657_bolsa-roja-nike-academy-team-grande_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/U/CU8089-657_bolsa-para-deporte-nike-academy-team-grande-color-rojo_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/U/CU8089-657_bolsa-deporte-nike-academy-team-grande-roja_4_detalle-compartimento-interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/U/CU8089-657_bolsa-color-rojo-nike-academy-team-grande_5_detalle-enganche-asa.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13eb50abcc1492f5f89dd185b8b103766ecb692a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dcf47a083807e91867d862a3f5c03d0ddc41efe9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5e1dd6f4b1c4bc94a4cb98c4ff41a9cc29d1d56a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/31941c7ca994f28477f2d8094e7f62af0d65e259-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b410cb1762c0f2c7370e07b6ab3c85400ae7ca2b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

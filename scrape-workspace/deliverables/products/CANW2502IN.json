@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/A/CANW2502IN_zapatillas-futbol-sala-color-negro-y-blanco-joma-cancha-in_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/A/CANW2502IN_zapatillas-futbol-sala-color-negro-y-blanco-joma-cancha-in_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1fef319a1dd9d3ce25ce6ce70991570ad9e6817a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1fef319a1dd9d3ce25ce6ce70991570ad9e6817a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/A/CANW2502IN_zapatillas-de-futbol-sala-negras--blancas-joma-cancha-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/A/CANW2502IN_botas-futbol-sala-joma-cancha-in-color-negro-y-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/A/CANW2502IN_bambas-futbol-sala-joma-cancha-in-negras--blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/A/CANW2502IN_tenis-futbol-sala-color-negro-y-blanco-joma-cancha-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/009bac2b4e058958bd0ecceeb6d82d6c36cded79-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e6846a6eecb1a9b37d5ad543faf6bae7e28601c1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/83c8be3ce782f0cf911e15f7d04f1acb91eae4dd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea1dbbee649cf58f9e19364841b002d85fcf6e20-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/A/CANW2502IN_zapatillas-futbol-sala-color-negro-y-blanco-joma-cancha-in_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/A/CANW2502IN_zapatillas-de-futbol-sala-negras--blancas-joma-cancha-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/A/CANW2502IN_botas-futbol-sala-joma-cancha-in-color-negro-y-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/A/CANW2502IN_bambas-futbol-sala-joma-cancha-in-negras--blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/A/CANW2502IN_tenis-futbol-sala-color-negro-y-blanco-joma-cancha-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1fef319a1dd9d3ce25ce6ce70991570ad9e6817a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/009bac2b4e058958bd0ecceeb6d82d6c36cded79-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e6846a6eecb1a9b37d5ad543faf6bae7e28601c1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/83c8be3ce782f0cf911e15f7d04f1acb91eae4dd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea1dbbee649cf58f9e19364841b002d85fcf6e20-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

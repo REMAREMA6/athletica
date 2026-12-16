@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4661-012_gafas-color-gris-nike-windshield-elite_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4661-012_gafas-color-gris-nike-windshield-elite_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9c6aada100aa45e0a3493f0264e4e988c77d2ea0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9c6aada100aa45e0a3493f0264e4e988c77d2ea0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4661-012_gafas-grises--amarillas-fluor-nike-windshield-elite_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4661-012_gafas-nike-windshield-elite-color-gris_3_lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4661-012_gafas-nike-windshield-elite-grises--amarillas-fluor_4_puente.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4661-012_gafas-color-gris-nike-windshield-elite_5_patillas.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4661-012_gafas-grises--amarillas-fluor-nike-windshield-elite_6_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/69d9073c8669cf8bdc942536d6bc0f1694059988-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5dbec15c05258aa7f615e692fb155f2946a3be91-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ef502f0279e100e9e9d3b27f6f7a6435af8479e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b0093ed8ea1cebce213ef2d553874ee7b10b67d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee0b2cbff6ca33d3acce6da3a0e74c09c45b0799-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4661-012_gafas-color-gris-nike-windshield-elite_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4661-012_gafas-grises--amarillas-fluor-nike-windshield-elite_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4661-012_gafas-nike-windshield-elite-color-gris_3_lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4661-012_gafas-nike-windshield-elite-grises--amarillas-fluor_4_puente.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4661-012_gafas-color-gris-nike-windshield-elite_5_patillas.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/W/CW4661-012_gafas-grises--amarillas-fluor-nike-windshield-elite_6_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9c6aada100aa45e0a3493f0264e4e988c77d2ea0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/69d9073c8669cf8bdc942536d6bc0f1694059988-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5dbec15c05258aa7f615e692fb155f2946a3be91-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ef502f0279e100e9e9d3b27f6f7a6435af8479e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b0093ed8ea1cebce213ef2d553874ee7b10b67d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee0b2cbff6ca33d3acce6da3a0e74c09c45b0799-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

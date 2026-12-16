@@ -34,22 +34,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB4554-010_pantalon-largo-color-negro-nike-tottenham-mujer-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB4554-010_pantalon-largo-color-negro-nike-tottenham-mujer-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1e7f379799207054a21732011c0b26bc71a1d4af-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1e7f379799207054a21732011c0b26bc71a1d4af-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB4554-010_pantalon-chandal-negro-y-lila-nike-tottenham-mujer-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB4554-010_pantalon-chandal-nike-tottenham-mujer-dri-fit-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB4554-010_pantalon-largo-nike-tottenham-mujer-dri-fit-negro-y-lila_4_detalle-bajos.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB4554-010_pantalon-largo-nike-tottenham-mujer-dri-fit-negro-y-lila_5_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB4554-010_pantalon-largo-nike-tottenham-mujer-dri-fit-negro-y-lila_6_detalle-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0df0d4886f189133ac8936beb4d811a0d578ac3f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d190c214c24236b6af1b3ddbf0a2dde75b7f91eb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/16e16d1ab1b5ad516a1b6aabaa6e1b6f54d8f7ca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ddcb753abc4a40a3a83594a7cce61e55be6f48f7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e17768435ca38601352de081ffb03637e282ab2-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB4554-010_pantalon-largo-color-negro-nike-tottenham-mujer-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB4554-010_pantalon-chandal-negro-y-lila-nike-tottenham-mujer-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB4554-010_pantalon-chandal-nike-tottenham-mujer-dri-fit-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB4554-010_pantalon-largo-nike-tottenham-mujer-dri-fit-negro-y-lila_4_detalle-bajos.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB4554-010_pantalon-largo-nike-tottenham-mujer-dri-fit-negro-y-lila_5_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/B/DB4554-010_pantalon-largo-nike-tottenham-mujer-dri-fit-negro-y-lila_6_detalle-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1e7f379799207054a21732011c0b26bc71a1d4af-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0df0d4886f189133ac8936beb4d811a0d578ac3f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d190c214c24236b6af1b3ddbf0a2dde75b7f91eb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/16e16d1ab1b5ad516a1b6aabaa6e1b6f54d8f7ca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ddcb753abc4a40a3a83594a7cce61e55be6f48f7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e17768435ca38601352de081ffb03637e282ab2-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

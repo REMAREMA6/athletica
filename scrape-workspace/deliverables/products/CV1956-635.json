@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV1956-635_medias-color-rojo-nike-matchfit-largas_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV1956-635_medias-color-rojo-nike-matchfit-largas_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/095d94814f6bee62b44cdab7e7322bdbc3265a61-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/095d94814f6bee62b44cdab7e7322bdbc3265a61-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV1956-635_medias-rojas-nike-matchfit-largas_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV1956-635_medias-nike-matchfit-largas-color-rojo_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ad908b7ef446505830d6f2a42d83a3f3ad508fb2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/445b92a37e1c932b2709a3956c6cbb7772698db4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV1956-635_medias-color-rojo-nike-matchfit-largas_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV1956-635_medias-rojas-nike-matchfit-largas_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CV1956-635_medias-nike-matchfit-largas-color-rojo_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/095d94814f6bee62b44cdab7e7322bdbc3265a61-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ad908b7ef446505830d6f2a42d83a3f3ad508fb2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/445b92a37e1c932b2709a3956c6cbb7772698db4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

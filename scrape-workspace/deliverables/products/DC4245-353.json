@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC4245-353_mochila-de-cuerdas-color-verde-nike-heritage_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC4245-353_mochila-de-cuerdas-color-verde-nike-heritage_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2e3ed92ced7a2cc3e07ae3bc99e67d546a04c61d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2e3ed92ced7a2cc3e07ae3bc99e67d546a04c61d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC4245-353_bolsa-de-cuerdas-verde-claro-nike-heritage_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC4245-353_saco-de-cuerdas-nike-heritage-color-verde_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC4245-353_mochila-de-cordones-nike-heritage-verde-claro_4_detalle-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b8029852b714f845398663079ede44212ec5fddd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e933137ea7762802ff2bd55b7ede1cd5974de363-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/65e90ce245b95aa399ffc8f19b67e8716da219f3-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC4245-353_mochila-de-cuerdas-color-verde-nike-heritage_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC4245-353_bolsa-de-cuerdas-verde-claro-nike-heritage_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC4245-353_saco-de-cuerdas-nike-heritage-color-verde_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC4245-353_mochila-de-cordones-nike-heritage-verde-claro_4_detalle-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2e3ed92ced7a2cc3e07ae3bc99e67d546a04c61d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b8029852b714f845398663079ede44212ec5fddd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e933137ea7762802ff2bd55b7ede1cd5974de363-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/65e90ce245b95aa399ffc8f19b67e8716da219f3-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

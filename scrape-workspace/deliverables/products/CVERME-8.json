@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CVERME-8_coderas-acolchadas-portero-futbol-sala-color-rojo-181keepers_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CVERME-8_coderas-acolchadas-portero-futbol-sala-color-rojo-181keepers_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/db062f01a46c70c0d7da40870eb4092a83c23a07-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/db062f01a46c70c0d7da40870eb4092a83c23a07-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CVERME-8_coderas-arquero-futsal-rojas-181keepers_2_comleta-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CVERME-8_coderas-de-futbol-sala-181keepers-color-rojo_3_lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CVERME-8_coderas-de-portero-181keepers-rojas_4_apliacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/00226fcd9613c0265e4c5c3a56f601c69268bc23-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9fe0573e67e4552293825a53277378e7b3e0b3c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc79c381b3278071b7bce2075848ca9cfcc57d4e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CVERME-8_coderas-acolchadas-portero-futbol-sala-color-rojo-181keepers_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CVERME-8_coderas-arquero-futsal-rojas-181keepers_2_comleta-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CVERME-8_coderas-de-futbol-sala-181keepers-color-rojo_3_lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/V/CVERME-8_coderas-de-portero-181keepers-rojas_4_apliacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db062f01a46c70c0d7da40870eb4092a83c23a07-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/00226fcd9613c0265e4c5c3a56f601c69268bc23-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9fe0573e67e4552293825a53277378e7b3e0b3c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc79c381b3278071b7bce2075848ca9cfcc57d4e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

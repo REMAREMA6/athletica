@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/A/DA5435-675_mochila-de-cuerdas-color-rosa-y-gris-nike-academy-_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/A/DA5435-675_mochila-de-cuerdas-color-rosa-y-gris-nike-academy-_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/bdaa57b8bcd235bb3d1e8c2abb4c70976b4cdb45-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/bdaa57b8bcd235bb3d1e8c2abb4c70976b4cdb45-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/A/DA5435-675_bolsa-de-cuerdas-rosa-nike-academy-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/A/DA5435-675_saco-de-cuerdas-nike-academy--color-rosa-y-gris_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/A/DA5435-675_mochila-de-cordones-nike-academy--rosa_4_detalle-compartimento-interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/A/DA5435-675_bolsa-cuerdas-color-rosa-y-gris-nike-academy-_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee120c46280e14388651de77f9fd25e728a7f724-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e1082e391add1691adbecc2c49c246301dbcf5f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/18fdb48bda6cae5786827c17bbe3e24c95d4793a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2650a79d6ec181dda88bec0439a07cc6946f131d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/A/DA5435-675_mochila-de-cuerdas-color-rosa-y-gris-nike-academy-_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/A/DA5435-675_bolsa-de-cuerdas-rosa-nike-academy-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/A/DA5435-675_saco-de-cuerdas-nike-academy--color-rosa-y-gris_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/A/DA5435-675_mochila-de-cordones-nike-academy--rosa_4_detalle-compartimento-interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/A/DA5435-675_bolsa-cuerdas-color-rosa-y-gris-nike-academy-_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bdaa57b8bcd235bb3d1e8c2abb4c70976b4cdb45-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee120c46280e14388651de77f9fd25e728a7f724-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e1082e391add1691adbecc2c49c246301dbcf5f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/18fdb48bda6cae5786827c17bbe3e24c95d4793a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2650a79d6ec181dda88bec0439a07cc6946f131d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

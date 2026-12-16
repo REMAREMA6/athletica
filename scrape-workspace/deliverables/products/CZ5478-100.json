@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ5478-100_imagen-de-las-chanclas-Nike-Victori-One-2021-blanco_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ5478-100_imagen-de-las-chanclas-Nike-Victori-One-2021-blanco_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ec7a6b9b4fe3c13f271942a2e21dcc019a6257a4-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ec7a6b9b4fe3c13f271942a2e21dcc019a6257a4-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ5478-100_imagen-de-las-chanclas-Nike-Victori-One-2021-blanco_2_suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ5478-100_imagen-de-las-chanclas-Nike-Victori-One-2021-blanco_4_vista-superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ5478-100_imagen-de-las-chanclas-Nike-Victori-One-2021-blanco_5_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14078f7abd1394fafa7dab01865077544cd8519d-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81202f88df762ec3f0599a9891177e7b0ffb8a76-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f3cbc57fad56bfe74ae0980a8dc3dcb068105dc-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ5478-100_imagen-de-las-chanclas-Nike-Victori-One-2021-blanco_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ5478-100_imagen-de-las-chanclas-Nike-Victori-One-2021-blanco_2_suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ5478-100_imagen-de-las-chanclas-Nike-Victori-One-2021-blanco_4_vista-superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/C/Z/CZ5478-100_imagen-de-las-chanclas-Nike-Victori-One-2021-blanco_5_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec7a6b9b4fe3c13f271942a2e21dcc019a6257a4-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14078f7abd1394fafa7dab01865077544cd8519d-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81202f88df762ec3f0599a9891177e7b0ffb8a76-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f3cbc57fad56bfe74ae0980a8dc3dcb068105dc-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

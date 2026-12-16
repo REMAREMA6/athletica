@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC2648-018_zapatillero-color-azul-y-negro-nike-academy_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC2648-018_zapatillero-color-azul-y-negro-nike-academy_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/81b6c2e9b719c5b6e7b5985ae35d33e80b6f8d8d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/81b6c2e9b719c5b6e7b5985ae35d33e80b6f8d8d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC2648-018_porta-botas-negro--turquesa-nike-academy_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC2648-018_bolsa-calzado-nike-academy-color-azul-y-negro_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC2648-018_botero-nike-academy-negro--turquesa_4_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9a433c49636de3abe1fb90383f212e11edb09d0d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9502af548e1cdf603e75fe39a08f704efe41e98-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9b38dfbf0d434b833e2d456e7590aaa9975cae41-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC2648-018_zapatillero-color-azul-y-negro-nike-academy_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC2648-018_porta-botas-negro--turquesa-nike-academy_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC2648-018_bolsa-calzado-nike-academy-color-azul-y-negro_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC2648-018_botero-nike-academy-negro--turquesa_4_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81b6c2e9b719c5b6e7b5985ae35d33e80b6f8d8d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9a433c49636de3abe1fb90383f212e11edb09d0d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9502af548e1cdf603e75fe39a08f704efe41e98-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9b38dfbf0d434b833e2d456e7590aaa9975cae41-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

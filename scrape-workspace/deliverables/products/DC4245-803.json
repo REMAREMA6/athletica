@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC4245-803_mochila-de-cuerdas-color-naranja-nike-heritage_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC4245-803_mochila-de-cuerdas-color-naranja-nike-heritage_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d0844c3bee27fdc1eda836daa1b6938c7d3a08c5-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d0844c3bee27fdc1eda836daa1b6938c7d3a08c5-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC4245-803_bolsa-de-cuerdas-naranja-nike-heritage_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC4245-803_saco-de-cuerdas-nike-heritage-color-naranja_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC4245-803_mochila-de-cordones-nike-heritage-naranja_4_detalle-cremallera-exterior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC4245-803_bolsa-cuerdas-color-naranja-nike-heritage_5_detalle-asa.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC4245-803_mochila-de-cuerdas-naranja-nike-heritage_6_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/be762739a77a1788e46e1af7efbbddd03ad7e2ee-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9afa9f699b75c9603976128c00bc49a401ec497c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9fafd46dc421c299dbba0523f33bfa79c90dc3fc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d7821656181d9d7da47d8e9714355c46ddb033c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9915b53f5595c3dd62c6356c2f904b4b47e551f1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC4245-803_mochila-de-cuerdas-color-naranja-nike-heritage_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC4245-803_bolsa-de-cuerdas-naranja-nike-heritage_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC4245-803_saco-de-cuerdas-nike-heritage-color-naranja_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC4245-803_mochila-de-cordones-nike-heritage-naranja_4_detalle-cremallera-exterior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC4245-803_bolsa-cuerdas-color-naranja-nike-heritage_5_detalle-asa.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/C/DC4245-803_mochila-de-cuerdas-naranja-nike-heritage_6_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0844c3bee27fdc1eda836daa1b6938c7d3a08c5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/be762739a77a1788e46e1af7efbbddd03ad7e2ee-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9afa9f699b75c9603976128c00bc49a401ec497c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9fafd46dc421c299dbba0523f33bfa79c90dc3fc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d7821656181d9d7da47d8e9714355c46ddb033c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9915b53f5595c3dd62c6356c2f904b4b47e551f1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

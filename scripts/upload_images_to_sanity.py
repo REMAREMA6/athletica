@@ -13,6 +13,7 @@ DEADLINE = float(os.environ.get("DEADLINE_MIN", "340")) * 60
 WORKERS = int(os.environ.get("WORKERS", "4"))
 PUSH_EVERY = 300
 UP = f"https://{PROJ['projectId']}.api.sanity.io/v2021-06-07/assets/images/{PROJ['dataset']}"
+CUR = f"/images/{PROJ['projectId']}/"
 started = time.time()
 
 
@@ -63,7 +64,7 @@ async def main():
     todo = []
     for f in sorted(glob.glob(f"{PRODUCTS}/*.json")):
         p = json.load(open(f, encoding="utf-8"))
-        if any(u.startswith("http") and "cdn.sanity.io" not in u for u in links(p)):
+        if any(u.startswith("http") and CUR not in u for u in links(p)):
             todo.append(f)
     print(f"{len(todo)} products still have futbolmania links; doing up to {COUNT}", flush=True)
     todo = todo[:COUNT]
@@ -77,11 +78,7 @@ async def main():
             await pages[0].goto("https://www.futbolmania.com/", wait_until="domcontentloaded", timeout=60000)
         except Exception as e:
             print("warm-up visit failed (continuing):", str(e)[:100], flush=True)
-        q = asyncio.Queue()
-        for u in {u for f in todo for u in links(json.load(open(f, encoding="utf-8"))) if u not in imap}:
-            q.put_nowait(u)
-
-        async def worker(page):
+        async def worker(page, q):
             nonlocal bad_images, new_uploads
             while not q.empty() and time.time() - started < DEADLINE:
                 u = q.get_nowait()
@@ -103,22 +100,29 @@ async def main():
                     failed[u] = err; bad_images += 1
                     print("  FAILED", u[-70:], err, flush=True)
 
-        await asyncio.gather(*(worker(pg) for pg in pages))
+        for i in range(0, len(todo), 200):
+            if time.time() - started > DEADLINE:
+                print("time limit reached; run again to continue", flush=True); break
+            chunk = todo[i:i + 200]
+            q = asyncio.Queue()
+            for u in {u for f in chunk for u in links(json.load(open(f, encoding="utf-8"))) if u not in imap}:
+                q.put_nowait(u)
+            await asyncio.gather(*(worker(pg, q) for pg in pages))
+            for f in chunk:
+                p = json.load(open(f, encoding="utf-8"))
+                if not all(u in imap for u in links(p) if CUR not in u):
+                    continue
+                new = lambda u: imap.get(u, u)
+                for k in ("main_image", "thumbnail"):
+                    if p.get(k): p[k] = new(p[k])
+                for k in ("image_gallery", "image_links"):
+                    if p.get(k): p[k] = [new(u) for u in p[k]]
+                open(f, "w", encoding="utf-8").write(json.dumps(p, ensure_ascii=False, indent=2))
+                done_products += 1
+            save(MAP, imap); save(FAILED, failed)
+            print(f"  checkpoint: {done_products} products switched, {new_uploads} uploads, {bad_images} failed", flush=True)
+            push()
         await browser.close()
-    # rewrite product files whose every link is uploaded
-    for f in todo:
-        p = json.load(open(f, encoding="utf-8"))
-        ls = links(p)
-        if not all(u in imap for u in ls if "cdn.sanity.io" not in u):
-            continue
-        new = lambda u: imap.get(u, u)
-        for k in ("main_image", "thumbnail"):
-            if p.get(k): p[k] = new(p[k])
-        for k in ("image_gallery", "image_links"):
-            if p.get(k): p[k] = [new(u) for u in p[k]]
-        save(f, p) if False else open(f, "w", encoding="utf-8").write(json.dumps(p, ensure_ascii=False, indent=2))
-        done_products += 1
-    save(MAP, imap); save(FAILED, failed)
     print(f"products switched to Sanity: {done_products} | new uploads: {new_uploads} | failed images: {bad_images}")
     push()
 

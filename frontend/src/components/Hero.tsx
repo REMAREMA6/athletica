@@ -20,16 +20,18 @@ export function Hero({ slides }: { slides: Slide[] }) {
         <div className="flex transition-transform duration-700 ease-out" style={{ transform: `translateX(-${i * 100}%)` }}>
           {slides.map((s, n) => (
             <div key={n} className="relative grid min-h-[420px] w-full shrink-0 items-center overflow-hidden md:min-h-[520px] md:grid-cols-2" aria-hidden={n !== i}>
-              <div className="pointer-events-none absolute -right-24 top-1/2 h-[520px] w-[520px] -translate-y-1/2 rounded-full bg-lime/90 blur-[2px] md:right-[-60px] md:h-[620px] md:w-[620px]" />
+              <div className="pointer-events-none absolute -bottom-24 -right-24 h-[340px] w-[340px] rounded-full bg-lime md:bottom-auto md:right-[-40px] md:top-1/2 md:h-[600px] md:w-[600px] md:-translate-y-1/2" />
               <div className="relative z-10 p-7 md:p-14">
                 <p className="text-xs font-bold uppercase tracking-[0.25em] text-lime">{s.kicker}</p>
-                <h1 className="font-display mt-3 text-5xl font-extrabold uppercase leading-[0.92] text-white md:text-7xl">{s.title}</h1>
+                <h1 className="font-display mt-3 whitespace-pre-line text-5xl font-extrabold uppercase leading-[0.92] text-white md:text-7xl">{s.title}</h1>
                 <p className="mt-4 max-w-md text-sm leading-relaxed text-neutral-300 md:text-base">{s.text}</p>
                 <Link href={s.href} tabIndex={n === i ? 0 : -1} className="focus-ring mt-7 inline-flex rounded-full bg-lime px-7 py-3 text-sm font-extrabold uppercase tracking-wide text-black transition hover:bg-white">{s.cta}</Link>
               </div>
-              <div className="relative z-10 flex items-center justify-center p-4 md:p-10">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={s.image} alt="" className="max-h-[300px] w-full object-contain drop-shadow-[0_30px_30px_rgba(0,0,0,.45)] md:max-h-[420px] -rotate-6" loading={n === 0 ? "eager" : "lazy"} />
+              <div className="relative z-10 flex items-center justify-center px-6 pb-16 md:p-10">
+                <div className="w-full max-w-[460px] -rotate-2 overflow-hidden rounded-[28px] bg-white shadow-[0_30px_60px_-20px_rgba(0,0,0,.6)]">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={s.image} alt="" className="aspect-[4/3] w-full object-contain p-6" loading={n === 0 ? "eager" : "lazy"} />
+                </div>
               </div>
             </div>
           ))}

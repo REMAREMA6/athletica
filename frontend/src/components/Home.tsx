@@ -72,7 +72,7 @@ export function Home({ kids = false }: { kids?: boolean }) {
             const it = pick({ ...aud, cat: c.slug }, 1)[0] ?? pick({ cat: c.slug }, 1)[0];
             return (
               <Link key={c.slug} href={`/c/${c.slug}${q}`} className="group focus-ring relative flex aspect-[4/3] items-end overflow-hidden rounded-3xl border border-line bg-white">
-                {it && /* eslint-disable-next-line @next/next/no-img-element */ <img src={img(it.m, 700)} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-contain p-8 transition duration-500 group-hover:scale-105" />}
+                {it && /* eslint-disable-next-line @next/next/no-img-element */ <img src={img(it.m, 700)} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-contain px-8 pb-20 pt-6 transition duration-500 group-hover:scale-105" />}
                 <div className="relative flex w-full items-center justify-between bg-gradient-to-t from-black/90 via-black/60 to-transparent px-5 pb-4 pt-10">
                   <span className="font-display text-2xl font-extrabold uppercase text-white md:text-3xl">{c.label}</span>
                   <span className="rounded-full bg-lime px-3 py-1 text-xs font-bold text-black opacity-0 transition group-hover:opacity-100">Shop</span>

@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRA510_guantes-de-portero-color-azul-rinat-fiera-x-prime_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRA510_guantes-de-portero-color-azul-rinat-fiera-x-prime_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f4e8e84bb7ab095150e4e45ebad423d21e6370ed-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f4e8e84bb7ab095150e4e45ebad423d21e6370ed-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRA510_guantes-portero-turquesas-rinat-fiera-x-prime_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRA510_guantes-de-arquero-rinat-fiera-x-prime-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRA510_guantes-de-futbol-rinat-fiera-x-prime-turquesas_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRA510_guantes-guardameta-color-azul-rinat-fiera-x-prime_5_detalle-cierre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRA510_guantes-de-portero-turquesas-rinat-fiera-x-prime_6_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a29766d77f1563a02186b8dd52529b5f2811a2f3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/78d10b338433de0930737bf26d6a41c0dca7ebdc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f5c85c76df1d6363cf5b272e812693adca7097f4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/94ff0554b87eb97ef6324b19ef2793aecb2395f3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ffa561c4eb2d124a844ef16f620b387a5b7ec910-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRA510_guantes-de-portero-color-azul-rinat-fiera-x-prime_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRA510_guantes-portero-turquesas-rinat-fiera-x-prime_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRA510_guantes-de-arquero-rinat-fiera-x-prime-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRA510_guantes-de-futbol-rinat-fiera-x-prime-turquesas_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRA510_guantes-guardameta-color-azul-rinat-fiera-x-prime_5_detalle-cierre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRA510_guantes-de-portero-turquesas-rinat-fiera-x-prime_6_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f4e8e84bb7ab095150e4e45ebad423d21e6370ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a29766d77f1563a02186b8dd52529b5f2811a2f3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/78d10b338433de0930737bf26d6a41c0dca7ebdc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f5c85c76df1d6363cf5b272e812693adca7097f4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/94ff0554b87eb97ef6324b19ef2793aecb2395f3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ffa561c4eb2d124a844ef16f620b387a5b7ec910-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

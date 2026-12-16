@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FF-FFF-CFF-150_trofeo-color-plata-fff-copa-francia-femenina-150-mm_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FF-FFF-CFF-150_trofeo-color-plata-fff-copa-francia-femenina-150-mm_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ff1704ad4689dc3d8c65f6570f0eeb7127dd8742-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ff1704ad4689dc3d8c65f6570f0eeb7127dd8742-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FF-FFF-CFF-150_copa-plateado-fff-copa-francia-femenina-150-mm_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FF-FFF-CFF-150_trofeo-campeon-fff-copa-francia-femenina-150-mm-color-plata_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FF-FFF-CFF-150_trofeo-fff-copa-francia-femenina-150-mm-plateado_4_escala.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FF-FFF-CFF-150_copa-color-plata-fff-copa-francia-femenina-150-mm_5_packaging.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8337c58f23ff67f1e643fe6d058abfe1b17a2a13-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca427a121af4b7a965221111dab10fe878a16b68-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67e34c12547d9277315b4b97a53a40864f9b6b61-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/da1e351f1bd1416147b756ffc328f7398dbae124-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FF-FFF-CFF-150_trofeo-color-plata-fff-copa-francia-femenina-150-mm_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FF-FFF-CFF-150_copa-plateado-fff-copa-francia-femenina-150-mm_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FF-FFF-CFF-150_trofeo-campeon-fff-copa-francia-femenina-150-mm-color-plata_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FF-FFF-CFF-150_trofeo-fff-copa-francia-femenina-150-mm-plateado_4_escala.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FF-FFF-CFF-150_copa-color-plata-fff-copa-francia-femenina-150-mm_5_packaging.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff1704ad4689dc3d8c65f6570f0eeb7127dd8742-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8337c58f23ff67f1e643fe6d058abfe1b17a2a13-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca427a121af4b7a965221111dab10fe878a16b68-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67e34c12547d9277315b4b97a53a40864f9b6b61-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/da1e351f1bd1416147b756ffc328f7398dbae124-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

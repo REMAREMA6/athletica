@@ -34,22 +34,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4275-657_camiseta-color-rojo-nike-portugal-2024-2025-stadium-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4275-657_camiseta-color-rojo-nike-portugal-2024-2025-stadium-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b537ca6540a8307118d931a3a144c9ea4dfcbef3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b537ca6540a8307118d931a3a144c9ea4dfcbef3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4275-657_camiseta-roja-nike-portugal-2024-2025-stadium-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4275-657_camiseta-nike-portugal-2024-2025-stadium-dri-fit-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4275-657_camiseta-nike-portugal-2024-2025-stadium-dri-fit-roja_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4275-657_camiseta-color-rojo-nike-portugal-2024-2025-stadium-dri-fit_5_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4275-657_camiseta-roja-nike-portugal-2024-2025-stadium-dri-fit_6_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e2d4fc9ca73d17db34f7fa946971bff39292d977-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/155d3edc44b27f29cdfaf051f37087eb63f2485c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b64ce1aa49ac0322369409b3ce5fdb77575a493c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec58153a5474c13f13210c4ece26fa21b679c639-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86f71de74c2d904ce5134aea35027eef1151e2a4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4275-657_camiseta-color-rojo-nike-portugal-2024-2025-stadium-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4275-657_camiseta-roja-nike-portugal-2024-2025-stadium-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4275-657_camiseta-nike-portugal-2024-2025-stadium-dri-fit-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4275-657_camiseta-nike-portugal-2024-2025-stadium-dri-fit-roja_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4275-657_camiseta-color-rojo-nike-portugal-2024-2025-stadium-dri-fit_5_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4275-657_camiseta-roja-nike-portugal-2024-2025-stadium-dri-fit_6_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b537ca6540a8307118d931a3a144c9ea4dfcbef3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e2d4fc9ca73d17db34f7fa946971bff39292d977-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/155d3edc44b27f29cdfaf051f37087eb63f2485c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b64ce1aa49ac0322369409b3ce5fdb77575a493c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec58153a5474c13f13210c4ece26fa21b679c639-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86f71de74c2d904ce5134aea35027eef1151e2a4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

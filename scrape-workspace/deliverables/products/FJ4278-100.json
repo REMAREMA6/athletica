@@ -34,22 +34,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4278-100_camiseta-color-blanco-nike-usa-2024-2025-stadium-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4278-100_camiseta-color-blanco-nike-usa-2024-2025-stadium-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fb2133cdf3cd524e70aff725e88c431d369a9c9a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fb2133cdf3cd524e70aff725e88c431d369a9c9a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4278-100_camiseta-blanca-nike-usa-2024-2025-stadium-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4278-100_camiseta-nike-usa-2024-2025-stadium-dri-fit-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4278-100_camiseta-nike-usa-2024-2025-stadium-dri-fit-blanca_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4278-100_camiseta-color-blanco-nike-usa-2024-2025-stadium-dri-fit_5_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4278-100_camiseta-blanca-nike-usa-2024-2025-stadium-dri-fit_6_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ddcd6721c9da2d4bf945a863f48f18ad43c72786-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db0ec113d01caa8d681e744e414d02c0f4999f53-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5a96f7b3cf7b3235b43e6c663fae74af5626ebc9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d973955bce1f926cb2c34d31925b106e35993f78-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4307cbbfce239d3d51fad2965abded0543a6cc41-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4278-100_camiseta-color-blanco-nike-usa-2024-2025-stadium-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4278-100_camiseta-blanca-nike-usa-2024-2025-stadium-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4278-100_camiseta-nike-usa-2024-2025-stadium-dri-fit-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4278-100_camiseta-nike-usa-2024-2025-stadium-dri-fit-blanca_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4278-100_camiseta-color-blanco-nike-usa-2024-2025-stadium-dri-fit_5_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ4278-100_camiseta-blanca-nike-usa-2024-2025-stadium-dri-fit_6_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb2133cdf3cd524e70aff725e88c431d369a9c9a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ddcd6721c9da2d4bf945a863f48f18ad43c72786-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db0ec113d01caa8d681e744e414d02c0f4999f53-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5a96f7b3cf7b3235b43e6c663fae74af5626ebc9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d973955bce1f926cb2c34d31925b106e35993f78-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4307cbbfce239d3d51fad2965abded0543a6cc41-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

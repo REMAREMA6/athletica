@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ6820-010_mallas-cortas-color-negro-nike-pro-nino-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ6820-010_mallas-cortas-color-negro-nike-pro-nino-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/04c80ac3624f0415f0a1383c2207616a5273e6a4-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/04c80ac3624f0415f0a1383c2207616a5273e6a4-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ6820-010_licras-cortas-negras-nike-pro-nino-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ6820-010_calentadores-nike-pro-nino-dri-fit-color-negro_3_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c5d0b6e6174ab8083f6ffd668923316027f7c80c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0db89b7b386c7041c4161c6acc3abe50ed102c4c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ6820-010_mallas-cortas-color-negro-nike-pro-nino-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ6820-010_licras-cortas-negras-nike-pro-nino-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ6820-010_calentadores-nike-pro-nino-dri-fit-color-negro_3_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/04c80ac3624f0415f0a1383c2207616a5273e6a4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c5d0b6e6174ab8083f6ffd668923316027f7c80c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0db89b7b386c7041c4161c6acc3abe50ed102c4c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

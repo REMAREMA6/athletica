@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ2734-100_camiseta-color-rojo-y-azul-nike-usa-pre-match-dri-fit-academy-pro_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ2734-100_camiseta-color-rojo-y-azul-nike-usa-pre-match-dri-fit-academy-pro_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f52207fad824d6a524e155569b2b53c5fd7bda19-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f52207fad824d6a524e155569b2b53c5fd7bda19-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ2734-100_camiseta-nike-usa-pre-match-dri-fit-academy-pro-color-rojo-y-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ2734-100_camiseta-nike-usa-pre-match-dri-fit-academy-pro-roja--azul-marino_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ2734-100_camiseta-color-rojo-y-azul-nike-usa-pre-match-dri-fit-academy-pro_5_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ2734-100_camiseta-roja--azul-marino-nike-usa-pre-match-dri-fit-academy-pro_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/78e467370a089621bc4a3ef9b236f15bf1102200-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bfd8a10572935da26759f66f0ee6ab78c2070b5b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e57dc56f715313308ce945d27dad863e037318d8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8721de6fa7e5dd676d1c336c86e7a2f297686e3f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ2734-100_camiseta-color-rojo-y-azul-nike-usa-pre-match-dri-fit-academy-pro_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ2734-100_camiseta-nike-usa-pre-match-dri-fit-academy-pro-color-rojo-y-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ2734-100_camiseta-nike-usa-pre-match-dri-fit-academy-pro-roja--azul-marino_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ2734-100_camiseta-color-rojo-y-azul-nike-usa-pre-match-dri-fit-academy-pro_5_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/J/FJ2734-100_camiseta-roja--azul-marino-nike-usa-pre-match-dri-fit-academy-pro_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f52207fad824d6a524e155569b2b53c5fd7bda19-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/78e467370a089621bc4a3ef9b236f15bf1102200-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bfd8a10572935da26759f66f0ee6ab78c2070b5b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e57dc56f715313308ce945d27dad863e037318d8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8721de6fa7e5dd676d1c336c86e7a2f297686e3f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

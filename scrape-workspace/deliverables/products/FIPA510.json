@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIPA510_guantes-de-portero-color-azul-rinat-fiera-x-pro_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIPA510_guantes-de-portero-color-azul-rinat-fiera-x-pro_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f2d2767f6de926733a42d7acc9833fc0e1268726-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f2d2767f6de926733a42d7acc9833fc0e1268726-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIPA510_guantes-portero-turquesas-rinat-fiera-x-pro_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIPA510_guantes-de-arquero-rinat-fiera-x-pro-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIPA510_guantes-de-futbol-rinat-fiera-x-pro-turquesas_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIPA510_guantes-guardameta-color-azul-rinat-fiera-x-pro_5_detalle-cierre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIPA510_guantes-de-portero-turquesas-rinat-fiera-x-pro_6_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ad2e14ca30030ede7468cc73bd27e6df2909722-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/11c7b887beff2ac756b49c36502c527dd9a8ecc2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0417d8f0dd1a70f7f712c614f784c3787f4963ae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/27103edf82bab4467e682bc697d5773ac67b7c40-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/533f49c5481065c703b72eba4a4bd1fd7e8d0629-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIPA510_guantes-de-portero-color-azul-rinat-fiera-x-pro_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIPA510_guantes-portero-turquesas-rinat-fiera-x-pro_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIPA510_guantes-de-arquero-rinat-fiera-x-pro-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIPA510_guantes-de-futbol-rinat-fiera-x-pro-turquesas_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIPA510_guantes-guardameta-color-azul-rinat-fiera-x-pro_5_detalle-cierre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIPA510_guantes-de-portero-turquesas-rinat-fiera-x-pro_6_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2d2767f6de926733a42d7acc9833fc0e1268726-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ad2e14ca30030ede7468cc73bd27e6df2909722-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/11c7b887beff2ac756b49c36502c527dd9a8ecc2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0417d8f0dd1a70f7f712c614f784c3787f4963ae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/27103edf82bab4467e682bc697d5773ac67b7c40-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/533f49c5481065c703b72eba4a4bd1fd7e8d0629-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

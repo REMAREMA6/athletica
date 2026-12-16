@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FFM-PN-0001_pin-color-oro-fifa-world-cup-45-mm_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FFM-PN-0001_pin-color-oro-fifa-world-cup-45-mm_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e22fb4e443bd5b9ec663915bba56705e35aa4aa2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e22fb4e443bd5b9ec663915bba56705e35aa4aa2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FFM-PN-0001_insignia-dorado-fifa-world-cup-45-mm_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FFM-PN-0001_emblema-fifa-world-cup-45-mm-color-oro_3_aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FFM-PN-0001_distintivo-fifa-world-cup-45-mm-dorado_4_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/231dae02251c66cab64ef067f77a267e6394d420-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e1253c6a1b13b2a21c7147108b228c17a92ce72b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a5d1429096be823110621f8ca9b599519031f8a1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FFM-PN-0001_pin-color-oro-fifa-world-cup-45-mm_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FFM-PN-0001_insignia-dorado-fifa-world-cup-45-mm_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FFM-PN-0001_emblema-fifa-world-cup-45-mm-color-oro_3_aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FFM-PN-0001_distintivo-fifa-world-cup-45-mm-dorado_4_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e22fb4e443bd5b9ec663915bba56705e35aa4aa2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/231dae02251c66cab64ef067f77a267e6394d420-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e1253c6a1b13b2a21c7147108b228c17a92ce72b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a5d1429096be823110621f8ca9b599519031f8a1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

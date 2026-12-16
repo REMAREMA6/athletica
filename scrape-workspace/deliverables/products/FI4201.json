@@ -34,14 +34,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FI4201_imagen-de-la-camiseta-de-portero-de-futbol-adidas-adripro-20-2019-verde_3_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FI4201_imagen-de-la-camiseta-de-portero-de-futbol-adidas-adripro-20-2019-verde_3_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d9a68decef4fa35ea74b26ae7a81c2c197ef03ae-800x800.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d9a68decef4fa35ea74b26ae7a81c2c197ef03ae-800x800.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FI4201_imagen-de-la-camiseta-de-portero-de-futbol-adidas-adripro-20-2019-verde_4_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/06432098cc9b27f95dd9d4039450db95d7b9d3a9-800x800.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FI4201_imagen-de-la-camiseta-de-portero-de-futbol-adidas-adripro-20-2019-verde_3_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FI4201_imagen-de-la-camiseta-de-portero-de-futbol-adidas-adripro-20-2019-verde_4_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d9a68decef4fa35ea74b26ae7a81c2c197ef03ae-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/06432098cc9b27f95dd9d4039450db95d7b9d3a9-800x800.jpg"
   ],
   "sanity_assets": [],
   "source": {

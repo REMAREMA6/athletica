@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FFM-TR-0003_trofeo-color-oro-fifa-world-cup-150-mm_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FFM-TR-0003_trofeo-color-oro-fifa-world-cup-150-mm_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4fcf8a5835ba9801d0864519c169d530d7a60183-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4fcf8a5835ba9801d0864519c169d530d7a60183-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FFM-TR-0003_trofeo-campeon-fifa-world-cup-150-mm-color-oro_2_escala.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FFM-TR-0003_trofeo-fifa-world-cup-150-mm-dorado_3_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c23639e249fa2532be0bf8de514cf333260407c9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c90779c865d4eb88eb2e12110e71e804badd22f5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FFM-TR-0003_trofeo-color-oro-fifa-world-cup-150-mm_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FFM-TR-0003_trofeo-campeon-fifa-world-cup-150-mm-color-oro_2_escala.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/F/FFM-TR-0003_trofeo-fifa-world-cup-150-mm-dorado_3_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4fcf8a5835ba9801d0864519c169d530d7a60183-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c23639e249fa2532be0bf8de514cf333260407c9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c90779c865d4eb88eb2e12110e71e804badd22f5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

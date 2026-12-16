@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRI646_guantes-de-portero-color-negro-y-oro-rinat-fiera-x-prime-jr_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRI646_guantes-de-portero-color-negro-y-oro-rinat-fiera-x-prime-jr_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cbca70bbb6bddd68d1ea4455a86d5a01d4d4110c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cbca70bbb6bddd68d1ea4455a86d5a01d4d4110c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRI646_guantes-portero-negros--dorados-rinat-fiera-x-prime-jr_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRI646_guantes-de-arquero-rinat-fiera-x-prime-jr-color-negro-y-oro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRI646_guantes-de-futbol-rinat-fiera-x-prime-jr-negros--dorados_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRI646_guantes-guardameta-color-negro-y-oro-rinat-fiera-x-prime-jr_5_detalle-cierre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRI646_guantes-de-portero-negros--dorados-rinat-fiera-x-prime-jr_6_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8fbef3c7d482268a943b5f7cbc49591389ce9bcb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9ba2d18a955218321b3d7569539f1055d64ee4f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b538ef16bc5f2e0a347fa4490cb5b8f48fc42e77-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e4a35c846adb70a912550af006ae421169b04fd1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea34086f591c888f8a3fe50a39e1cad980ec7f90-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRI646_guantes-de-portero-color-negro-y-oro-rinat-fiera-x-prime-jr_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRI646_guantes-portero-negros--dorados-rinat-fiera-x-prime-jr_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRI646_guantes-de-arquero-rinat-fiera-x-prime-jr-color-negro-y-oro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRI646_guantes-de-futbol-rinat-fiera-x-prime-jr-negros--dorados_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRI646_guantes-guardameta-color-negro-y-oro-rinat-fiera-x-prime-jr_5_detalle-cierre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/I/FIRI646_guantes-de-portero-negros--dorados-rinat-fiera-x-prime-jr_6_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cbca70bbb6bddd68d1ea4455a86d5a01d4d4110c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8fbef3c7d482268a943b5f7cbc49591389ce9bcb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9ba2d18a955218321b3d7569539f1055d64ee4f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b538ef16bc5f2e0a347fa4490cb5b8f48fc42e77-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e4a35c846adb70a912550af006ae421169b04fd1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea34086f591c888f8a3fe50a39e1cad980ec7f90-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

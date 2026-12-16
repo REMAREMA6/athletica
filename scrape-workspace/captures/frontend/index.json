@@ -5,12 +5,39 @@
   "kind": "home",
   "viewports": {
    "desktop": {
-    "status": 403,
-    "error": "BLOCKED by the site's human check (not bypassed): status=403 title='Un momento…'"
+    "status": 200,
+    "error": null,
+    "cookie_banner": "dismissed",
+    "states": {
+     "applied": [
+      "search-typing",
+      "cart-hover"
+     ],
+     "failed": [
+      {
+       "name": "nav-hover",
+       "error": "could not find the top menu items"
+      }
+     ]
+    },
+    "elements": 7634,
+    "distinct_looks": 675,
+    "doc_height": 12702,
+    "requests": 462,
+    "css_files": 27
    },
    "tablet": {
-    "status": 403,
-    "error": "BLOCKED by the site's human check (not bypassed): status=403 title='Un momento…'"
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [],
+     "failed": []
+    },
+    "elements": 7276,
+    "distinct_looks": 629,
+    "doc_height": 11412,
+    "requests": 335,
+    "css_files": 27
    },
    "mobile": {
     "status": 200,

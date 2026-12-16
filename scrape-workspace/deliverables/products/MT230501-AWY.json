@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230501-AWY_camiseta-color-blanco-new-balance-2a-atalanta-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230501-AWY_camiseta-color-blanco-new-balance-2a-atalanta-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2b19afc0c6dbb5f2c64b2d82742fbcaa3f113b06-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2b19afc0c6dbb5f2c64b2d82742fbcaa3f113b06-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230501-AWY_camiseta-blanca-new-balance-2a-atalanta-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230501-AWY_camiseta-new-balance-2a-atalanta-25-26-blanca_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230501-AWY_camiseta-color-blanco-new-balance-2a-atalanta-25-26_5_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230501-AWY_camiseta-new-balance-2a-atalanta-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/efbdf7005082944f783319da087bc6eb754e9230-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab0f39b8dee5a906fb17aa1fa6e5560f873aa569-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6044a0bcb883e70478f6ac8e89cae16adc8af7fd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/51bc735ae456c12b3b5afdea5321fdf89e8a2bc7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230501-AWY_camiseta-color-blanco-new-balance-2a-atalanta-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230501-AWY_camiseta-blanca-new-balance-2a-atalanta-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230501-AWY_camiseta-new-balance-2a-atalanta-25-26-blanca_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230501-AWY_camiseta-color-blanco-new-balance-2a-atalanta-25-26_5_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230501-AWY_camiseta-new-balance-2a-atalanta-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2b19afc0c6dbb5f2c64b2d82742fbcaa3f113b06-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/efbdf7005082944f783319da087bc6eb754e9230-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab0f39b8dee5a906fb17aa1fa6e5560f873aa569-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6044a0bcb883e70478f6ac8e89cae16adc8af7fd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/51bc735ae456c12b3b5afdea5321fdf89e8a2bc7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

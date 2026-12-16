@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT6261IW-HME_camiseta-color-rojo-y-negro-new-balance-bayer-leverkusen-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT6261IW-HME_camiseta-color-rojo-y-negro-new-balance-bayer-leverkusen-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e1d1586c09ac06968a1519f4f8b73151f374be3d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e1d1586c09ac06968a1519f4f8b73151f374be3d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT6261IW-HME_camiseta-roja--negra-new-balance-bayer-leverkusen-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT6261IW-HME_camiseta-new-balance-bayer-leverkusen-26-27-color-rojo-y-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT6261IW-HME_camiseta-new-balance-bayer-leverkusen-26-27-roja--negra_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3e59c331725a69eec6f3c416e71d9c291b5b49b5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e19073a9dce786aaa8bda2605649912df9085e19-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/677771caa1805693b6ddc77ae100d62756785489-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT6261IW-HME_camiseta-color-rojo-y-negro-new-balance-bayer-leverkusen-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT6261IW-HME_camiseta-roja--negra-new-balance-bayer-leverkusen-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT6261IW-HME_camiseta-new-balance-bayer-leverkusen-26-27-color-rojo-y-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT6261IW-HME_camiseta-new-balance-bayer-leverkusen-26-27-roja--negra_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e1d1586c09ac06968a1519f4f8b73151f374be3d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3e59c331725a69eec6f3c416e71d9c291b5b49b5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e19073a9dce786aaa8bda2605649912df9085e19-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/677771caa1805693b6ddc77ae100d62756785489-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

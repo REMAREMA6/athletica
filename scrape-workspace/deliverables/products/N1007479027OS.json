@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1007479027OS_cinta-colgante-color-negro-nike-air-pouch_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1007479027OS_cinta-colgante-color-negro-nike-air-pouch_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cd4c4356eb1d258faf4470d598aa4682586f7761-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cd4c4356eb1d258faf4470d598aa4682586f7761-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1007479027OS_colgante-cuello-negro-nike-air-pouch_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1007479027OS_colgante-nike-air-pouch-color-negro_3_escala.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e3715eb1144a4e320863c2d673ecc0dc1796ed5b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/41276a285a6c8e4ef936ba4b78ba6d6bf58fa2a8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1007479027OS_cinta-colgante-color-negro-nike-air-pouch_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1007479027OS_colgante-cuello-negro-nike-air-pouch_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1007479027OS_colgante-nike-air-pouch-color-negro_3_escala.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd4c4356eb1d258faf4470d598aa4682586f7761-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e3715eb1144a4e320863c2d673ecc0dc1796ed5b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/41276a285a6c8e4ef936ba4b78ba6d6bf58fa2a8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

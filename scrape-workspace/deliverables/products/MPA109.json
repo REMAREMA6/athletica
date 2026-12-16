@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/P/MPA109_pantalon-pirata-color-negro-rinat-portero-moya-protec_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/P/MPA109_pantalon-pirata-color-negro-rinat-portero-moya-protec_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f6a05d475a2efa258be2549907e53a3804d11bc0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f6a05d475a2efa258be2549907e53a3804d11bc0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/P/MPA109_pirata-negro-rinat-portero-moya-protec_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/P/MPA109_pesqueros-rinat-portero-moya-protec-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/P/MPA109_pantalon-pirata-rinat-portero-moya-protec-negro_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c676e21169d9c8b76cc9efe001563c34a6c52170-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4f61d6c89e6719452168298f2fd7e847d5cfd434-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/51797b59d2b1873e791aaa496d77ba0b8dcce245-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/P/MPA109_pantalon-pirata-color-negro-rinat-portero-moya-protec_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/P/MPA109_pirata-negro-rinat-portero-moya-protec_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/P/MPA109_pesqueros-rinat-portero-moya-protec-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/P/MPA109_pantalon-pirata-rinat-portero-moya-protec-negro_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f6a05d475a2efa258be2549907e53a3804d11bc0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c676e21169d9c8b76cc9efe001563c34a6c52170-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4f61d6c89e6719452168298f2fd7e847d5cfd434-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/51797b59d2b1873e791aaa496d77ba0b8dcce245-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

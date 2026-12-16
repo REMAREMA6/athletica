@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230500-HME_camiseta-color-azul-y-negro-new-balance-atalanta-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230500-HME_camiseta-color-azul-y-negro-new-balance-atalanta-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9ac1720a1dc3de0226ba8c39ef26712d84d51049-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9ac1720a1dc3de0226ba8c39ef26712d84d51049-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230500-HME_camiseta-azul--negra-new-balance-atalanta-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230500-HME_camiseta-new-balance-atalanta-25-26-azul--negra_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230500-HME_camiseta-color-azul-y-negro-new-balance-atalanta-25-26_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230500-HME_camiseta-new-balance-atalanta-25-26-color-azul-y-negro_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1d35f5e72cc04b3105069d36e019d168747ae8a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d96c27911385b0af0324ba063995d8126e20e2d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e64af076205f15fe9495978d85f9a9822b443f2d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/87a6373c8245528585859fd953eee3a3da894e48-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230500-HME_camiseta-color-azul-y-negro-new-balance-atalanta-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230500-HME_camiseta-azul--negra-new-balance-atalanta-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230500-HME_camiseta-new-balance-atalanta-25-26-azul--negra_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230500-HME_camiseta-color-azul-y-negro-new-balance-atalanta-25-26_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230500-HME_camiseta-new-balance-atalanta-25-26-color-azul-y-negro_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ac1720a1dc3de0226ba8c39ef26712d84d51049-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1d35f5e72cc04b3105069d36e019d168747ae8a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d96c27911385b0af0324ba063995d8126e20e2d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e64af076205f15fe9495978d85f9a9822b443f2d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/87a6373c8245528585859fd953eee3a3da894e48-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

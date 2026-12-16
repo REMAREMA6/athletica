@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1001347010_codera-color-negro-nike-pro-3-0_1_general.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1001347010_codera-color-negro-nike-pro-3-0_1_general.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3149f2f13214fbfcf9558536ce4e1898742f0b28-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3149f2f13214fbfcf9558536ce4e1898742f0b28-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1001347010_codera-negra-nike-pro-3-0_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1001347010_codera-nike-pro-3-0-color-negro_3_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e91feca8c4fffb1c8fc934be374f8c0f723efdb0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/16b33931b8b7d11aac6f33de80083d6d7d23139d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1001347010_codera-color-negro-nike-pro-3-0_1_general.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1001347010_codera-negra-nike-pro-3-0_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1001347010_codera-nike-pro-3-0-color-negro_3_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3149f2f13214fbfcf9558536ce4e1898742f0b28-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e91feca8c4fffb1c8fc934be374f8c0f723efdb0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/16b33931b8b7d11aac6f33de80083d6d7d23139d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

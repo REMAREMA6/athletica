@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230493-THD_camiseta-color-marron-new-balance-3a-porto-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230493-THD_camiseta-color-marron-new-balance-3a-porto-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/163236d0c3765c0e519add2a9521022b9426474f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/163236d0c3765c0e519add2a9521022b9426474f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230493-THD_camiseta-beige-new-balance-3a-porto-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230493-THD_camiseta-new-balance-3a-porto-25-26-beige_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230493-THD_camiseta-color-marron-new-balance-3a-porto-25-26_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230493-THD_camiseta-beige-new-balance-3a-porto-25-26_6_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230493-THD_camiseta-new-balance-3a-porto-25-26-color-marron_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/50ce95b2513a824609e3b11d76601febbf2e38f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/10e1cc6a1d5d1d10f31f7eca476a5ac6aa1fa754-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c0b20d1b35adff17d67c3057551301c97c3c0817-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8d175dcb8d6c6b021ceb8718b7f787e09db398f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b842697c333980e39d5566f5c0fef9346cd47d62-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230493-THD_camiseta-color-marron-new-balance-3a-porto-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230493-THD_camiseta-beige-new-balance-3a-porto-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230493-THD_camiseta-new-balance-3a-porto-25-26-beige_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230493-THD_camiseta-color-marron-new-balance-3a-porto-25-26_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230493-THD_camiseta-beige-new-balance-3a-porto-25-26_6_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT230493-THD_camiseta-new-balance-3a-porto-25-26-color-marron_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/163236d0c3765c0e519add2a9521022b9426474f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/50ce95b2513a824609e3b11d76601febbf2e38f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/10e1cc6a1d5d1d10f31f7eca476a5ac6aa1fa754-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c0b20d1b35adff17d67c3057551301c97c3c0817-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8d175dcb8d6c6b021ceb8718b7f787e09db398f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b842697c333980e39d5566f5c0fef9346cd47d62-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

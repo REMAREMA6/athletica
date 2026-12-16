@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N100311105864_botellin-agua-color-negro-nike-fuel-jug-chug-1-9-litros_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N100311105864_botellin-agua-color-negro-nike-fuel-jug-chug-1-9-litros_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7a6f208b38a90afd4daa5907d43d213e58226096-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7a6f208b38a90afd4daa5907d43d213e58226096-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N100311105864_botellin-agua-negro-nike-fuel-jug-chug-1-9-litros_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N100311105864_botellin-agua-nike-fuel-jug-chug-1-9-litros-color-negro_3_detalle-boquilla.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N100311105864_botellin-agua-nike-fuel-jug-chug-1-9-litros-color-negro_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N100311105864_botellin-agua-nike-fuel-jug-chug-1-9-litros-color-negro_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N100311105864_botellin-agua-nike-fuel-jug-chug-1-9-litros-color-negro_6_escala.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4d3ecabb22508c059ee0f5861823794de8159cbc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/12eeea905753f6a3ec3fe8e45f4576b04895628d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d4f70902bd79834fa83c475f8421817a029677f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d32861af5cc6d1f48d839725810f44a8060ff37e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6fe8997183ca747e42eb12c9f217c1c216c8fce9-400x400.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N100311105864_botellin-agua-color-negro-nike-fuel-jug-chug-1-9-litros_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N100311105864_botellin-agua-negro-nike-fuel-jug-chug-1-9-litros_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N100311105864_botellin-agua-nike-fuel-jug-chug-1-9-litros-color-negro_3_detalle-boquilla.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N100311105864_botellin-agua-nike-fuel-jug-chug-1-9-litros-color-negro_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N100311105864_botellin-agua-nike-fuel-jug-chug-1-9-litros-color-negro_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N100311105864_botellin-agua-nike-fuel-jug-chug-1-9-litros-color-negro_6_escala.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a6f208b38a90afd4daa5907d43d213e58226096-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4d3ecabb22508c059ee0f5861823794de8159cbc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/12eeea905753f6a3ec3fe8e45f4576b04895628d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d4f70902bd79834fa83c475f8421817a029677f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d32861af5cc6d1f48d839725810f44a8060ff37e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6fe8997183ca747e42eb12c9f217c1c216c8fce9-400x400.jpg"
   ],
   "sanity_assets": [],
   "source": {

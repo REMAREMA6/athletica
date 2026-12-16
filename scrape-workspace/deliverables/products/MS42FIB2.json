@@ -34,20 +34,20 @@
   "traction": "FG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS42FIB2_botas-de-futbol-color-blanco-new-balance-442-v2-team-fg_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS42FIB2_botas-de-futbol-color-blanco-new-balance-442-v2-team-fg_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/90b2d8401ebc31a189bb114f22fbff084067dd8b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/90b2d8401ebc31a189bb114f22fbff084067dd8b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS42FIB2_botas-de-futbol-con-tacos-blancas-new-balance-442-v2-team-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS42FIB2_botas-futbol-new-balance-442-v2-team-fg-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS42FIB2_botas-de-futbol-tacos-new-balance-442-v2-team-fg-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS42FIB2_zapatillas-futbol-color-blanco-new-balance-442-v2-team-fg_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a5c4a7cb4e7bed3e17291b640dc3b595e3fe0daa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a09d63d6766ba410d9a0867df87e889ed39129ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5864b568041c27c63b3c5625251aac153a3d1b1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4f06a2c281a6ff1180c2919ee232fc5399fbad15-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS42FIB2_botas-de-futbol-color-blanco-new-balance-442-v2-team-fg_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS42FIB2_botas-de-futbol-con-tacos-blancas-new-balance-442-v2-team-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS42FIB2_botas-futbol-new-balance-442-v2-team-fg-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS42FIB2_botas-de-futbol-tacos-new-balance-442-v2-team-fg-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS42FIB2_zapatillas-futbol-color-blanco-new-balance-442-v2-team-fg_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/90b2d8401ebc31a189bb114f22fbff084067dd8b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a5c4a7cb4e7bed3e17291b640dc3b595e3fe0daa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a09d63d6766ba410d9a0867df87e889ed39129ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5864b568041c27c63b3c5625251aac153a3d1b1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4f06a2c281a6ff1180c2919ee232fc5399fbad15-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

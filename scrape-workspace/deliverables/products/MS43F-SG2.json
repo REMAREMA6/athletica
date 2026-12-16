@@ -34,22 +34,22 @@
   "traction": "FG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS43F-SG2_botas-de-futbol-color-plata-new-balance-442-v2-academy-fg_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS43F-SG2_botas-de-futbol-color-plata-new-balance-442-v2-academy-fg_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/bed3bcf9dc35fc42291ab32e4c61f09995560a0e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/bed3bcf9dc35fc42291ab32e4c61f09995560a0e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS43F-SG2_botas-de-futbol-con-tacos-plateadas-new-balance-442-v2-academy-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS43F-SG2_botas-futbol-new-balance-442-v2-academy-fg-color-plata_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS43F-SG2_botas-de-futbol-tacos-new-balance-442-v2-academy-fg-plateadas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS43F-SG2_zapatillas-futbol-color-plata-new-balance-442-v2-academy-fg_5_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS43F-SG2_botas-de-futbol-con-tacos-new-balance-442-v2-academy-fg-color-plata_6_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/98bd0452be4f30384498c1f67f87d912015447ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/52bbad317dfa97671f248b5fc29feee8c2676c61-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67c9fd295ded6f8bab7e5fcc8313ed7c59b4920a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/75ff6bc457a0cafc1b16e1fadd73c5c1fee8fe9e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5c9457cbd3897da4cff26a378ed46797906dfc36-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS43F-SG2_botas-de-futbol-color-plata-new-balance-442-v2-academy-fg_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS43F-SG2_botas-de-futbol-con-tacos-plateadas-new-balance-442-v2-academy-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS43F-SG2_botas-futbol-new-balance-442-v2-academy-fg-color-plata_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS43F-SG2_botas-de-futbol-tacos-new-balance-442-v2-academy-fg-plateadas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS43F-SG2_zapatillas-futbol-color-plata-new-balance-442-v2-academy-fg_5_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS43F-SG2_botas-de-futbol-con-tacos-new-balance-442-v2-academy-fg-color-plata_6_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bed3bcf9dc35fc42291ab32e4c61f09995560a0e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/98bd0452be4f30384498c1f67f87d912015447ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/52bbad317dfa97671f248b5fc29feee8c2676c61-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67c9fd295ded6f8bab7e5fcc8313ed7c59b4920a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/75ff6bc457a0cafc1b16e1fadd73c5c1fee8fe9e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5c9457cbd3897da4cff26a378ed46797906dfc36-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

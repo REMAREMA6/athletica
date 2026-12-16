@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N100163209124_botellin-agua-color-negro-nike-recharge-straw-700-ml_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N100163209124_botellin-agua-color-negro-nike-recharge-straw-700-ml_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e2ee53cfb0c4cf5e0a92040e4029fa3008ba9b38-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e2ee53cfb0c4cf5e0a92040e4029fa3008ba9b38-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N100163209124_botellin-agua-negro-nike-recharge-straw-700-ml_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N100163209124_botellin-agua-nike-recharge-straw-700-ml-color-negro_3_detalle-boquilla.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N100163209124_botellin-agua-nike-recharge-straw-700-ml-negro_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4389723a1cda2fd44e6091d3e73f4a04760dac73-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1bf7b4938108c610943700855b1565be57dd2c3f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d709bd537b725534b2ffec6cae84f5ea5cceb756-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N100163209124_botellin-agua-color-negro-nike-recharge-straw-700-ml_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N100163209124_botellin-agua-negro-nike-recharge-straw-700-ml_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N100163209124_botellin-agua-nike-recharge-straw-700-ml-color-negro_3_detalle-boquilla.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N100163209124_botellin-agua-nike-recharge-straw-700-ml-negro_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e2ee53cfb0c4cf5e0a92040e4029fa3008ba9b38-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4389723a1cda2fd44e6091d3e73f4a04760dac73-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1bf7b4938108c610943700855b1565be57dd2c3f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d709bd537b725534b2ffec6cae84f5ea5cceb756-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

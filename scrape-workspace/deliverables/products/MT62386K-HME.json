@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT62386K-HME_camiseta-color-rojo-new-balance-lille-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT62386K-HME_camiseta-color-rojo-new-balance-lille-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d3fd54f1410ad4eac0735e26cd01dafb42b7eaa7-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d3fd54f1410ad4eac0735e26cd01dafb42b7eaa7-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT62386K-HME_camiseta-roja-new-balance-lille-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT62386K-HME_camiseta-new-balance-lille-26-27-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT62386K-HME_camiseta-new-balance-lille-26-27-roja_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8bc62263945e9ffcf5ba5c6fe3cb7c99caa70f14-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2e6557a14fa725ad22f760ee5cd52755ef0b073-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1de88928800be7b8dacadbb38fcec67b7be54647-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT62386K-HME_camiseta-color-rojo-new-balance-lille-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT62386K-HME_camiseta-roja-new-balance-lille-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT62386K-HME_camiseta-new-balance-lille-26-27-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/T/MT62386K-HME_camiseta-new-balance-lille-26-27-roja_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3fd54f1410ad4eac0735e26cd01dafb42b7eaa7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8bc62263945e9ffcf5ba5c6fe3cb7c99caa70f14-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2e6557a14fa725ad22f760ee5cd52755ef0b073-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1de88928800be7b8dacadbb38fcec67b7be54647-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

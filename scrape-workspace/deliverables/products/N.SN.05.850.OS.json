@@ -40,14 +40,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/n/_/n.sn.05.850.os_brazalete-nike-frontal-800.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/n/_/n.sn.05.850.os_brazalete-nike-frontal-800.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9537d4f6ee51eeebe08c9409bc22113f26edf34a-800x800.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9537d4f6ee51eeebe08c9409bc22113f26edf34a-800x800.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/n/_/n.sn.05.850.os_brazalete-nike-trasera-800.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66c82e9821e87e822953aa4d7fb4e9bfc91a65e1-800x800.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/n/_/n.sn.05.850.os_brazalete-nike-frontal-800.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/n/_/n.sn.05.850.os_brazalete-nike-trasera-800.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9537d4f6ee51eeebe08c9409bc22113f26edf34a-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66c82e9821e87e822953aa4d7fb4e9bfc91a65e1-800x800.jpg"
   ],
   "sanity_assets": [],
   "source": {

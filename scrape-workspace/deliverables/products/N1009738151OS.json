@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1009738151OS_billetera-color-blanco-y-azul-nike-icon-air-force-1_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1009738151OS_billetera-color-blanco-y-azul-nike-icon-air-force-1_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9886c0ecd9ccf80a3d45cdcc9888a7bfdd3c91f1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9886c0ecd9ccf80a3d45cdcc9888a7bfdd3c91f1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1009738151OS_cartera-blanca--azul-nike-icon-air-force-1_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1009738151OS_billetera-nike-icon-air-force-1-color-blanco-y-azul_3_vista-completa.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/56e88e9d11ae646d9a9e6c1412ae859c5997e9e9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73ea561121701bd8b659b394dc724e66aa3f12dd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1009738151OS_billetera-color-blanco-y-azul-nike-icon-air-force-1_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1009738151OS_cartera-blanca--azul-nike-icon-air-force-1_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1009738151OS_billetera-nike-icon-air-force-1-color-blanco-y-azul_3_vista-completa.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9886c0ecd9ccf80a3d45cdcc9888a7bfdd3c91f1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/56e88e9d11ae646d9a9e6c1412ae859c5997e9e9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73ea561121701bd8b659b394dc724e66aa3f12dd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

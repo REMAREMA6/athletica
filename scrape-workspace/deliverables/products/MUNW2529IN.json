@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/U/MUNW2529IN_zapatillas-futbol-sala-color-naranja-joma-mundial-in_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/U/MUNW2529IN_zapatillas-futbol-sala-color-naranja-joma-mundial-in_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/56ef9762379988e4031e7c531b852a2bb3862c4e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/56ef9762379988e4031e7c531b852a2bb3862c4e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/U/MUNW2529IN_zapatillas-de-futbol-sala-melocoton-joma-mundial-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/U/MUNW2529IN_botas-futbol-sala-joma-mundial-in-color-naranja_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/U/MUNW2529IN_bambas-futbol-sala-joma-mundial-in-melocoton_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/U/MUNW2529IN_tenis-futbol-sala-color-naranja-joma-mundial-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ede25ce5b650eb6587d4cc88902b79796fecd0a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fd675ca247349dcc06905bd05f6386d85e2c60fc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/887ebc24e01beb771455b8749cc461f5f747b2cc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc98e713470c4fd14e5979fa851977ae381ea74c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/U/MUNW2529IN_zapatillas-futbol-sala-color-naranja-joma-mundial-in_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/U/MUNW2529IN_zapatillas-de-futbol-sala-melocoton-joma-mundial-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/U/MUNW2529IN_botas-futbol-sala-joma-mundial-in-color-naranja_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/U/MUNW2529IN_bambas-futbol-sala-joma-mundial-in-melocoton_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/U/MUNW2529IN_tenis-futbol-sala-color-naranja-joma-mundial-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/56ef9762379988e4031e7c531b852a2bb3862c4e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ede25ce5b650eb6587d4cc88902b79796fecd0a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fd675ca247349dcc06905bd05f6386d85e2c60fc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/887ebc24e01beb771455b8749cc461f5f747b2cc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc98e713470c4fd14e5979fa851977ae381ea74c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

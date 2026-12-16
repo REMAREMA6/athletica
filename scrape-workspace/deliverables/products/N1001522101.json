@@ -34,14 +34,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1001522101_toalla-color-blanco-nike-fundamental-grande_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1001522101_toalla-color-blanco-nike-fundamental-grande_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fa3a806ce376ed5637436faa735eea51f77b62a3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fa3a806ce376ed5637436faa735eea51f77b62a3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1001522101_toalla-blanca-nike-fundamental-grande_2_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6550ef5ab965ce5817047c1d170c83d4019134d0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1001522101_toalla-color-blanco-nike-fundamental-grande_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/N/1/N1001522101_toalla-blanca-nike-fundamental-grande_2_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fa3a806ce376ed5637436faa735eea51f77b62a3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6550ef5ab965ce5817047c1d170c83d4019134d0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

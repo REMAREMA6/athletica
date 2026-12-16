@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS42IIB2_zapatillas-futbol-sala-color-blanco-new-balance-442-v2-team-in_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS42IIB2_zapatillas-futbol-sala-color-blanco-new-balance-442-v2-team-in_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/075f44118147d44ba1a8625fe8c3cd6e6c7cabdd-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/075f44118147d44ba1a8625fe8c3cd6e6c7cabdd-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS42IIB2_zapatillas-de-futbol-sala-blancas-new-balance-442-v2-team-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS42IIB2_botas-futbol-sala-new-balance-442-v2-team-in-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS42IIB2_bambas-futbol-sala-new-balance-442-v2-team-in-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS42IIB2_tenis-futbol-sala-color-blanco-new-balance-442-v2-team-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/175e318b74cd053d94c101f3ddeafde1e413de72-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1c350ef2dc69247847cae1a9f55c4ca576c4ec6b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3fdf8650e6a7bf285d52503acfd819e48c8b4876-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c33e1fed968c64bf0b698c430ab200d960d8ebae-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS42IIB2_zapatillas-futbol-sala-color-blanco-new-balance-442-v2-team-in_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS42IIB2_zapatillas-de-futbol-sala-blancas-new-balance-442-v2-team-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS42IIB2_botas-futbol-sala-new-balance-442-v2-team-in-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS42IIB2_bambas-futbol-sala-new-balance-442-v2-team-in-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/S/MS42IIB2_tenis-futbol-sala-color-blanco-new-balance-442-v2-team-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/075f44118147d44ba1a8625fe8c3cd6e6c7cabdd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/175e318b74cd053d94c101f3ddeafde1e413de72-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1c350ef2dc69247847cae1a9f55c4ca576c4ec6b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3fdf8650e6a7bf285d52503acfd819e48c8b4876-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c33e1fed968c64bf0b698c430ab200d960d8ebae-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

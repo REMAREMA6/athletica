@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/U/MUNS2501IN_zapatillas-futbol-sala-color-negro-joma-mundial-in_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/U/MUNS2501IN_zapatillas-futbol-sala-color-negro-joma-mundial-in_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/aba1e262e9a9cb894cfa519a8230c2409510f203-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/aba1e262e9a9cb894cfa519a8230c2409510f203-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/U/MUNS2501IN_zapatillas-de-futbol-sala-negras-joma-mundial-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/U/MUNS2501IN_botas-futbol-sala-joma-mundial-in-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/U/MUNS2501IN_bambas-futbol-sala-joma-mundial-in-negras_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/U/MUNS2501IN_tenis-futbol-sala-color-negro-joma-mundial-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d14f3c2fbe860c0fd665178fdb2eeae195e7dd3c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bac35584a5be26cc5c37056012e746e2950b9394-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f8bdd2551ea4b73b3045ca9ecd2a3d0db072cff-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13a8df02ce08a8a63e674c84885e9f664669f2a3-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/U/MUNS2501IN_zapatillas-futbol-sala-color-negro-joma-mundial-in_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/U/MUNS2501IN_zapatillas-de-futbol-sala-negras-joma-mundial-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/U/MUNS2501IN_botas-futbol-sala-joma-mundial-in-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/U/MUNS2501IN_bambas-futbol-sala-joma-mundial-in-negras_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/M/U/MUNS2501IN_tenis-futbol-sala-color-negro-joma-mundial-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aba1e262e9a9cb894cfa519a8230c2409510f203-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d14f3c2fbe860c0fd665178fdb2eeae195e7dd3c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bac35584a5be26cc5c37056012e746e2950b9394-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f8bdd2551ea4b73b3045ca9ecd2a3d0db072cff-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13a8df02ce08a8a63e674c84885e9f664669f2a3-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

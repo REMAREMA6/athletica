@@ -22,6 +22,7 @@ Captured: 2026-12-16 22:40 UTC
 | site-es-adulto-complementos-accesorios | ok, 641 looks, 0 states | ok, 589 looks, 0 states | - |
 | site-es-adulto-complementos-accesorios-a | ok, 626 looks, 0 states | ok, 581 looks, 0 states | - |
 | site-es-adulto-complementos-accesorios-i | ok, 626 looks, 0 states | ok, 578 looks, 0 states | - |
+| site-es-adulto-complementos-accesorios-r | ok, 628 looks, 0 states | ok, 580 looks, 0 states | - |
 
 ## Not captured (by design or by limit)
 

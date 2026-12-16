@@ -972,5 +972,38 @@
     "css_files": 28
    }
   }
+ },
+ {
+  "slug": "site-es-adulto-complementos-accesorios-r",
+  "url": "/es/adulto/complementos/accesorios/redes",
+  "kind": "other",
+  "viewports": {
+   "desktop": {
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [],
+     "failed": []
+    },
+    "elements": 3633,
+    "distinct_looks": 628,
+    "doc_height": 2248,
+    "requests": 192,
+    "css_files": 28
+   },
+   "tablet": {
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [],
+     "failed": []
+    },
+    "elements": 3556,
+    "distinct_looks": 580,
+    "doc_height": 2259,
+    "requests": 192,
+    "css_files": 28
+   }
+  }
  }
 ]

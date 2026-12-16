@@ -1,0 +1,24 @@
+name: Capture futbolmania front end
+on:
+  workflow_dispatch:
+    inputs:
+      pages:
+        description: "home (test) | all | comma list of page names"
+        default: "home"
+permissions:
+  contents: write
+concurrency:
+  group: capture-frontend
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - name: Capture
+        env:
+          PAGES: ${{ inputs.pages }}
+        run: python scripts/capture_frontend.py

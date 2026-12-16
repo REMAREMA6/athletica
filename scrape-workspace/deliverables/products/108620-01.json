@@ -4,8 +4,8 @@
   "name": "Puma Future 8 Match+ LL Mid TT Kids Football Shoes",
   "model": "Future 8 Match+ LL Mid TT Jr",
   "brand": "Puma",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "kids",
   "gender": "Kids",
   "color": "White",
@@ -103,7 +103,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/108620-01"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Future",

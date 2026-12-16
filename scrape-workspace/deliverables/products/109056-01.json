@@ -4,8 +4,8 @@
   "name": "Puma Ultra 6 Play IT Jr - Yellow / Green",
   "model": "Ultra 6 Play IT Jr",
   "brand": "Puma",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "kids",
   "gender": "Kids",
   "color": "Yellow / Green",
@@ -97,7 +97,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/109056-01"
   },
   "classification": {
-    "category": "boots",
+    "category": "indoor-shoes",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Ultra",

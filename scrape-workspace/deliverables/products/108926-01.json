@@ -4,8 +4,8 @@
   "name": "Puma Future 9 Play TT Velcro Jr - Red",
   "model": "Future 9 Play TT Velcro Jr",
   "brand": "Puma",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "kids",
   "gender": "Kids",
   "color": "Red",
@@ -99,7 +99,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/108926-01"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Future",

@@ -4,8 +4,8 @@
   "name": "Puma Future 9 Match IT Mid Junior Indoor Football Shoes",
   "model": "Future 9 Match IT Mid Jr",
   "brand": "Puma",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "kids",
   "gender": "Kids",
   "color": "Red",
@@ -99,7 +99,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/108922-01"
   },
   "classification": {
-    "category": "boots",
+    "category": "indoor-shoes",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Future",

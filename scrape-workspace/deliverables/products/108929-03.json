@@ -4,8 +4,8 @@
   "name": "Puma Future 9 Play TT Jr - Blue",
   "model": "Future 9 Play TT Jr",
   "brand": "Puma",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -103,7 +103,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/108929-03"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Future",

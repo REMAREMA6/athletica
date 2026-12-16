@@ -4,8 +4,8 @@
   "name": "Puma Future 9 Match TT Turf Boots",
   "model": "Future 9 Match TT",
   "brand": "Puma",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/108906-01"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Future",

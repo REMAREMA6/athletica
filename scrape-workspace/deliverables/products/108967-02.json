@@ -4,8 +4,8 @@
   "name": "Puma Truco IV TT - Black",
   "model": "Truco IV TT",
   "brand": "Puma",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/108967-02"
   },
   "classification": {
-    "category": "accessories",
+    "category": "multi-stud-boots",
     "confidence": "medium",
     "rule": "source fallback 'ofertas'",
     "root_model": "Truco",

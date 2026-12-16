@@ -206,5 +206,34 @@
     "css_files": 56
    }
   }
+ },
+ {
+  "slug": "teams",
+  "url": "/es/futbol-internacional",
+  "kind": "listing",
+  "viewports": {
+   "desktop": {
+    "error": "skipped: this width was stopped by the site's human check earlier (not bypassed)"
+   },
+   "tablet": {
+    "error": "skipped: this width was stopped by the site's human check earlier (not bypassed)"
+   },
+   "mobile": {
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [
+      "mobile-menu-open",
+      "filter-group-open"
+     ],
+     "failed": []
+    },
+    "elements": 8770,
+    "distinct_looks": 705,
+    "doc_height": 12465,
+    "requests": 833,
+    "css_files": 56
+   }
+  }
  }
 ]

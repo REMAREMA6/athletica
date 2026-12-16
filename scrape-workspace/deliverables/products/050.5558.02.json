@@ -4,8 +4,8 @@
   "name": "HO Soccer 3/4 Logo Jr Goalkeeper Pants",
   "model": "",
   "brand": "Ho Soccer",
-  "category": "",
-  "category_slug": "",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -91,7 +91,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/050-5558-02"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "Mallas",

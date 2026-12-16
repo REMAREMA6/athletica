@@ -4,8 +4,8 @@
   "name": "Puma Training Large Towel",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Purple",
@@ -96,7 +96,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/054618-02"
   },
   "classification": {
-    "category": "apparel",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Toalla",

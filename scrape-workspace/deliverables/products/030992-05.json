@@ -4,8 +4,8 @@
   "name": "Puma Ultra Light Strap Shin Guards",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Shin Guards",
+  "category_slug": "shin-guards",
   "audience": "kids",
   "gender": "Kids",
   "color": "Orange",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/030992-05"
   },
   "classification": {
-    "category": "boots",
+    "category": "shin-guards",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Ultra",

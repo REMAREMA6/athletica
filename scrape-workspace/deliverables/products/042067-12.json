@@ -4,8 +4,8 @@
   "name": "Puma Future Match NC",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "kids",
   "gender": "Kids",
   "color": "Orange",
@@ -100,7 +100,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/042067-12"
   },
   "classification": {
-    "category": "boots",
+    "category": "goalkeeper-gloves",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Future",

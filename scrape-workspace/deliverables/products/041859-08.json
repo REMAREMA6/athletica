@@ -4,8 +4,8 @@
   "name": "Puma Ultra Pro RC",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Pink",
@@ -82,7 +82,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/041859-08"
   },
   "classification": {
-    "category": "boots",
+    "category": "goalkeeper-gloves",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Ultra",

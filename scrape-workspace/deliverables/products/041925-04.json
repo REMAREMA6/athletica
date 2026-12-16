@@ -4,8 +4,8 @@
   "name": "Puma Future Pro SGC",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -94,7 +94,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/041925-04"
   },
   "classification": {
-    "category": "boots",
+    "category": "goalkeeper-gloves",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Future",

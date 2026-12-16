@@ -4,8 +4,8 @@
   "name": "Puma Ultra Match Protect Jr RC",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "kids",
   "gender": "Kids",
   "color": "White / Red",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/041955-06"
   },
   "classification": {
-    "category": "boots",
+    "category": "goalkeeper-gloves",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Ultra",

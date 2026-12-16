@@ -4,8 +4,8 @@
   "name": "HO Soccer Indoor Pro Goalkeeper Knee Pads",
   "model": "",
   "brand": "Ho Soccer",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -100,7 +100,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/050-6039"
   },
   "classification": {
-    "category": "indoor-shoes",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'indoor'",
     "root_model": "Rodilleras",

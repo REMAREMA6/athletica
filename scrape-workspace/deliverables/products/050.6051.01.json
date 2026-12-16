@@ -4,8 +4,8 @@
   "name": "HO Soccer Atomic Padded Goalkeeper Knee Pads",
   "model": "",
   "brand": "Ho Soccer",
-  "category": "",
-  "category_slug": "",
+  "category": "Shin Guards",
+  "category_slug": "shin-guards",
   "audience": "kids",
   "gender": "Kids",
   "color": "White",
@@ -104,7 +104,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/050-6051-01"
   },
   "classification": {
-    "category": "accessories",
+    "category": "shin-guards",
     "confidence": "medium",
     "rule": "source fallback 'accesorios'",
     "root_model": "Rodilleras",

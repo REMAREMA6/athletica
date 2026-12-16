@@ -4,8 +4,8 @@
   "name": "Puma Valencia Mestalla Footballcore Drawstring Backpack",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -106,7 +106,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/079250-01"
   },
   "classification": {
-    "category": "balls",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'ball'",
     "root_model": "Backpack",

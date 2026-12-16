@@ -4,8 +4,8 @@
   "name": "Puma Hyrox Hairbands 6-Pack",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Black",
@@ -78,7 +78,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/026238-01"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Pack",

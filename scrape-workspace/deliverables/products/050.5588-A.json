@@ -4,8 +4,8 @@
   "name": "Ho Soccer Raven Short Goalkeeper Tights",
   "model": "",
   "brand": "Ho Soccer",
-  "category": "",
-  "category_slug": "",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -86,7 +86,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/050-5588-a"
   },
   "classification": {
-    "category": "clothing",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "Mallas",

@@ -4,8 +4,8 @@
   "name": "HO Soccer Pro Keeper Goalkeeper Socks",
   "model": "",
   "brand": "Ho Soccer",
-  "category": "",
-  "category_slug": "",
+  "category": "Socks",
+  "category_slug": "socks",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Yellow",
@@ -104,7 +104,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/050-3010-16"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "socks",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "Goalkeeper",

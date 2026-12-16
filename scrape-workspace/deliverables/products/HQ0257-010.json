@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0257-010_guantes-de-portero-color-negro-nike-gk-match_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0257-010_guantes-de-portero-color-negro-nike-gk-match_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cdc2e1a3d0dab5f207b9e202d35bbd59b15c3735-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cdc2e1a3d0dab5f207b9e202d35bbd59b15c3735-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0257-010_guantes-portero-negros-nike-gk-match_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0257-010_guantes-de-arquero-nike-gk-match-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0257-010_guantes-de-futbol-nike-gk-match-negros_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c322682f9cc17ff0c23ab28b045eda5016a4e269-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/26d4f2065d5f8cd7ee9c99f25882b2bd727b7f74-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13a98d1330d3a84f7d87feba49393b653bcbc991-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0257-010_guantes-de-portero-color-negro-nike-gk-match_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0257-010_guantes-portero-negros-nike-gk-match_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0257-010_guantes-de-arquero-nike-gk-match-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0257-010_guantes-de-futbol-nike-gk-match-negros_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cdc2e1a3d0dab5f207b9e202d35bbd59b15c3735-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c322682f9cc17ff0c23ab28b045eda5016a4e269-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/26d4f2065d5f8cd7ee9c99f25882b2bd727b7f74-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13a98d1330d3a84f7d87feba49393b653bcbc991-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

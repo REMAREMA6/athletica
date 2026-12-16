@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0256-100_guantes-de-portero-color-blanco-nike-gk-grip3_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0256-100_guantes-de-portero-color-blanco-nike-gk-grip3_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f3335bc01b4c42a04f27d4e6892653120e72bec3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f3335bc01b4c42a04f27d4e6892653120e72bec3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0256-100_guantes-portero-blancos-nike-gk-grip3_2_completa-palma-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0256-100_guantes-de-arquero-nike-gk-grip3-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0256-100_guantes-de-futbol-nike-gk-grip3-blancos_4_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a3a801400fff545827d98d31a32476a41aaaf5f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c3e76984b42fedcc1d09dd122dbe510478b9c3c1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/215722b032b6dce0a6874922fe9527b4d47a94ae-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0256-100_guantes-de-portero-color-blanco-nike-gk-grip3_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0256-100_guantes-portero-blancos-nike-gk-grip3_2_completa-palma-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0256-100_guantes-de-arquero-nike-gk-grip3-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0256-100_guantes-de-futbol-nike-gk-grip3-blancos_4_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f3335bc01b4c42a04f27d4e6892653120e72bec3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a3a801400fff545827d98d31a32476a41aaaf5f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c3e76984b42fedcc1d09dd122dbe510478b9c3c1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/215722b032b6dce0a6874922fe9527b4d47a94ae-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

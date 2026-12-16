@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4444-481_camiseta-color-azul-nike-chelsea-nino-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4444-481_camiseta-color-azul-nike-chelsea-nino-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a4a0c4607ea7c7eeb1edc9e3d9a90578f7e37393-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a4a0c4607ea7c7eeb1edc9e3d9a90578f7e37393-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4444-481_camiseta-azul-nike-chelsea-nino-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4444-481_camiseta-nike-chelsea-nino-entrenamiento-dri-fit-strike-azul_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4444-481_camiseta-color-azul-nike-chelsea-nino-entrenamiento-dri-fit-strike_5_detalle-utilizacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4444-481_camiseta-nike-chelsea-nino-entrenamiento-dri-fit-strike-color-azul_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/41e0d0425c23c44dc4ad70887ee9218b3df9ca11-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/11921a24ad7f95dbfb4f4aa1e0fd7ba5c43beea1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f2d57f3e0e534eb8bbd3832f1a3ae129fca1e38-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1dd06a9e3376a409008f3fe8749188b724fcf41-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4444-481_camiseta-color-azul-nike-chelsea-nino-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4444-481_camiseta-azul-nike-chelsea-nino-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4444-481_camiseta-nike-chelsea-nino-entrenamiento-dri-fit-strike-azul_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4444-481_camiseta-color-azul-nike-chelsea-nino-entrenamiento-dri-fit-strike_5_detalle-utilizacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4444-481_camiseta-nike-chelsea-nino-entrenamiento-dri-fit-strike-color-azul_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a4a0c4607ea7c7eeb1edc9e3d9a90578f7e37393-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/41e0d0425c23c44dc4ad70887ee9218b3df9ca11-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/11921a24ad7f95dbfb4f4aa1e0fd7ba5c43beea1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f2d57f3e0e534eb8bbd3832f1a3ae129fca1e38-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1dd06a9e3376a409008f3fe8749188b724fcf41-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

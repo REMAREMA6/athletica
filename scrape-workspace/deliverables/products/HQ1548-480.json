@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1548-480_pantalon-largo-color-azul-nike-atletico-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1548-480_pantalon-largo-color-azul-nike-atletico-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7290216dc8f283223c1b882e15a2930769574480-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7290216dc8f283223c1b882e15a2930769574480-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1548-480_pantalon-chandal-azul-nike-atletico-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1548-480_pantalon-chandal-nike-atletico-dri-fit-color-azul_3_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1d2adb31d826ef818a37c4b99cda5c1ee28d16b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ef532a69bc7212be76347326a0114dfcac82ce6f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1548-480_pantalon-largo-color-azul-nike-atletico-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1548-480_pantalon-chandal-azul-nike-atletico-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1548-480_pantalon-chandal-nike-atletico-dri-fit-color-azul_3_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7290216dc8f283223c1b882e15a2930769574480-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1d2adb31d826ef818a37c4b99cda5c1ee28d16b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ef532a69bc7212be76347326a0114dfcac82ce6f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

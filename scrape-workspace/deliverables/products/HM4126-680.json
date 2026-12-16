@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4126-680_camiseta-color-rojo-nike-3a-psg-nino-25-26-df-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4126-680_camiseta-color-rojo-nike-3a-psg-nino-25-26-df-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0f9ae42205ae9c973dde50012ada251c91422bdd-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0f9ae42205ae9c973dde50012ada251c91422bdd-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4126-680_camiseta-roja-nike-3a-psg-nino-25-26-df-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4126-680_camiseta-nike-3a-psg-nino-25-26-df-stadium-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f1d45c679b63d1b0af63bad254d9735c14071ad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9a7dcca6f4516794ae7db6887e2b151bd036c888-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4126-680_camiseta-color-rojo-nike-3a-psg-nino-25-26-df-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4126-680_camiseta-roja-nike-3a-psg-nino-25-26-df-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4126-680_camiseta-nike-3a-psg-nino-25-26-df-stadium-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f9ae42205ae9c973dde50012ada251c91422bdd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f1d45c679b63d1b0af63bad254d9735c14071ad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9a7dcca6f4516794ae7db6887e2b151bd036c888-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

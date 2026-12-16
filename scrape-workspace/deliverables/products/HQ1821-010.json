@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1821-010_camiseta-color-negro-nike-2a-barcelona-primary-stmt-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1821-010_camiseta-color-negro-nike-2a-barcelona-primary-stmt-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c9696a7e4ec5b08d1fbcc696b3e5a49e32302182-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c9696a7e4ec5b08d1fbcc696b3e5a49e32302182-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1821-010_camiseta-negra-nike-2a-barcelona-primary-stmt-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1821-010_camiseta-nike-2a-barcelona-primary-stmt-dri-fit-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1821-010_camiseta-nike-2a-barcelona-primary-stmt-dri-fit-negra_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1821-010_camiseta-color-negro-nike-2a-barcelona-primary-stmt-dri-fit_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bef2adde8634a7263b99220d123a69fdac123cae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/78022ffb8b22c909d14eb47713e1a4de5b4decc9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c09f82da4db1a58d526a76f969992269b727da2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/333d6d7412dde20b6e24d36277cd4ca3486da07c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1821-010_camiseta-color-negro-nike-2a-barcelona-primary-stmt-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1821-010_camiseta-negra-nike-2a-barcelona-primary-stmt-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1821-010_camiseta-nike-2a-barcelona-primary-stmt-dri-fit-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1821-010_camiseta-nike-2a-barcelona-primary-stmt-dri-fit-negra_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1821-010_camiseta-color-negro-nike-2a-barcelona-primary-stmt-dri-fit_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c9696a7e4ec5b08d1fbcc696b3e5a49e32302182-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bef2adde8634a7263b99220d123a69fdac123cae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/78022ffb8b22c909d14eb47713e1a4de5b4decc9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c09f82da4db1a58d526a76f969992269b727da2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/333d6d7412dde20b6e24d36277cd4ca3486da07c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

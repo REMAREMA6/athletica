@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0258-011_guantes-de-portero-color-negro-nike-gk-match-jr_1_completa-dorso-mano-izquierda.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0258-011_guantes-de-portero-color-negro-nike-gk-match-jr_1_completa-dorso-mano-izquierda.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/df2826714d6180f918f5ad24832ee9639333002d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/df2826714d6180f918f5ad24832ee9639333002d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0258-011_guantes-portero-negros-nike-gk-match-jr_2_completa-palma-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0258-011_guantes-de-arquero-nike-gk-match-jr-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0258-011_guantes-de-futbol-nike-gk-match-jr-negros_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/55c1a26933db54f33e3b5789f70b77f21c8c7301-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6fe7911367aeb41010413b8bba83943aac03ca4a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ab6798af6d4cd935a7cd8f60cf6aff124f950e8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0258-011_guantes-de-portero-color-negro-nike-gk-match-jr_1_completa-dorso-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0258-011_guantes-portero-negros-nike-gk-match-jr_2_completa-palma-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0258-011_guantes-de-arquero-nike-gk-match-jr-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0258-011_guantes-de-futbol-nike-gk-match-jr-negros_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df2826714d6180f918f5ad24832ee9639333002d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/55c1a26933db54f33e3b5789f70b77f21c8c7301-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6fe7911367aeb41010413b8bba83943aac03ca4a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ab6798af6d4cd935a7cd8f60cf6aff124f950e8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

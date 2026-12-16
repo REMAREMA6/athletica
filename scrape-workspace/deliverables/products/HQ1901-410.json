@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1901-410_pantalon-largo-color-azul-nike-barcelona-tech-fleece_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1901-410_pantalon-largo-color-azul-nike-barcelona-tech-fleece_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/eeaf4dca771b8fcb07c583cb9c41c6eee5a21e14-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/eeaf4dca771b8fcb07c583cb9c41c6eee5a21e14-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1901-410_pantalon-chandal-azul-marino-nike-barcelona-tech-fleece_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1901-410_pantalon-chandal-nike-barcelona-tech-fleece-color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1901-410_pantalon-largo-nike-barcelona-tech-fleece-azul-marino_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a7ef81a118a2d93b47a4b7df7a0a8a73627f9df-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8fa9c550cbfb71e515db04eca9d126eedac8a242-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f88e4594ed7f0bc281defdae83b8ddf175d9bfbb-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1901-410_pantalon-largo-color-azul-nike-barcelona-tech-fleece_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1901-410_pantalon-chandal-azul-marino-nike-barcelona-tech-fleece_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1901-410_pantalon-chandal-nike-barcelona-tech-fleece-color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ1901-410_pantalon-largo-nike-barcelona-tech-fleece-azul-marino_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eeaf4dca771b8fcb07c583cb9c41c6eee5a21e14-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a7ef81a118a2d93b47a4b7df7a0a8a73627f9df-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8fa9c550cbfb71e515db04eca9d126eedac8a242-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f88e4594ed7f0bc281defdae83b8ddf175d9bfbb-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

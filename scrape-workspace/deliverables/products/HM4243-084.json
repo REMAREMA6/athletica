@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4243-084_pantalon-largo-color-gris-nike-barcelona-tech-woven_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4243-084_pantalon-largo-color-gris-nike-barcelona-tech-woven_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cb0cbca9de71237eaa7f13b6135825b0b4008c28-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cb0cbca9de71237eaa7f13b6135825b0b4008c28-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4243-084_pantalon-chandal-gris-nike-barcelona-tech-woven_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4243-084_pantalon-chandal-nike-barcelona-tech-woven-color-gris_3_detalle-cintura-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2e4e3f662673ea4f552863cd3421548a9bb689e5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b98209d0a626e0d4b44a3af91533e3827733ab0f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4243-084_pantalon-largo-color-gris-nike-barcelona-tech-woven_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4243-084_pantalon-chandal-gris-nike-barcelona-tech-woven_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4243-084_pantalon-chandal-nike-barcelona-tech-woven-color-gris_3_detalle-cintura-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cb0cbca9de71237eaa7f13b6135825b0b4008c28-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2e4e3f662673ea4f552863cd3421548a9bb689e5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b98209d0a626e0d4b44a3af91533e3827733ab0f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

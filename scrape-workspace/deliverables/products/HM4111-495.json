@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4111-495_pantalon-largo-color-azul-nike-chelsea-nino-sportswear-club-fleece_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4111-495_pantalon-largo-color-azul-nike-chelsea-nino-sportswear-club-fleece_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0de1705f517b680d19e69cef3a1f3879884f37a8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0de1705f517b680d19e69cef3a1f3879884f37a8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4111-495_pantalon-chandal-azul-nike-chelsea-nino-sportswear-club-fleece_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4111-495_pantalon-chandal-nike-chelsea-nino-sportswear-club-fleece-color-azul_3_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/78e77abff153cb3890d3123dd52761c9e3b50799-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a57eca804d2f4091c85f0315001f8b8d640af491-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4111-495_pantalon-largo-color-azul-nike-chelsea-nino-sportswear-club-fleece_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4111-495_pantalon-chandal-azul-nike-chelsea-nino-sportswear-club-fleece_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4111-495_pantalon-chandal-nike-chelsea-nino-sportswear-club-fleece-color-azul_3_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0de1705f517b680d19e69cef3a1f3879884f37a8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/78e77abff153cb3890d3123dd52761c9e3b50799-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a57eca804d2f4091c85f0315001f8b8d640af491-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

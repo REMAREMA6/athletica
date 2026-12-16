@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0257-458_guantes-de-portero-color-azul-nike-gk-match_1_completa-dorso-mano-izquierda.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0257-458_guantes-de-portero-color-azul-nike-gk-match_1_completa-dorso-mano-izquierda.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/afc20bd352494d58331ad55b108859ff29785c0b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/afc20bd352494d58331ad55b108859ff29785c0b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0257-458_guantes-portero-azules-nike-gk-match_2_completa-palma-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0257-458_guantes-de-arquero-nike-gk-match-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0257-458_guantes-de-futbol-nike-gk-match-azules_4_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9895e26a44eb08eeb4e5695998613ade168b77c7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bceeaa675389e2971b9dfd410b53d280d66e7bd0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c86860b601a73a475d29b1c5b12b3b9888cd4171-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0257-458_guantes-de-portero-color-azul-nike-gk-match_1_completa-dorso-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0257-458_guantes-portero-azules-nike-gk-match_2_completa-palma-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0257-458_guantes-de-arquero-nike-gk-match-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0257-458_guantes-de-futbol-nike-gk-match-azules_4_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/afc20bd352494d58331ad55b108859ff29785c0b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9895e26a44eb08eeb4e5695998613ade168b77c7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bceeaa675389e2971b9dfd410b53d280d66e7bd0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c86860b601a73a475d29b1c5b12b3b9888cd4171-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

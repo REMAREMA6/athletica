@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3441-010_camiseta-color-negro-nike-inter-academy-pro-pre-match-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3441-010_camiseta-color-negro-nike-inter-academy-pro-pre-match-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/21557b5f1a3c1b6b763ac02f038a7476230b22c3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/21557b5f1a3c1b6b763ac02f038a7476230b22c3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3441-010_camiseta-negro-nike-inter-academy-pro-pre-match-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3441-010_camiseta-nike-inter-academy-pro-pre-match-dri-fit-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3441-010_camiseta-nike-inter-academy-pro-pre-match-dri-fit-negro_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3441-010_camiseta-color-negro-nike-inter-academy-pro-pre-match-dri-fit_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ba3b6474bbf6fb175a96a134f600e0793b9d17e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/175e906f862ef8e472af32ebfb22d83cec2dd7b9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9103ac28700da9733886af51962efd6f572df550-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0dbcc93566380e8d4174c0f58a6885d2c224a677-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3441-010_camiseta-color-negro-nike-inter-academy-pro-pre-match-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3441-010_camiseta-negro-nike-inter-academy-pro-pre-match-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3441-010_camiseta-nike-inter-academy-pro-pre-match-dri-fit-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3441-010_camiseta-nike-inter-academy-pro-pre-match-dri-fit-negro_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3441-010_camiseta-color-negro-nike-inter-academy-pro-pre-match-dri-fit_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/21557b5f1a3c1b6b763ac02f038a7476230b22c3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ba3b6474bbf6fb175a96a134f600e0793b9d17e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/175e906f862ef8e472af32ebfb22d83cec2dd7b9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9103ac28700da9733886af51962efd6f572df550-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0dbcc93566380e8d4174c0f58a6885d2c224a677-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

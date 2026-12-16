@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/P/HP0626_camiseta-manga-larga-color-negro-adidas-techfit-aeroready_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/P/HP0626_camiseta-manga-larga-color-negro-adidas-techfit-aeroready_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ef0714145e7c678b5776ac67a62140a2fa62f318-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ef0714145e7c678b5776ac67a62140a2fa62f318-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/P/HP0626_camiseta-manga-larga-negra-adidas-techfit-aeroready_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/P/HP0626_camiseta-manga-larga-adidas-techfit-aeroready-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/P/HP0626_camiseta-manga-larga-adidas-techfit-aeroready-negra_4_detalle-acabado-manga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/P/HP0626_camiseta-manga-larga-color-negro-adidas-techfit-aeroready_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e0ad1ce3fb9064d266dffec33cf429768285d9f4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ec04c44faad6256659b8ce983d3a34ceb14d5bb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e24866ec7864ad5f6b809790626a120c30ad944f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5dfc10f11acb535b8140f33579eaedd1730ae133-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/P/HP0626_camiseta-manga-larga-color-negro-adidas-techfit-aeroready_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/P/HP0626_camiseta-manga-larga-negra-adidas-techfit-aeroready_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/P/HP0626_camiseta-manga-larga-adidas-techfit-aeroready-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/P/HP0626_camiseta-manga-larga-adidas-techfit-aeroready-negra_4_detalle-acabado-manga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/P/HP0626_camiseta-manga-larga-color-negro-adidas-techfit-aeroready_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ef0714145e7c678b5776ac67a62140a2fa62f318-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e0ad1ce3fb9064d266dffec33cf429768285d9f4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ec04c44faad6256659b8ce983d3a34ceb14d5bb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e24866ec7864ad5f6b809790626a120c30ad944f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5dfc10f11acb535b8140f33579eaedd1730ae133-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

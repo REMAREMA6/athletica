@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN6136_medias-color-blanco-adidas-adi-21_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN6136_medias-color-blanco-adidas-adi-21_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/345ef34d3323713d1a87470b4b4fe62c8d17eec7-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/345ef34d3323713d1a87470b4b4fe62c8d17eec7-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN6136_medias-blancas--rojas-adidas-adi-21_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN6136_medias-adidas-adi-21-color-blanco_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN6136_medias-adidas-adi-21-blancas_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b53d8c16987f7e5d787e8485abdec2d158ae5e26-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/54230c5e1981aa8a07d08235d2a348db8a3f7d2e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/533e0836ac6994d1cf6debd67e1e7fea6c77b2e9-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN6136_medias-color-blanco-adidas-adi-21_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN6136_medias-blancas--rojas-adidas-adi-21_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN6136_medias-adidas-adi-21-color-blanco_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN6136_medias-adidas-adi-21-blancas_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/345ef34d3323713d1a87470b4b4fe62c8d17eec7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b53d8c16987f7e5d787e8485abdec2d158ae5e26-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/54230c5e1981aa8a07d08235d2a348db8a3f7d2e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/533e0836ac6994d1cf6debd67e1e7fea6c77b2e9-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

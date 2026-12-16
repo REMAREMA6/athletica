@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN0047_camiseta-tirantes-color-negro-adidas-mujer-hiit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN0047_camiseta-tirantes-color-negro-adidas-mujer-hiit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/60cfefd37e9e17837af6517019e352309e917a51-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/60cfefd37e9e17837af6517019e352309e917a51-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN0047_camiseta-tirantes-adidas-mujer-hiit-color-negro_3_detalle-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN0047_camiseta-tirantes-adidas-mujer-hiit-negra_4_tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN0047_camiseta-tirantes-negra-adidas-mujer-hiit_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/33b3eeefd7c9654054cb977cec74e4565a9f67df-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1be493acac9b5496f75dac90c042382e8999fdf4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2e482378ee41b335326f917eaeb2bf40d26b30bd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN0047_camiseta-tirantes-color-negro-adidas-mujer-hiit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN0047_camiseta-tirantes-adidas-mujer-hiit-color-negro_3_detalle-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN0047_camiseta-tirantes-adidas-mujer-hiit-negra_4_tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN0047_camiseta-tirantes-negra-adidas-mujer-hiit_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/60cfefd37e9e17837af6517019e352309e917a51-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/33b3eeefd7c9654054cb977cec74e4565a9f67df-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1be493acac9b5496f75dac90c042382e8999fdf4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2e482378ee41b335326f917eaeb2bf40d26b30bd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

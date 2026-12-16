@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN5611_guantes-de-portero-color-negro-adidas-tiro-pro_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN5611_guantes-de-portero-color-negro-adidas-tiro-pro_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/028cb04c816fcea27cbb2d08491de826c977967b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/028cb04c816fcea27cbb2d08491de826c977967b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN5611_guantes-portero-negros-adidas-tiro-pro_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN5611_guantes-de-arquero-adidas-tiro-pro-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN5611_guantes-de-futbol-adidas-tiro-pro-negros_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN5611_guantes-guardameta-color-negro-adidas-tiro-pro_5_detalle-colocacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1293420173180b15a7954148861b006452532d65-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b16acc110c8946cdbbe3661c7bab051413bd53af-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d7cc8a2ec57bb2cb4395cab0a6b130444175f7cf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c29c7df539a610abc2cfebd39670c8315e0fd959-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN5611_guantes-de-portero-color-negro-adidas-tiro-pro_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN5611_guantes-portero-negros-adidas-tiro-pro_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN5611_guantes-de-arquero-adidas-tiro-pro-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN5611_guantes-de-futbol-adidas-tiro-pro-negros_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/N/HN5611_guantes-guardameta-color-negro-adidas-tiro-pro_5_detalle-colocacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/028cb04c816fcea27cbb2d08491de826c977967b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1293420173180b15a7954148861b006452532d65-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b16acc110c8946cdbbe3661c7bab051413bd53af-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d7cc8a2ec57bb2cb4395cab0a6b130444175f7cf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c29c7df539a610abc2cfebd39670c8315e0fd959-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

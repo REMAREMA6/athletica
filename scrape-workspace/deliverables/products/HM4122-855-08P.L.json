@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4122-855-08P.L_camiseta-color-naranja-nike-3a-fcb-pedri-nino-25-26-dri-fit-stadium-liga_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4122-855-08P.L_camiseta-color-naranja-nike-3a-fcb-pedri-nino-25-26-dri-fit-stadium-liga_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1224dae1a519cfe2ecb0495816352059a78eaca7-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1224dae1a519cfe2ecb0495816352059a78eaca7-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4122-855-08P.L_camiseta-salmon-nike-3a-fcb-pedri-nino-25-26-dri-fit-stadium-liga_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4122-855-08P.L_camiseta-nike-3a-fcb-pedri-nino-25-26-dri-fit-stadium-liga-color-naranja_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e3f1a731f83306c35a5c014cdce4340028c3b346-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2387f7369b56c7800ace651831209177fff7c560-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4122-855-08P.L_camiseta-color-naranja-nike-3a-fcb-pedri-nino-25-26-dri-fit-stadium-liga_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4122-855-08P.L_camiseta-salmon-nike-3a-fcb-pedri-nino-25-26-dri-fit-stadium-liga_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM4122-855-08P.L_camiseta-nike-3a-fcb-pedri-nino-25-26-dri-fit-stadium-liga-color-naranja_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1224dae1a519cfe2ecb0495816352059a78eaca7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e3f1a731f83306c35a5c014cdce4340028c3b346-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2387f7369b56c7800ace651831209177fff7c560-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

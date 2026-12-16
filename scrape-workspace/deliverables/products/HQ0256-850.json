@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0256-850_guantes-de-portero-color-naranja-nike-gk-grip-3_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0256-850_guantes-de-portero-color-naranja-nike-gk-grip-3_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1e9dc855cdf47fcbcf319ae897b24d0903a96ca3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1e9dc855cdf47fcbcf319ae897b24d0903a96ca3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0256-850_guantes-portero-salmon-nike-gk-grip-3_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0256-850_guantes-de-arquero-nike-gk-grip-3-color-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0256-850_guantes-de-futbol-nike-gk-grip-3-salmon_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3db1fcde284759848c5daec45658af96d159e9de-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5a86be06458c5a1bde554fc24214e21eb1cb092e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bbf6c1eb8566656fe3129fff0d6533bd0a01ba7a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0256-850_guantes-de-portero-color-naranja-nike-gk-grip-3_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0256-850_guantes-portero-salmon-nike-gk-grip-3_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0256-850_guantes-de-arquero-nike-gk-grip-3-color-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0256-850_guantes-de-futbol-nike-gk-grip-3-salmon_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1e9dc855cdf47fcbcf319ae897b24d0903a96ca3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3db1fcde284759848c5daec45658af96d159e9de-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5a86be06458c5a1bde554fc24214e21eb1cb092e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bbf6c1eb8566656fe3129fff0d6533bd0a01ba7a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

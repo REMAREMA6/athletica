@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0615-011_sudadera-color-negro-nike-2a-barcelona-pre-match-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0615-011_sudadera-color-negro-nike-2a-barcelona-pre-match-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/aa7fce0e6d435596c593417918e482390973865c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/aa7fce0e6d435596c593417918e482390973865c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0615-011_sudadera-negra-nike-2a-barcelona-pre-match-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0615-011_sudadera-nike-2a-barcelona-pre-match-dri-fit-strike-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0615-011_sudadera-nike-2a-barcelona-pre-match-dri-fit-strike-negra_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/853378f5752e154caf10863faae43926b29042e3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a3143f685220470517f949a354d04e1edeccab1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ae3fabb2254e83538919a14cf92a161f8bdb7ee9-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0615-011_sudadera-color-negro-nike-2a-barcelona-pre-match-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0615-011_sudadera-negra-nike-2a-barcelona-pre-match-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0615-011_sudadera-nike-2a-barcelona-pre-match-dri-fit-strike-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ0615-011_sudadera-nike-2a-barcelona-pre-match-dri-fit-strike-negra_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aa7fce0e6d435596c593417918e482390973865c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/853378f5752e154caf10863faae43926b29042e3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a3143f685220470517f949a354d04e1edeccab1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ae3fabb2254e83538919a14cf92a161f8bdb7ee9-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

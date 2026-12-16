@@ -2,11 +2,29 @@
   "name": "futbolmania-capture",
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu-22.04",
   "features": {
-    "ghcr.io/devcontainers/features/python:1": { "version": "3.11" },
-    "ghcr.io/devcontainers/features/desktop-lite:1": { "password": "noPassword", "webPort": "6080", "vncPort": "5901" }
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "3.11"
+    },
+    "ghcr.io/devcontainers/features/desktop-lite:1": {
+      "password": "noPassword",
+      "webPort": "6080",
+      "vncPort": "5901"
+    },
+    "ghcr.io/devcontainers/features/sshd:1": {
+      "version": "latest"
+    }
   },
-  "forwardPorts": [6080],
-  "portsAttributes": { "6080": { "label": "Desktop (noVNC)", "onAutoForward": "silent" } },
-  "remoteEnv": { "DISPLAY": ":1" },
+  "forwardPorts": [
+    6080
+  ],
+  "portsAttributes": {
+    "6080": {
+      "label": "Desktop (noVNC)",
+      "onAutoForward": "silent"
+    }
+  },
+  "remoteEnv": {
+    "DISPLAY": ":1"
+  },
   "postCreateCommand": "pip install playwright && python -m playwright install --with-deps chromium"
 }

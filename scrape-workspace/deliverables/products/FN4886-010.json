@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN4886-010_gorra-color-negro-nike-psg-dri-fit-club_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN4886-010_gorra-color-negro-nike-psg-dri-fit-club_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e70f73fd89186b4225bd3e4c841b10a4b350ba5e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e70f73fd89186b4225bd3e4c841b10a4b350ba5e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN4886-010_gorra-negra-nike-psg-dri-fit-club_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN4886-010_gorra-nike-psg-dri-fit-club-color-negro_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN4886-010_gorra-nike-psg-dri-fit-club-negra_4_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0503a46a58c5383fd10d2b5e2484396969c5e77c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/991c7a3ae671ab158c56958e4922d473e1ebb36a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba684f431b47dff7f46e474544225de93c801432-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN4886-010_gorra-color-negro-nike-psg-dri-fit-club_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN4886-010_gorra-negra-nike-psg-dri-fit-club_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN4886-010_gorra-nike-psg-dri-fit-club-color-negro_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN4886-010_gorra-nike-psg-dri-fit-club-negra_4_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e70f73fd89186b4225bd3e4c841b10a4b350ba5e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0503a46a58c5383fd10d2b5e2484396969c5e77c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/991c7a3ae671ab158c56958e4922d473e1ebb36a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba684f431b47dff7f46e474544225de93c801432-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

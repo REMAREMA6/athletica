@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8477-063_bermuda-color-gris-nike-barcelona-tech-fleece_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8477-063_bermuda-color-gris-nike-barcelona-tech-fleece_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/915f7f5f9b5231b26557f71b6fb82ed1e133232d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/915f7f5f9b5231b26557f71b6fb82ed1e133232d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8477-063_pantalones-gris-nike-barcelona-tech-fleece_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8477-063_pantalones-cortos-nike-barcelona-tech-fleece-color-gris_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8477-063_bermuda-nike-barcelona-tech-fleece-gris_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0988d64d5e670605d1ffb3a770dfb5fa8f8c2120-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/42863e7620c0ae7aa8e8f5d45e65637688fc6cf4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ecab13484065dd00921527d0d60a6f979c2842e1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8477-063_bermuda-color-gris-nike-barcelona-tech-fleece_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8477-063_pantalones-gris-nike-barcelona-tech-fleece_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8477-063_pantalones-cortos-nike-barcelona-tech-fleece-color-gris_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8477-063_bermuda-nike-barcelona-tech-fleece-gris_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/915f7f5f9b5231b26557f71b6fb82ed1e133232d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0988d64d5e670605d1ffb3a770dfb5fa8f8c2120-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/42863e7620c0ae7aa8e8f5d45e65637688fc6cf4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ecab13484065dd00921527d0d60a6f979c2842e1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

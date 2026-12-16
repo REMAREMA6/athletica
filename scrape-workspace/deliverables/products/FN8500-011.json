@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8500-011_sudadera-con-capucha-color-negro-nike-barcelona-tech-fleece_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8500-011_sudadera-con-capucha-color-negro-nike-barcelona-tech-fleece_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0800110deb20554ca861072e7c770b56e1d769f8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0800110deb20554ca861072e7c770b56e1d769f8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8500-011_sudadera-con-capucha-negra-nike-barcelona-tech-fleece_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8500-011_sudadera-con-capucha-nike-barcelona-tech-fleece-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8500-011_sudadera-con-capucha-nike-barcelona-tech-fleece-negra_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c9486fc7c73b4875a2198def44a1cfed5fc122a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/693abb3d4865e021380468b4676c42a59a2fd560-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/58db898ee5e1fe2ed797c9af0c14ff5a107e3d8a-300x300.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8500-011_sudadera-con-capucha-color-negro-nike-barcelona-tech-fleece_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8500-011_sudadera-con-capucha-negra-nike-barcelona-tech-fleece_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8500-011_sudadera-con-capucha-nike-barcelona-tech-fleece-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8500-011_sudadera-con-capucha-nike-barcelona-tech-fleece-negra_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0800110deb20554ca861072e7c770b56e1d769f8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c9486fc7c73b4875a2198def44a1cfed5fc122a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/693abb3d4865e021380468b4676c42a59a2fd560-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/58db898ee5e1fe2ed797c9af0c14ff5a107e3d8a-300x300.jpg"
   ],
   "sanity_assets": [],
   "source": {

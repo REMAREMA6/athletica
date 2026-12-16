@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8286-011_polo-color-negro-nike-fc-barcelona-dri-fit-2-0_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8286-011_polo-color-negro-nike-fc-barcelona-dri-fit-2-0_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3da6a0f89407e7e70779a1bc7374c1e26e454043-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3da6a0f89407e7e70779a1bc7374c1e26e454043-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8286-011_niqui-negro-nike-fc-barcelona-dri-fit-2-0_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8286-011_polo-nike-fc-barcelona-dri-fit-2-0-color-negro_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6657d3edaa719d336ed8c050327c10bac231c4cc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dd9b380e407cfa6878f3cb8276af8abcbdde3f4e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8286-011_polo-color-negro-nike-fc-barcelona-dri-fit-2-0_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8286-011_niqui-negro-nike-fc-barcelona-dri-fit-2-0_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8286-011_polo-nike-fc-barcelona-dri-fit-2-0-color-negro_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3da6a0f89407e7e70779a1bc7374c1e26e454043-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6657d3edaa719d336ed8c050327c10bac231c4cc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dd9b380e407cfa6878f3cb8276af8abcbdde3f4e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

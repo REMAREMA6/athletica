@@ -34,22 +34,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9418-029_pantalon-largo-color-gris-nike-atletico-strike-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9418-029_pantalon-largo-color-gris-nike-atletico-strike-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7a1b72e3913d347bf3898f21df340962a52876d2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7a1b72e3913d347bf3898f21df340962a52876d2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9418-029_pantalon-chandal-gris-nike-atletico-strike-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9418-029_pantalon-chandal-nike-atletico-strike-dri-fit-color-gris_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9418-029_pantalon-largo-nike-atletico-strike-dri-fit-gris_4_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9418-029_pantalon-chandal-color-gris-nike-atletico-strike-dri-fit_5_detalle-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9418-029_pantalon-largo-gris-nike-atletico-entrenamiento-strike-dri-fit_6_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d830ce73a8b0b600812366abfeb7d91329f7a604-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71d739f0f92f67fb1113384e169c3983ef0fa542-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7df2950bb2fe4adc4eb703dc4c0f638de4f16e85-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/88d78e24d0262ed4148535ddaf6eeb2ec315d54a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bb85c10dfcc11e8e36a77f48882d529be6b876ac-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9418-029_pantalon-largo-color-gris-nike-atletico-strike-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9418-029_pantalon-chandal-gris-nike-atletico-strike-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9418-029_pantalon-chandal-nike-atletico-strike-dri-fit-color-gris_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9418-029_pantalon-largo-nike-atletico-strike-dri-fit-gris_4_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9418-029_pantalon-chandal-color-gris-nike-atletico-strike-dri-fit_5_detalle-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9418-029_pantalon-largo-gris-nike-atletico-entrenamiento-strike-dri-fit_6_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a1b72e3913d347bf3898f21df340962a52876d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d830ce73a8b0b600812366abfeb7d91329f7a604-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71d739f0f92f67fb1113384e169c3983ef0fa542-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7df2950bb2fe4adc4eb703dc4c0f638de4f16e85-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/88d78e24d0262ed4148535ddaf6eeb2ec315d54a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bb85c10dfcc11e8e36a77f48882d529be6b876ac-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

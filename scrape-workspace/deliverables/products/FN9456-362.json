@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9456-362_chandal-color-azul-nike-liverpool-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9456-362_chandal-color-azul-nike-liverpool-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/08aefbde4c7e278fbae36b34d6e9ae8e4eb8b029-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/08aefbde4c7e278fbae36b34d6e9ae8e4eb8b029-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9456-362_chandal-trullo-nike-liverpool-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9456-362_chandal-nike-liverpool-dri-fit-strike-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9456-362_chandal-nike-liverpool-dri-fit-strike-trullo_4_detalle-manga-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d4652f3bd8d0a49e5a3e195073badc6c6de39652-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f6adf9c0e82f6381170b0d2b595827a2c7b28525-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb4a6d05252425d3280edbc134e6dc0a7e088cf1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9456-362_chandal-color-azul-nike-liverpool-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9456-362_chandal-trullo-nike-liverpool-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9456-362_chandal-nike-liverpool-dri-fit-strike-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9456-362_chandal-nike-liverpool-dri-fit-strike-trullo_4_detalle-manga-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/08aefbde4c7e278fbae36b34d6e9ae8e4eb8b029-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d4652f3bd8d0a49e5a3e195073badc6c6de39652-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f6adf9c0e82f6381170b0d2b595827a2c7b28525-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb4a6d05252425d3280edbc134e6dc0a7e088cf1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN4868-620_gorra-color-rojo-nike-barcelona-nino-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN4868-620_gorra-color-rojo-nike-barcelona-nino-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6e6940163816a790ef8fa6e78c620a7c4b49e266-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6e6940163816a790ef8fa6e78c620a7c4b49e266-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN4868-620_gorra-rojo-nike-barcelona-nino-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN4868-620_gorra-nike-barcelona-nino-dri-fit-color-rojo_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN4868-620_gorra-nike-barcelona-nino-dri-fit-rojo_4_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d73500aac11d2acc6e5a1a009070f1728dfddef-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/43f5714f5489605fdf438c042d0e3bba6c6c34dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b4cbaaef0eeddb13d7ebb01480eef929ff0fdd20-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN4868-620_gorra-color-rojo-nike-barcelona-nino-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN4868-620_gorra-rojo-nike-barcelona-nino-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN4868-620_gorra-nike-barcelona-nino-dri-fit-color-rojo_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN4868-620_gorra-nike-barcelona-nino-dri-fit-rojo_4_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e6940163816a790ef8fa6e78c620a7c4b49e266-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d73500aac11d2acc6e5a1a009070f1728dfddef-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/43f5714f5489605fdf438c042d0e3bba6c6c34dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b4cbaaef0eeddb13d7ebb01480eef929ff0fdd20-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

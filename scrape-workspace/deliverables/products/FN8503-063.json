@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8503-063_pantalon-largo-color-gris-nike-barcelona-tech-fleece_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8503-063_pantalon-largo-color-gris-nike-barcelona-tech-fleece_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/04271ff2fa7a6e2ab6401ca7036f5d14deb19197-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/04271ff2fa7a6e2ab6401ca7036f5d14deb19197-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8503-063_pantalon-chandal-gris-nike-barcelona-tech-fleece_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8503-063_pantalon-chandal-nike-barcelona-tech-fleece-color-gris_3_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ae7a996e36d8b37c33b75f73395e53d508691aa2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/83a498ee238842fc2be2a8e325ffec1493236141-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8503-063_pantalon-largo-color-gris-nike-barcelona-tech-fleece_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8503-063_pantalon-chandal-gris-nike-barcelona-tech-fleece_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN8503-063_pantalon-chandal-nike-barcelona-tech-fleece-color-gris_3_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/04271ff2fa7a6e2ab6401ca7036f5d14deb19197-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ae7a996e36d8b37c33b75f73395e53d508691aa2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/83a498ee238842fc2be2a8e325ffec1493236141-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

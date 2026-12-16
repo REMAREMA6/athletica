@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9386-453_pantalon-corto-color-azul-nike-chelsea-strike-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9386-453_pantalon-corto-color-azul-nike-chelsea-strike-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6ba16a50ac78c203d136394ce6bc7309264b3b82-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6ba16a50ac78c203d136394ce6bc7309264b3b82-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9386-453_short-azul-marino-nike-chelsea-strike-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9386-453_pantalon-corto-nike-chelsea-strike-dri-fit-color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9386-453_short-nike-chelsea-strike-dri-fit-azul-marino_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9386-453_pantalon-corto-color-azul-nike-chelsea-strike-dri-fit_5_detalle-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0077b2242c2b63117d147126d6ca7dae56adce06-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8893b5f395af5261c379309a124b5761b3df2517-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd490dfeb293aa5a4f6875dc581674463be40962-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66c689984e6e09051e90a098d9fc413b404cfaac-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9386-453_pantalon-corto-color-azul-nike-chelsea-strike-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9386-453_short-azul-marino-nike-chelsea-strike-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9386-453_pantalon-corto-nike-chelsea-strike-dri-fit-color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9386-453_short-nike-chelsea-strike-dri-fit-azul-marino_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9386-453_pantalon-corto-color-azul-nike-chelsea-strike-dri-fit_5_detalle-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6ba16a50ac78c203d136394ce6bc7309264b3b82-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0077b2242c2b63117d147126d6ca7dae56adce06-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8893b5f395af5261c379309a124b5761b3df2517-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd490dfeb293aa5a4f6875dc581674463be40962-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66c689984e6e09051e90a098d9fc413b404cfaac-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

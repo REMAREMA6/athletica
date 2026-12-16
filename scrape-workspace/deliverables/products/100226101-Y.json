@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100226101-Y_camiseta-manga-larga-color-negro-uhlsport-nino-base-layer-padded_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100226101-Y_camiseta-manga-larga-color-negro-uhlsport-nino-base-layer-padded_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/722988bbd9b84fdbe83eccabcb193fc546c1ac28-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/722988bbd9b84fdbe83eccabcb193fc546c1ac28-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100226101-Y_camiseta-manga-larga-negra-uhlsport-nino-base-layer-padded_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100226101-Y_camiseta-manga-larga-uhlsport-nino-base-layer-padded-color-negro_3_vista-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100226101-Y_camiseta-manga-larga-uhlsport-nino-base-layer-padded-negra_4_detalle-acabado-manga-y-protecciones.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/65835a478c21862f8070dee3a8e71d723e21a49f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6860230048316807f29efafa999bf0eed5c25953-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/30678b5ff924012324bc819a4be2da781bd4c147-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100226101-Y_camiseta-manga-larga-color-negro-uhlsport-nino-base-layer-padded_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100226101-Y_camiseta-manga-larga-negra-uhlsport-nino-base-layer-padded_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100226101-Y_camiseta-manga-larga-uhlsport-nino-base-layer-padded-color-negro_3_vista-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100226101-Y_camiseta-manga-larga-uhlsport-nino-base-layer-padded-negra_4_detalle-acabado-manga-y-protecciones.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/722988bbd9b84fdbe83eccabcb193fc546c1ac28-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/65835a478c21862f8070dee3a8e71d723e21a49f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6860230048316807f29efafa999bf0eed5c25953-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/30678b5ff924012324bc819a4be2da781bd4c147-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

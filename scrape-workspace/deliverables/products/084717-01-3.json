@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084717-01-3_balon-de-futbol-color-blanco-puma-orbita-pl-brilliance-play-25-26-talla-3_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084717-01-3_balon-de-futbol-color-blanco-puma-orbita-pl-brilliance-play-25-26-talla-3_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0bebc5760eea3da33141db44966861d486d8cb69-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0bebc5760eea3da33141db44966861d486d8cb69-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084717-01-3_pelota-de-futbol-blanco-puma-orbita-pl-brilliance-play-25-26-talla-3_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084717-01-3_balon-futbol-puma-orbita-pl-brilliance-play-25-26-talla-3-color-blanco_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2fa17bf78e6ee73b181bc5698d2cb975b657d5b7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3628e93fade9ad987948177f82362852cb74e037-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084717-01-3_balon-de-futbol-color-blanco-puma-orbita-pl-brilliance-play-25-26-talla-3_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084717-01-3_pelota-de-futbol-blanco-puma-orbita-pl-brilliance-play-25-26-talla-3_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084717-01-3_balon-futbol-puma-orbita-pl-brilliance-play-25-26-talla-3-color-blanco_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0bebc5760eea3da33141db44966861d486d8cb69-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2fa17bf78e6ee73b181bc5698d2cb975b657d5b7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3628e93fade9ad987948177f82362852cb74e037-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

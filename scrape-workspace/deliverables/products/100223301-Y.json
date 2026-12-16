@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100223301-Y_pantalon-corto-color-negro-uhlsport-nino-performance-shorts_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100223301-Y_pantalon-corto-color-negro-uhlsport-nino-performance-shorts_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4e5b4ffec4be1924a6801dbf5e91ef2256ab5741-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4e5b4ffec4be1924a6801dbf5e91ef2256ab5741-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100223301-Y_short-negro-uhlsport-nino-performance-shorts_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100223301-Y_pantalon-corto-uhlsport-nino-performance-shorts-color-negro_3_vista-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b38d8803e3d24121e9e08cb6748f4d978cb84aa8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8974a3dbfd46a11c5fe0fcd4c875bf59e543aefd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100223301-Y_pantalon-corto-color-negro-uhlsport-nino-performance-shorts_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100223301-Y_short-negro-uhlsport-nino-performance-shorts_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100223301-Y_pantalon-corto-uhlsport-nino-performance-shorts-color-negro_3_vista-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4e5b4ffec4be1924a6801dbf5e91ef2256ab5741-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b38d8803e3d24121e9e08cb6748f4d978cb84aa8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8974a3dbfd46a11c5fe0fcd4c875bf59e543aefd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

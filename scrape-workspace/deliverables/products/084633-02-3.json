@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084633-02-3_balon-de-futbol-color-amarillo-puma-laliga-25-26-replica-t-3-orbita_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084633-02-3_balon-de-futbol-color-amarillo-puma-laliga-25-26-replica-t-3-orbita_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4e312767a700e52b7151ac31ebe1724a4ad1de7b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4e312767a700e52b7151ac31ebe1724a4ad1de7b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084633-02-3_pelota-de-futbol-amarillo-puma-laliga-25-26-replica-t-3-orbita_2_detalle-competicion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084633-02-3_balon-futbol-puma-laliga-25-26-replica-t-3-orbita-color-amarillo_3_detalle-eslogan.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1a3a123d783bf3eaab39575b7969fae446418da4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1c892af7e24627adf1cb3b1a29f3c41f923aae67-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084633-02-3_balon-de-futbol-color-amarillo-puma-laliga-25-26-replica-t-3-orbita_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084633-02-3_pelota-de-futbol-amarillo-puma-laliga-25-26-replica-t-3-orbita_2_detalle-competicion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084633-02-3_balon-futbol-puma-laliga-25-26-replica-t-3-orbita-color-amarillo_3_detalle-eslogan.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4e312767a700e52b7151ac31ebe1724a4ad1de7b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1a3a123d783bf3eaab39575b7969fae446418da4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1c892af7e24627adf1cb3b1a29f3c41f923aae67-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

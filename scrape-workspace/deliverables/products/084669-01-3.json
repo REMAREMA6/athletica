@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084669-01-3_balon-de-futbol-color-blanco-puma-orbita-liga-f-25-26-talla-3_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084669-01-3_balon-de-futbol-color-blanco-puma-orbita-liga-f-25-26-talla-3_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/860b08278644d315de47a5d07ae5dcf98b9384ad-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/860b08278644d315de47a5d07ae5dcf98b9384ad-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084669-01-3_pelota-de-futbol-blanco-puma-orbita-liga-f-25-26-talla-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084669-01-3_balon-futbol-puma-orbita-liga-f-25-26-talla-3-color-blanco_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/78ef77a17db5998e3a3087786d5740212db33955-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8b65f14cb425448259cf5a17d54d9a2fb71b903-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084669-01-3_balon-de-futbol-color-blanco-puma-orbita-liga-f-25-26-talla-3_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084669-01-3_pelota-de-futbol-blanco-puma-orbita-liga-f-25-26-talla-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084669-01-3_balon-futbol-puma-orbita-liga-f-25-26-talla-3-color-blanco_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/860b08278644d315de47a5d07ae5dcf98b9384ad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/78ef77a17db5998e3a3087786d5740212db33955-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8b65f14cb425448259cf5a17d54d9a2fb71b903-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

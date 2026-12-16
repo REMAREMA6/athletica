@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/085148-01-3_balon-de-futbol-color-blanco-puma-laliga-26-27-cup-t-3-stellar_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/085148-01-3_balon-de-futbol-color-blanco-puma-laliga-26-27-cup-t-3-stellar_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d6de00ba2441fdb2f899b440c392400b5b8e649d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d6de00ba2441fdb2f899b440c392400b5b8e649d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/085148-01-3_pelota-de-futbol-blanco-puma-laliga-26-27-cup-t-3-stellar_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/085148-01-3_balon-futbol-puma-laliga-26-27-cup-t-3-stellar-color-blanco_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b7679d77cfa4f7c9dbc0f299d16774b37e7533aa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f304ab0058dbc50d013c7605aee281411be4ce6a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/085148-01-3_balon-de-futbol-color-blanco-puma-laliga-26-27-cup-t-3-stellar_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/085148-01-3_pelota-de-futbol-blanco-puma-laliga-26-27-cup-t-3-stellar_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/085148-01-3_balon-futbol-puma-laliga-26-27-cup-t-3-stellar-color-blanco_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d6de00ba2441fdb2f899b440c392400b5b8e649d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b7679d77cfa4f7c9dbc0f299d16774b37e7533aa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f304ab0058dbc50d013c7605aee281411be4ce6a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -41,18 +41,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100009100-y-camiseta-interior-de-portero-de-manga-larga-para-nino-joma-protec-frontal-800.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100009100-y-camiseta-interior-de-portero-de-manga-larga-para-nino-joma-protec-frontal-800.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c8bebb08e04118b52880a7bb4f246455a176ad22-800x800.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c8bebb08e04118b52880a7bb4f246455a176ad22-800x800.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100009100-y-camiseta-interior-de-portero-de-manga-larga-para-nino-joma-protec-trasera-800.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100009100-y-camiseta-interior-de-portero-de-manga-larga-para-nino-joma-protec-cuello-800.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100009100-y-camiseta-interior-de-portero-de-manga-larga-para-nino-joma-protec-manga-800.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a4827cb7cc8738320ba6f36c839afe5b2b266527-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ad5ddef68731f5b5908eeac20a8f55a18cf8217e-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aa170fb7c43a64e2a0f40754f8b9b21dae423081-800x800.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100009100-y-camiseta-interior-de-portero-de-manga-larga-para-nino-joma-protec-frontal-800.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100009100-y-camiseta-interior-de-portero-de-manga-larga-para-nino-joma-protec-trasera-800.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100009100-y-camiseta-interior-de-portero-de-manga-larga-para-nino-joma-protec-cuello-800.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100009100-y-camiseta-interior-de-portero-de-manga-larga-para-nino-joma-protec-manga-800.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c8bebb08e04118b52880a7bb4f246455a176ad22-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a4827cb7cc8738320ba6f36c839afe5b2b266527-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ad5ddef68731f5b5908eeac20a8f55a18cf8217e-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aa170fb7c43a64e2a0f40754f8b9b21dae423081-800x800.jpg"
   ],
   "sanity_assets": [],
   "source": {

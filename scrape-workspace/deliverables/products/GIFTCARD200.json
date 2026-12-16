@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD200_tarjeta-regalo-200-euros_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD200_tarjeta-regalo-200-euros_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fd970c75b3883b42ddd2057f87e79488a12a3d23-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fd970c75b3883b42ddd2057f87e79488a12a3d23-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD200_tarjeta-regalo-200-euros_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea959ca485cda6a56c87a66533c76d1b683566fa-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD200_tarjeta-regalo-200-euros_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD200_tarjeta-regalo-200-euros_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fd970c75b3883b42ddd2057f87e79488a12a3d23-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea959ca485cda6a56c87a66533c76d1b683566fa-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

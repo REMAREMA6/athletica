@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/H/GH7250_cuello-color-negro-adidas-tiro-neckwarmer_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/H/GH7250_cuello-color-negro-adidas-tiro-neckwarmer_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2447f638841567611a93feb3f0130f03a85099f2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2447f638841567611a93feb3f0130f03a85099f2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/H/GH7250_braga-negro-adidas-tiro-neckwarmer_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/H/GH7250_tubular-cuello-adidas-tiro-neckwarmer-color-negro_3_detalle-tejido.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bee985b47e89dc0fd49f8fc18fa20a1120f2710a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/001e33e2bcb41509e2688d129939fd4ce6271e7a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/H/GH7250_cuello-color-negro-adidas-tiro-neckwarmer_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/H/GH7250_braga-negro-adidas-tiro-neckwarmer_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/H/GH7250_tubular-cuello-adidas-tiro-neckwarmer-color-negro_3_detalle-tejido.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2447f638841567611a93feb3f0130f03a85099f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bee985b47e89dc0fd49f8fc18fa20a1120f2710a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/001e33e2bcb41509e2688d129939fd4ce6271e7a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

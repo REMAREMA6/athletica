@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD150_tarjeta-regalo-150-euros_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD150_tarjeta-regalo-150-euros_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e0cf79e109c7e67d4da93115a8d2366e8d27e0ff-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e0cf79e109c7e67d4da93115a8d2366e8d27e0ff-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD150_tarjeta-regalo-150-euros_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bba6f369f9588f35999efb2d532880775d02d741-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD150_tarjeta-regalo-150-euros_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD150_tarjeta-regalo-150-euros_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e0cf79e109c7e67d4da93115a8d2366e8d27e0ff-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bba6f369f9588f35999efb2d532880775d02d741-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

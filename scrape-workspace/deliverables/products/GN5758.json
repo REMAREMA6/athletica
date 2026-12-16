@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5758_camiseta-adidas-squadra-21-mujer-color-rojo_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5758_camiseta-adidas-squadra-21-mujer-color-rojo_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e104f89ec2a1b98e08b805f563b50f01614662fd-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e104f89ec2a1b98e08b805f563b50f01614662fd-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5758_camiseta-adidas-squadra-21-mujer-roja_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5758_camiseta-color-rojo-adidas-squadra-21-mujer_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5758_camiseta-roja-adidas-squadra-21-mujer_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0fba5d413729077f04deb0e3c13c590dc0d9bf17-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cbc6c0919fb4dd09d220f14fe2ddeb7319064c8e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aa63d395fb28c39bf792ce1fa03993ea82b42e5d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5758_camiseta-adidas-squadra-21-mujer-color-rojo_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5758_camiseta-adidas-squadra-21-mujer-roja_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5758_camiseta-color-rojo-adidas-squadra-21-mujer_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5758_camiseta-roja-adidas-squadra-21-mujer_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e104f89ec2a1b98e08b805f563b50f01614662fd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0fba5d413729077f04deb0e3c13c590dc0d9bf17-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cbc6c0919fb4dd09d220f14fe2ddeb7319064c8e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aa63d395fb28c39bf792ce1fa03993ea82b42e5d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

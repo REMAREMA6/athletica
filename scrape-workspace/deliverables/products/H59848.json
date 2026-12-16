@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H59848_camiseta-color-gris-adidas-entrada-22-mujer_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H59848_camiseta-color-gris-adidas-entrada-22-mujer_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7a89bc76d830696746bd692481c13e9320a7ba9e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7a89bc76d830696746bd692481c13e9320a7ba9e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H59848_camiseta-gris-adidas-entrada-22-mujer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H59848_camiseta-adidas-entrada-22-mujer-color-gris_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H59848_camiseta-adidas-entrada-22-mujer-gris_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9b9167de24630d7ed3e18dfe922f8461bcaa0f35-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/30713d1f4af63a791b2cb1ef02ea500972a1c3ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/68d2d4945bc914c60508495b4a37f40fe2b1e2c1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H59848_camiseta-color-gris-adidas-entrada-22-mujer_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H59848_camiseta-gris-adidas-entrada-22-mujer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H59848_camiseta-adidas-entrada-22-mujer-color-gris_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H59848_camiseta-adidas-entrada-22-mujer-gris_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a89bc76d830696746bd692481c13e9320a7ba9e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9b9167de24630d7ed3e18dfe922f8461bcaa0f35-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/30713d1f4af63a791b2cb1ef02ea500972a1c3ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/68d2d4945bc914c60508495b4a37f40fe2b1e2c1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

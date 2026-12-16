@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/2/G27625_chanclas-color-negro-adidas-adilette-nino_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/2/G27625_chanclas-color-negro-adidas-adilette-nino_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/290fe0b77dcf66e6471910c7fdb97857d1ef5466-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/290fe0b77dcf66e6471910c7fdb97857d1ef5466-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/2/G27625_sandalias-ducha-negras-adidas-adilette-nino_2_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/2/G27625_chancletas-adidas-adilette-nino-color-negro_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f064228978d6289aa90ac1e3ab6b6d0dd941b65f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d7111ed0d8e50d9d58b500bdd367e6dbd28796a2-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/2/G27625_chanclas-color-negro-adidas-adilette-nino_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/2/G27625_sandalias-ducha-negras-adidas-adilette-nino_2_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/2/G27625_chancletas-adidas-adilette-nino-color-negro_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/290fe0b77dcf66e6471910c7fdb97857d1ef5466-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f064228978d6289aa90ac1e3ab6b6d0dd941b65f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d7111ed0d8e50d9d58b500bdd367e6dbd28796a2-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

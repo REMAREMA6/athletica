@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF0655-010_mochila-de-cuerdas-color-negro-nike-utility_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF0655-010_mochila-de-cuerdas-color-negro-nike-utility_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6e36fbe257f7807da9808bc3af242954a9d1f3d5-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6e36fbe257f7807da9808bc3af242954a9d1f3d5-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF0655-010_bolsa-de-cuerdas-negra-nike-utility_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF0655-010_saco-de-cuerdas-nike-utility-color-negro_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF0655-010_mochila-de-cordones-nike-utility-negra_4_detalle-agarre-y-asa.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF0655-010_bolsa-cuerdas-color-negro-nike-utility_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1ca7603dfe3bd2c7e6f1362e3460fca6a401511-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4bf8db0ccd4ad66c883e8aadba3cf96653289bb6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5fe9c0edb2d27976e1e75084d1f1696c32320b86-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a4a6ea4a2ef1c2c88138d1331f0923a0101b5a69-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF0655-010_mochila-de-cuerdas-color-negro-nike-utility_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF0655-010_bolsa-de-cuerdas-negra-nike-utility_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF0655-010_saco-de-cuerdas-nike-utility-color-negro_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF0655-010_mochila-de-cordones-nike-utility-negra_4_detalle-agarre-y-asa.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF0655-010_bolsa-cuerdas-color-negro-nike-utility_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e36fbe257f7807da9808bc3af242954a9d1f3d5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1ca7603dfe3bd2c7e6f1362e3460fca6a401511-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4bf8db0ccd4ad66c883e8aadba3cf96653289bb6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5fe9c0edb2d27976e1e75084d1f1696c32320b86-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a4a6ea4a2ef1c2c88138d1331f0923a0101b5a69-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

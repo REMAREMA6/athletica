@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD010_tarjeta-regalo-10-euros_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD010_tarjeta-regalo-10-euros_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/089be0880aa527386d62dc2de92f8bcb8062862f-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/089be0880aa527386d62dc2de92f8bcb8062862f-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD010_tarjeta-regalo-10-euros_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c30cca1725ba9f4f294a9b2b17eee0e81f3b90e4-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD010_tarjeta-regalo-10-euros_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD010_tarjeta-regalo-10-euros_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/089be0880aa527386d62dc2de92f8bcb8062862f-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c30cca1725ba9f4f294a9b2b17eee0e81f3b90e4-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

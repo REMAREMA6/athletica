@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H57499_camiseta-color-gris-adidas-entrada-22-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H57499_camiseta-color-gris-adidas-entrada-22-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ab1a78494347533b33c5d4035a4c01d1331ea6ca-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ab1a78494347533b33c5d4035a4c01d1331ea6ca-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H57499_camiseta-gris-adidas-entrada-22-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H57499_camiseta-adidas-entrada-22-nino-color-gris_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H57499_camiseta-adidas-entrada-22-nino-gris_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/87b54fe1740c9df9a644720eec6404fb2800f3e3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35efff4cf3f0e726d3c9d7c26a15617e305a282c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7d72ca14698308b1a0b5011b4a083cd775e204a1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H57499_camiseta-color-gris-adidas-entrada-22-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H57499_camiseta-gris-adidas-entrada-22-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H57499_camiseta-adidas-entrada-22-nino-color-gris_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H57499_camiseta-adidas-entrada-22-nino-gris_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab1a78494347533b33c5d4035a4c01d1331ea6ca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/87b54fe1740c9df9a644720eec6404fb2800f3e3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35efff4cf3f0e726d3c9d7c26a15617e305a282c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7d72ca14698308b1a0b5011b4a083cd775e204a1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

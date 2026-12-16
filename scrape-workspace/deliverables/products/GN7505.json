@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN7505_camiseta-manga-larga-color-verde-adidas-team_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN7505_camiseta-manga-larga-color-verde-adidas-team_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c0c1dde29dce0585431abcfee9749f5a8aeec71c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c0c1dde29dce0585431abcfee9749f5a8aeec71c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN7505_camiseta-manga-larga-verde-adidas-team_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN7505_camiseta-manga-larga-adidas-team-color-verde_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN7505_camiseta-manga-larga-adidas-team-verde_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb2be7be47793e9a158bb235519f2bf1165d8098-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ef63380f5dc3d4e67dc6c106fc94be22599f7a0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb7d2e6557383ea2a71876c731e5630fa59f87bc-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN7505_camiseta-manga-larga-color-verde-adidas-team_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN7505_camiseta-manga-larga-verde-adidas-team_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN7505_camiseta-manga-larga-adidas-team-color-verde_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN7505_camiseta-manga-larga-adidas-team-verde_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c0c1dde29dce0585431abcfee9749f5a8aeec71c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb2be7be47793e9a158bb235519f2bf1165d8098-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ef63380f5dc3d4e67dc6c106fc94be22599f7a0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb7d2e6557383ea2a71876c731e5630fa59f87bc-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

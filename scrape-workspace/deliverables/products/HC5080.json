@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5080_camiseta-color-amarillo-adidas-entrada-22-mujer_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5080_camiseta-color-amarillo-adidas-entrada-22-mujer_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d7f665cee6c75e3539a4642efeee1b57dbeed874-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d7f665cee6c75e3539a4642efeee1b57dbeed874-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5080_camiseta-amarilla-adidas-entrada-22-mujer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5080_camiseta-adidas-entrada-22-mujer-color-amarillo_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e1a209a9a9c8676fcc448ed2ee00358765dc7c8e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb7f474072944c078104a5213b49142099af9446-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5080_camiseta-color-amarillo-adidas-entrada-22-mujer_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5080_camiseta-amarilla-adidas-entrada-22-mujer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5080_camiseta-adidas-entrada-22-mujer-color-amarillo_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d7f665cee6c75e3539a4642efeee1b57dbeed874-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e1a209a9a9c8676fcc448ed2ee00358765dc7c8e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb7f474072944c078104a5213b49142099af9446-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

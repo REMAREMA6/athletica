@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/2/H23127_camiseta-manga-larga-color-azul-adidas-techfit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/2/H23127_camiseta-manga-larga-color-azul-adidas-techfit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f6d34627973a8e76ee81b11237df51a1bae01770-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f6d34627973a8e76ee81b11237df51a1bae01770-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/2/H23127_camiseta-manga-larga-azul-adidas-techfit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/2/H23127_camiseta-manga-larga-adidas-techfit-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/2/H23127_camiseta-manga-larga-adidas-techfit-azul_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c65d74b556d884f0fc2157dd65ef141cc69dd3fd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff8225ae9da581cac8eacd23f0e1622964a9f61a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/01b28c70a0a26673ab297ad26058678088b2741f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/2/H23127_camiseta-manga-larga-color-azul-adidas-techfit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/2/H23127_camiseta-manga-larga-azul-adidas-techfit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/2/H23127_camiseta-manga-larga-adidas-techfit-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/2/H23127_camiseta-manga-larga-adidas-techfit-azul_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f6d34627973a8e76ee81b11237df51a1bae01770-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c65d74b556d884f0fc2157dd65ef141cc69dd3fd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff8225ae9da581cac8eacd23f0e1622964a9f61a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/01b28c70a0a26673ab297ad26058678088b2741f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

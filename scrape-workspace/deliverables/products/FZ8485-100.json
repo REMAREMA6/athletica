@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ8485-100_calcetines-media-cana-color-blanco-nike-strike-crew_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ8485-100_calcetines-media-cana-color-blanco-nike-strike-crew_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2ae6f7d8764a2788de7fb55af504d843e211fffa-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2ae6f7d8764a2788de7fb55af504d843e211fffa-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ8485-100_calcetines-largos-blancos-nike-strike-crew_2_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ8485-100_calcetines-cana-alta-nike-strike-crew-color-blanco_3_detalle-completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ8485-100_calcetines-largos-nike-strike-crew-blancos_4_detalle-completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a394fee642dc596417ca4161fcd9033aaeed3dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e9df42c10bdbf05f612e108a8f09041c1dcc20b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/57cf9299bf5189beceb358ed2abe89e85e1f7da9-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ8485-100_calcetines-media-cana-color-blanco-nike-strike-crew_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ8485-100_calcetines-largos-blancos-nike-strike-crew_2_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ8485-100_calcetines-cana-alta-nike-strike-crew-color-blanco_3_detalle-completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ8485-100_calcetines-largos-nike-strike-crew-blancos_4_detalle-completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ae6f7d8764a2788de7fb55af504d843e211fffa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a394fee642dc596417ca4161fcd9033aaeed3dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e9df42c10bdbf05f612e108a8f09041c1dcc20b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/57cf9299bf5189beceb358ed2abe89e85e1f7da9-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5713_camiseta-manga-larga-color-blanco-adidas-team-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5713_camiseta-manga-larga-color-blanco-adidas-team-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/27c810d68ec259aa74431dc889b83759fc9606de-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/27c810d68ec259aa74431dc889b83759fc9606de-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5713_camiseta-manga-larga-blanca-adidas-team-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5713_camiseta-manga-larga-adidas-team-nino-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5713_camiseta-manga-larga-adidas-team-nino-blanca_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6de79e66fa05c9762f9b4d63e3a84a76c13593d3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8676571435ee05a4cfae097691dd52fa7c3c21bc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/40ce5a94d87858e200f8c5d17a0d949acd0e1235-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5713_camiseta-manga-larga-color-blanco-adidas-team-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5713_camiseta-manga-larga-blanca-adidas-team-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5713_camiseta-manga-larga-adidas-team-nino-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5713_camiseta-manga-larga-adidas-team-nino-blanca_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/27c810d68ec259aa74431dc889b83759fc9606de-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6de79e66fa05c9762f9b4d63e3a84a76c13593d3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8676571435ee05a4cfae097691dd52fa7c3c21bc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/40ce5a94d87858e200f8c5d17a0d949acd0e1235-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

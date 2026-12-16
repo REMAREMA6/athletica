@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN7508_camiseta-manga-larga-color-naranja-adidas-team_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN7508_camiseta-manga-larga-color-naranja-adidas-team_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/42ca903468475917ae9304a6103153fc55a34eb0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/42ca903468475917ae9304a6103153fc55a34eb0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN7508_camiseta-manga-larga-naranja-adidas-team_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN7508_camiseta-manga-larga-adidas-team-color-naranja_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN7508_camiseta-manga-larga-adidas-team-naranja_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d54cef77770abbeadc6d4ec018f7b8904e405042-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c5d13868fc1a929d00eea48d3f9db45a3c9f33a7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66e2a71a99d60163cb737843b1266eac4fd652bf-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN7508_camiseta-manga-larga-color-naranja-adidas-team_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN7508_camiseta-manga-larga-naranja-adidas-team_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN7508_camiseta-manga-larga-adidas-team-color-naranja_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN7508_camiseta-manga-larga-adidas-team-naranja_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/42ca903468475917ae9304a6103153fc55a34eb0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d54cef77770abbeadc6d4ec018f7b8904e405042-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c5d13868fc1a929d00eea48d3f9db45a3c9f33a7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66e2a71a99d60163cb737843b1266eac4fd652bf-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

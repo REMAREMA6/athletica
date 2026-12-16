@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC3292_pantalon-corto-color-z-purpura-oscuro-adidas-juventus-entrenamiento-ucl_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC3292_pantalon-corto-color-z-purpura-oscuro-adidas-juventus-entrenamiento-ucl_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/09cf4499ad2195c60557ef858609376f9865cc73-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/09cf4499ad2195c60557ef858609376f9865cc73-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC3292_pantalon-corto-adidas-juventus-entrenamiento-ucl-color-z-purpura-oscuro_3_vista-detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC3292_short-adidas-juventus-entrenamiento-ucl-azul-marino_4_vista-detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC3292_short-azul-marino-adidas-juventus-entrenamiento-ucl_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/542e3f59dda2c116f91bc04096c9370c7efedafe-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d446d4042cadbf065ed7700579ac23c60de065fb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/07bae085d55d7ed4048df37599de44d7471a8e87-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC3292_pantalon-corto-color-z-purpura-oscuro-adidas-juventus-entrenamiento-ucl_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC3292_pantalon-corto-adidas-juventus-entrenamiento-ucl-color-z-purpura-oscuro_3_vista-detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC3292_short-adidas-juventus-entrenamiento-ucl-azul-marino_4_vista-detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC3292_short-azul-marino-adidas-juventus-entrenamiento-ucl_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09cf4499ad2195c60557ef858609376f9865cc73-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/542e3f59dda2c116f91bc04096c9370c7efedafe-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d446d4042cadbf065ed7700579ac23c60de065fb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/07bae085d55d7ed4048df37599de44d7471a8e87-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

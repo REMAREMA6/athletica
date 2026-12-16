@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5061_pantalon-corto-color-amarillo-adidas-entrada-22_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5061_pantalon-corto-color-amarillo-adidas-entrada-22_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/69f3c2958bd46002e675406550265b3ac10e146e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/69f3c2958bd46002e675406550265b3ac10e146e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5061_short-amarillo-adidas-entrada-22_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5061_pantalon-corto-adidas-entrada-22-color-amarillo_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5061_short-adidas-entrada-22-amarillo_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61b6556f17f9dca4a38efa1f8317c249e15358bf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9268e3d00771af0dc7f827f0deec14bf0425c64e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/42a9bb41f974f411b5fcd2bcc9817d547f3056d0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5061_pantalon-corto-color-amarillo-adidas-entrada-22_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5061_short-amarillo-adidas-entrada-22_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5061_pantalon-corto-adidas-entrada-22-color-amarillo_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5061_short-adidas-entrada-22-amarillo_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/69f3c2958bd46002e675406550265b3ac10e146e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61b6556f17f9dca4a38efa1f8317c249e15358bf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9268e3d00771af0dc7f827f0deec14bf0425c64e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/42a9bb41f974f411b5fcd2bcc9817d547f3056d0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

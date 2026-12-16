@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/E/HE6632_camiseta-color-rojo-adidas-belgica-nino-2022-2023_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/E/HE6632_camiseta-color-rojo-adidas-belgica-nino-2022-2023_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5d9fb362dbd1a1498789420bf204d54d66d4153d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5d9fb362dbd1a1498789420bf204d54d66d4153d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/E/HE6632_camiseta-roja--negra-adidas-belgica-nino-2022-2023_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/E/HE6632_camiseta-adidas-belgica-nino-2022-2023-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/E/HE6632_camiseta-adidas-belgica-nino-2022-2023-roja--negra_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86ae736339599524481cc0c90ed2caea3a742997-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2b312703d46ded788bdbf7b97e6cff47568d9e77-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9b59da6015ab2319229b5d657692ddbd780f2cbf-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/E/HE6632_camiseta-color-rojo-adidas-belgica-nino-2022-2023_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/E/HE6632_camiseta-roja--negra-adidas-belgica-nino-2022-2023_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/E/HE6632_camiseta-adidas-belgica-nino-2022-2023-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/E/HE6632_camiseta-adidas-belgica-nino-2022-2023-roja--negra_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d9fb362dbd1a1498789420bf204d54d66d4153d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86ae736339599524481cc0c90ed2caea3a742997-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2b312703d46ded788bdbf7b97e6cff47568d9e77-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9b59da6015ab2319229b5d657692ddbd780f2cbf-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/B/HB6006_pantalon-largo-color-gris-adidas-bayern-mujer-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/B/HB6006_pantalon-largo-color-gris-adidas-bayern-mujer-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/45394fdb59f8d5241ccfebbb406878714f127050-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/45394fdb59f8d5241ccfebbb406878714f127050-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/B/HB6006_pantalon-chandal-gris-adidas-bayern-mujer-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/B/HB6006_pantalon-chandal-adidas-bayern-mujer-entrenamiento-color-gris_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/B/HB6006_pantalon-largo-adidas-bayern-mujer-entrenamiento-gris_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b0cb33bf7ff4849da0259c293e0e659dabe2dd2d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1cbe660419c2750445279a09349bcc4da5def37-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3221b7d7b89936949d3b2565e16dcdc92a32dd08-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/B/HB6006_pantalon-largo-color-gris-adidas-bayern-mujer-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/B/HB6006_pantalon-chandal-gris-adidas-bayern-mujer-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/B/HB6006_pantalon-chandal-adidas-bayern-mujer-entrenamiento-color-gris_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/B/HB6006_pantalon-largo-adidas-bayern-mujer-entrenamiento-gris_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/45394fdb59f8d5241ccfebbb406878714f127050-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b0cb33bf7ff4849da0259c293e0e659dabe2dd2d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1cbe660419c2750445279a09349bcc4da5def37-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3221b7d7b89936949d3b2565e16dcdc92a32dd08-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

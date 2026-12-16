@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ8485-410_calcetines-media-cana-color-azul-nike-strike-crew_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ8485-410_calcetines-media-cana-color-azul-nike-strike-crew_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4260ef8607bc7d4e7c908ed5a8c31079d2b39006-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4260ef8607bc7d4e7c908ed5a8c31079d2b39006-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ8485-410_calcetines-largos-azul-marino-nike-strike-crew_2_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ8485-410_calcetines-cana-alta-nike-strike-crew-color-azul_3_detalle-completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ8485-410_calcetines-largos-nike-strike-crew-azul-marino_4_detalle-completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2fd4b18a8345d5bceee3bf5ca640e40282ee5845-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9c7a719b490f4ae2043103ee53dcab18a1a9e81f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c68efd866ab4ab83144a325be13fef88db362594-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ8485-410_calcetines-media-cana-color-azul-nike-strike-crew_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ8485-410_calcetines-largos-azul-marino-nike-strike-crew_2_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ8485-410_calcetines-cana-alta-nike-strike-crew-color-azul_3_detalle-completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ8485-410_calcetines-largos-nike-strike-crew-azul-marino_4_detalle-completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4260ef8607bc7d4e7c908ed5a8c31079d2b39006-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2fd4b18a8345d5bceee3bf5ca640e40282ee5845-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9c7a719b490f4ae2043103ee53dcab18a1a9e81f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c68efd866ab4ab83144a325be13fef88db362594-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

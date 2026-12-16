@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD080_tarjeta-regalo-80-euros_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD080_tarjeta-regalo-80-euros_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5ee921abd89dacf6e8877253fbe3bd8904466423-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5ee921abd89dacf6e8877253fbe3bd8904466423-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD080_tarjeta-regalo-80-euros_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/17b2547258b3f8733b01e90462a8ae6257a8b563-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD080_tarjeta-regalo-80-euros_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD080_tarjeta-regalo-80-euros_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ee921abd89dacf6e8877253fbe3bd8904466423-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/17b2547258b3f8733b01e90462a8ae6257a8b563-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF1398_pantalon-largo-color-negro-adidas-bayern-nino-entrenamiento-ucl_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF1398_pantalon-largo-color-negro-adidas-bayern-nino-entrenamiento-ucl_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7031e53d5b7e42be1a3b266c2bea39b103c22a63-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7031e53d5b7e42be1a3b266c2bea39b103c22a63-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF1398_pantalon-chandal-negro-adidas-bayern-nino-entrenamiento-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF1398_pantalon-chandal-adidas-bayern-nino-entrenamiento-ucl-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF1398_pantalon-largo-adidas-bayern-nino-entrenamiento-ucl-negro_4_detalle-logo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7762741853987aefe9084312449f90260cdd38f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b8a2e078eaee1e870f2dd5ad60b9adc43fe91d3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c71c9307d5ce029788542ca2a34b799189b688e4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF1398_pantalon-largo-color-negro-adidas-bayern-nino-entrenamiento-ucl_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF1398_pantalon-chandal-negro-adidas-bayern-nino-entrenamiento-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF1398_pantalon-chandal-adidas-bayern-nino-entrenamiento-ucl-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF1398_pantalon-largo-adidas-bayern-nino-entrenamiento-ucl-negro_4_detalle-logo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7031e53d5b7e42be1a3b266c2bea39b103c22a63-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7762741853987aefe9084312449f90260cdd38f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b8a2e078eaee1e870f2dd5ad60b9adc43fe91d3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c71c9307d5ce029788542ca2a34b799189b688e4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

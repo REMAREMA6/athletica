@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/U/GU0863_medias-color-verde-adidas-adisock-21_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/U/GU0863_medias-color-verde-adidas-adisock-21_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9b710660f33f0d965d3090d49cc9289587ab0b55-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9b710660f33f0d965d3090d49cc9289587ab0b55-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/U/GU0863_medias-verdes-adidas-adisock-21_2_detalle-tejido.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/U/GU0863_medias-adidas-adisock-21-color-verde_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6cb5548ed08220ee89aaa5700edb1ac3fa9bef77-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e9a87f3c98362088339e57b411d13c3c239ac7b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/U/GU0863_medias-color-verde-adidas-adisock-21_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/U/GU0863_medias-verdes-adidas-adisock-21_2_detalle-tejido.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/U/GU0863_medias-adidas-adisock-21-color-verde_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9b710660f33f0d965d3090d49cc9289587ab0b55-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6cb5548ed08220ee89aaa5700edb1ac3fa9bef77-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e9a87f3c98362088339e57b411d13c3c239ac7b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5676_camiseta-manga-larga-color-blanco-adidas-team_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5676_camiseta-manga-larga-color-blanco-adidas-team_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f933c38fc74340ada66e3813426d2c1f1162f6c5-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f933c38fc74340ada66e3813426d2c1f1162f6c5-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5676_camiseta-manga-larga-blanco-adidas-team_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5676_camiseta-manga-larga-adidas-team-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5676_camiseta-manga-larga-adidas-team-blanco_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b28d0f7465319f539d1fef0f36709d3eff694010-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2daa24da5d5751ab6140f6f521b123cc1947076-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8b07d447df6637bbaa7d40510d2a88e5550d4422-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5676_camiseta-manga-larga-color-blanco-adidas-team_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5676_camiseta-manga-larga-blanco-adidas-team_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5676_camiseta-manga-larga-adidas-team-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/N/GN5676_camiseta-manga-larga-adidas-team-blanco_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f933c38fc74340ada66e3813426d2c1f1162f6c5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b28d0f7465319f539d1fef0f36709d3eff694010-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2daa24da5d5751ab6140f6f521b123cc1947076-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8b07d447df6637bbaa7d40510d2a88e5550d4422-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/2/H21242_pantalon-corto-color-rojo-adidas-mujer-condivo-22-gk_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/2/H21242_pantalon-corto-color-rojo-adidas-mujer-condivo-22-gk_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0d3cdfbb3a8e0373be8ac97f11ad71a665619e1e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0d3cdfbb3a8e0373be8ac97f11ad71a665619e1e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/2/H21242_short-rojo-adidas-mujer-condivo-22-gk_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/2/H21242_pantalon-corto-adidas-mujer-condivo-22-gk-color-rojo_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/2/H21242_short-adidas-mujer-condivo-22-gk-rojo_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc165a1a74e0ee84a10990f24a868550144e282a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/26b1665f314272bfeddd28a15a76c219e367c2e4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1a7891ae20a174c470c59170f64df7784f3bf329-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/2/H21242_pantalon-corto-color-rojo-adidas-mujer-condivo-22-gk_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/2/H21242_short-rojo-adidas-mujer-condivo-22-gk_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/2/H21242_pantalon-corto-adidas-mujer-condivo-22-gk-color-rojo_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/2/H21242_short-adidas-mujer-condivo-22-gk-rojo_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d3cdfbb3a8e0373be8ac97f11ad71a665619e1e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc165a1a74e0ee84a10990f24a868550144e282a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/26b1665f314272bfeddd28a15a76c219e367c2e4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1a7891ae20a174c470c59170f64df7784f3bf329-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

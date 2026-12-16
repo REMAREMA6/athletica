@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/M/GM0F6C00210BRI_camiseta-color-blanco-errea-bari-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/M/GM0F6C00210BRI_camiseta-color-blanco-errea-bari-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/06eba89d8e27989dd300b3f07038744245c68660-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/06eba89d8e27989dd300b3f07038744245c68660-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/M/GM0F6C00210BRI_camiseta-blanca-errea-bari-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/M/GM0F6C00210BRI_camiseta-errea-bari-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/M/GM0F6C00210BRI_camiseta-errea-bari-25-26-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d04a3acc8a94ede081731fa814f7ab374a7785e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b34680ebbb00a5fb16b880efb02be8f71903c90-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e48edaf5621dbe9dcf35ea0665b361d3ab6ce922-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/M/GM0F6C00210BRI_camiseta-color-blanco-errea-bari-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/M/GM0F6C00210BRI_camiseta-blanca-errea-bari-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/M/GM0F6C00210BRI_camiseta-errea-bari-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/M/GM0F6C00210BRI_camiseta-errea-bari-25-26-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/06eba89d8e27989dd300b3f07038744245c68660-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d04a3acc8a94ede081731fa814f7ab374a7785e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b34680ebbb00a5fb16b880efb02be8f71903c90-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e48edaf5621dbe9dcf35ea0665b361d3ab6ce922-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

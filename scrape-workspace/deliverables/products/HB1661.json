@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/B/HB1661_pantalon-corto-color-negro-adidas-mujer-condivo-22-gk_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/B/HB1661_pantalon-corto-color-negro-adidas-mujer-condivo-22-gk_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1fe5400186e88ab56c990080fd83c180d4d2379c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1fe5400186e88ab56c990080fd83c180d4d2379c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/B/HB1661_short-negro-adidas-mujer-condivo-22-gk_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/B/HB1661_pantalon-corto-adidas-mujer-condivo-22-gk-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/B/HB1661_short-adidas-mujer-condivo-22-gk-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/42a355cc2381ab7097ac735ee7f896c4fb33be34-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ad5e93660caa50a89c0cd4480ec62b9d29e27488-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/27bb20cb0aaf086ca8f3536f447af5a83663be9a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/B/HB1661_pantalon-corto-color-negro-adidas-mujer-condivo-22-gk_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/B/HB1661_short-negro-adidas-mujer-condivo-22-gk_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/B/HB1661_pantalon-corto-adidas-mujer-condivo-22-gk-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/B/HB1661_short-adidas-mujer-condivo-22-gk-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1fe5400186e88ab56c990080fd83c180d4d2379c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/42a355cc2381ab7097ac735ee7f896c4fb33be34-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ad5e93660caa50a89c0cd4480ec62b9d29e27488-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/27bb20cb0aaf086ca8f3536f447af5a83663be9a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

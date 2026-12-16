@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/K/GK9087_camiseta-manga-larga-color-azul-adidas-team-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/K/GK9087_camiseta-manga-larga-color-azul-adidas-team-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1b5fb7b01919b3695c5ad6d56c783078d2f5891d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1b5fb7b01919b3695c5ad6d56c783078d2f5891d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/K/GK9087_camiseta-manga-larga-azul-adidas-team-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/K/GK9087_camiseta-manga-larga-adidas-team-nino-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/K/GK9087_camiseta-manga-larga-color-azul-adidas-team-nino_4_tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/K/GK9087_camiseta-manga-larga-color-azul-adidas-team-nino_5_detalle-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14771b002f7f13899252b5b4ea653333897161b0-4864x3648.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e59163d9ac34458ed9e5da13fb39cf22c841e3dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63fc3ae844be5bbcc63e5d43385d6b8d5f0be1c8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab229da734bf287d906167149b2de7fcc0dd780b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/K/GK9087_camiseta-manga-larga-color-azul-adidas-team-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/K/GK9087_camiseta-manga-larga-azul-adidas-team-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/K/GK9087_camiseta-manga-larga-adidas-team-nino-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/K/GK9087_camiseta-manga-larga-color-azul-adidas-team-nino_4_tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/K/GK9087_camiseta-manga-larga-color-azul-adidas-team-nino_5_detalle-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b5fb7b01919b3695c5ad6d56c783078d2f5891d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14771b002f7f13899252b5b4ea653333897161b0-4864x3648.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e59163d9ac34458ed9e5da13fb39cf22c841e3dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63fc3ae844be5bbcc63e5d43385d6b8d5f0be1c8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab229da734bf287d906167149b2de7fcc0dd780b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

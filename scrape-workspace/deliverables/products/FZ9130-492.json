@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ9130-492_camiseta-color-azul-nike-francia-fem-25-stadium-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ9130-492_camiseta-color-azul-nike-francia-fem-25-stadium-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/60930a3cb6625babfc1bc5936badfff64e02c7b8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/60930a3cb6625babfc1bc5936badfff64e02c7b8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ9130-492_camiseta-azul-marino-nike-francia-fem-25-stadium-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ9130-492_camiseta-nike-francia-fem-25-stadium-dri-fit-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/33ffbe1ebc725c4f040633bcdd0bfbd341b0bb5b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/557b374a69d8ff72de4ff09f9909f2e05457aa67-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ9130-492_camiseta-color-azul-nike-francia-fem-25-stadium-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ9130-492_camiseta-azul-marino-nike-francia-fem-25-stadium-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ9130-492_camiseta-nike-francia-fem-25-stadium-dri-fit-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/60930a3cb6625babfc1bc5936badfff64e02c7b8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/33ffbe1ebc725c4f040633bcdd0bfbd341b0bb5b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/557b374a69d8ff72de4ff09f9909f2e05457aa67-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

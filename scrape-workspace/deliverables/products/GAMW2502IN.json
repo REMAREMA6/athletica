@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/A/GAMW2502IN_zapatillas-futbol-sala-color-blanco-joma-gambeta-in_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/A/GAMW2502IN_zapatillas-futbol-sala-color-blanco-joma-gambeta-in_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cb790f1a1888eb75aa3131cb05cd53a6872eb5b9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cb790f1a1888eb75aa3131cb05cd53a6872eb5b9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/A/GAMW2502IN_zapatillas-de-futbol-sala-blancas-joma-gambeta-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/A/GAMW2502IN_botas-futbol-sala-joma-gambeta-in-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/A/GAMW2502IN_bambas-futbol-sala-joma-gambeta-in-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/A/GAMW2502IN_tenis-futbol-sala-color-blanco-joma-gambeta-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/747d1eb0cfdafdf0737230d17e1da575ac20ed01-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d96ae32f8d0a8f6d5380e805ffa64c671768d37d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/346580b54fd1842774f6aca52309d35371256efd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f443575fd037cda4f7a5052205894cf1ca3e1787-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/A/GAMW2502IN_zapatillas-futbol-sala-color-blanco-joma-gambeta-in_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/A/GAMW2502IN_zapatillas-de-futbol-sala-blancas-joma-gambeta-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/A/GAMW2502IN_botas-futbol-sala-joma-gambeta-in-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/A/GAMW2502IN_bambas-futbol-sala-joma-gambeta-in-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/A/GAMW2502IN_tenis-futbol-sala-color-blanco-joma-gambeta-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cb790f1a1888eb75aa3131cb05cd53a6872eb5b9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/747d1eb0cfdafdf0737230d17e1da575ac20ed01-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d96ae32f8d0a8f6d5380e805ffa64c671768d37d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/346580b54fd1842774f6aca52309d35371256efd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f443575fd037cda4f7a5052205894cf1ca3e1787-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

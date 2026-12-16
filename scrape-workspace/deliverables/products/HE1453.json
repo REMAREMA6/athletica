@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/E/HE1453_pantalon-corto-color-negro-adidas-belgica-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/E/HE1453_pantalon-corto-color-negro-adidas-belgica-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1c543d6785bc62273edcd6ad31abc3b3d4022720-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1c543d6785bc62273edcd6ad31abc3b3d4022720-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/E/HE1453_short-negro-adidas-belgica-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/E/HE1453_pantalon-corto-adidas-belgica-entrenamiento-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/E/HE1453_short-adidas-belgica-entrenamiento-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/01427b07b7ace1f9a22f0d8a05264d89d29e670a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67c47b23d985258b210f5365fe95a6aa93d7a208-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d5b9bc2b51b15e6b2490a90ef0d56e57f552a52-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/E/HE1453_pantalon-corto-color-negro-adidas-belgica-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/E/HE1453_short-negro-adidas-belgica-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/E/HE1453_pantalon-corto-adidas-belgica-entrenamiento-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/E/HE1453_short-adidas-belgica-entrenamiento-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1c543d6785bc62273edcd6ad31abc3b3d4022720-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/01427b07b7ace1f9a22f0d8a05264d89d29e670a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67c47b23d985258b210f5365fe95a6aa93d7a208-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d5b9bc2b51b15e6b2490a90ef0d56e57f552a52-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

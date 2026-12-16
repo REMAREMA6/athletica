@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/Z/GZ5923_chanclas-color-rojo-adidas-adilette_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/Z/GZ5923_chanclas-color-rojo-adidas-adilette_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/29be46ac666a51c45e7d3d6068cfc98fbc5c1709-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/29be46ac666a51c45e7d3d6068cfc98fbc5c1709-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/Z/GZ5923_sandalias-ducha-rojas-adidas-adilette_2_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/Z/GZ5923_chancletas-adidas-adilette-color-rojo_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0feca14590886250a8b3c1da9767ca6dece4964c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d7f1e493d46d3110883995ace5279eb16bfd9ee-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/Z/GZ5923_chanclas-color-rojo-adidas-adilette_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/Z/GZ5923_sandalias-ducha-rojas-adidas-adilette_2_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/Z/GZ5923_chancletas-adidas-adilette-color-rojo_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/29be46ac666a51c45e7d3d6068cfc98fbc5c1709-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0feca14590886250a8b3c1da9767ca6dece4964c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d7f1e493d46d3110883995ace5279eb16bfd9ee-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

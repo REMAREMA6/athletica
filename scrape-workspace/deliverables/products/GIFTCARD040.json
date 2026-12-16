@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD040_tarjeta-regalo-40-euros_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD040_tarjeta-regalo-40-euros_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a01da4b945bfbe4766c792fb75b9442d26891610-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a01da4b945bfbe4766c792fb75b9442d26891610-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD040_tarjeta-regalo-40-euros_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2138136ff400e3578bf4e439b7f386f070e54953-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD040_tarjeta-regalo-40-euros_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/I/GIFTCARD040_tarjeta-regalo-40-euros_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a01da4b945bfbe4766c792fb75b9442d26891610-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2138136ff400e3578bf4e439b7f386f070e54953-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H57571_camiseta-color-rojo-adidas-entrada-22-mujer_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H57571_camiseta-color-rojo-adidas-entrada-22-mujer_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9bba121efd2ce011f698976d3f98f3a3b91009db-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9bba121efd2ce011f698976d3f98f3a3b91009db-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H57571_camiseta-roja-adidas-entrada-22-mujer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H57571_camiseta-adidas-entrada-22-mujer-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H57571_camiseta-adidas-entrada-22-mujer-roja_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a1a53a0eb94a4781b68d026a31ef22e3323d1bd7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5da15547a38aa08017dc0a64b067352eca77e7b4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c871a52a3766695c2aa0ccbc29100006012a91c4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H57571_camiseta-color-rojo-adidas-entrada-22-mujer_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H57571_camiseta-roja-adidas-entrada-22-mujer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H57571_camiseta-adidas-entrada-22-mujer-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/5/H57571_camiseta-adidas-entrada-22-mujer-roja_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9bba121efd2ce011f698976d3f98f3a3b91009db-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a1a53a0eb94a4781b68d026a31ef22e3323d1bd7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5da15547a38aa08017dc0a64b067352eca77e7b4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c871a52a3766695c2aa0ccbc29100006012a91c4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

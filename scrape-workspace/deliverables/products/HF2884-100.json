@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF2884-100_camiseta-color-blanco-nike-usa-femenino-mia-hamm-1999-reissue_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF2884-100_camiseta-color-blanco-nike-usa-femenino-mia-hamm-1999-reissue_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2c9bd3b98622c9022655ecc8f3137e6cbd388fd4-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2c9bd3b98622c9022655ecc8f3137e6cbd388fd4-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF2884-100_camiseta-blanca-nike-usa-femenino-mia-hamm-1999-reissue_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF2884-100_camiseta-nike-usa-femenino-mia-hamm-1999-reissue-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF2884-100_camiseta-nike-usa-femenino-mia-hamm-1999-reissue-blanca_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF2884-100_camiseta-color-blanco-nike-usa-femenino-mia-hamm-1999-reissue_5_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1cdd0904dd189402576faefbeaf3aa15a9e1b2c8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/387df6c28b5c178dfc73f9253a08ca23b447e96d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c948b1c94c2c76fc6e3d94537faa40267faaaa33-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a5fd6655b1727c04eef345f108e9bd928a51947-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF2884-100_camiseta-color-blanco-nike-usa-femenino-mia-hamm-1999-reissue_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF2884-100_camiseta-blanca-nike-usa-femenino-mia-hamm-1999-reissue_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF2884-100_camiseta-nike-usa-femenino-mia-hamm-1999-reissue-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF2884-100_camiseta-nike-usa-femenino-mia-hamm-1999-reissue-blanca_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/F/HF2884-100_camiseta-color-blanco-nike-usa-femenino-mia-hamm-1999-reissue_5_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c9bd3b98622c9022655ecc8f3137e6cbd388fd4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1cdd0904dd189402576faefbeaf3aa15a9e1b2c8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/387df6c28b5c178dfc73f9253a08ca23b447e96d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c948b1c94c2c76fc6e3d94537faa40267faaaa33-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a5fd6655b1727c04eef345f108e9bd928a51947-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

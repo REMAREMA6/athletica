@@ -34,14 +34,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/U/GU0857_medias-color-z-verde-oscuro-adidas-adisock-21_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/U/GU0857_medias-color-z-verde-oscuro-adidas-adisock-21_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d42981cd0ee65cdea6957575996ac26e1b33012e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d42981cd0ee65cdea6957575996ac26e1b33012e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/U/GU0857_medias-verdes-oscuras-adidas-adisock-21_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5837d5b74e236b7c60507b8f93c73848f04c75e5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/U/GU0857_medias-color-z-verde-oscuro-adidas-adisock-21_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/G/U/GU0857_medias-verdes-oscuras-adidas-adisock-21_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d42981cd0ee65cdea6957575996ac26e1b33012e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5837d5b74e236b7c60507b8f93c73848f04c75e5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

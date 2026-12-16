@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5079_camiseta-color-amarillo-adidas-entrada-22-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5079_camiseta-color-amarillo-adidas-entrada-22-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d6d1f59dfd05f6b1f71f4f31af4ec198c5b77e8c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d6d1f59dfd05f6b1f71f4f31af4ec198c5b77e8c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5079_camiseta-amarilla-adidas-entrada-22-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5079_camiseta-adidas-entrada-22-nino-color-amarillo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5079_camiseta-adidas-entrada-22-nino-amarilla_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/035fd1f483c3a74c1adcc4e8d41deb8058b68278-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac86631f4f4ba8c185c8f382eae7d6971e897eda-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a3e0dd621ec0a9fb01e143e5a821c8da560b1e7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5079_camiseta-color-amarillo-adidas-entrada-22-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5079_camiseta-amarilla-adidas-entrada-22-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5079_camiseta-adidas-entrada-22-nino-color-amarillo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/C/HC5079_camiseta-adidas-entrada-22-nino-amarilla_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d6d1f59dfd05f6b1f71f4f31af4ec198c5b77e8c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/035fd1f483c3a74c1adcc4e8d41deb8058b68278-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac86631f4f4ba8c185c8f382eae7d6971e897eda-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a3e0dd621ec0a9fb01e143e5a821c8da560b1e7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

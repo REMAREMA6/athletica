@@ -1,14 +1,14 @@
 // Football photos from Unsplash (free to use). Used wherever a banner has no image of its own.
-const u = (id: string) => `https://unsplash.com/photos/${id}/download?w=900`;
+const u = (id: string) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=900&q=70`;
 export const PHOTO = {
-  cleatsNight: u("cASQ8Ks0l6M"),
-  whiteBoots: u("3JcwGwJv-ig"),
-  crowd: u("3IHAqW5ZXro"),
-  packed: u("gq7DkfsEHVU"),
-  stadium: u("gOQ_57KsJKM"),
-  keeper: u("SdqF3dA30dA"),
-  keeperKick: u("paok4XuwnnU"),
-  keeperRed: u("VQHCm7llrzU"),
+  cleatsNight: u("photo-1792004924087-abbe572131ff"),
+  whiteBoots: u("photo-1584385154237-bd214e10f671"),
+  crowd: u("photo-1794885200580-0386af7c9e9f"),
+  packed: u("photo-1767916732786-a83902ffc25c"),
+  stadium: u("photo-1556816214-6d16c62fbbf6"),
+  keeper: u("photo-1775005968080-abcc8d960053"),
+  keeperKick: u("photo-1787749284833-d0be885e4b0e"),
+  keeperRed: u("photo-1611122261270-3171e87a5567"),
 };
 export type Tile = { title: string; href: string; photo: string };
 const s = (q: string) => `/search?q=${encodeURIComponent(q)}`;

@@ -148,5 +148,34 @@
     "css_files": 56
    }
   }
+ },
+ {
+  "slug": "balls-category",
+  "url": "/es/balon-de-futbol",
+  "kind": "listing",
+  "viewports": {
+   "desktop": {
+    "error": "skipped: this width was stopped by the site's human check earlier (not bypassed)"
+   },
+   "tablet": {
+    "error": "skipped: this width was stopped by the site's human check earlier (not bypassed)"
+   },
+   "mobile": {
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [
+      "mobile-menu-open",
+      "filter-group-open"
+     ],
+     "failed": []
+    },
+    "elements": 6368,
+    "distinct_looks": 692,
+    "doc_height": 12525,
+    "requests": 834,
+    "css_files": 56
+   }
+  }
  }
 ]

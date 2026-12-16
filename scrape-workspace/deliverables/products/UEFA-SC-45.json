@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-45_trofeo-color-plata-uefa-supercopa-45-mm_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-45_trofeo-color-plata-uefa-supercopa-45-mm_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a60f7b620c77e8323d772609ed48597c57f4f71e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a60f7b620c77e8323d772609ed48597c57f4f71e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-45_copa-plateado-uefa-supercopa-45-mm_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-45_trofeo-campeon-uefa-supercopa-45-mm-color-plata_3_escala.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-45_trofeo-uefa-supercopa-45-mm-plateado_4_packaging.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e00c5273e4381c1f550d83a39231467d34d4d9b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dce3af5d8393471f2a91e20cffac4ff13e611c4e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c4546b2b1a53e2508fb1e52128c236c70a1c3c7e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-45_trofeo-color-plata-uefa-supercopa-45-mm_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-45_copa-plateado-uefa-supercopa-45-mm_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-45_trofeo-campeon-uefa-supercopa-45-mm-color-plata_3_escala.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-45_trofeo-uefa-supercopa-45-mm-plateado_4_packaging.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a60f7b620c77e8323d772609ed48597c57f4f71e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e00c5273e4381c1f550d83a39231467d34d4d9b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dce3af5d8393471f2a91e20cffac4ff13e611c4e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c4546b2b1a53e2508fb1e52128c236c70a1c3c7e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

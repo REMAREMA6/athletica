@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/V/S/VS481606_espinilleras-color-blanco-g-form-pro-s-vento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/V/S/VS481606_espinilleras-color-blanco-g-form-pro-s-vento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a8220bcf4ad3699cb32f2e38a25f03e4876b4d72-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a8220bcf4ad3699cb32f2e38a25f03e4876b4d72-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/V/S/VS481606_canilleras-blancas-g-form-pro-s-vento_2_detalle-perfil-e-interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/V/S/VS481606_espinilleras-g-form-pro-s-vento-color-blanco_3_detalle-colocacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/V/S/VS481606_canilleras-g-form-pro-s-vento-blancas_4_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7cf37131f473d24165d97c70590e28ba09ef1ef2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9a67544a513f6f995ff0e86f5df02278cdb15627-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2744e5ee2b9fdfe58ac15c45674211e516a5f6cd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/V/S/VS481606_espinilleras-color-blanco-g-form-pro-s-vento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/V/S/VS481606_canilleras-blancas-g-form-pro-s-vento_2_detalle-perfil-e-interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/V/S/VS481606_espinilleras-g-form-pro-s-vento-color-blanco_3_detalle-colocacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/V/S/VS481606_canilleras-g-form-pro-s-vento-blancas_4_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a8220bcf4ad3699cb32f2e38a25f03e4876b4d72-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7cf37131f473d24165d97c70590e28ba09ef1ef2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9a67544a513f6f995ff0e86f5df02278cdb15627-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2744e5ee2b9fdfe58ac15c45674211e516a5f6cd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

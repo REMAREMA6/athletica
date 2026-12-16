@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-70-HP_trofeo-color-plata-uefa-supercopa-70-mm-con-pedestal_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-70-HP_trofeo-color-plata-uefa-supercopa-70-mm-con-pedestal_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2d26b1d0229dce641c16d6cf020ae4c9590a402e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2d26b1d0229dce641c16d6cf020ae4c9590a402e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-70-HP_copa-plateado-uefa-supercopa-70-mm-con-pedestal_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-70-HP_trofeo-campeon-uefa-supercopa-70-mm-con-pedestal-color-plata_3_escala.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-70-HP_trofeo-uefa-supercopa-70-mm-con-pedestal-plateado_4_packaging.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9a3da2b2b518772587699188afff8105c09798ca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1822f633aae3297b51b813706af9f95e220a58c8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/89f07dfdfcb5b29dc801f31b4c2d9e58ebac405b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-70-HP_trofeo-color-plata-uefa-supercopa-70-mm-con-pedestal_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-70-HP_copa-plateado-uefa-supercopa-70-mm-con-pedestal_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-70-HP_trofeo-campeon-uefa-supercopa-70-mm-con-pedestal-color-plata_3_escala.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-70-HP_trofeo-uefa-supercopa-70-mm-con-pedestal-plateado_4_packaging.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2d26b1d0229dce641c16d6cf020ae4c9590a402e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9a3da2b2b518772587699188afff8105c09798ca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1822f633aae3297b51b813706af9f95e220a58c8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/89f07dfdfcb5b29dc801f31b4c2d9e58ebac405b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

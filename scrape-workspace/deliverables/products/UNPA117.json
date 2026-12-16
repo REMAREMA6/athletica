@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/N/UNPA117_guantes-de-portero-color-negro-y-blanco-rinat-uno-premier-aero-pro_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/N/UNPA117_guantes-de-portero-color-negro-y-blanco-rinat-uno-premier-aero-pro_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/91653c3f23a669123cc63cb07e24dfbfb9192817-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/91653c3f23a669123cc63cb07e24dfbfb9192817-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/N/UNPA117_guantes-portero-negros--blancos-rinat-uno-premier-aero-pro_2_detalle-palma-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/N/UNPA117_guantes-de-arquero-rinat-uno-premier-aero-pro-color-negro-y-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/N/UNPA117_guantes-de-futbol-rinat-uno-premier-aero-pro-negros--blancos_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/N/UNPA117_guantes-guardameta-color-negro-y-blanco-rinat-uno-premier-aero-pro_5_detalle-cierre-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/N/UNPA117_guantes-de-portero-negros--blancos-rinat-uno-premier-aero-pro_6_detalle-cierre-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5a2408a2f9d52b8efa7f86ff655c75c64023c5a5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f927b94d00a01beecea8d504eaa642398f1d39e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ceea53298362f2aa23a2bc836ef50f4acff2911f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d52e1b48bc7618ff15b10725634b362e463fd687-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/80d3b120fa092eeec6eb0754078b6173e7a72db1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/N/UNPA117_guantes-de-portero-color-negro-y-blanco-rinat-uno-premier-aero-pro_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/N/UNPA117_guantes-portero-negros--blancos-rinat-uno-premier-aero-pro_2_detalle-palma-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/N/UNPA117_guantes-de-arquero-rinat-uno-premier-aero-pro-color-negro-y-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/N/UNPA117_guantes-de-futbol-rinat-uno-premier-aero-pro-negros--blancos_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/N/UNPA117_guantes-guardameta-color-negro-y-blanco-rinat-uno-premier-aero-pro_5_detalle-cierre-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/N/UNPA117_guantes-de-portero-negros--blancos-rinat-uno-premier-aero-pro_6_detalle-cierre-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91653c3f23a669123cc63cb07e24dfbfb9192817-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5a2408a2f9d52b8efa7f86ff655c75c64023c5a5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f927b94d00a01beecea8d504eaa642398f1d39e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ceea53298362f2aa23a2bc836ef50f4acff2911f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d52e1b48bc7618ff15b10725634b362e463fd687-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/80d3b120fa092eeec6eb0754078b6173e7a72db1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-ECL-45-HP_trofeo-color-plata-uefa-conference-league-45-mm-con-pedestal_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-ECL-45-HP_trofeo-color-plata-uefa-conference-league-45-mm-con-pedestal_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5951ce958ac0fade0ea872d06072a324db3650d8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5951ce958ac0fade0ea872d06072a324db3650d8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-ECL-45-HP_copa-plateado-uefa-conference-league-45-mm-con-pedestal_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-ECL-45-HP_trofeo-campeon-uefa-conference-league-45-mm-con-pedestal-color-plata_3_escala.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-ECL-45-HP_trofeo-uefa-conference-league-45-mm-con-pedestal-plateado_4_packaging.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9a842a1680681fee9e1a16fc00c5ac61e5e596c3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/736c49561c1a07b60ed250e417399cdc751dee17-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bad6d6f14a30206a364363ccc2c8446905f9f401-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-ECL-45-HP_trofeo-color-plata-uefa-conference-league-45-mm-con-pedestal_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-ECL-45-HP_copa-plateado-uefa-conference-league-45-mm-con-pedestal_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-ECL-45-HP_trofeo-campeon-uefa-conference-league-45-mm-con-pedestal-color-plata_3_escala.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-ECL-45-HP_trofeo-uefa-conference-league-45-mm-con-pedestal-plateado_4_packaging.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5951ce958ac0fade0ea872d06072a324db3650d8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9a842a1680681fee9e1a16fc00c5ac61e5e596c3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/736c49561c1a07b60ed250e417399cdc751dee17-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bad6d6f14a30206a364363ccc2c8446905f9f401-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

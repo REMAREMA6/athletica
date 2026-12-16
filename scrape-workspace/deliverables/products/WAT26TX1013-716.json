@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/W/A/WAT26TX1013-716_camiseta-color-amarillo-kelme-watford-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/W/A/WAT26TX1013-716_camiseta-color-amarillo-kelme-watford-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/88301d02a683c1618823a5aaeef2e6e5b6fb5c28-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/88301d02a683c1618823a5aaeef2e6e5b6fb5c28-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/W/A/WAT26TX1013-716_camiseta-amarilla-kelme-watford-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/W/A/WAT26TX1013-716_camiseta-kelme-watford-26-27-amarilla_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/W/A/WAT26TX1013-716_camiseta-kelme-watford-26-27-color-amarillo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8107bf666279744059d6a3b481ff6b7cf48bce05-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b995a1d9264239bee7eb037211aaa203a7e41f09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2e1f79c127b4870d9162724bb5ef1ace4c5b8fac-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/W/A/WAT26TX1013-716_camiseta-color-amarillo-kelme-watford-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/W/A/WAT26TX1013-716_camiseta-amarilla-kelme-watford-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/W/A/WAT26TX1013-716_camiseta-kelme-watford-26-27-amarilla_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/W/A/WAT26TX1013-716_camiseta-kelme-watford-26-27-color-amarillo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/88301d02a683c1618823a5aaeef2e6e5b6fb5c28-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8107bf666279744059d6a3b481ff6b7cf48bce05-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b995a1d9264239bee7eb037211aaa203a7e41f09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2e1f79c127b4870d9162724bb5ef1ace4c5b8fac-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

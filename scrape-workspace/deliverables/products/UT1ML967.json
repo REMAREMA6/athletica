@@ -40,20 +40,20 @@
   "traction": "MG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/T/UT1ML967_botas-futbol-color-azul-new-balance-tekela-elite-v5-low-laced-mg_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/T/UT1ML967_botas-futbol-color-azul-new-balance-tekela-elite-v5-low-laced-mg_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c5ba81c6ddbea968acbc9a894e2d1a98731222b0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c5ba81c6ddbea968acbc9a894e2d1a98731222b0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/T/UT1ML967_botas-de-futbol-con-tacos-cian-new-balance-tekela-elite-v5-low-laced-mg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/T/UT1ML967_botas-de-futbol-new-balance-tekela-elite-v5-low-laced-mg-color-azul_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/T/UT1ML967_botas-futbol-tacos-new-balance-tekela-elite-v5-low-laced-mg-cian_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/T/UT1ML967_zapatillas-de-futbol-color-azul-new-balance-tekela-elite-v5-low-laced-mg_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/553b0322ba8ccc3e90db08a79c31e8c9b8039118-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea77ff35ba7fac7034cdb782c0d8a3c7caa7c105-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1ca1f24386194b01b7a252df54cfe744097309f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1ac8a5465250ece5467680250f14e60c9aa93994-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/T/UT1ML967_botas-futbol-color-azul-new-balance-tekela-elite-v5-low-laced-mg_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/T/UT1ML967_botas-de-futbol-con-tacos-cian-new-balance-tekela-elite-v5-low-laced-mg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/T/UT1ML967_botas-de-futbol-new-balance-tekela-elite-v5-low-laced-mg-color-azul_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/T/UT1ML967_botas-futbol-tacos-new-balance-tekela-elite-v5-low-laced-mg-cian_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/T/UT1ML967_zapatillas-de-futbol-color-azul-new-balance-tekela-elite-v5-low-laced-mg_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c5ba81c6ddbea968acbc9a894e2d1a98731222b0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/553b0322ba8ccc3e90db08a79c31e8c9b8039118-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea77ff35ba7fac7034cdb782c0d8a3c7caa7c105-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1ca1f24386194b01b7a252df54cfe744097309f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1ac8a5465250ece5467680250f14e60c9aa93994-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

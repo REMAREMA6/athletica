@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-SA_imagen-del-llavero-replica-del-trofeo-UEFA-SUPER-CUP--3D-keyring-plata_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-SA_imagen-del-llavero-replica-del-trofeo-UEFA-SUPER-CUP--3D-keyring-plata_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5b95a85b907ccdb81f0b2781f3e39d5d55cf0446-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5b95a85b907ccdb81f0b2781f3e39d5d55cf0446-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-SA_llavero-color-plata-uefa-supercopa-3d-45-mm_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-SA_llavero-plateado-uefa-supercopa-3d-45-mm_2_escala.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-SA_llavero-uefa-supercopa-3d-45-mm-color-plata_3_packaging.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5b95a85b907ccdb81f0b2781f3e39d5d55cf0446-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac0ea77fe96cd095cffb93cd5bda59a52e5d391f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f99653870bdff8080e58691b9ca6da6d5e09f19d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-SA_imagen-del-llavero-replica-del-trofeo-UEFA-SUPER-CUP--3D-keyring-plata_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-SA_llavero-color-plata-uefa-supercopa-3d-45-mm_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-SA_llavero-plateado-uefa-supercopa-3d-45-mm_2_escala.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-SC-SA_llavero-uefa-supercopa-3d-45-mm-color-plata_3_packaging.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5b95a85b907ccdb81f0b2781f3e39d5d55cf0446-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5b95a85b907ccdb81f0b2781f3e39d5d55cf0446-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac0ea77fe96cd095cffb93cd5bda59a52e5d391f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f99653870bdff8080e58691b9ca6da6d5e09f19d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-EL-100_trofeo-color-plata-y-gris-uefa-europa-league-100-mm_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-EL-100_trofeo-color-plata-y-gris-uefa-europa-league-100-mm_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1b2335143d8a7b7065214a047b12ec17cefa0f31-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1b2335143d8a7b7065214a047b12ec17cefa0f31-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-EL-100_copa-plateada-uefa-europa-league-100-mm_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-EL-100_trofeo-campeon-uefa-europa-league-100-mm-color-plata-y-gris_3_escala.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-EL-100_trofeo-uefa-europa-league-100-mm-plateada_4_packaging.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb7916fb227e3bdce4b47b4f6e3f40bafed6c6e0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c38b942c1556160ae1b8e911af04be12c28ffc72-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/386ecd20f82e4fd4bbf64153d7b29bc631c5e1fb-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-EL-100_trofeo-color-plata-y-gris-uefa-europa-league-100-mm_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-EL-100_copa-plateada-uefa-europa-league-100-mm_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-EL-100_trofeo-campeon-uefa-europa-league-100-mm-color-plata-y-gris_3_escala.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-EL-100_trofeo-uefa-europa-league-100-mm-plateada_4_packaging.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b2335143d8a7b7065214a047b12ec17cefa0f31-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb7916fb227e3bdce4b47b4f6e3f40bafed6c6e0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c38b942c1556160ae1b8e911af04be12c28ffc72-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/386ecd20f82e4fd4bbf64153d7b29bc631c5e1fb-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

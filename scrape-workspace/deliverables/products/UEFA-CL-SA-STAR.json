@@ -38,16 +38,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-CL-SA-STAR_llavero-color-plata-y-azul-uefa-champions-league-starball-con-trofeo_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-CL-SA-STAR_llavero-color-plata-y-azul-uefa-champions-league-starball-con-trofeo_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9cc9408d335fb5be0f45af042448bc7d061f4d57-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9cc9408d335fb5be0f45af042448bc7d061f4d57-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-CL-SA-STAR_llavero-plateado--azul-uefa-champions-league-starball-con-trofeo_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-CL-SA-STAR_llavero-uefa-champions-league-starball-con-trofeo-color-plata-y-azul_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ad9604b717bbf3949eae6dd1e873ee2b455e664-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d66d6446756200d725239db2831c1a512f251528-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-CL-SA-STAR_llavero-color-plata-y-azul-uefa-champions-league-starball-con-trofeo_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-CL-SA-STAR_llavero-plateado--azul-uefa-champions-league-starball-con-trofeo_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-CL-SA-STAR_llavero-uefa-champions-league-starball-con-trofeo-color-plata-y-azul_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9cc9408d335fb5be0f45af042448bc7d061f4d57-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ad9604b717bbf3949eae6dd1e873ee2b455e664-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d66d6446756200d725239db2831c1a512f251528-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

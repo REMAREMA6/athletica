@@ -40,22 +40,22 @@
   "traction": "MG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/F/UF1M7T4_botas-futbol-color-blanco-new-balance-furon-v9-elite-mg_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/F/UF1M7T4_botas-futbol-color-blanco-new-balance-furon-v9-elite-mg_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/13d8e6c1b9fdac1a06b691e41d3bd8dfdeee2129-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/13d8e6c1b9fdac1a06b691e41d3bd8dfdeee2129-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/F/UF1M7T4_botas-de-futbol-con-tacos-blancas-new-balance-furon-v9-elite-mg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/F/UF1M7T4_botas-de-futbol-new-balance-furon-v9-elite-mg-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/F/UF1M7T4_botas-futbol-tacos-new-balance-furon-v9-elite-mg-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/F/UF1M7T4_zapatillas-de-futbol-color-blanco-new-balance-furon-v9-elite-mg_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/F/UF1M7T4_botas-futbol-blancas-new-balance-furon-v9-elite-mg_6_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e0c4ea0c640dd68da3d688016e963282efcaad59-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc42b19ac807f909660fbb8b9782f1ae01f853b2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5867173fffd51764e380284535be70c6aedb9acc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f4eda653f6c9b16f296a65ebed987c250b3ef0a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/851f1a01e5aa738a95936afbb020c6808fb55619-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/F/UF1M7T4_botas-futbol-color-blanco-new-balance-furon-v9-elite-mg_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/F/UF1M7T4_botas-de-futbol-con-tacos-blancas-new-balance-furon-v9-elite-mg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/F/UF1M7T4_botas-de-futbol-new-balance-furon-v9-elite-mg-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/F/UF1M7T4_botas-futbol-tacos-new-balance-furon-v9-elite-mg-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/F/UF1M7T4_zapatillas-de-futbol-color-blanco-new-balance-furon-v9-elite-mg_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/F/UF1M7T4_botas-futbol-blancas-new-balance-furon-v9-elite-mg_6_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13d8e6c1b9fdac1a06b691e41d3bd8dfdeee2129-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e0c4ea0c640dd68da3d688016e963282efcaad59-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc42b19ac807f909660fbb8b9782f1ae01f853b2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5867173fffd51764e380284535be70c6aedb9acc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f4eda653f6c9b16f296a65ebed987c250b3ef0a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/851f1a01e5aa738a95936afbb020c6808fb55619-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

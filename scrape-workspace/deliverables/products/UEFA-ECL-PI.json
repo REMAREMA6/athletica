@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-ECL-PI_pin-color-plata-uefa-conference-league_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-ECL-PI_pin-color-plata-uefa-conference-league_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6174cc7c46ad58da171d60ad5cae416cd38488ff-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6174cc7c46ad58da171d60ad5cae416cd38488ff-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-ECL-PI_insignia-plateado-uefa-conference-league_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-ECL-PI_emblema-uefa-conference-league-color-plata_3_escala.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-ECL-PI_distintivo-uefa-conference-league-plateado_4_packaging.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f073a0bd1eaf2f955ecc20f78daec01ab826a28a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8752809a4fe74adfdf60b64bf1974c3516ebb25d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf31a8f393831329798f4db4e5b0958eab68c150-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-ECL-PI_pin-color-plata-uefa-conference-league_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-ECL-PI_insignia-plateado-uefa-conference-league_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-ECL-PI_emblema-uefa-conference-league-color-plata_3_escala.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/U/E/UEFA-ECL-PI_distintivo-uefa-conference-league-plateado_4_packaging.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6174cc7c46ad58da171d60ad5cae416cd38488ff-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f073a0bd1eaf2f955ecc20f78daec01ab826a28a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8752809a4fe74adfdf60b64bf1974c3516ebb25d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf31a8f393831329798f4db4e5b0958eab68c150-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,26 +34,26 @@
   "traction": "TF",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3801_botas-multitaco-color-blanco-adidas-predator-league-tf-j_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3801_botas-multitaco-color-blanco-adidas-predator-league-tf-j_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4a50b7e752a188e8274c36025e90c87f0ae8e1d9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4a50b7e752a188e8274c36025e90c87f0ae8e1d9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3801_multitaco-blancas-adidas-predator-league-tf-j_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3801_zapatillas-multitaco-adidas-predator-league-tf-j-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3801_botas-turf-adidas-predator-league-tf-j-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3801_botas-taco-turf-color-blanco-adidas-predator-league-tf-j_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3801_botas-multitaco-blancas-adidas-predator-league-tf-j_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3801_multitaco-adidas-predator-league-tf-j-color-blanco_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3801_zapatillas-multitaco-adidas-predator-league-tf-j-blancas_8_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/caec2b988b14e9b63d42afd2470e8daaacdfbee0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72c8c5d236e6b2f97e008ad393741674cbfedb9c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e292ae1d75da5c841a202837ff797bd597e975f1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14441b95553daadb8c56e7f57c05a23efe214690-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e0b13143ce0bd044b6af00956d7f79c6886e4c0a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ebf7a8a6e1fe093614bd70bd380b6a5157f67ce1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b1ec1b540a3c65c3648a2863655fef74e2461a8c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3801_botas-multitaco-color-blanco-adidas-predator-league-tf-j_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3801_multitaco-blancas-adidas-predator-league-tf-j_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3801_zapatillas-multitaco-adidas-predator-league-tf-j-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3801_botas-turf-adidas-predator-league-tf-j-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3801_botas-taco-turf-color-blanco-adidas-predator-league-tf-j_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3801_botas-multitaco-blancas-adidas-predator-league-tf-j_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3801_multitaco-adidas-predator-league-tf-j-color-blanco_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3801_zapatillas-multitaco-adidas-predator-league-tf-j-blancas_8_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4a50b7e752a188e8274c36025e90c87f0ae8e1d9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/caec2b988b14e9b63d42afd2470e8daaacdfbee0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72c8c5d236e6b2f97e008ad393741674cbfedb9c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e292ae1d75da5c841a202837ff797bd597e975f1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14441b95553daadb8c56e7f57c05a23efe214690-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e0b13143ce0bd044b6af00956d7f79c6886e4c0a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ebf7a8a6e1fe093614bd70bd380b6a5157f67ce1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b1ec1b540a3c65c3648a2863655fef74e2461a8c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

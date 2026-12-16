@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5411-435_pantalon-corto-color-azul-nike-brasil-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5411-435_pantalon-corto-color-azul-nike-brasil-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/43ab29769af6d4f93cad667f8d996772a60eba52-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/43ab29769af6d4f93cad667f8d996772a60eba52-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5411-435_short-azul-nike-brasil-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5411-435_pantalon-corto-nike-brasil-26-dri-fit-stadium-color-azul_3_detalle-lateral-y-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5411-435_short-nike-brasil-26-dri-fit-stadium-azul_4_detalle-lateral-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0ebb16e2f30f9a971a981161eecd7931958a5f10-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca3abf013b7d1b77245a70ec3a089ba25eb74d02-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/26739eb5dd1b0b7dd6cbbdf56904e93f8bf126b4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5411-435_pantalon-corto-color-azul-nike-brasil-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5411-435_short-azul-nike-brasil-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5411-435_pantalon-corto-nike-brasil-26-dri-fit-stadium-color-azul_3_detalle-lateral-y-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5411-435_short-nike-brasil-26-dri-fit-stadium-azul_4_detalle-lateral-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/43ab29769af6d4f93cad667f8d996772a60eba52-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0ebb16e2f30f9a971a981161eecd7931958a5f10-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca3abf013b7d1b77245a70ec3a089ba25eb74d02-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/26739eb5dd1b0b7dd6cbbdf56904e93f8bf126b4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

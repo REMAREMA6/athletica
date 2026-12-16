@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7798_medias-color-naranja-adidas-adisock-23_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7798_medias-color-naranja-adidas-adisock-23_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7e0718c979786f15d58231b9cc324e3974072ad7-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7e0718c979786f15d58231b9cc324e3974072ad7-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7798_medias-naranjas-adidas-adisock-23_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7798_medias-adidas-adisock-23-color-naranja_3_detalle-punta.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ebee25d10b407520b97ae03940b6ad625983d4d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce1bab7225b7bb5d054332b2e933efbcc51d51ca-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7798_medias-color-naranja-adidas-adisock-23_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7798_medias-naranjas-adidas-adisock-23_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7798_medias-adidas-adisock-23-color-naranja_3_detalle-punta.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7e0718c979786f15d58231b9cc324e3974072ad7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ebee25d10b407520b97ae03940b6ad625983d4d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce1bab7225b7bb5d054332b2e933efbcc51d51ca-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

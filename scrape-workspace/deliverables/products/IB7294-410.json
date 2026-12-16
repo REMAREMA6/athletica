@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7294-410_camiseta-color-azul-nike-barcelona-t90-wordmark_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7294-410_camiseta-color-azul-nike-barcelona-t90-wordmark_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e1a46a40026a4d807223ba1c8f6e04c7ad0c4831-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e1a46a40026a4d807223ba1c8f6e04c7ad0c4831-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7294-410_camiseta-azul-marino-nike-barcelona-t90-wordmark_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7294-410_camiseta-nike-barcelona-t90-wordmark-azul-marino_4_detalle-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7294-410_camiseta-nike-barcelona-t90-wordmark-color-azul_3_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0763e6a97de08c286259924a13e4560d46b49cfa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce7c255fb1b0d9c756b95d4a5f29a5065bfce783-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/97fd557eafa6944314f0e69aaf24ab22b55f1499-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7294-410_camiseta-color-azul-nike-barcelona-t90-wordmark_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7294-410_camiseta-azul-marino-nike-barcelona-t90-wordmark_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7294-410_camiseta-nike-barcelona-t90-wordmark-azul-marino_4_detalle-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7294-410_camiseta-nike-barcelona-t90-wordmark-color-azul_3_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e1a46a40026a4d807223ba1c8f6e04c7ad0c4831-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0763e6a97de08c286259924a13e4560d46b49cfa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce7c255fb1b0d9c756b95d4a5f29a5065bfce783-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/97fd557eafa6944314f0e69aaf24ab22b55f1499-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

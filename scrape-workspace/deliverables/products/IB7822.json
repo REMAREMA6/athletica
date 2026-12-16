@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7822_medias-color-z-azul-claro-adidas-milano-23_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7822_medias-color-z-azul-claro-adidas-milano-23_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7d654ff5473661e6b15a223ac436f6b0f80009a3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7d654ff5473661e6b15a223ac436f6b0f80009a3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7822_medias-azul-claro-adidas-milano-23_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7822_medias-adidas-milano-23-color-z-azul-claro_3_detalle-punta.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86dcdc9adb7b5a1eb1ff4367133c08d54f4e70ee-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c1b8ae78d713c45d47bdd100d1afcb791e01c267-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7822_medias-color-z-azul-claro-adidas-milano-23_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7822_medias-azul-claro-adidas-milano-23_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7822_medias-adidas-milano-23-color-z-azul-claro_3_detalle-punta.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7d654ff5473661e6b15a223ac436f6b0f80009a3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86dcdc9adb7b5a1eb1ff4367133c08d54f4e70ee-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c1b8ae78d713c45d47bdd100d1afcb791e01c267-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

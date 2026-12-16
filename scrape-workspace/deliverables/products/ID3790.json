@@ -34,22 +34,22 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3790_zapatillas-futbol-sala-color-blanco-adidas-predator-club-in-sala_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3790_zapatillas-futbol-sala-color-blanco-adidas-predator-club-in-sala_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d6d3a43706c766d57b17c9c8529d12a0a5270eea-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d6d3a43706c766d57b17c9c8529d12a0a5270eea-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3790_zapatillas-de-futbol-sala-blancas-adidas-predator-club-in-sala_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3790_botas-futbol-sala-adidas-predator-club-in-sala-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3790_bambas-futbol-sala-adidas-predator-club-in-sala-blancas_4_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3790_tenis-futbol-sala-color-blanco-adidas-predator-club-in-sala_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3790_zapatillas-futbol-sala-blancas-adidas-predator-club-in-sala_6_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48a958064a1e2a8ce626bd6d058a43a9fe2b320e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9ea3e8f28899ba7372af87083993c710ccf0fc9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cbdabeb5b668c02861b76cf7fd16744fc87371c6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec645ff61da94ee580d76af11f0522b92bf22ab0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8cea11c4c8b447bfcea175759a6ef19f956a84ce-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3790_zapatillas-futbol-sala-color-blanco-adidas-predator-club-in-sala_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3790_zapatillas-de-futbol-sala-blancas-adidas-predator-club-in-sala_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3790_botas-futbol-sala-adidas-predator-club-in-sala-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3790_bambas-futbol-sala-adidas-predator-club-in-sala-blancas_4_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3790_tenis-futbol-sala-color-blanco-adidas-predator-club-in-sala_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/D/ID3790_zapatillas-futbol-sala-blancas-adidas-predator-club-in-sala_6_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d6d3a43706c766d57b17c9c8529d12a0a5270eea-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48a958064a1e2a8ce626bd6d058a43a9fe2b320e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9ea3e8f28899ba7372af87083993c710ccf0fc9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cbdabeb5b668c02861b76cf7fd16744fc87371c6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec645ff61da94ee580d76af11f0522b92bf22ab0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8cea11c4c8b447bfcea175759a6ef19f956a84ce-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

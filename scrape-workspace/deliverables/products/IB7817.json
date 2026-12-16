@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7817_medias-color-rojo-adidas-milano-23_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7817_medias-color-rojo-adidas-milano-23_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/246a8ad20d1828050080221c1df41e069716464b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/246a8ad20d1828050080221c1df41e069716464b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7817_medias-rojas-adidas-milano-23_2_detalle-talon.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7817_medias-adidas-milano-23-color-rojo_3_detalle-puntera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dcb0bdfb3215f0c68362b0ac02277b289b67fed3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5eaa78d50b18125545eb4b0240b0185a9ebec740-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7817_medias-color-rojo-adidas-milano-23_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7817_medias-rojas-adidas-milano-23_2_detalle-talon.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7817_medias-adidas-milano-23-color-rojo_3_detalle-puntera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/246a8ad20d1828050080221c1df41e069716464b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dcb0bdfb3215f0c68362b0ac02277b289b67fed3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5eaa78d50b18125545eb4b0240b0185a9ebec740-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

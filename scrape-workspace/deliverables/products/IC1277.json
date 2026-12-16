@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/C/IC1277_calcetines-tobilleros-color-negro-adidas-sportswear-acolchados-3-pares_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/C/IC1277_calcetines-tobilleros-color-negro-adidas-sportswear-acolchados-3-pares_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/db6644c118c1ccb9362bd30c9174f28b373ac1cb-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/db6644c118c1ccb9362bd30c9174f28b373ac1cb-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/C/IC1277_calcetines-cortos-negros-adidas-sportswear-acolchados-3-pares_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/C/IC1277_calcetines-tobilleros-adidas-sportswear-acolchados-3-pares-color-negro_3_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/C/IC1277_calcetines-cortos-adidas-sportswear-acolchados-3-pares-negros_4_detalle-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/709eaed9ca2dabd28f363e945d36e2ebece1589e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3faa484d5cbfd660828bad650a9682cbae29ca46-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f48663c02d8acfa1520fe219a05ba34022100773-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/C/IC1277_calcetines-tobilleros-color-negro-adidas-sportswear-acolchados-3-pares_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/C/IC1277_calcetines-cortos-negros-adidas-sportswear-acolchados-3-pares_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/C/IC1277_calcetines-tobilleros-adidas-sportswear-acolchados-3-pares-color-negro_3_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/C/IC1277_calcetines-cortos-adidas-sportswear-acolchados-3-pares-negros_4_detalle-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db6644c118c1ccb9362bd30c9174f28b373ac1cb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/709eaed9ca2dabd28f363e945d36e2ebece1589e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3faa484d5cbfd660828bad650a9682cbae29ca46-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f48663c02d8acfa1520fe219a05ba34022100773-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

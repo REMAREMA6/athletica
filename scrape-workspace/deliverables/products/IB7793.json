@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7793_medias-color-gris-adidas-adisock-23_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7793_medias-color-gris-adidas-adisock-23_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/82b295224ff573cbb8cf6ffd0bc91ca3e6f0e31c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/82b295224ff573cbb8cf6ffd0bc91ca3e6f0e31c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7793_medias-grises-adidas-adisock-23_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7793_medias-adidas-adisock-23-color-gris_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7793_medias-adidas-adisock-23-grises_4_detalle-punta.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1318ffaca7b50b6c8e35b0efbf1b991c8f58dd04-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/42d490854346c832f2d9f2626566f1c6154653de-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f269ebfeaf7b9921f6364701598b8f208070ebfe-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7793_medias-color-gris-adidas-adisock-23_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7793_medias-grises-adidas-adisock-23_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7793_medias-adidas-adisock-23-color-gris_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB7793_medias-adidas-adisock-23-grises_4_detalle-punta.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/82b295224ff573cbb8cf6ffd0bc91ca3e6f0e31c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1318ffaca7b50b6c8e35b0efbf1b991c8f58dd04-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/42d490854346c832f2d9f2626566f1c6154653de-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f269ebfeaf7b9921f6364701598b8f208070ebfe-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

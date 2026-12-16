@@ -34,26 +34,26 @@
   "traction": "FG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/E/IE1201_botas-de-futbol-color-azul-adidas-f50-elite-fg_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/E/IE1201_botas-de-futbol-color-azul-adidas-f50-elite-fg_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/12fef6c6dc9b5a9b6eb61427b25ed39672e1e7ac-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/12fef6c6dc9b5a9b6eb61427b25ed39672e1e7ac-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/E/IE1201_botas-de-futbol-con-tacos-azul-adidas-f50-elite-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/E/IE1201_botas-futbol-adidas-f50-elite-fg-color-azul_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/E/IE1201_botas-de-futbol-tacos-adidas-f50-elite-fg-azul_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/E/IE1201_zapatillas-futbol-color-azul-adidas-f50-elite-fg_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/E/IE1201_botas-de-futbol-azul-adidas-f50-elite-fg_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/E/IE1201_botas-de-futbol-con-tacos-adidas-f50-elite-fg-color-azul_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/E/IE1201_botas-futbol-adidas-f50-elite-fg-azul_8_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0986c7d7d27a8b5907ca66eb1098bff4284e34b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/273833f8124d815928896582c4b6f99005b11e20-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d6555780166a98b4bbf12add7fdc4b7c3bb2b793-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/edf86b40e6ab2a5c40d627878b4394b237bd5ca0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/75fea1b7507cebf7d81e25e40d2c6c14559051be-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e3e3abcb9e75999dab8099c986beab21bb73f77f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5742c1dee4421c657399aeac445a4c4eaf9f5c90-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/E/IE1201_botas-de-futbol-color-azul-adidas-f50-elite-fg_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/E/IE1201_botas-de-futbol-con-tacos-azul-adidas-f50-elite-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/E/IE1201_botas-futbol-adidas-f50-elite-fg-color-azul_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/E/IE1201_botas-de-futbol-tacos-adidas-f50-elite-fg-azul_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/E/IE1201_zapatillas-futbol-color-azul-adidas-f50-elite-fg_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/E/IE1201_botas-de-futbol-azul-adidas-f50-elite-fg_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/E/IE1201_botas-de-futbol-con-tacos-adidas-f50-elite-fg-color-azul_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/E/IE1201_botas-futbol-adidas-f50-elite-fg-azul_8_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/12fef6c6dc9b5a9b6eb61427b25ed39672e1e7ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0986c7d7d27a8b5907ca66eb1098bff4284e34b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/273833f8124d815928896582c4b6f99005b11e20-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d6555780166a98b4bbf12add7fdc4b7c3bb2b793-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/edf86b40e6ab2a5c40d627878b4394b237bd5ca0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/75fea1b7507cebf7d81e25e40d2c6c14559051be-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e3e3abcb9e75999dab8099c986beab21bb73f77f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5742c1dee4421c657399aeac445a4c4eaf9f5c90-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

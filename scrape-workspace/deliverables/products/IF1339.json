@@ -34,26 +34,26 @@
   "traction": "TF",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1339_botas-multitaco-color-blanco-adidas-f50-league-ll-tf_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1339_botas-multitaco-color-blanco-adidas-f50-league-ll-tf_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4f53a88c947a8c8bf4a522dcfa8e719de3ed231e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4f53a88c947a8c8bf4a522dcfa8e719de3ed231e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1339_multitaco-blancas-adidas-f50-league-ll-tf_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1339_zapatillas-multitaco-adidas-f50-league-ll-tf-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1339_botas-turf-adidas-f50-league-ll-tf-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1339_botas-taco-turf-color-blanco-adidas-f50-league-ll-tf_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1339_botas-multitaco-blancas-adidas-f50-league-ll-tf_6_detalle-talon-y-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1339_multitaco-adidas-f50-league-ll-tf-color-blanco_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1339_zapatillas-multitaco-adidas-f50-league-ll-tf-blancas_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f459045cdbc4691cf76184c839975a4d6deb97e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32d6b2337b20992cb9ff811a5ec3451af269bfff-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b7624acbb21e68738f7dd0d81ab73c068296d8c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e8811c004068fc7bba8414f46870e27584617bf1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8d274ff35afea9db6e755a67e2cebcd840c1533f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a92b63d76d0921d1dc9d9d73b2dc70f2b0451d7b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c60f27e978e5b3b4bafa7c7d10540b1b7eb9f677-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1339_botas-multitaco-color-blanco-adidas-f50-league-ll-tf_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1339_multitaco-blancas-adidas-f50-league-ll-tf_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1339_zapatillas-multitaco-adidas-f50-league-ll-tf-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1339_botas-turf-adidas-f50-league-ll-tf-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1339_botas-taco-turf-color-blanco-adidas-f50-league-ll-tf_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1339_botas-multitaco-blancas-adidas-f50-league-ll-tf_6_detalle-talon-y-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1339_multitaco-adidas-f50-league-ll-tf-color-blanco_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1339_zapatillas-multitaco-adidas-f50-league-ll-tf-blancas_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4f53a88c947a8c8bf4a522dcfa8e719de3ed231e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f459045cdbc4691cf76184c839975a4d6deb97e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32d6b2337b20992cb9ff811a5ec3451af269bfff-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b7624acbb21e68738f7dd0d81ab73c068296d8c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e8811c004068fc7bba8414f46870e27584617bf1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8d274ff35afea9db6e755a67e2cebcd840c1533f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a92b63d76d0921d1dc9d9d73b2dc70f2b0451d7b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c60f27e978e5b3b4bafa7c7d10540b1b7eb9f677-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

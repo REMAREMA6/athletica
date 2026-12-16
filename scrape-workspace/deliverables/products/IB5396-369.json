@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5396-369_camiseta-color-verde-y-azul-nike-brasil-nino-pre-match-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5396-369_camiseta-color-verde-y-azul-nike-brasil-nino-pre-match-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/02fee34c33a0fe4814ed33d9d2700cd6ad46690e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/02fee34c33a0fe4814ed33d9d2700cd6ad46690e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5396-369_camiseta-verde-claro--turquesa-nike-brasil-nino-pre-match-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5396-369_camiseta-nike-brasil-nino-pre-match-dri-fit-color-verde-y-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5396-369_camiseta-nike-brasil-nino-pre-match-dri-fit-verde-claro--turquesa_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f346a8aa390ee96468408b4825fc5ba2a7e6777-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc60ca7f30a21cc786c06c9c420f3906dc6503bd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f88e17fc6637353bdeb54a421aee4b15bdc30e9-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5396-369_camiseta-color-verde-y-azul-nike-brasil-nino-pre-match-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5396-369_camiseta-verde-claro--turquesa-nike-brasil-nino-pre-match-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5396-369_camiseta-nike-brasil-nino-pre-match-dri-fit-color-verde-y-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5396-369_camiseta-nike-brasil-nino-pre-match-dri-fit-verde-claro--turquesa_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/02fee34c33a0fe4814ed33d9d2700cd6ad46690e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f346a8aa390ee96468408b4825fc5ba2a7e6777-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc60ca7f30a21cc786c06c9c420f3906dc6503bd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f88e17fc6637353bdeb54a421aee4b15bdc30e9-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

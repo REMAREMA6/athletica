@@ -34,26 +34,26 @@
   "traction": "SG",
   "asin": null,
   "status": "published",
-  "main_image": "https://cdn.sanity.io/images/cuiis46d/production/9a1f2144b50c31b00f5d61fb37454c0eb2029f36-1600x1600.jpg",
-  "thumbnail": "https://cdn.sanity.io/images/cuiis46d/production/9a1f2144b50c31b00f5d61fb37454c0eb2029f36-1600x1600.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/95b46e5a91d6959458fd30c19373d994aa749c7a-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/95b46e5a91d6959458fd30c19373d994aa749c7a-1600x1600.jpg",
   "image_gallery": [
-    "https://cdn.sanity.io/images/cuiis46d/production/dd8bdf8ea5af8a9d5e5d50d76fdf27a66d0b9235-1500x1500.jpg",
-    "https://cdn.sanity.io/images/cuiis46d/production/44cb9e48a98846aa2ac349b66b102a5f595f3932-1500x1500.jpg",
-    "https://cdn.sanity.io/images/cuiis46d/production/2d1e85160daa77a1b70befd1f3fb51ad2e56c5d5-1500x1500.jpg",
-    "https://cdn.sanity.io/images/cuiis46d/production/b388d7ad57c29e0de8e58e1f7293d8f691dce640-1500x1500.jpg",
-    "https://cdn.sanity.io/images/cuiis46d/production/cc3fc93b3f72ec07d03e9bf3abed6e88e649aee3-1600x1600.jpg",
-    "https://cdn.sanity.io/images/cuiis46d/production/b3a52afa271222b411ab0f327963f7f34848151e-1500x1500.jpg",
-    "https://cdn.sanity.io/images/cuiis46d/production/d21d3c805959a6f2ecccc65f3c4355c9ee1c9512-1500x1500.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a61491f45f54be495a222152166985786e9cf471-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/05adea2c0a7922f85b7d1444cdf4a6d86df59aec-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34d7c7566fd9d4add418e5db280d939d154620cb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/25439a976ed3c7c6e95fba1e4302cb0c4abc01b6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/23b4c9a3c7e6f9cfa7e3af99473ba71edf6ea7bb-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9b2d749eeb43b29abe059b56ef29bac9ad556d7a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/84f6d5d962fdf29ccada8a0954f9eca291f34c36-1500x1500.jpg"
   ],
   "image_links": [
-    "https://cdn.sanity.io/images/cuiis46d/production/9a1f2144b50c31b00f5d61fb37454c0eb2029f36-1600x1600.jpg",
-    "https://cdn.sanity.io/images/cuiis46d/production/dd8bdf8ea5af8a9d5e5d50d76fdf27a66d0b9235-1500x1500.jpg",
-    "https://cdn.sanity.io/images/cuiis46d/production/44cb9e48a98846aa2ac349b66b102a5f595f3932-1500x1500.jpg",
-    "https://cdn.sanity.io/images/cuiis46d/production/2d1e85160daa77a1b70befd1f3fb51ad2e56c5d5-1500x1500.jpg",
-    "https://cdn.sanity.io/images/cuiis46d/production/b388d7ad57c29e0de8e58e1f7293d8f691dce640-1500x1500.jpg",
-    "https://cdn.sanity.io/images/cuiis46d/production/cc3fc93b3f72ec07d03e9bf3abed6e88e649aee3-1600x1600.jpg",
-    "https://cdn.sanity.io/images/cuiis46d/production/b3a52afa271222b411ab0f327963f7f34848151e-1500x1500.jpg",
-    "https://cdn.sanity.io/images/cuiis46d/production/d21d3c805959a6f2ecccc65f3c4355c9ee1c9512-1500x1500.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/95b46e5a91d6959458fd30c19373d994aa749c7a-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a61491f45f54be495a222152166985786e9cf471-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/05adea2c0a7922f85b7d1444cdf4a6d86df59aec-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34d7c7566fd9d4add418e5db280d939d154620cb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/25439a976ed3c7c6e95fba1e4302cb0c4abc01b6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/23b4c9a3c7e6f9cfa7e3af99473ba71edf6ea7bb-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9b2d749eeb43b29abe059b56ef29bac9ad556d7a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/84f6d5d962fdf29ccada8a0954f9eca291f34c36-1500x1500.jpg"
   ],
   "sanity_assets": [
     {

@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084287-01-3_balon-de-futbol-color-blanco-puma-orbita-laliga-1-2024-2025-hybrid-talla-3_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084287-01-3_balon-de-futbol-color-blanco-puma-orbita-laliga-1-2024-2025-hybrid-talla-3_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2f08348772425a539f22fb534a28f4b8d521c6bb-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2f08348772425a539f22fb534a28f4b8d521c6bb-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084287-01-3_pelota-de-futbol-blanco-puma-orbita-laliga-1-2024-2025-hybrid-talla-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084287-01-3_balon-futbol-puma-orbita-laliga-1-2024-2025-hybrid-talla-3-color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084287-01-3_pelota-futbol-puma-orbita-laliga-1-2024-2025-hybrid-talla-3-blanco_4_detalle-temporada.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c5b500bf0955645ff6c511da68148e6c96adc2f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7fa6570fcbf0b9796ea4d19b2ac0ea3920ee2e74-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f312d66d359fa4c01d37f21f0483c05aeb2081a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084287-01-3_balon-de-futbol-color-blanco-puma-orbita-laliga-1-2024-2025-hybrid-talla-3_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084287-01-3_pelota-de-futbol-blanco-puma-orbita-laliga-1-2024-2025-hybrid-talla-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084287-01-3_balon-futbol-puma-orbita-laliga-1-2024-2025-hybrid-talla-3-color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/0/8/084287-01-3_pelota-futbol-puma-orbita-laliga-1-2024-2025-hybrid-talla-3-blanco_4_detalle-temporada.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f08348772425a539f22fb534a28f4b8d521c6bb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c5b500bf0955645ff6c511da68148e6c96adc2f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7fa6570fcbf0b9796ea4d19b2ac0ea3920ee2e74-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f312d66d359fa4c01d37f21f0483c05aeb2081a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

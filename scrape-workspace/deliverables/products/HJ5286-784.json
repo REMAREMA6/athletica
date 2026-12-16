@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5286-784_camiseta-color-marron-nike-2a-barcelona-nino-25-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5286-784_camiseta-color-marron-nike-2a-barcelona-nino-25-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1c2e3530a750fd0617d1445f08eee6b2718b2f80-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1c2e3530a750fd0617d1445f08eee6b2718b2f80-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5286-784_camiseta-beige-nike-2a-barcelona-nino-25-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5286-784_camiseta-nike-2a-barcelona-nino-25-26-dri-fit-stadium-beige_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5286-784_camiseta-nike-2a-barcelona-nino-25-26-dri-fit-stadium-color-marron_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d62dbe777f9311c245896185a56e7308699aca34-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5c0e27d9bbb5a26ece76e975efb7e4e91132db1b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3edf567b6c8f7091db86a1635b7287c58c0f0ee6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5286-784_camiseta-color-marron-nike-2a-barcelona-nino-25-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5286-784_camiseta-beige-nike-2a-barcelona-nino-25-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5286-784_camiseta-nike-2a-barcelona-nino-25-26-dri-fit-stadium-beige_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5286-784_camiseta-nike-2a-barcelona-nino-25-26-dri-fit-stadium-color-marron_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1c2e3530a750fd0617d1445f08eee6b2718b2f80-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d62dbe777f9311c245896185a56e7308699aca34-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5c0e27d9bbb5a26ece76e975efb7e4e91132db1b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3edf567b6c8f7091db86a1635b7287c58c0f0ee6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

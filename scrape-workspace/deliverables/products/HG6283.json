@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG6283_camiseta-color-azul-adidas-entrada-22_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG6283_camiseta-color-azul-adidas-entrada-22_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fde09b206de223e0b87b0655bd75cbb7cb9ba447-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fde09b206de223e0b87b0655bd75cbb7cb9ba447-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG6283_camiseta-azul-adidas-entrada-22_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG6283_camiseta-adidas-entrada-22-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG6283_camiseta-adidas-entrada-22-azul_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/12c6311bed60f46ccbe2fc050c952a1093afef16-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec0e1ee35784f52f8a2d85145ad757473080ded9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5efc21b55028952752d733c8f49535054bad6529-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG6283_camiseta-color-azul-adidas-entrada-22_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG6283_camiseta-azul-adidas-entrada-22_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG6283_camiseta-adidas-entrada-22-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG6283_camiseta-adidas-entrada-22-azul_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fde09b206de223e0b87b0655bd75cbb7cb9ba447-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/12c6311bed60f46ccbe2fc050c952a1093afef16-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec0e1ee35784f52f8a2d85145ad757473080ded9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5efc21b55028952752d733c8f49535054bad6529-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

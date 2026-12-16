@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5585-405_pantalon-corto-color-azul-nike-atletico-nino-25-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5585-405_pantalon-corto-color-azul-nike-atletico-nino-25-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9dac2f94865a0454927de787720c1b319e07f570-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9dac2f94865a0454927de787720c1b319e07f570-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5585-405_short-azul-nike-atletico-nino-25-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5585-405_pantalon-corto-nike-atletico-nino-25-26-dri-fit-stadium-color-azul_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5585-405_short-nike-atletico-nino-25-26-dri-fit-stadium-azul_4_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5585-405_pantalon-corto-color-azul-nike-atletico-nino-25-26-dri-fit-stadium_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4c4f1b60bbf3108627589700cbcb63af786187f3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/866fe72cd8e639426a6c01c31d7b5d6a8b0113a2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/199698864e9e7fab83e5402bbd1f7d1993c7cf3b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/26f60de4509b11ebe3f8873cae7c924f1ecf0d47-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5585-405_pantalon-corto-color-azul-nike-atletico-nino-25-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5585-405_short-azul-nike-atletico-nino-25-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5585-405_pantalon-corto-nike-atletico-nino-25-26-dri-fit-stadium-color-azul_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5585-405_short-nike-atletico-nino-25-26-dri-fit-stadium-azul_4_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5585-405_pantalon-corto-color-azul-nike-atletico-nino-25-26-dri-fit-stadium_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9dac2f94865a0454927de787720c1b319e07f570-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4c4f1b60bbf3108627589700cbcb63af786187f3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/866fe72cd8e639426a6c01c31d7b5d6a8b0113a2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/199698864e9e7fab83e5402bbd1f7d1993c7cf3b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/26f60de4509b11ebe3f8873cae7c924f1ecf0d47-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

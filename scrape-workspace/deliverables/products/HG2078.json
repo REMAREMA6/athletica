@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG2078_camiseta-manga-larga-color-negro-adidas-techfit-nino-warm_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG2078_camiseta-manga-larga-color-negro-adidas-techfit-nino-warm_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f0930c456fcdd9b2e80ac5be4c2913444a5fa737-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f0930c456fcdd9b2e80ac5be4c2913444a5fa737-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG2078_camiseta-manga-larga-adidas-techfit-nino-warm-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG2078_camiseta-manga-larga-adidas-techfit-nino-warm-negra_4_detalle-acabado-manga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG2078_camiseta-manga-larga-negra-adidas-techfit-nino-warm_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7c15dfba3a53f708fe19aa90192c0f8c71029a68-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fad546e14d1214a721e7034427a9fed7b7f411b0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2b51914c6c927e14da74db154577519e91454c07-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG2078_camiseta-manga-larga-color-negro-adidas-techfit-nino-warm_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG2078_camiseta-manga-larga-adidas-techfit-nino-warm-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG2078_camiseta-manga-larga-adidas-techfit-nino-warm-negra_4_detalle-acabado-manga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG2078_camiseta-manga-larga-negra-adidas-techfit-nino-warm_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0930c456fcdd9b2e80ac5be4c2913444a5fa737-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7c15dfba3a53f708fe19aa90192c0f8c71029a68-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fad546e14d1214a721e7034427a9fed7b7f411b0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2b51914c6c927e14da74db154577519e91454c07-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

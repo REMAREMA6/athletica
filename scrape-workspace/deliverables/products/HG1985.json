@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG1985_camiseta-color-rojo-adidas-salah-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG1985_camiseta-color-rojo-adidas-salah-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/07c9f1dfb7c9b2f41d7a2211be22396645fe52d8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/07c9f1dfb7c9b2f41d7a2211be22396645fe52d8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG1985_camiseta-roja-adidas-salah-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG1985_camiseta-adidas-salah-nino-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG1985_camiseta-adidas-salah-nino-roja_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ad6d78e7bc36383127f3d76639c6a20d7329530-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fd595b514f6faa1e1da2f692fec2547e1b83efde-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/077866f1cd66d563f79b1f30e48047ab1319e9be-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG1985_camiseta-color-rojo-adidas-salah-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG1985_camiseta-roja-adidas-salah-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG1985_camiseta-adidas-salah-nino-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/G/HG1985_camiseta-adidas-salah-nino-roja_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/07c9f1dfb7c9b2f41d7a2211be22396645fe52d8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ad6d78e7bc36383127f3d76639c6a20d7329530-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fd595b514f6faa1e1da2f692fec2547e1b83efde-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/077866f1cd66d563f79b1f30e48047ab1319e9be-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

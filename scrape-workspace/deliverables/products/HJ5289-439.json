@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5289-439_camiseta-color-azul-y-negro-nike-inter-nino-25-26-df-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5289-439_camiseta-color-azul-y-negro-nike-inter-nino-25-26-df-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7f2d2c9b653bbd96b9d4a592f0e43fe9a8e6be3f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7f2d2c9b653bbd96b9d4a592f0e43fe9a8e6be3f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5289-439_camiseta-azul--negra-nike-inter-nino-25-26-df-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5289-439_camiseta-nike-inter-nino-25-26-df-stadium-color-azul-y-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5289-439_camiseta-nike-inter-nino-25-26-df-stadium-azul--negra_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5289-439_camiseta-color-azul-y-negro-nike-inter-nino-25-26-df-stadium_5_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f8953a137ec962650698404cdb13769381e2a07-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f1c9e497f282a5b67201da20bdae8b3299c1fad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9e8131e1d5f016be30e35db78dc9f00b32be599-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a0bf8756afcd1f64b6c9a33d37ff5f793b01044-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5289-439_camiseta-color-azul-y-negro-nike-inter-nino-25-26-df-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5289-439_camiseta-azul--negra-nike-inter-nino-25-26-df-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5289-439_camiseta-nike-inter-nino-25-26-df-stadium-color-azul-y-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5289-439_camiseta-nike-inter-nino-25-26-df-stadium-azul--negra_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5289-439_camiseta-color-azul-y-negro-nike-inter-nino-25-26-df-stadium_5_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7f2d2c9b653bbd96b9d4a592f0e43fe9a8e6be3f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f8953a137ec962650698404cdb13769381e2a07-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f1c9e497f282a5b67201da20bdae8b3299c1fad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9e8131e1d5f016be30e35db78dc9f00b32be599-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a0bf8756afcd1f64b6c9a33d37ff5f793b01044-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

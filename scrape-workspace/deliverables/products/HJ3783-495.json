@@ -38,16 +38,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ3783-495_sudadera-color-azul-nike-dri-fit-academy-25-br_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ3783-495_sudadera-color-azul-nike-dri-fit-academy-25-br_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ee7f07cc8d7e069ac85ab8d1e45178077b0a5621-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ee7f07cc8d7e069ac85ab8d1e45178077b0a5621-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ3783-495_sudadera-azul-marino-nike-dri-fit-academy-25-br_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ3783-495_sudadera-nike-dri-fit-academy-25-br-color-azul_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5c95ca496ba7d30dec3c257fedea470578b3ba89-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c3f6e971432f4920ffca6fcf0f1d40337810e29-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ3783-495_sudadera-color-azul-nike-dri-fit-academy-25-br_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ3783-495_sudadera-azul-marino-nike-dri-fit-academy-25-br_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ3783-495_sudadera-nike-dri-fit-academy-25-br-color-azul_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee7f07cc8d7e069ac85ab8d1e45178077b0a5621-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5c95ca496ba7d30dec3c257fedea470578b3ba89-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c3f6e971432f4920ffca6fcf0f1d40337810e29-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

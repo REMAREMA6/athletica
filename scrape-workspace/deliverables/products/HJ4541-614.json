@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4541-614_camiseta-color-rojo-y-blanco-nike-atletico-match-25-26-dfadv_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4541-614_camiseta-color-rojo-y-blanco-nike-atletico-match-25-26-dfadv_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c2dbf571b20198e238eee24e40bfe0cf299f1c10-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c2dbf571b20198e238eee24e40bfe0cf299f1c10-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4541-614_camiseta-blanca--roja-nike-atletico-match-25-26-dfadv_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4541-614_camiseta-nike-atletico-match-25-26-dfadv-blanca--roja_4_detalle-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4541-614_camiseta-color-rojo-y-blanco-nike-atletico-match-25-26-dfadv_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4541-614_camiseta-nike-atletico-match-25-26-dfadv-color-rojo-y-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7962a251a92b1e497a6fc650b9868920def242ba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/008dca1d554bff5a56e83b1ee0d2e07ee50b24fe-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e06f4690579150efc7d90db7e2f8fbb98e560cfc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6bc5879f8929c29393edd889faca6377fd8e2d05-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4541-614_camiseta-color-rojo-y-blanco-nike-atletico-match-25-26-dfadv_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4541-614_camiseta-blanca--roja-nike-atletico-match-25-26-dfadv_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4541-614_camiseta-nike-atletico-match-25-26-dfadv-blanca--roja_4_detalle-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4541-614_camiseta-color-rojo-y-blanco-nike-atletico-match-25-26-dfadv_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4541-614_camiseta-nike-atletico-match-25-26-dfadv-color-rojo-y-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2dbf571b20198e238eee24e40bfe0cf299f1c10-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7962a251a92b1e497a6fc650b9868920def242ba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/008dca1d554bff5a56e83b1ee0d2e07ee50b24fe-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e06f4690579150efc7d90db7e2f8fbb98e560cfc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6bc5879f8929c29393edd889faca6377fd8e2d05-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

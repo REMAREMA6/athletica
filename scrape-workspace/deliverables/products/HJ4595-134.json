@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4595-134_camiseta-color-blanco-nike-pumas-25-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4595-134_camiseta-color-blanco-nike-pumas-25-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2b5f3d62690eba9f1b3b16db071ff348b45e5d46-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2b5f3d62690eba9f1b3b16db071ff348b45e5d46-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4595-134_camiseta-blanca-nike-pumas-25-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4595-134_camiseta-nike-pumas-25-26-dri-fit-stadium-blanca_4_detalle-hombro-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4595-134_camiseta-color-blanco-nike-pumas-25-26-dri-fit-stadium_5_detalle-hombro-derecho-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4595-134_camiseta-blanca-nike-pumas-25-26-dri-fit-stadium_6_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4595-134_camiseta-nike-pumas-25-26-dri-fit-stadium-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4356d66fe268db89e5efb21fce90d6862aa233a7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/580e11e015d36542602a600f2b54e23e8376e846-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1abbdddd0089481d629b9e1639c10e28f5c85596-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/169e3531b615e52141675feeff68a493c2f72c8f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/363bf61c760afb06e9bcb2b4cf561ac2b39df736-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4595-134_camiseta-color-blanco-nike-pumas-25-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4595-134_camiseta-blanca-nike-pumas-25-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4595-134_camiseta-nike-pumas-25-26-dri-fit-stadium-blanca_4_detalle-hombro-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4595-134_camiseta-color-blanco-nike-pumas-25-26-dri-fit-stadium_5_detalle-hombro-derecho-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4595-134_camiseta-blanca-nike-pumas-25-26-dri-fit-stadium_6_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4595-134_camiseta-nike-pumas-25-26-dri-fit-stadium-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2b5f3d62690eba9f1b3b16db071ff348b45e5d46-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4356d66fe268db89e5efb21fce90d6862aa233a7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/580e11e015d36542602a600f2b54e23e8376e846-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1abbdddd0089481d629b9e1639c10e28f5c85596-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/169e3531b615e52141675feeff68a493c2f72c8f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/363bf61c760afb06e9bcb2b4cf561ac2b39df736-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

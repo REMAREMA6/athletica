@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4680-410_pantalon-corto-color-azul-nike-psg-25-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4680-410_pantalon-corto-color-azul-nike-psg-25-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7582c15016322dcbccef43581331f008f6d7eb5c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7582c15016322dcbccef43581331f008f6d7eb5c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4680-410_short-azul-marino-nike-psg-25-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4680-410_pantalon-corto-nike-psg-25-26-dri-fit-stadium-color-azul_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4680-410_short-nike-psg-25-26-dri-fit-stadium-azul-marino_4_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eca81ef141f0bf62c68bd62371678e30d498d73d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2dcae9a8c6854663a69ce7b59b22eb9d7dcbb63b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3605b08f7fd63052c3723408274536e975ea7b27-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4680-410_pantalon-corto-color-azul-nike-psg-25-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4680-410_short-azul-marino-nike-psg-25-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4680-410_pantalon-corto-nike-psg-25-26-dri-fit-stadium-color-azul_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4680-410_short-nike-psg-25-26-dri-fit-stadium-azul-marino_4_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7582c15016322dcbccef43581331f008f6d7eb5c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eca81ef141f0bf62c68bd62371678e30d498d73d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2dcae9a8c6854663a69ce7b59b22eb9d7dcbb63b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3605b08f7fd63052c3723408274536e975ea7b27-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

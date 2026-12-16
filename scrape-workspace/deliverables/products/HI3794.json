@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI3794_pantalon-largo-color-negro-adidas-salah-nino-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI3794_pantalon-largo-color-negro-adidas-salah-nino-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5939c7ba3c68b3a41768c29a4cbaeba3c03fdd63-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5939c7ba3c68b3a41768c29a4cbaeba3c03fdd63-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI3794_pantalon-chandal-negro-adidas-salah-nino-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI3794_pantalon-chandal-adidas-salah-nino-entrenamiento-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI3794_pantalon-largo-adidas-salah-nino-entrenamiento-negro_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c72fc243ed139434d98570043210603cbb463952-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9b34298b9030c8bf758c5f361d8ef18652bbe10-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/08205b3843c374011cc67091586163a3a24a68f7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI3794_pantalon-largo-color-negro-adidas-salah-nino-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI3794_pantalon-chandal-negro-adidas-salah-nino-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI3794_pantalon-chandal-adidas-salah-nino-entrenamiento-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI3794_pantalon-largo-adidas-salah-nino-entrenamiento-negro_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5939c7ba3c68b3a41768c29a4cbaeba3c03fdd63-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c72fc243ed139434d98570043210603cbb463952-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9b34298b9030c8bf758c5f361d8ef18652bbe10-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/08205b3843c374011cc67091586163a3a24a68f7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

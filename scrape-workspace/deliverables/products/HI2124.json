@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI2124_camiseta-color-verde-adidas-entrada-22-mujer_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI2124_camiseta-color-verde-adidas-entrada-22-mujer_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c1f83ad9d86e22775ea21fadc42afec6279be06a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c1f83ad9d86e22775ea21fadc42afec6279be06a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI2124_camiseta-verde-adidas-entrada-22-mujer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI2124_camiseta-adidas-entrada-22-mujer-color-verde_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI2124_camiseta-adidas-entrada-22-mujer-verde_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce795b17fc6e2f4c2d4d34ce89544908453346d7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca75ceca599b06d27baeb54388c13f50b85fd160-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7fbda2e1629a7d1ba5ad3e9c99ea96ad88bcb2ea-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI2124_camiseta-color-verde-adidas-entrada-22-mujer_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI2124_camiseta-verde-adidas-entrada-22-mujer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI2124_camiseta-adidas-entrada-22-mujer-color-verde_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI2124_camiseta-adidas-entrada-22-mujer-verde_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c1f83ad9d86e22775ea21fadc42afec6279be06a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce795b17fc6e2f4c2d4d34ce89544908453346d7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca75ceca599b06d27baeb54388c13f50b85fd160-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7fbda2e1629a7d1ba5ad3e9c99ea96ad88bcb2ea-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

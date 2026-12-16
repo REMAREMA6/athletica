@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI0001_pantalon-corto-color-blanco-adidas-entrada-22-mujer_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI0001_pantalon-corto-color-blanco-adidas-entrada-22-mujer_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/286faecdad8e87a6dda75d8b7524ca1a95a2e453-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/286faecdad8e87a6dda75d8b7524ca1a95a2e453-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI0001_short-blanco-adidas-entrada-22-mujer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI0001_pantalon-corto-adidas-entrada-22-mujer-color-blanco_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI0001_short-adidas-entrada-22-mujer-blanco_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f22928a3a4c3206fdb63f2f5bd586775e2f403e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/444a845cbaa010eeee70785c67838900af0c7bfa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4969e8b6caa5dcb5011b957ef38836698863cd73-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI0001_pantalon-corto-color-blanco-adidas-entrada-22-mujer_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI0001_short-blanco-adidas-entrada-22-mujer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI0001_pantalon-corto-adidas-entrada-22-mujer-color-blanco_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI0001_short-adidas-entrada-22-mujer-blanco_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/286faecdad8e87a6dda75d8b7524ca1a95a2e453-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f22928a3a4c3206fdb63f2f5bd586775e2f403e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/444a845cbaa010eeee70785c67838900af0c7bfa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4969e8b6caa5dcb5011b957ef38836698863cd73-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

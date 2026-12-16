@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4669-405_pantalon-corto-color-azul-nike-atletico-25-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4669-405_pantalon-corto-color-azul-nike-atletico-25-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ad97bc450217a6d243b1fb2fa056beb459ca6409-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ad97bc450217a6d243b1fb2fa056beb459ca6409-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4669-405_short-azul-nike-atletico-25-26-dri-fit-stadium_2_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4669-405_pantalon-corto-nike-atletico-25-26-dri-fit-stadium-color-azul_3_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/daa5f2b779bfb71c8dce864cdc01156f0c9fdc54-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e43ce0436df29a07d317004b5ad572d95eaa89f2-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4669-405_pantalon-corto-color-azul-nike-atletico-25-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4669-405_short-azul-nike-atletico-25-26-dri-fit-stadium_2_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4669-405_pantalon-corto-nike-atletico-25-26-dri-fit-stadium-color-azul_3_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ad97bc450217a6d243b1fb2fa056beb459ca6409-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/daa5f2b779bfb71c8dce864cdc01156f0c9fdc54-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e43ce0436df29a07d317004b5ad572d95eaa89f2-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

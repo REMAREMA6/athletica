@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5216-456-LLC_camiseta-color-azul-y-rojo-nike-barcelona-nino-match-25-26-dfadv-liga_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5216-456-LLC_camiseta-color-azul-y-rojo-nike-barcelona-nino-match-25-26-dfadv-liga_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/bd400be05c82f4aa5a1e4674936bfa0ed374b741-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/bd400be05c82f4aa5a1e4674936bfa0ed374b741-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5216-456-LLC_camiseta-azulgrana-nike-barcelona-nino-match-25-26-dfadv-liga_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5216-456-LLC_camiseta-nike-barcelona-nino-match-25-26-dfadv-liga-color-azul-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5216-456-LLC_camiseta-nike-barcelona-nino-match-25-26-dfadv-liga-azulgrana_4_detalle-trasero.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f8cdce778b110932b51fc031cbf307a030afe4a6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b9e3fcaed7379a7a9849c6432f7789614dc912f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0ce536223ee68de2455d74309540724c0420d553-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5216-456-LLC_camiseta-color-azul-y-rojo-nike-barcelona-nino-match-25-26-dfadv-liga_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5216-456-LLC_camiseta-azulgrana-nike-barcelona-nino-match-25-26-dfadv-liga_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5216-456-LLC_camiseta-nike-barcelona-nino-match-25-26-dfadv-liga-color-azul-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5216-456-LLC_camiseta-nike-barcelona-nino-match-25-26-dfadv-liga-azulgrana_4_detalle-trasero.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd400be05c82f4aa5a1e4674936bfa0ed374b741-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f8cdce778b110932b51fc031cbf307a030afe4a6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b9e3fcaed7379a7a9849c6432f7789614dc912f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0ce536223ee68de2455d74309540724c0420d553-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

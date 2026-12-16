@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4590-456-08P.L_camiseta-color-azul-y-rojo-nike-barcelona-pedri-25-26-dri-fit-stadium-liga_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4590-456-08P.L_camiseta-color-azul-y-rojo-nike-barcelona-pedri-25-26-dri-fit-stadium-liga_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3865a00997b1732363ff89f221b4f1759de40ccf-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3865a00997b1732363ff89f221b4f1759de40ccf-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4590-456-08P.L_camiseta-azulgrana-nike-barcelona-pedri-25-26-dri-fit-stadium-liga_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4590-456-08P.L_camiseta-nike-barcelona-pedri-25-26-dri-fit-stadium-liga-color-azul-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4590-456-08P.L_camiseta-nike-barcelona-pedri-25-26-dri-fit-stadium-liga-azulgrana_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fd1c85b754e55e48175909e84662120de1d35ade-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df8b28ade4580a848b9675f67b8d4f35f478a716-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/92864286a488affe3481cc703ceb3576c03cb35b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4590-456-08P.L_camiseta-color-azul-y-rojo-nike-barcelona-pedri-25-26-dri-fit-stadium-liga_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4590-456-08P.L_camiseta-azulgrana-nike-barcelona-pedri-25-26-dri-fit-stadium-liga_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4590-456-08P.L_camiseta-nike-barcelona-pedri-25-26-dri-fit-stadium-liga-color-azul-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4590-456-08P.L_camiseta-nike-barcelona-pedri-25-26-dri-fit-stadium-liga-azulgrana_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3865a00997b1732363ff89f221b4f1759de40ccf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fd1c85b754e55e48175909e84662120de1d35ade-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df8b28ade4580a848b9675f67b8d4f35f478a716-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/92864286a488affe3481cc703ceb3576c03cb35b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

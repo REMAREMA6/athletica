@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4600-425_camiseta-color-azul-y-amarillo-nike-2a-atletico-25-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4600-425_camiseta-color-azul-y-amarillo-nike-2a-atletico-25-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5cdb3dfc2acdfdef5bd6b6c23dbb01bac255c18c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5cdb3dfc2acdfdef5bd6b6c23dbb01bac255c18c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4600-425_camiseta-azul-marino--amarillo-nike-2a-atletico-25-26-dri-fit-stadium_2_detalle-lateral-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4600-425_camiseta-nike-2a-atletico-25-26-dri-fit-stadium-color-azul-y-amarillo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2e73dd9b95e593359c489fb5e5e6b76b3cf547c8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b9b0e9c45f114398385c5611b4b21ac8b42cead-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4600-425_camiseta-color-azul-y-amarillo-nike-2a-atletico-25-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4600-425_camiseta-azul-marino--amarillo-nike-2a-atletico-25-26-dri-fit-stadium_2_detalle-lateral-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ4600-425_camiseta-nike-2a-atletico-25-26-dri-fit-stadium-color-azul-y-amarillo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5cdb3dfc2acdfdef5bd6b6c23dbb01bac255c18c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2e73dd9b95e593359c489fb5e5e6b76b3cf547c8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b9b0e9c45f114398385c5611b4b21ac8b42cead-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/H/HH9996_pantalon-corto-color-z-azul-claro-adidas-entrada-22-mujer_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/H/HH9996_pantalon-corto-color-z-azul-claro-adidas-entrada-22-mujer_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/51217255e9cb817824c662cb09339e3571619a98-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/51217255e9cb817824c662cb09339e3571619a98-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/H/HH9996_short-azul-celeste-adidas-entrada-22-mujer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/H/HH9996_pantalon-corto-adidas-entrada-22-mujer-color-z-azul-claro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/H/HH9996_short-adidas-entrada-22-mujer-azul-celeste_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ca4030cc30a866a850a1576c13eca98840e79f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71897e80e5fc897957cfe5d81562dabe0b3dfe5b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee4bcc2c3a5b07325294562ea0bda7a372c038d5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/H/HH9996_pantalon-corto-color-z-azul-claro-adidas-entrada-22-mujer_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/H/HH9996_short-azul-celeste-adidas-entrada-22-mujer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/H/HH9996_pantalon-corto-adidas-entrada-22-mujer-color-z-azul-claro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/H/HH9996_short-adidas-entrada-22-mujer-azul-celeste_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/51217255e9cb817824c662cb09339e3571619a98-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ca4030cc30a866a850a1576c13eca98840e79f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71897e80e5fc897957cfe5d81562dabe0b3dfe5b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee4bcc2c3a5b07325294562ea0bda7a372c038d5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

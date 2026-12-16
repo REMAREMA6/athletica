@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI3362_camiseta-tirantes-color-negro-adidas-mujer-techfit-cropped_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI3362_camiseta-tirantes-color-negro-adidas-mujer-techfit-cropped_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f73fd1362539d3b991b8b5aa60522fd897750938-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f73fd1362539d3b991b8b5aa60522fd897750938-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI3362_camiseta-tirantes-negra-adidas-mujer-techfit-cropped_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI3362_camiseta-tirantes-adidas-mujer-techfit-cropped-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI3362_camiseta-tirantes-adidas-mujer-techfit-cropped-negra_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3b56ffb0068f7f6e0211d2578f17e7eca9d99361-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/99a2d24ad6c779e85b0a983f709a73567636f4ba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d4b0f01897049261061958911988b02582966c2c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI3362_camiseta-tirantes-color-negro-adidas-mujer-techfit-cropped_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI3362_camiseta-tirantes-negra-adidas-mujer-techfit-cropped_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI3362_camiseta-tirantes-adidas-mujer-techfit-cropped-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/I/HI3362_camiseta-tirantes-adidas-mujer-techfit-cropped-negra_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f73fd1362539d3b991b8b5aa60522fd897750938-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3b56ffb0068f7f6e0211d2578f17e7eca9d99361-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/99a2d24ad6c779e85b0a983f709a73567636f4ba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d4b0f01897049261061958911988b02582966c2c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

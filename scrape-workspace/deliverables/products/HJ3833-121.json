@@ -34,22 +34,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ3833-121_pantalon-corto-color-blanco-nike-nino-dri-fit-academy-25-hbr_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ3833-121_pantalon-corto-color-blanco-nike-nino-dri-fit-academy-25-hbr_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8b0b3d99ad2de180a5137190156070c69dc5738e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8b0b3d99ad2de180a5137190156070c69dc5738e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ3833-121_short-blanco-nike-nino-dri-fit-academy-25-hbr_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ3833-121_pantalon-corto-nike-nino-dri-fit-academy-25-hbr-color-blanco_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ3833-121_short-nike-nino-dri-fit-academy-25-hbr-blanco_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ3833-121_pantalon-corto-color-blanco-nike-nino-dri-fit-academy-25-hbr_5_detalle-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ3833-121_pantalon-corto-blanco-nike-nino-dri-fit-academy-25-hbr_6_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/24442023ffefe27d989272b5a839c945e6e03418-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd3fab51cbf40069a649a1f7d120a9d9c194ec62-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0cc8e04c970acce0ed192bbdcab27584e71d9efd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a9f35afa298e2d775a4529ca6a69cef6a1e96979-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/50b487ac1a89b9a84cb1f3ef709af9e2f38f35dd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ3833-121_pantalon-corto-color-blanco-nike-nino-dri-fit-academy-25-hbr_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ3833-121_short-blanco-nike-nino-dri-fit-academy-25-hbr_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ3833-121_pantalon-corto-nike-nino-dri-fit-academy-25-hbr-color-blanco_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ3833-121_short-nike-nino-dri-fit-academy-25-hbr-blanco_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ3833-121_pantalon-corto-color-blanco-nike-nino-dri-fit-academy-25-hbr_5_detalle-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ3833-121_pantalon-corto-blanco-nike-nino-dri-fit-academy-25-hbr_6_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8b0b3d99ad2de180a5137190156070c69dc5738e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/24442023ffefe27d989272b5a839c945e6e03418-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd3fab51cbf40069a649a1f7d120a9d9c194ec62-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0cc8e04c970acce0ed192bbdcab27584e71d9efd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a9f35afa298e2d775a4529ca6a69cef6a1e96979-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/50b487ac1a89b9a84cb1f3ef709af9e2f38f35dd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

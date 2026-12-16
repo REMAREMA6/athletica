@@ -41,18 +41,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4415-19LY_camiseta-color-marron-adidas-2a-espana-lamine-yamal-nino-26-2-estrellas_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4415-19LY_camiseta-color-marron-adidas-2a-espana-lamine-yamal-nino-26-2-estrellas_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/93c2f1d03563739c5e71bbe5b571ed3536ac7ab3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/93c2f1d03563739c5e71bbe5b571ed3536ac7ab3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4415-19LY_camiseta-beige-adidas-2a-espana-lamine-yamal-nino-26-2-estrellas_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4415-19LY_camiseta-adidas-2a-espana-lamine-yamal-nino-26-2-estrellas-color-marron_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4415-19LY_camiseta-adidas-2a-espana-lamine-yamal-nino-26-2-estrellas-beige_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dda2b7416bc8e10c7b1514324125f58b322e5ee8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/519f4f644f8ae5b5c552b263c50ed41255ebd850-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f675cef32d813e840d20d8144b5fe20f8ee41084-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4415-19LY_camiseta-color-marron-adidas-2a-espana-lamine-yamal-nino-26-2-estrellas_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4415-19LY_camiseta-beige-adidas-2a-espana-lamine-yamal-nino-26-2-estrellas_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4415-19LY_camiseta-adidas-2a-espana-lamine-yamal-nino-26-2-estrellas-color-marron_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4415-19LY_camiseta-adidas-2a-espana-lamine-yamal-nino-26-2-estrellas-beige_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/93c2f1d03563739c5e71bbe5b571ed3536ac7ab3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dda2b7416bc8e10c7b1514324125f58b322e5ee8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/519f4f644f8ae5b5c552b263c50ed41255ebd850-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f675cef32d813e840d20d8144b5fe20f8ee41084-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

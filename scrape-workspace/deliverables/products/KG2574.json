@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2574_camiseta-color-azul-adidas-espana-eqt_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2574_camiseta-color-azul-adidas-espana-eqt_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3b1bf733f3d5eab916821c5bd497780b0810e0c5-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3b1bf733f3d5eab916821c5bd497780b0810e0c5-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2574_camiseta-azul-marino-adidas-espana-eqt_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2574_camiseta-adidas-espana-eqt-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2574_camiseta-adidas-espana-eqt-azul-marino_4_detalle-hombro-derecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/906ae3bf2ec9d5272553e6834de8ab0f4d3b0bab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e18f438417dec81e3ee59f13a81ee8e9f55cf760-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/692615732cfdc21e8d016c54c14baafe718c648e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2574_camiseta-color-azul-adidas-espana-eqt_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2574_camiseta-azul-marino-adidas-espana-eqt_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2574_camiseta-adidas-espana-eqt-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2574_camiseta-adidas-espana-eqt-azul-marino_4_detalle-hombro-derecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3b1bf733f3d5eab916821c5bd497780b0810e0c5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/906ae3bf2ec9d5272553e6834de8ab0f4d3b0bab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e18f438417dec81e3ee59f13a81ee8e9f55cf760-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/692615732cfdc21e8d016c54c14baafe718c648e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

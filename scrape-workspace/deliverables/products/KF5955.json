@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF5955_pantalon-largo-color-negro-adidas-tierro-26-gk_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF5955_pantalon-largo-color-negro-adidas-tierro-26-gk_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/041a6bf1f0e957bd1344d00c7673ee2ee95a6706-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/041a6bf1f0e957bd1344d00c7673ee2ee95a6706-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF5955_pantalon-chandal-negro-adidas-tierro-26-gk_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF5955_pantalon-chandal-adidas-tierro-26-gk-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF5955_pantalon-largo-adidas-tierro-26-gk-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fcd57d8fb61564abd75d4a7c4785ccc7c3cc93c5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d505369429196dbf856c58522d1cfd46320f983b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72f70b26dbc0be55f25b84a33911c64b08fb7c47-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF5955_pantalon-largo-color-negro-adidas-tierro-26-gk_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF5955_pantalon-chandal-negro-adidas-tierro-26-gk_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF5955_pantalon-chandal-adidas-tierro-26-gk-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF5955_pantalon-largo-adidas-tierro-26-gk-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/041a6bf1f0e957bd1344d00c7673ee2ee95a6706-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fcd57d8fb61564abd75d4a7c4785ccc7c3cc93c5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d505369429196dbf856c58522d1cfd46320f983b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72f70b26dbc0be55f25b84a33911c64b08fb7c47-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

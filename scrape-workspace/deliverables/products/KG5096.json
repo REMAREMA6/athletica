@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG5096_chaqueta-color-blanco-adidas-alemania-originals_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG5096_chaqueta-color-blanco-adidas-alemania-originals_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/db090f89e2f827c9882a9f978a1c0cfd37874e93-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/db090f89e2f827c9882a9f978a1c0cfd37874e93-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG5096_chaqueta-chandal-blanca-adidas-alemania-originals_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG5096_chaqueta-entretiempo-adidas-alemania-originals-color-blanco_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG5096_chaqueta-adidas-alemania-originals-blanca_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf3d99d111f98ff3970318a7cd04dfe1e1fa1060-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71979ece9899e25aaa569c982304fc526ce880cf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/40755c5fd024d4ab117f9f724800ba017935ff58-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG5096_chaqueta-color-blanco-adidas-alemania-originals_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG5096_chaqueta-chandal-blanca-adidas-alemania-originals_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG5096_chaqueta-entretiempo-adidas-alemania-originals-color-blanco_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG5096_chaqueta-adidas-alemania-originals-blanca_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db090f89e2f827c9882a9f978a1c0cfd37874e93-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf3d99d111f98ff3970318a7cd04dfe1e1fa1060-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71979ece9899e25aaa569c982304fc526ce880cf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/40755c5fd024d4ab117f9f724800ba017935ff58-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

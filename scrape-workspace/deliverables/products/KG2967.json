@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2967_camiseta-color-azul-adidas-real-madrid-tiro-travel_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2967_camiseta-color-azul-adidas-real-madrid-tiro-travel_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b28896fc9f40f709e51f8b3706e7c4df2363972d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b28896fc9f40f709e51f8b3706e7c4df2363972d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2967_camiseta-azul-marino-adidas-real-madrid-tiro-travel_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2967_camiseta-adidas-real-madrid-tiro-travel-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2967_camiseta-adidas-real-madrid-tiro-travel-azul-marino_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a2a0d588d3a42242b7a85c0d343dad0feb3a342-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6aa01169471c9a39ea60374f33212c9840e03685-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b5b3f2d5f316451b0d3d648ff3efd5d4e23c66d5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2967_camiseta-color-azul-adidas-real-madrid-tiro-travel_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2967_camiseta-azul-marino-adidas-real-madrid-tiro-travel_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2967_camiseta-adidas-real-madrid-tiro-travel-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2967_camiseta-adidas-real-madrid-tiro-travel-azul-marino_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b28896fc9f40f709e51f8b3706e7c4df2363972d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a2a0d588d3a42242b7a85c0d343dad0feb3a342-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6aa01169471c9a39ea60374f33212c9840e03685-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b5b3f2d5f316451b0d3d648ff3efd5d4e23c66d5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

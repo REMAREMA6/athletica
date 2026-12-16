@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2976_pantalon-largo-color-negro-adidas-real-madrid-eqt_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2976_pantalon-largo-color-negro-adidas-real-madrid-eqt_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0cecf86f7c166ea50da6b1198418267a27eebb73-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0cecf86f7c166ea50da6b1198418267a27eebb73-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2976_pantalon-chandal-negro-adidas-real-madrid-eqt_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2976_pantalon-chandal-adidas-real-madrid-eqt-color-negro_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2976_pantalon-largo-adidas-real-madrid-eqt-negro_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2702f5dc6e233eed56ac7031e349a2d03919af2c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/301f700cbe61e1e3efe19f93d0c0209474c7e8e6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/37e77a2de64e979dd0fe26cdadbf7ec8001a9405-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2976_pantalon-largo-color-negro-adidas-real-madrid-eqt_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2976_pantalon-chandal-negro-adidas-real-madrid-eqt_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2976_pantalon-chandal-adidas-real-madrid-eqt-color-negro_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2976_pantalon-largo-adidas-real-madrid-eqt-negro_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0cecf86f7c166ea50da6b1198418267a27eebb73-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2702f5dc6e233eed56ac7031e349a2d03919af2c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/301f700cbe61e1e3efe19f93d0c0209474c7e8e6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/37e77a2de64e979dd0fe26cdadbf7ec8001a9405-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

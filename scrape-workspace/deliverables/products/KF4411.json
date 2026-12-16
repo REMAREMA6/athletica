@@ -41,18 +41,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411_camiseta-color-rojo-adidas-espana-26-2-estrellas_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411_camiseta-color-rojo-adidas-espana-26-2-estrellas_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9f4c89a54635f025ab94533b5f2429ca92cb5ae8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9f4c89a54635f025ab94533b5f2429ca92cb5ae8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411_camiseta-roja-adidas-espana-26-2-estrellas_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411_camiseta-adidas-espana-26-2-estrellas-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411_camiseta-adidas-espana-26-2-estrellas-roja_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ac63214f01e4faeb4e6b7b8623259d0ab5f36e7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e606445c30b51797b26ff12715e3f2407d948ae8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/84efd87387414b5f4bc9e2b3a93c8bb0e926b877-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411_camiseta-color-rojo-adidas-espana-26-2-estrellas_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411_camiseta-roja-adidas-espana-26-2-estrellas_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411_camiseta-adidas-espana-26-2-estrellas-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411_camiseta-adidas-espana-26-2-estrellas-roja_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f4c89a54635f025ab94533b5f2429ca92cb5ae8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ac63214f01e4faeb4e6b7b8623259d0ab5f36e7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e606445c30b51797b26ff12715e3f2407d948ae8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/84efd87387414b5f4bc9e2b3a93c8bb0e926b877-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2285_pantalon-largo-color-azul-adidas-argentina-eqt_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2285_pantalon-largo-color-azul-adidas-argentina-eqt_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c2a1cfb40ef3e9562c19fd080a0ea2db0aead65a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c2a1cfb40ef3e9562c19fd080a0ea2db0aead65a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2285_pantalon-chandal-azul-marino-adidas-argentina-eqt_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2285_pantalon-chandal-adidas-argentina-eqt-color-azul_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2285_pantalon-largo-adidas-argentina-eqt-azul-marino_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fddc5e27fa1ed255c7f4acedf8f9e21807be8fc8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d426fe594968f86b8d471bb0383fb42ec6f256b8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d7e12c6ed318802314bb3f9ee401d307ba2fea42-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2285_pantalon-largo-color-azul-adidas-argentina-eqt_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2285_pantalon-chandal-azul-marino-adidas-argentina-eqt_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2285_pantalon-chandal-adidas-argentina-eqt-color-azul_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2285_pantalon-largo-adidas-argentina-eqt-azul-marino_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2a1cfb40ef3e9562c19fd080a0ea2db0aead65a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fddc5e27fa1ed255c7f4acedf8f9e21807be8fc8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d426fe594968f86b8d471bb0383fb42ec6f256b8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d7e12c6ed318802314bb3f9ee401d307ba2fea42-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

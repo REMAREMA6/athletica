@@ -41,20 +41,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4415_camiseta-color-marron-adidas-2a-espana-nino-26-2-estrellas_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4415_camiseta-color-marron-adidas-2a-espana-nino-26-2-estrellas_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/12c4548c26a5d5fb8a0435ae82b5ca4fe53963be-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/12c4548c26a5d5fb8a0435ae82b5ca4fe53963be-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4415_camiseta-beige-adidas-2a-espana-nino-26-2-estrellas_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4415_camiseta-adidas-2a-espana-nino-26-2-estrellas-color-marron_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4415_camiseta-adidas-2a-espana-nino-26-2-estrellas-beige_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4415_camiseta-color-marron-adidas-2a-espana-nino-26-2-estrellas_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7245278046147efee2a86dadbf61fabcb1d08624-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/519f4f644f8ae5b5c552b263c50ed41255ebd850-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2bef765c0ca8889550294b95353f8724a1cd7890-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c404f77feb2088ae5e1f0a4c94530c534020f55-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4415_camiseta-color-marron-adidas-2a-espana-nino-26-2-estrellas_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4415_camiseta-beige-adidas-2a-espana-nino-26-2-estrellas_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4415_camiseta-adidas-2a-espana-nino-26-2-estrellas-color-marron_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4415_camiseta-adidas-2a-espana-nino-26-2-estrellas-beige_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4415_camiseta-color-marron-adidas-2a-espana-nino-26-2-estrellas_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/12c4548c26a5d5fb8a0435ae82b5ca4fe53963be-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7245278046147efee2a86dadbf61fabcb1d08624-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/519f4f644f8ae5b5c552b263c50ed41255ebd850-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2bef765c0ca8889550294b95353f8724a1cd7890-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c404f77feb2088ae5e1f0a4c94530c534020f55-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

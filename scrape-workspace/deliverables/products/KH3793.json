@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH3793_pantalon-largo-color-purpura-adidas-bayern-entrenamiento-ucl_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH3793_pantalon-largo-color-purpura-adidas-bayern-entrenamiento-ucl_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6dc0735071f943e153967b7db9f4b3f59572e154-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6dc0735071f943e153967b7db9f4b3f59572e154-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH3793_pantalon-chandal-lila-adidas-bayern-entrenamiento-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH3793_pantalon-chandal-adidas-bayern-entrenamiento-ucl-color-purpura_3_detalle-lateral-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH3793_pantalon-largo-adidas-bayern-entrenamiento-ucl-lila_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3cf8470d7e528cb3cd2a26577fe16f2ba6c018a9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c73bd1ba9ee12fcad3b2bb2e7fb9914186cd0ae3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9dc526a24abf8ddf10266ab43215db59d1f46ed-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH3793_pantalon-largo-color-purpura-adidas-bayern-entrenamiento-ucl_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH3793_pantalon-chandal-lila-adidas-bayern-entrenamiento-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH3793_pantalon-chandal-adidas-bayern-entrenamiento-ucl-color-purpura_3_detalle-lateral-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH3793_pantalon-largo-adidas-bayern-entrenamiento-ucl-lila_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6dc0735071f943e153967b7db9f4b3f59572e154-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3cf8470d7e528cb3cd2a26577fe16f2ba6c018a9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c73bd1ba9ee12fcad3b2bb2e7fb9914186cd0ae3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9dc526a24abf8ddf10266ab43215db59d1f46ed-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

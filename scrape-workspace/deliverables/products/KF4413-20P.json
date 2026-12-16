@@ -41,18 +41,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4413-20P_camiseta-color-marron-adidas-2a-espana-pedri-26-2-estrellas_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4413-20P_camiseta-color-marron-adidas-2a-espana-pedri-26-2-estrellas_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1741722ef5fac3d189e18c5333cef6c77396acfa-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1741722ef5fac3d189e18c5333cef6c77396acfa-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4413-20P_camiseta-beige-adidas-2a-espana-pedri-26-2-estrellas_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4413-20P_camiseta-adidas-2a-espana-pedri-26-2-estrellas-color-marron_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4413-20P_camiseta-adidas-2a-espana-pedri-26-2-estrellas-beige_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e49a71d57f99c4926b3a616c05617ddb5a9d3fa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34fb98f2626a8534da23653fda5b09aa4aafb0ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c4cc8ac6fbdf009375fb406530d84456e8fb2f20-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4413-20P_camiseta-color-marron-adidas-2a-espana-pedri-26-2-estrellas_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4413-20P_camiseta-beige-adidas-2a-espana-pedri-26-2-estrellas_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4413-20P_camiseta-adidas-2a-espana-pedri-26-2-estrellas-color-marron_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4413-20P_camiseta-adidas-2a-espana-pedri-26-2-estrellas-beige_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1741722ef5fac3d189e18c5333cef6c77396acfa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e49a71d57f99c4926b3a616c05617ddb5a9d3fa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34fb98f2626a8534da23653fda5b09aa4aafb0ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c4cc8ac6fbdf009375fb406530d84456e8fb2f20-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

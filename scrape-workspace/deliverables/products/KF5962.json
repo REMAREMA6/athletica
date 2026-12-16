@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF5962_pantalon-corto-color-negro-adidas-nino-tierro-26-gk_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF5962_pantalon-corto-color-negro-adidas-nino-tierro-26-gk_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a207e72000d8f0572ceb4cb61725a83b46853990-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a207e72000d8f0572ceb4cb61725a83b46853990-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF5962_short-negro-adidas-nino-tierro-26-gk_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF5962_pantalon-corto-adidas-nino-tierro-26-gk-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF5962_short-adidas-nino-tierro-26-gk-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d77b9705656136f076773606a6cf27ac764755b5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d146d55f733a758ca2a032da99e30312253a297d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/30a26e2e2f36ba5387b2e978ee9cbe6e5bf66a90-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF5962_pantalon-corto-color-negro-adidas-nino-tierro-26-gk_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF5962_short-negro-adidas-nino-tierro-26-gk_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF5962_pantalon-corto-adidas-nino-tierro-26-gk-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF5962_short-adidas-nino-tierro-26-gk-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a207e72000d8f0572ceb4cb61725a83b46853990-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d77b9705656136f076773606a6cf27ac764755b5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d146d55f733a758ca2a032da99e30312253a297d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/30a26e2e2f36ba5387b2e978ee9cbe6e5bf66a90-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

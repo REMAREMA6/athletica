@@ -41,18 +41,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411-22C_camiseta-color-rojo-adidas-espana-cubarsi-26-2-estrellas_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411-22C_camiseta-color-rojo-adidas-espana-cubarsi-26-2-estrellas_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/982d24fc280c0bc1ecb8c260d80bc2f4e667a2aa-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/982d24fc280c0bc1ecb8c260d80bc2f4e667a2aa-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411-22C_camiseta-roja-adidas-espana-cubarsi-26-2-estrellas_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411-22C_camiseta-adidas-espana-cubarsi-26-2-estrellas-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411-22C_camiseta-adidas-espana-cubarsi-26-2-estrellas-roja_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/590df53f05facc648ee58e6adf7db7ff7dea5c6f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71b5b61c265f281c459d6bb0c6e5fdbe5401ec24-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b72ef278527457ed564c9ebb79391956249cf83-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411-22C_camiseta-color-rojo-adidas-espana-cubarsi-26-2-estrellas_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411-22C_camiseta-roja-adidas-espana-cubarsi-26-2-estrellas_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411-22C_camiseta-adidas-espana-cubarsi-26-2-estrellas-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411-22C_camiseta-adidas-espana-cubarsi-26-2-estrellas-roja_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/982d24fc280c0bc1ecb8c260d80bc2f4e667a2aa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/590df53f05facc648ee58e6adf7db7ff7dea5c6f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71b5b61c265f281c459d6bb0c6e5fdbe5401ec24-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b72ef278527457ed564c9ebb79391956249cf83-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

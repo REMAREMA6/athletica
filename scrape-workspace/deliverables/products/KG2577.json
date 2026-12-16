@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2577_pantalon-corto-color-azul-adidas-espana-eqt_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2577_pantalon-corto-color-azul-adidas-espana-eqt_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cf334cdbf5531ee0f1aa6495f62b6baf6d948b5d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cf334cdbf5531ee0f1aa6495f62b6baf6d948b5d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2577_short-azul-marino-adidas-espana-eqt_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2577_pantalon-corto-adidas-espana-eqt-color-azul_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2577_short-adidas-espana-eqt-azul-marino_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9732108c57a38ed21e49c96aa1397f8840b06ba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ffa13b7ae21837f3f757281ec7345354199a9f8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/562caa98c326c45c094d502601257881241660f8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2577_pantalon-corto-color-azul-adidas-espana-eqt_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2577_short-azul-marino-adidas-espana-eqt_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2577_pantalon-corto-adidas-espana-eqt-color-azul_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG2577_short-adidas-espana-eqt-azul-marino_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf334cdbf5531ee0f1aa6495f62b6baf6d948b5d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9732108c57a38ed21e49c96aa1397f8840b06ba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ffa13b7ae21837f3f757281ec7345354199a9f8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/562caa98c326c45c094d502601257881241660f8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

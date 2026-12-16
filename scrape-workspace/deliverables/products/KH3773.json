@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH3773_sudadera-color-purpura-adidas-bayern-entrenamiento-ucl_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH3773_sudadera-color-purpura-adidas-bayern-entrenamiento-ucl_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0b011564afd5626fd5d23755addb01e2e01f0ac5-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0b011564afd5626fd5d23755addb01e2e01f0ac5-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH3773_sudadera-lila-adidas-bayern-entrenamiento-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH3773_sudadera-adidas-bayern-entrenamiento-ucl-color-purpura_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH3773_sudadera-adidas-bayern-entrenamiento-ucl-lila_4_detalle-acabado-manga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH3773_sudadera-color-purpura-adidas-bayern-entrenamiento-ucl_5_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1ad63ec57d6bd83be5e2f256ee83f0cfe3be673-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/223448c6ae08a6513c4878d80ce7ad9d62456b80-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/de78b003a433a538c30ec002f3c289462a23438a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/90ff2b8eea30bbee0174ab822e87cc3f91603021-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH3773_sudadera-color-purpura-adidas-bayern-entrenamiento-ucl_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH3773_sudadera-lila-adidas-bayern-entrenamiento-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH3773_sudadera-adidas-bayern-entrenamiento-ucl-color-purpura_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH3773_sudadera-adidas-bayern-entrenamiento-ucl-lila_4_detalle-acabado-manga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH3773_sudadera-color-purpura-adidas-bayern-entrenamiento-ucl_5_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b011564afd5626fd5d23755addb01e2e01f0ac5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1ad63ec57d6bd83be5e2f256ee83f0cfe3be673-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/223448c6ae08a6513c4878d80ce7ad9d62456b80-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/de78b003a433a538c30ec002f3c289462a23438a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/90ff2b8eea30bbee0174ab822e87cc3f91603021-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -41,18 +41,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411-19LY_camiseta-color-rojo-adidas-espana-lamine-yamal-26-2-estrellas_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411-19LY_camiseta-color-rojo-adidas-espana-lamine-yamal-26-2-estrellas_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ddd1cd1e0326dbed9a2898d7f1a409795a9031e1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ddd1cd1e0326dbed9a2898d7f1a409795a9031e1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411-19LY_camiseta-roja-adidas-espana-lamine-yamal-26-2-estrellas_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411-19LY_camiseta-adidas-espana-lamine-yamal-26-2-estrellas-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411-19LY_camiseta-adidas-espana-lamine-yamal-26-2-estrellas-roja_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a789dee23bc3010d220a36b7884cde505ea1aaa0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e32d8bd7a2880f32a25b286a3a62760c8d04051b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b72ef278527457ed564c9ebb79391956249cf83-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411-19LY_camiseta-color-rojo-adidas-espana-lamine-yamal-26-2-estrellas_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411-19LY_camiseta-roja-adidas-espana-lamine-yamal-26-2-estrellas_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411-19LY_camiseta-adidas-espana-lamine-yamal-26-2-estrellas-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4411-19LY_camiseta-adidas-espana-lamine-yamal-26-2-estrellas-roja_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ddd1cd1e0326dbed9a2898d7f1a409795a9031e1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a789dee23bc3010d220a36b7884cde505ea1aaa0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e32d8bd7a2880f32a25b286a3a62760c8d04051b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b72ef278527457ed564c9ebb79391956249cf83-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

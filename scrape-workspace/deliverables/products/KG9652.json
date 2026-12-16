@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG9652_pantalon-largo-color-gris-adidas-river-plate-125-aniversario_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG9652_pantalon-largo-color-gris-adidas-river-plate-125-aniversario_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c9abf11bbae41a03cef405d3cb3c1ee07f9714e3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c9abf11bbae41a03cef405d3cb3c1ee07f9714e3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG9652_pantalon-chandal-gris-adidas-river-plate-125-aniversario_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG9652_pantalon-chandal-adidas-river-plate-125-aniversario-color-gris_3_detalle-lateral-y-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG9652_pantalon-largo-adidas-river-plate-125-aniversario-gris_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec19de987f6c8a6cc6bdc87bb3833123315882bc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f18abd19b1c441c7c88c4a1f40a542618ac80b8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f99363e09e3be8244380d9ec3b55348201889d04-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG9652_pantalon-largo-color-gris-adidas-river-plate-125-aniversario_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG9652_pantalon-chandal-gris-adidas-river-plate-125-aniversario_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG9652_pantalon-chandal-adidas-river-plate-125-aniversario-color-gris_3_detalle-lateral-y-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG9652_pantalon-largo-adidas-river-plate-125-aniversario-gris_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c9abf11bbae41a03cef405d3cb3c1ee07f9714e3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec19de987f6c8a6cc6bdc87bb3833123315882bc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f18abd19b1c441c7c88c4a1f40a542618ac80b8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f99363e09e3be8244380d9ec3b55348201889d04-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

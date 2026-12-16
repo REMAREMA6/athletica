@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG6038-5_balon-de-futbol-color-blanco-adidas-bundesliga-26-27-league-t-5_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG6038-5_balon-de-futbol-color-blanco-adidas-bundesliga-26-27-league-t-5_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7a0fe865a120bd460ed4128a9614902c8284f6ac-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7a0fe865a120bd460ed4128a9614902c8284f6ac-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG6038-5_pelota-futbol-11-blanco-adidas-bundesliga-26-27-league-t-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG6038-5_pelota-futbol-adidas-bundesliga-26-27-league-t-5-color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG6038-5_balon-de-futbol-11-adidas-bundesliga-26-27-league-t-5-blanco_4_detalle-liga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG6038-5_balon-futbol-campo-color-blanco-adidas-bundesliga-26-27-league-t-5_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG6038-5_balon-de-futbol-blanco-adidas-bundesliga-26-27-league-t-5_6_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a3837d3d96b482fdb11ba7d2e53b3ba94f28956a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a72fea93fb992173c67b8f81475ecc026402f009-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/461559982aa275742e1c1a672b46e0d32699f414-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e08ebf67a450cddb3951002db95e172bf576a255-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/05478dd88722743bd58b6c62cf4103514cdad1b5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG6038-5_balon-de-futbol-color-blanco-adidas-bundesliga-26-27-league-t-5_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG6038-5_pelota-futbol-11-blanco-adidas-bundesliga-26-27-league-t-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG6038-5_pelota-futbol-adidas-bundesliga-26-27-league-t-5-color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG6038-5_balon-de-futbol-11-adidas-bundesliga-26-27-league-t-5-blanco_4_detalle-liga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG6038-5_balon-futbol-campo-color-blanco-adidas-bundesliga-26-27-league-t-5_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG6038-5_balon-de-futbol-blanco-adidas-bundesliga-26-27-league-t-5_6_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a0fe865a120bd460ed4128a9614902c8284f6ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a3837d3d96b482fdb11ba7d2e53b3ba94f28956a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a72fea93fb992173c67b8f81475ecc026402f009-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/461559982aa275742e1c1a672b46e0d32699f414-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e08ebf67a450cddb3951002db95e172bf576a255-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/05478dd88722743bd58b6c62cf4103514cdad1b5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

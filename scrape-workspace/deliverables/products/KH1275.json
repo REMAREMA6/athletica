@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH1275_camiseta-manga-larga-color-rosa-adidas-3a-real-madrid-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH1275_camiseta-manga-larga-color-rosa-adidas-3a-real-madrid-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c22b7ce3d801f56a1324f6cb97cf0fc4f634b25d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c22b7ce3d801f56a1324f6cb97cf0fc4f634b25d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH1275_camiseta-manga-larga-rosa-adidas-3a-real-madrid-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH1275_camiseta-manga-larga-adidas-3a-real-madrid-26-27-color-rosa_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH1275_camiseta-manga-larga-adidas-3a-real-madrid-26-27-rosa_4_detalle-cuello.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86fb8d68aafdbcc4e997ff84ae779bfc352e910f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e88efb0612adacb649217f25689fb4abfa6383dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/52f3c487a22b946eac9db672d1b3e0ef6bc4f1b4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH1275_camiseta-manga-larga-color-rosa-adidas-3a-real-madrid-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH1275_camiseta-manga-larga-rosa-adidas-3a-real-madrid-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH1275_camiseta-manga-larga-adidas-3a-real-madrid-26-27-color-rosa_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH1275_camiseta-manga-larga-adidas-3a-real-madrid-26-27-rosa_4_detalle-cuello.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c22b7ce3d801f56a1324f6cb97cf0fc4f634b25d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86fb8d68aafdbcc4e997ff84ae779bfc352e910f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e88efb0612adacb649217f25689fb4abfa6383dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/52f3c487a22b946eac9db672d1b3e0ef6bc4f1b4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

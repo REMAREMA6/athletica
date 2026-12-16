@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG0230_camiseta-color-blanco-adidas-japon-eqt_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG0230_camiseta-color-blanco-adidas-japon-eqt_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7b9de46cc977d766b4916b1893b0d3c5a4ab4f06-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7b9de46cc977d766b4916b1893b0d3c5a4ab4f06-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG0230_camiseta-blanca-adidas-japon-eqt_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG0230_camiseta-adidas-japon-eqt-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG0230_camiseta-adidas-japon-eqt-blanca_4_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/490239f2eea94fc8179768e8fd4a489b7394e395-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a481f51252b4f06852681b5aeabf4bb638c43f3f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec1eae0c6a870b71b729cb8443dc00d17fb6c71c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG0230_camiseta-color-blanco-adidas-japon-eqt_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG0230_camiseta-blanca-adidas-japon-eqt_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG0230_camiseta-adidas-japon-eqt-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG0230_camiseta-adidas-japon-eqt-blanca_4_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b9de46cc977d766b4916b1893b0d3c5a4ab4f06-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/490239f2eea94fc8179768e8fd4a489b7394e395-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a481f51252b4f06852681b5aeabf4bb638c43f3f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec1eae0c6a870b71b729cb8443dc00d17fb6c71c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

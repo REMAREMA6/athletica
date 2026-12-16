@@ -41,18 +41,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4410_camiseta-color-rojo-adidas-espana-authentic-26-2-estrellas_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4410_camiseta-color-rojo-adidas-espana-authentic-26-2-estrellas_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1e07ceb214eb1a151d4fdc6b92c4289375f6d387-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1e07ceb214eb1a151d4fdc6b92c4289375f6d387-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4410_camiseta-roja-adidas-espana-authentic-26-2-estrellas_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4410_camiseta-adidas-espana-authentic-26-2-estrellas-color-rojo_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4410_camiseta-adidas-espana-authentic-26-2-estrellas-roja_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0363a4c2cf2d777acd75aec82d00e530b0f968c8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/74ffe1d551b95d1839580c6b27804b99d82c7cc6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc538eb67dd96c2d4bbd668b09a7b2acccb1d2e1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4410_camiseta-color-rojo-adidas-espana-authentic-26-2-estrellas_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4410_camiseta-roja-adidas-espana-authentic-26-2-estrellas_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4410_camiseta-adidas-espana-authentic-26-2-estrellas-color-rojo_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4410_camiseta-adidas-espana-authentic-26-2-estrellas-roja_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1e07ceb214eb1a151d4fdc6b92c4289375f6d387-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0363a4c2cf2d777acd75aec82d00e530b0f968c8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/74ffe1d551b95d1839580c6b27804b99d82c7cc6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc538eb67dd96c2d4bbd668b09a7b2acccb1d2e1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

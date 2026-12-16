@@ -41,18 +41,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4419-22C_camiseta-color-rojo-adidas-espana-cubarsi-nino-26-2-estrellas_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4419-22C_camiseta-color-rojo-adidas-espana-cubarsi-nino-26-2-estrellas_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8b334640c85e2fc4b5729fa9c952532d9cfcbfc7-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8b334640c85e2fc4b5729fa9c952532d9cfcbfc7-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4419-22C_camiseta-roja-adidas-espana-cubarsi-nino-26-2-estrellas_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4419-22C_camiseta-adidas-espana-cubarsi-nino-26-2-estrellas-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4419-22C_camiseta-adidas-espana-cubarsi-nino-26-2-estrellas-roja_4_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/364ec2ff3ef2ed591729209b5c017c28ab17f8cc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/978444c69e7a56beea8560809332a9ff7938b090-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ab0c61e1883a7c65aa5eb42594a14cd2ce944fc-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4419-22C_camiseta-color-rojo-adidas-espana-cubarsi-nino-26-2-estrellas_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4419-22C_camiseta-roja-adidas-espana-cubarsi-nino-26-2-estrellas_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4419-22C_camiseta-adidas-espana-cubarsi-nino-26-2-estrellas-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4419-22C_camiseta-adidas-espana-cubarsi-nino-26-2-estrellas-roja_4_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8b334640c85e2fc4b5729fa9c952532d9cfcbfc7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/364ec2ff3ef2ed591729209b5c017c28ab17f8cc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/978444c69e7a56beea8560809332a9ff7938b090-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ab0c61e1883a7c65aa5eb42594a14cd2ce944fc-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

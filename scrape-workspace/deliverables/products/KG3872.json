@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG3872_botellin-agua-color-verde-adidas-real-madrid_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG3872_botellin-agua-color-verde-adidas-real-madrid_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1da687728bea88850ae13231ca34515869594ec6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1da687728bea88850ae13231ca34515869594ec6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG3872_botellin-agua-verde-adidas-real-madrid_2_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG3872_botellin-agua-adidas-real-madrid-color-verde_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4d53d6c403c03de454b02c2ff421b52e0b73d4e8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b7270bf775f9b0f5bb014ab05a9d658803026c3-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG3872_botellin-agua-color-verde-adidas-real-madrid_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG3872_botellin-agua-verde-adidas-real-madrid_2_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG3872_botellin-agua-adidas-real-madrid-color-verde_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1da687728bea88850ae13231ca34515869594ec6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4d53d6c403c03de454b02c2ff421b52e0b73d4e8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b7270bf775f9b0f5bb014ab05a9d658803026c3-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

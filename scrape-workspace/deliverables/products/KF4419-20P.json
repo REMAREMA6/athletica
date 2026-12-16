@@ -41,18 +41,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4419-20P_camiseta-color-rojo-adidas-espana-pedri-nino-26-2-estrellas_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4419-20P_camiseta-color-rojo-adidas-espana-pedri-nino-26-2-estrellas_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/679db2e035fab2f834fa229a21554008edc4cfd2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/679db2e035fab2f834fa229a21554008edc4cfd2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4419-20P_camiseta-roja-adidas-espana-pedri-nino-26-2-estrellas_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4419-20P_camiseta-adidas-espana-pedri-nino-26-2-estrellas-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4419-20P_camiseta-adidas-espana-pedri-nino-26-2-estrellas-roja_4_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/30760fd8348bc55c9b5402c76b25639c9f31ccaa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b8e834a23bb0748d2471fd85a33d87a997e29d1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/485d423234efbcccac38bb67f1e7fa970ddb28cd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4419-20P_camiseta-color-rojo-adidas-espana-pedri-nino-26-2-estrellas_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4419-20P_camiseta-roja-adidas-espana-pedri-nino-26-2-estrellas_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4419-20P_camiseta-adidas-espana-pedri-nino-26-2-estrellas-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4419-20P_camiseta-adidas-espana-pedri-nino-26-2-estrellas-roja_4_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/679db2e035fab2f834fa229a21554008edc4cfd2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/30760fd8348bc55c9b5402c76b25639c9f31ccaa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b8e834a23bb0748d2471fd85a33d87a997e29d1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/485d423234efbcccac38bb67f1e7fa970ddb28cd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

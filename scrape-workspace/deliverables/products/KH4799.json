@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH4799_chandal-color-rojo-y-negro-adidas-manchester-united-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH4799_chandal-color-rojo-y-negro-adidas-manchester-united-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0310ed91dcc4ddeac1ede9265355a879fb0ff6a0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0310ed91dcc4ddeac1ede9265355a879fb0ff6a0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH4799_chandal-rojo--negro-adidas-manchester-united-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH4799_chandal-adidas-manchester-united-nino-color-rojo-y-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH4799_chandal-adidas-manchester-united-nino-rojo--negro_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH4799_chandal-color-rojo-y-negro-adidas-manchester-united-nino_5_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e55311a1c6c0f60c21d1e3ab4dcd828f081a3e6f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c3f56684b731fbe86e5110dab0af8c553332921-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/46431bea4d19a8034c28c5275ab955a7b454594f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8c9d6b9896ca76f143ee59d45c2977c73469cbc-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH4799_chandal-color-rojo-y-negro-adidas-manchester-united-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH4799_chandal-rojo--negro-adidas-manchester-united-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH4799_chandal-adidas-manchester-united-nino-color-rojo-y-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH4799_chandal-adidas-manchester-united-nino-rojo--negro_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH4799_chandal-color-rojo-y-negro-adidas-manchester-united-nino_5_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0310ed91dcc4ddeac1ede9265355a879fb0ff6a0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e55311a1c6c0f60c21d1e3ab4dcd828f081a3e6f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c3f56684b731fbe86e5110dab0af8c553332921-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/46431bea4d19a8034c28c5275ab955a7b454594f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8c9d6b9896ca76f143ee59d45c2977c73469cbc-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

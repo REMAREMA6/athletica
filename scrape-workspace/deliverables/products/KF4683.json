@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4683_camiseta-color-blanco-y-rojo-adidas-croacia-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4683_camiseta-color-blanco-y-rojo-adidas-croacia-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a3d1133156e787a6eaa35971ea9f7a9101260a8a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a3d1133156e787a6eaa35971ea9f7a9101260a8a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4683_camiseta-blanca--roja-adidas-croacia-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4683_camiseta-adidas-croacia-26-color-blanco-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4683_camiseta-adidas-croacia-26-blanca--roja_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/629f66305fb07127ab505e0a60976e68be5013a4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/de18463780eb5dfbef1292356126a3466454cb21-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1a5c5937c9c360b1455dfbb06fd72e4488f5c646-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4683_camiseta-color-blanco-y-rojo-adidas-croacia-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4683_camiseta-blanca--roja-adidas-croacia-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4683_camiseta-adidas-croacia-26-color-blanco-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/F/KF4683_camiseta-adidas-croacia-26-blanca--roja_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a3d1133156e787a6eaa35971ea9f7a9101260a8a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/629f66305fb07127ab505e0a60976e68be5013a4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/de18463780eb5dfbef1292356126a3466454cb21-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1a5c5937c9c360b1455dfbb06fd72e4488f5c646-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

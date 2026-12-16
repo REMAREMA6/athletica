@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH1560_mochila-color-blanco-adidas-lamine-yamal-classic-tape_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH1560_mochila-color-blanco-adidas-lamine-yamal-classic-tape_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/db6f23b713eee02454b15053e6008e07b509839f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/db6f23b713eee02454b15053e6008e07b509839f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH1560_mochila-blanca-adidas-lamine-yamal-classic-tape_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH1560_mochila-adidas-lamine-yamal-classic-tape-color-blanco_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH1560_mochila-adidas-lamine-yamal-classic-tape-blanca_4_detalle-bolsillo-exterior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH1560_mochila-color-blanco-adidas-lamine-yamal-classic-tape_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce39e2b1dac5669004903a7d3ce918a6e4f22aa4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32ebbf5e6618a244c4f9af622eb2de44a0a48132-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d049cc12b56d7721d454ee49b82da1019313ad5a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c6cf3a8ae23b8af10a4abe8199b7779325e48b77-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH1560_mochila-color-blanco-adidas-lamine-yamal-classic-tape_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH1560_mochila-blanca-adidas-lamine-yamal-classic-tape_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH1560_mochila-adidas-lamine-yamal-classic-tape-color-blanco_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH1560_mochila-adidas-lamine-yamal-classic-tape-blanca_4_detalle-bolsillo-exterior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH1560_mochila-color-blanco-adidas-lamine-yamal-classic-tape_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db6f23b713eee02454b15053e6008e07b509839f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce39e2b1dac5669004903a7d3ce918a6e4f22aa4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32ebbf5e6618a244c4f9af622eb2de44a0a48132-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d049cc12b56d7721d454ee49b82da1019313ad5a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c6cf3a8ae23b8af10a4abe8199b7779325e48b77-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

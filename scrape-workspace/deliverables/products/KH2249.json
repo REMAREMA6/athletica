@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH2249_camiseta-color-rojo-adidas-roma-originals-2-0_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH2249_camiseta-color-rojo-adidas-roma-originals-2-0_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6389594dc5106a0c037beb25f823fe09f632ce86-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6389594dc5106a0c037beb25f823fe09f632ce86-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH2249_camiseta-roja-adidas-roma-originals-2-0_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH2249_camiseta-adidas-roma-originals-2-0-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH2249_camiseta-adidas-roma-originals-2-0-roja_4_detalle-hombro-derecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6c9a82640dc9ae9bc6e109ac82c7cf76ee16ad84-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a761f5c4db25024881786d87c8b5dfcf8f246268-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ceb27cbc9acd529324f89ebc103086c5fc503a9-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH2249_camiseta-color-rojo-adidas-roma-originals-2-0_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH2249_camiseta-roja-adidas-roma-originals-2-0_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH2249_camiseta-adidas-roma-originals-2-0-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/H/KH2249_camiseta-adidas-roma-originals-2-0-roja_4_detalle-hombro-derecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6389594dc5106a0c037beb25f823fe09f632ce86-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6c9a82640dc9ae9bc6e109ac82c7cf76ee16ad84-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a761f5c4db25024881786d87c8b5dfcf8f246268-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ceb27cbc9acd529324f89ebc103086c5fc503a9-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

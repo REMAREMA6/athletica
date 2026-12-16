@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG8542_camiseta-color-rojo-adidas-chile-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG8542_camiseta-color-rojo-adidas-chile-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9b9abdab09ef14180be0f646f3d9e50682024401-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9b9abdab09ef14180be0f646f3d9e50682024401-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG8542_camiseta-adidas-chile-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG8542_camiseta-adidas-chile-26-roja_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG8542_camiseta-roja-adidas-chile-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/56b496bb24d9ca6af9c50275d27e919c7a8dcf8a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/89d1cb5816e73f98e0147508fc62218c99eae456-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4013ae287f0efd090e0c28f7196fe405541a5db3-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG8542_camiseta-color-rojo-adidas-chile-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG8542_camiseta-adidas-chile-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG8542_camiseta-adidas-chile-26-roja_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG8542_camiseta-roja-adidas-chile-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9b9abdab09ef14180be0f646f3d9e50682024401-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/56b496bb24d9ca6af9c50275d27e919c7a8dcf8a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/89d1cb5816e73f98e0147508fc62218c99eae456-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4013ae287f0efd090e0c28f7196fe405541a5db3-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

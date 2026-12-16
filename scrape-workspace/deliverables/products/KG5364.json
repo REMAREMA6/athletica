@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG5364_chandal-color-blanco-adidas-real-madrid-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG5364_chandal-color-blanco-adidas-real-madrid-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/447b3262f4ebe7edaea002380910388df777c017-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/447b3262f4ebe7edaea002380910388df777c017-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG5364_chandal-blanco-adidas-real-madrid-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG5364_chandal-adidas-real-madrid-nino-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG5364_chandal-adidas-real-madrid-nino-blanco_4_detalle-manga-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG5364_chandal-color-blanco-adidas-real-madrid-nino_5_general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2877fe3d12467cdc9e349b12039871b43cdaffae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f59f56d65362c51cddcb1b80793d95f955e69035-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ce0c362d1f38a5b3643cfe2d75162cca37ab750-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba06fcc89c86169048cbfbe28a0ea091cdfb6542-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG5364_chandal-color-blanco-adidas-real-madrid-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG5364_chandal-blanco-adidas-real-madrid-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG5364_chandal-adidas-real-madrid-nino-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG5364_chandal-adidas-real-madrid-nino-blanco_4_detalle-manga-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/G/KG5364_chandal-color-blanco-adidas-real-madrid-nino_5_general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/447b3262f4ebe7edaea002380910388df777c017-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2877fe3d12467cdc9e349b12039871b43cdaffae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f59f56d65362c51cddcb1b80793d95f955e69035-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ce0c362d1f38a5b3643cfe2d75162cca37ab750-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba06fcc89c86169048cbfbe28a0ea091cdfb6542-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

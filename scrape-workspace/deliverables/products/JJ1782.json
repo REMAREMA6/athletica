@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1782_pantalon-corto-color-azul-adidas-arsenal-mujer-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1782_pantalon-corto-color-azul-adidas-arsenal-mujer-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/509b8d32520127d0ee7505fbf75a325586012d62-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/509b8d32520127d0ee7505fbf75a325586012d62-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1782_short-azul-marino-adidas-arsenal-mujer-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1782_pantalon-corto-adidas-arsenal-mujer-entrenamiento-color-azul_3_detalle-lateral-y-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1782_short-adidas-arsenal-mujer-entrenamiento-azul-marino_4_detalle-lateral-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b097dd23b97c0373febffba1b4c93604192b3f87-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8cb1221dc2b262a382caed5624f92827a800c994-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9bfd816f0631641fe9d623f5bed34456fe3e931e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1782_pantalon-corto-color-azul-adidas-arsenal-mujer-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1782_short-azul-marino-adidas-arsenal-mujer-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1782_pantalon-corto-adidas-arsenal-mujer-entrenamiento-color-azul_3_detalle-lateral-y-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1782_short-adidas-arsenal-mujer-entrenamiento-azul-marino_4_detalle-lateral-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/509b8d32520127d0ee7505fbf75a325586012d62-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b097dd23b97c0373febffba1b4c93604192b3f87-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8cb1221dc2b262a382caed5624f92827a800c994-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9bfd816f0631641fe9d623f5bed34456fe3e931e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

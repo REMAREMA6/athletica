@@ -40,26 +40,26 @@
   "traction": "FG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH7687_botas-de-futbol-color-negro-adidas-f50-pro-fg_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH7687_botas-de-futbol-color-negro-adidas-f50-pro-fg_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/870a27f84f4df3e19f985b7054d6a50dabffd966-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/870a27f84f4df3e19f985b7054d6a50dabffd966-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH7687_botas-de-futbol-con-tacos-negras-adidas-f50-pro-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH7687_botas-futbol-adidas-f50-pro-fg-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH7687_botas-de-futbol-tacos-adidas-f50-pro-fg-negras_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH7687_zapatillas-futbol-color-negro-adidas-f50-pro-fg_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH7687_botas-de-futbol-negras-adidas-f50-pro-fg_6_detalle-lateral-y-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH7687_botas-de-futbol-con-tacos-adidas-f50-pro-fg-color-negro_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH7687_botas-futbol-adidas-f50-pro-fg-negras_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4af604c8b3d63fd9c0d3e11ff501722c19199431-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0cbd6f4433a7abde7156108e335d3904d6df6eba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1bae056c01122d52c979a7c6889bf558b4c55d4d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b507dde30e4a9a1d4e31786414eff1354e8330a6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/40a354818d09a24a7ef1363c9fd8f8f5a0ff5447-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2cba3bf79cc072159cd3d6ca99730c2d786b0e01-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/62061936f9d5bb24c49f2cc67ec38e0dc8fa59c7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH7687_botas-de-futbol-color-negro-adidas-f50-pro-fg_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH7687_botas-de-futbol-con-tacos-negras-adidas-f50-pro-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH7687_botas-futbol-adidas-f50-pro-fg-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH7687_botas-de-futbol-tacos-adidas-f50-pro-fg-negras_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH7687_zapatillas-futbol-color-negro-adidas-f50-pro-fg_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH7687_botas-de-futbol-negras-adidas-f50-pro-fg_6_detalle-lateral-y-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH7687_botas-de-futbol-con-tacos-adidas-f50-pro-fg-color-negro_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH7687_botas-futbol-adidas-f50-pro-fg-negras_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/870a27f84f4df3e19f985b7054d6a50dabffd966-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4af604c8b3d63fd9c0d3e11ff501722c19199431-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0cbd6f4433a7abde7156108e335d3904d6df6eba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1bae056c01122d52c979a7c6889bf558b4c55d4d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b507dde30e4a9a1d4e31786414eff1354e8330a6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/40a354818d09a24a7ef1363c9fd8f8f5a0ff5447-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2cba3bf79cc072159cd3d6ca99730c2d786b0e01-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/62061936f9d5bb24c49f2cc67ec38e0dc8fa59c7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

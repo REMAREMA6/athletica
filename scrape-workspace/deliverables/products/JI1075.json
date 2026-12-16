@@ -40,26 +40,26 @@
   "traction": "FG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI1075_botas-de-futbol-color-blanco-y-verde-adidas-predator-elite-ll-fg_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI1075_botas-de-futbol-color-blanco-y-verde-adidas-predator-elite-ll-fg_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c64e41d8e74298b4d351e052633deaf9a2b342a4-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c64e41d8e74298b4d351e052633deaf9a2b342a4-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI1075_botas-de-futbol-con-tacos-blancas--verde-claro-adidas-predator-elite-ll-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI1075_botas-futbol-adidas-predator-elite-ll-fg-color-blanco-y-verde_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI1075_botas-de-futbol-tacos-adidas-predator-elite-ll-fg-blancas--verde-claro_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI1075_zapatillas-futbol-color-blanco-y-verde-adidas-predator-elite-ll-fg_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI1075_botas-de-futbol-blancas--verde-claro-adidas-predator-elite-ll-fg_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI1075_botas-de-futbol-con-tacos-adidas-predator-elite-ll-fg-color-blanco-y-verde_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI1075_botas-futbol-adidas-predator-elite-ll-fg-blancas--verde-claro_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/31e7d988e325e9ae1500028e65d18d9bbd50836e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2b04ce61158bb48f9e1029f294094e3d39456c6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf28a224ef776113e48f384d7707de264a209d8a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61bf34b16949479bf4bc5a03a9719be99a8d45c4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/85651fd33d4c77b0024214e36326831ef8b33647-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6682584483d30ee53d10ce425f325222a8f2e73b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9a441b485b17147400155194165f57f7a0ce796f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI1075_botas-de-futbol-color-blanco-y-verde-adidas-predator-elite-ll-fg_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI1075_botas-de-futbol-con-tacos-blancas--verde-claro-adidas-predator-elite-ll-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI1075_botas-futbol-adidas-predator-elite-ll-fg-color-blanco-y-verde_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI1075_botas-de-futbol-tacos-adidas-predator-elite-ll-fg-blancas--verde-claro_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI1075_zapatillas-futbol-color-blanco-y-verde-adidas-predator-elite-ll-fg_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI1075_botas-de-futbol-blancas--verde-claro-adidas-predator-elite-ll-fg_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI1075_botas-de-futbol-con-tacos-adidas-predator-elite-ll-fg-color-blanco-y-verde_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI1075_botas-futbol-adidas-predator-elite-ll-fg-blancas--verde-claro_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c64e41d8e74298b4d351e052633deaf9a2b342a4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/31e7d988e325e9ae1500028e65d18d9bbd50836e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2b04ce61158bb48f9e1029f294094e3d39456c6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf28a224ef776113e48f384d7707de264a209d8a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61bf34b16949479bf4bc5a03a9719be99a8d45c4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/85651fd33d4c77b0024214e36326831ef8b33647-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6682584483d30ee53d10ce425f325222a8f2e73b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9a441b485b17147400155194165f57f7a0ce796f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

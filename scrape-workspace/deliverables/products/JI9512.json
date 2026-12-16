@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9512_pantalon-corto-color-azul-adidas-2a-arsenal-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9512_pantalon-corto-color-azul-adidas-2a-arsenal-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/981394b2107994121921d13258c7c6b1b59ab743-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/981394b2107994121921d13258c7c6b1b59ab743-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9512_short-azul-marino-adidas-2a-arsenal-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9512_pantalon-corto-adidas-2a-arsenal-25-26-color-azul_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9512_short-adidas-2a-arsenal-25-26-azul-marino_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9512_pantalon-corto-color-azul-adidas-2a-arsenal-25-26_5_detalle-uso.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9050ad3e398982c03ac637c71df4909cc8126ce9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9077d315962a0ed88794ada7d4566e9e07fc739a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f4a924bb41b91c48017e6c901d07a58036c019a0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac65ccb78dae4842b430199ca4eb33f27f2f0ecd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9512_pantalon-corto-color-azul-adidas-2a-arsenal-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9512_short-azul-marino-adidas-2a-arsenal-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9512_pantalon-corto-adidas-2a-arsenal-25-26-color-azul_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9512_short-adidas-2a-arsenal-25-26-azul-marino_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9512_pantalon-corto-color-azul-adidas-2a-arsenal-25-26_5_detalle-uso.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/981394b2107994121921d13258c7c6b1b59ab743-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9050ad3e398982c03ac637c71df4909cc8126ce9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9077d315962a0ed88794ada7d4566e9e07fc739a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f4a924bb41b91c48017e6c901d07a58036c019a0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac65ccb78dae4842b430199ca4eb33f27f2f0ecd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

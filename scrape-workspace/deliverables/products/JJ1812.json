@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1812_pantalon-corto-color-azul-adidas-arsenal-nino-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1812_pantalon-corto-color-azul-adidas-arsenal-nino-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6b8ecbf847bd29746184a54c1a30ee563bc8e8db-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6b8ecbf847bd29746184a54c1a30ee563bc8e8db-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1812_short-azul-marino-adidas-arsenal-nino-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1812_pantalon-corto-adidas-arsenal-nino-entrenamiento-color-azul_3_detalle-lateral-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1812_short-adidas-arsenal-nino-entrenamiento-azul-marino_4_detalle-lateral-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d98ece8fd39fed8af6cbaecd8bda2397937994f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8814a005903bfa7b2c22ab1dcc5d5af13d8e5d35-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d51670d0925a5a798571eb389d0924d39bea76bd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1812_pantalon-corto-color-azul-adidas-arsenal-nino-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1812_short-azul-marino-adidas-arsenal-nino-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1812_pantalon-corto-adidas-arsenal-nino-entrenamiento-color-azul_3_detalle-lateral-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1812_short-adidas-arsenal-nino-entrenamiento-azul-marino_4_detalle-lateral-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b8ecbf847bd29746184a54c1a30ee563bc8e8db-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d98ece8fd39fed8af6cbaecd8bda2397937994f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8814a005903bfa7b2c22ab1dcc5d5af13d8e5d35-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d51670d0925a5a798571eb389d0924d39bea76bd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

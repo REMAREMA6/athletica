@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1788_camiseta-color-azul-adidas-arsenal-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1788_camiseta-color-azul-adidas-arsenal-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0a2ec7b64a63396b45f487b3b98a0342907586d2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0a2ec7b64a63396b45f487b3b98a0342907586d2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1788_camiseta-trullo-adidas-arsenal-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1788_camiseta-adidas-arsenal-entrenamiento-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1788_camiseta-adidas-arsenal-entrenamiento-trullo_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/461a17862d35a13ded362964129e5d97d78ced1c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d29d06d27dd39578b3b6d2177f194c966fb8925-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f611338df95e6cb64ba2ae0f0bfb09c947933432-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1788_camiseta-color-azul-adidas-arsenal-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1788_camiseta-trullo-adidas-arsenal-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1788_camiseta-adidas-arsenal-entrenamiento-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1788_camiseta-adidas-arsenal-entrenamiento-trullo_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a2ec7b64a63396b45f487b3b98a0342907586d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/461a17862d35a13ded362964129e5d97d78ced1c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d29d06d27dd39578b3b6d2177f194c966fb8925-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f611338df95e6cb64ba2ae0f0bfb09c947933432-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

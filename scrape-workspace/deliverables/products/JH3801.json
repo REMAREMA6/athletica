@@ -34,20 +34,20 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH3801_guantes-de-portero-color-rojo-adidas-predator-match_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH3801_guantes-de-portero-color-rojo-adidas-predator-match_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/68fd3bf3a9b9c9ce6faecd42aedc993681495bf3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/68fd3bf3a9b9c9ce6faecd42aedc993681495bf3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH3801_guantes-portero-rojos-adidas-predator-match_2_detalle-agarre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH3801_guantes-de-arquero-adidas-predator-match-color-rojo_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH3801_guantes-de-futbol-adidas-predator-match-rojos_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH3801_guantes-guardameta-color-rojo-adidas-predator-match_5_detalle-uso.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9430206f54a56abe701d3ce4c19216b776d35fe7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/43bc8849fcf5b67ebb53c97b0a1f06640258ead8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c092c6f5343d54e904496c85cab03fbe60931f3e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/de93ef9400af90aa4183194946dce771ed533012-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH3801_guantes-de-portero-color-rojo-adidas-predator-match_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH3801_guantes-portero-rojos-adidas-predator-match_2_detalle-agarre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH3801_guantes-de-arquero-adidas-predator-match-color-rojo_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH3801_guantes-de-futbol-adidas-predator-match-rojos_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH3801_guantes-guardameta-color-rojo-adidas-predator-match_5_detalle-uso.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/68fd3bf3a9b9c9ce6faecd42aedc993681495bf3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9430206f54a56abe701d3ce4c19216b776d35fe7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/43bc8849fcf5b67ebb53c97b0a1f06640258ead8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c092c6f5343d54e904496c85cab03fbe60931f3e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/de93ef9400af90aa4183194946dce771ed533012-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

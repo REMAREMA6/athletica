@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9529_conjunto-color-rojo-y-blanco-adidas-arsenal-nino-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9529_conjunto-color-rojo-y-blanco-adidas-arsenal-nino-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/34f07cf471923054ed13f526addf343b80b65b56-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/34f07cf471923054ed13f526addf343b80b65b56-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9529_equipacion-blanco--rojo-adidas-arsenal-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9529_uniforme-adidas-arsenal-nino-25-26-color-rojo-y-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9529_kit-adidas-arsenal-nino-25-26-blanco--rojo_4_detalle-pantalon-y-medias.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cbe7125459807fae96a5a0cb13b619dd0575cb9f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6eebe1023e672a18bbe9808013970e7da2f6164e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a78709746c88d0d42324acd030104910c5f06816-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9529_conjunto-color-rojo-y-blanco-adidas-arsenal-nino-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9529_equipacion-blanco--rojo-adidas-arsenal-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9529_uniforme-adidas-arsenal-nino-25-26-color-rojo-y-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9529_kit-adidas-arsenal-nino-25-26-blanco--rojo_4_detalle-pantalon-y-medias.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34f07cf471923054ed13f526addf343b80b65b56-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cbe7125459807fae96a5a0cb13b619dd0575cb9f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6eebe1023e672a18bbe9808013970e7da2f6164e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a78709746c88d0d42324acd030104910c5f06816-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

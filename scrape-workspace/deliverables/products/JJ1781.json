@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1781_pantalon-corto-color-azul-adidas-arsenal-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1781_pantalon-corto-color-azul-adidas-arsenal-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2bc005d9abbe2146b851d6836c890eb516a4985c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2bc005d9abbe2146b851d6836c890eb516a4985c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1781_short-azul-marino-adidas-arsenal-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1781_pantalon-corto-adidas-arsenal-entrenamiento-color-azul_3_detalle-lateral-y-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1781_short-adidas-arsenal-entrenamiento-azul-marino_4_detalle-logotipo-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b3a26ba34ea13d9f39cfb262cc46bd328c33f566-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a6f7b5ca3d9ad22832969752acba483497563868-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2d6b833f426016fe9209dfbda9bfd1c1f65c7b8b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1781_pantalon-corto-color-azul-adidas-arsenal-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1781_short-azul-marino-adidas-arsenal-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1781_pantalon-corto-adidas-arsenal-entrenamiento-color-azul_3_detalle-lateral-y-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1781_short-adidas-arsenal-entrenamiento-azul-marino_4_detalle-logotipo-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2bc005d9abbe2146b851d6836c890eb516a4985c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b3a26ba34ea13d9f39cfb262cc46bd328c33f566-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a6f7b5ca3d9ad22832969752acba483497563868-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2d6b833f426016fe9209dfbda9bfd1c1f65c7b8b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

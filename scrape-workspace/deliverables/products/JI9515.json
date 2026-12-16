@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9515_pantalon-corto-color-blanco-adidas-arsenal-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9515_pantalon-corto-color-blanco-adidas-arsenal-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6e4db73a8d88748529d091a0945e8723b45ca0aa-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6e4db73a8d88748529d091a0945e8723b45ca0aa-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9515_short-blanco-adidas-arsenal-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9515_pantalon-corto-adidas-arsenal-25-26-color-blanco_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9515_short-adidas-arsenal-25-26-blanco_4_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/38383b15fcd2bf5b9d19e71cf05c910202c96f80-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d26aef6fdb1051c7255a76614d61c0ef4505c92c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/76df41e9b256c520e8415451153a6e13d9a64dc5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9515_pantalon-corto-color-blanco-adidas-arsenal-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9515_short-blanco-adidas-arsenal-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9515_pantalon-corto-adidas-arsenal-25-26-color-blanco_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9515_short-adidas-arsenal-25-26-blanco_4_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e4db73a8d88748529d091a0945e8723b45ca0aa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/38383b15fcd2bf5b9d19e71cf05c910202c96f80-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d26aef6fdb1051c7255a76614d61c0ef4505c92c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/76df41e9b256c520e8415451153a6e13d9a64dc5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

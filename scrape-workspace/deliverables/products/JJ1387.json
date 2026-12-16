@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1387_camiseta-color-rojo-adidas-bayern-munich-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1387_camiseta-color-rojo-adidas-bayern-munich-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e0bdc97995a698b48908df375b9a9925ee32ed1e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e0bdc97995a698b48908df375b9a9925ee32ed1e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1387_camiseta-roja-adidas-bayern-munich-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1387_camiseta-adidas-bayern-munich-pre-match-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1387_camiseta-adidas-bayern-munich-pre-match-negra_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13f176e7c86a1f50810e9848acb9974066d05ba7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2789e618219bdf136de9bf3fb7e552b09e95cfa5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e18a7573801baffd68748f7d7d9ac2d99dd9581a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1387_camiseta-color-rojo-adidas-bayern-munich-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1387_camiseta-roja-adidas-bayern-munich-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1387_camiseta-adidas-bayern-munich-pre-match-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1387_camiseta-adidas-bayern-munich-pre-match-negra_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e0bdc97995a698b48908df375b9a9925ee32ed1e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13f176e7c86a1f50810e9848acb9974066d05ba7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2789e618219bdf136de9bf3fb7e552b09e95cfa5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e18a7573801baffd68748f7d7d9ac2d99dd9581a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

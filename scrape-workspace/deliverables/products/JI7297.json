@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7297_camiseta-color-azul-adidas-3a-orlando-pirates-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7297_camiseta-color-azul-adidas-3a-orlando-pirates-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fe4496e40f9c32bcd18a0f4b8a75fa54e4961da0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fe4496e40f9c32bcd18a0f4b8a75fa54e4961da0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7297_camiseta-azul-claro-adidas-3a-orlando-pirates-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7297_camiseta-adidas-3a-orlando-pirates-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7297_camiseta-adidas-3a-orlando-pirates-25-26-azul-claro_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ebd1f4ea81f66339244ebc3c8b8cbd5625877da8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc388ce65a881c678c794228089c8acfb3d306be-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/96d074a15c3727becb0287a0f669e5e2805fa7fc-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7297_camiseta-color-azul-adidas-3a-orlando-pirates-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7297_camiseta-azul-claro-adidas-3a-orlando-pirates-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7297_camiseta-adidas-3a-orlando-pirates-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7297_camiseta-adidas-3a-orlando-pirates-25-26-azul-claro_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fe4496e40f9c32bcd18a0f4b8a75fa54e4961da0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ebd1f4ea81f66339244ebc3c8b8cbd5625877da8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc388ce65a881c678c794228089c8acfb3d306be-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/96d074a15c3727becb0287a0f669e5e2805fa7fc-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

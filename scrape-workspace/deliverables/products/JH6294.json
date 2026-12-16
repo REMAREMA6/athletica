@@ -40,26 +40,26 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH6294_zapatillas-futbol-sala-color-blanco-adidas-top-sala-competition-2_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH6294_zapatillas-futbol-sala-color-blanco-adidas-top-sala-competition-2_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9b39a5e6655421705867577e575dbd5561b14ede-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9b39a5e6655421705867577e575dbd5561b14ede-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH6294_zapatillas-de-futbol-sala-blancas-adidas-top-sala-competition-2_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH6294_botas-futbol-sala-adidas-top-sala-competition-2-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH6294_bambas-futbol-sala-adidas-top-sala-competition-2-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH6294_tenis-futbol-sala-color-blanco-adidas-top-sala-competition-2_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH6294_zapatillas-futbol-sala-blancas-adidas-top-sala-competition-2_6_detalle-lateral-y-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH6294_zapatillas-de-futbol-sala-adidas-top-sala-competition-2-color-blanco_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH6294_botas-futbol-sala-adidas-top-sala-competition-2-blancas_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/36e4ef9e8700045a96fbbd39e40c8382265c8122-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/415f737136cdcac45648a70f07c07891a72461e7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/543483c5255f399d6f5a4bfdee830421f0c18552-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ed080d40703e9cd29348899c1109dd7df9697644-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/27cc5022c0d8f9342ed23ee88f898dd28ad71ea6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a2c1469f05385e388208162d8b5056ff3e4555ad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b565caecff1387eca169f0bdfae691098e303a25-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH6294_zapatillas-futbol-sala-color-blanco-adidas-top-sala-competition-2_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH6294_zapatillas-de-futbol-sala-blancas-adidas-top-sala-competition-2_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH6294_botas-futbol-sala-adidas-top-sala-competition-2-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH6294_bambas-futbol-sala-adidas-top-sala-competition-2-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH6294_tenis-futbol-sala-color-blanco-adidas-top-sala-competition-2_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH6294_zapatillas-futbol-sala-blancas-adidas-top-sala-competition-2_6_detalle-lateral-y-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH6294_zapatillas-de-futbol-sala-adidas-top-sala-competition-2-color-blanco_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH6294_botas-futbol-sala-adidas-top-sala-competition-2-blancas_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9b39a5e6655421705867577e575dbd5561b14ede-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/36e4ef9e8700045a96fbbd39e40c8382265c8122-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/415f737136cdcac45648a70f07c07891a72461e7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/543483c5255f399d6f5a4bfdee830421f0c18552-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ed080d40703e9cd29348899c1109dd7df9697644-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/27cc5022c0d8f9342ed23ee88f898dd28ad71ea6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a2c1469f05385e388208162d8b5056ff3e4555ad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b565caecff1387eca169f0bdfae691098e303a25-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

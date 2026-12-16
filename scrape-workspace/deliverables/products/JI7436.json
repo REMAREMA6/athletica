@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7436_medias-color-negro-adidas-manchester-united-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7436_medias-color-negro-adidas-manchester-united-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7559754a6ec1b48ad2af33e7ed082b56aeecaeb1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7559754a6ec1b48ad2af33e7ed082b56aeecaeb1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7436_medias-adidas-manchester-united-25-26-color-negro_3_detalle-talon.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7436_medias-negras-adidas-manchester-united-25-26_2_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6ac9a1d4f04d4a90781aae3a96b4911532a03d4c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b8d02c6d19993df85f9a1a00070906d068a51348-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7436_medias-color-negro-adidas-manchester-united-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7436_medias-adidas-manchester-united-25-26-color-negro_3_detalle-talon.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7436_medias-negras-adidas-manchester-united-25-26_2_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7559754a6ec1b48ad2af33e7ed082b56aeecaeb1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6ac9a1d4f04d4a90781aae3a96b4911532a03d4c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b8d02c6d19993df85f9a1a00070906d068a51348-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

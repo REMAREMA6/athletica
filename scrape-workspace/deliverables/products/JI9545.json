@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9545_camiseta-color-blanco-adidas-3a-arsenal-mujer-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9545_camiseta-color-blanco-adidas-3a-arsenal-mujer-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9a55db8445e9ca66d196ff51a6e0862ed02eed30-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9a55db8445e9ca66d196ff51a6e0862ed02eed30-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9545_camiseta-blanca-adidas-3a-arsenal-mujer-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9545_camiseta-adidas-3a-arsenal-mujer-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9545_camiseta-adidas-3a-arsenal-mujer-25-26-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/551c0490f54c7ad53d7a80c015dee266e1354522-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14dda53bb968463cdfe156146acc4996ff7ad523-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b058ffcccf0a2a408df98c77c107bb0cd9b1fe5f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9545_camiseta-color-blanco-adidas-3a-arsenal-mujer-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9545_camiseta-blanca-adidas-3a-arsenal-mujer-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9545_camiseta-adidas-3a-arsenal-mujer-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9545_camiseta-adidas-3a-arsenal-mujer-25-26-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9a55db8445e9ca66d196ff51a6e0862ed02eed30-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/551c0490f54c7ad53d7a80c015dee266e1354522-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14dda53bb968463cdfe156146acc4996ff7ad523-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b058ffcccf0a2a408df98c77c107bb0cd9b1fe5f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

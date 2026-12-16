@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9546_camiseta-color-blanco-adidas-3a-arsenal-nino-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9546_camiseta-color-blanco-adidas-3a-arsenal-nino-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/818051f40e8be9525311c93ca5c705d84839ebb6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/818051f40e8be9525311c93ca5c705d84839ebb6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9546_camiseta-blanca-adidas-3a-arsenal-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9546_camiseta-adidas-3a-arsenal-nino-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9546_camiseta-adidas-3a-arsenal-nino-25-26-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f33a169a608b5149dab8be09cf97d67e04ee2cd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91a2ee615f29ccfd2dedca045db9490d9e13d239-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab97fe6b9ac42105e203494f6f0bca7e45ea12dd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9546_camiseta-color-blanco-adidas-3a-arsenal-nino-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9546_camiseta-blanca-adidas-3a-arsenal-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9546_camiseta-adidas-3a-arsenal-nino-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9546_camiseta-adidas-3a-arsenal-nino-25-26-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/818051f40e8be9525311c93ca5c705d84839ebb6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f33a169a608b5149dab8be09cf97d67e04ee2cd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91a2ee615f29ccfd2dedca045db9490d9e13d239-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab97fe6b9ac42105e203494f6f0bca7e45ea12dd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

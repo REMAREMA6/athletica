@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7073_camiseta-color-blanco-y-rojo-adidas-river-plate-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7073_camiseta-color-blanco-y-rojo-adidas-river-plate-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ee86c3e672bb9baaded43e28f4cf9c5336a6b7a9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ee86c3e672bb9baaded43e28f4cf9c5336a6b7a9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7073_camiseta-blanca--roja-adidas-river-plate-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7073_camiseta-adidas-river-plate-25-26-color-blanco-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7073_camiseta-adidas-river-plate-25-26-blanca--roja_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e4652dcb91648b6c144ed516f8337bbca5561ee1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b1e1b727b0e37e52b80bcdc2eda77826dac33aa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/665c102f5744e1b4deedf4279e430e081ba393de-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7073_camiseta-color-blanco-y-rojo-adidas-river-plate-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7073_camiseta-blanca--roja-adidas-river-plate-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7073_camiseta-adidas-river-plate-25-26-color-blanco-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7073_camiseta-adidas-river-plate-25-26-blanca--roja_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee86c3e672bb9baaded43e28f4cf9c5336a6b7a9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e4652dcb91648b6c144ed516f8337bbca5561ee1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b1e1b727b0e37e52b80bcdc2eda77826dac33aa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/665c102f5744e1b4deedf4279e430e081ba393de-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

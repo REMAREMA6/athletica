@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1797_camiseta-color-azul-adidas-arsenal-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1797_camiseta-color-azul-adidas-arsenal-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d27fc96022a9769972b5a08ad1b27486894f19c7-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d27fc96022a9769972b5a08ad1b27486894f19c7-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1797_camiseta-azul-marino-adidas-arsenal-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1797_camiseta-adidas-arsenal-pre-match-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1797_camiseta-adidas-arsenal-pre-match-azul-marino_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b898fdfb5cc5f74f383d1c48ea80b9918165d3d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/415cf0894497fc410c8f65e140fbd322fd557625-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b14a62eb6a4784ebd097ad9b52cba53948dca211-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1797_camiseta-color-azul-adidas-arsenal-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1797_camiseta-azul-marino-adidas-arsenal-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1797_camiseta-adidas-arsenal-pre-match-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1797_camiseta-adidas-arsenal-pre-match-azul-marino_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d27fc96022a9769972b5a08ad1b27486894f19c7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b898fdfb5cc5f74f383d1c48ea80b9918165d3d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/415cf0894497fc410c8f65e140fbd322fd557625-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b14a62eb6a4784ebd097ad9b52cba53948dca211-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

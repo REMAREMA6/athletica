@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7430_pantalon-corto-color-blanco-adidas-manchester-united-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7430_pantalon-corto-color-blanco-adidas-manchester-united-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/bde689cb03ae7e529e4c1f791dba81624298ebf3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/bde689cb03ae7e529e4c1f791dba81624298ebf3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7430_short-blanco-adidas-manchester-united-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7430_pantalon-corto-adidas-manchester-united-25-26-color-blanco_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7430_short-adidas-manchester-united-25-26-blanco_4_detalle-lateral-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ca8b797704517e14d1148f482b0830baa9c158c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b030abf6051555e6407def7c123a81ff79a31ee-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7fbdf1dd2183f45fe0fbb35a9d347af8c0febb71-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7430_pantalon-corto-color-blanco-adidas-manchester-united-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7430_short-blanco-adidas-manchester-united-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7430_pantalon-corto-adidas-manchester-united-25-26-color-blanco_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI7430_short-adidas-manchester-united-25-26-blanco_4_detalle-lateral-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bde689cb03ae7e529e4c1f791dba81624298ebf3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ca8b797704517e14d1148f482b0830baa9c158c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b030abf6051555e6407def7c123a81ff79a31ee-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7fbdf1dd2183f45fe0fbb35a9d347af8c0febb71-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

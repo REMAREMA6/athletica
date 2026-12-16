@@ -40,26 +40,26 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI0023_zapatillas-futbol-sala-color-purpura-adidas-f50-club-in_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI0023_zapatillas-futbol-sala-color-purpura-adidas-f50-club-in_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1ba83c869ee451ccf834116fdd483863706e59a6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1ba83c869ee451ccf834116fdd483863706e59a6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI0023_zapatillas-de-futbol-sala-lilas-adidas-f50-club-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI0023_botas-futbol-sala-adidas-f50-club-in-color-purpura_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI0023_bambas-futbol-sala-adidas-f50-club-in-lilas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI0023_tenis-futbol-sala-color-purpura-adidas-f50-club-in_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI0023_zapatillas-futbol-sala-lilas-adidas-f50-club-in_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI0023_zapatillas-de-futbol-sala-adidas-f50-club-in-color-purpura_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI0023_botas-futbol-sala-adidas-f50-club-in-lilas_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f9cdf97611ba5c2bf0ca3b8d28d6a045104f021-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/01bbb0b1bc21d7a7bcad42ae9cc9ab5e69f6c0dd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fabf6ea14967550862ab297c59e1689215af2d54-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ef7ed3af52e49a7777f8bbc516064149bb42c87-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cdba6d3cd4ebf752081225f8f07b2f6e9b33b770-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d58adc3bd154331e3661728944fd66999745752d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f846213b974cf4f779e4c554627b55289e28e9ea-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI0023_zapatillas-futbol-sala-color-purpura-adidas-f50-club-in_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI0023_zapatillas-de-futbol-sala-lilas-adidas-f50-club-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI0023_botas-futbol-sala-adidas-f50-club-in-color-purpura_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI0023_bambas-futbol-sala-adidas-f50-club-in-lilas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI0023_tenis-futbol-sala-color-purpura-adidas-f50-club-in_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI0023_zapatillas-futbol-sala-lilas-adidas-f50-club-in_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI0023_zapatillas-de-futbol-sala-adidas-f50-club-in-color-purpura_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI0023_botas-futbol-sala-adidas-f50-club-in-lilas_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1ba83c869ee451ccf834116fdd483863706e59a6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f9cdf97611ba5c2bf0ca3b8d28d6a045104f021-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/01bbb0b1bc21d7a7bcad42ae9cc9ab5e69f6c0dd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fabf6ea14967550862ab297c59e1689215af2d54-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ef7ed3af52e49a7777f8bbc516064149bb42c87-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cdba6d3cd4ebf752081225f8f07b2f6e9b33b770-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d58adc3bd154331e3661728944fd66999745752d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f846213b974cf4f779e4c554627b55289e28e9ea-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

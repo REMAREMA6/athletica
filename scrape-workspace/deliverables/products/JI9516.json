@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9516_camiseta-color-rojo-y-blanco-adidas-arsenal-authentic-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9516_camiseta-color-rojo-y-blanco-adidas-arsenal-authentic-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0186ec1edd0689894341357f9ebb791091a4223a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0186ec1edd0689894341357f9ebb791091a4223a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9516_camiseta-blanca--roja-adidas-arsenal-authentic-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9516_camiseta-adidas-arsenal-authentic-25-26-color-rojo-y-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9516_camiseta-adidas-arsenal-authentic-25-26-blanca--roja_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec0bd73a173650a604bc013b1b95904c69fde360-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fea558c14ca73ed341e78dde6e7c2afb27dae035-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a80137ac837abac4cb6d374dacaf3f433b2a0a8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9516_camiseta-color-rojo-y-blanco-adidas-arsenal-authentic-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9516_camiseta-blanca--roja-adidas-arsenal-authentic-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9516_camiseta-adidas-arsenal-authentic-25-26-color-rojo-y-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/I/JI9516_camiseta-adidas-arsenal-authentic-25-26-blanca--roja_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0186ec1edd0689894341357f9ebb791091a4223a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec0bd73a173650a604bc013b1b95904c69fde360-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fea558c14ca73ed341e78dde6e7c2afb27dae035-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a80137ac837abac4cb6d374dacaf3f433b2a0a8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

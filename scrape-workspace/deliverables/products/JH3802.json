@@ -34,20 +34,20 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH3802_guantes-portero-futbol-con-proteccion-en-los-dedos-color-rojo-adidas-predator-match-fingersave_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH3802_guantes-portero-futbol-con-proteccion-en-los-dedos-color-rojo-adidas-predator-match-fingersave_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f1a2a216b91478a5b12c3ce3ed988477d0838ea0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f1a2a216b91478a5b12c3ce3ed988477d0838ea0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH3802_guantes-portero-con-proteccion-rojos-adidas-predator-match-fingersave_2_detalle-agarre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH3802_guantes-con-ferulas-adidas-predator-match-fingersave-color-rojo_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH3802_guantes-de-arquero-con-ferula-adidas-predator-match-fingersave-rojos_4_detalle-cierre-en-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH3802_guantes-con-varilla-color-rojo-adidas-predator-match-fingersave_5_detalle-uso.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/79cc1863f935671b81b58e8f0fa389ade8318cae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bfd7c4b956d2081e901fd70b9f3f1b64ebdd42ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f604a3b08c4cdb102a7528d29ea97789a439a4e5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/153d9c498cbb8b984152d02b10c0b1a54f94c761-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH3802_guantes-portero-futbol-con-proteccion-en-los-dedos-color-rojo-adidas-predator-match-fingersave_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH3802_guantes-portero-con-proteccion-rojos-adidas-predator-match-fingersave_2_detalle-agarre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH3802_guantes-con-ferulas-adidas-predator-match-fingersave-color-rojo_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH3802_guantes-de-arquero-con-ferula-adidas-predator-match-fingersave-rojos_4_detalle-cierre-en-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH3802_guantes-con-varilla-color-rojo-adidas-predator-match-fingersave_5_detalle-uso.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1a2a216b91478a5b12c3ce3ed988477d0838ea0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/79cc1863f935671b81b58e8f0fa389ade8318cae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bfd7c4b956d2081e901fd70b9f3f1b64ebdd42ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f604a3b08c4cdb102a7528d29ea97789a439a4e5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/153d9c498cbb8b984152d02b10c0b1a54f94c761-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00589FCT-A004_camiseta-color-negro-castore-2a-fc-twente-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00589FCT-A004_camiseta-color-negro-castore-2a-fc-twente-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/68f7d06885b879831d9a8ae1e00ceaec460482d5-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/68f7d06885b879831d9a8ae1e00ceaec460482d5-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00589FCT-A004_camiseta-castore-2a-fc-twente-26-27-color-negro_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00589FCT-A004_camiseta-castore-2a-fc-twente-26-27-negra_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00589FCT-A004_camiseta-color-negro-castore-2a-fc-twente-26-27_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00589FCT-A004_camiseta-negra-castore-2a-fc-twente-26-27_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a51e4c8cbad45ba842b611d7ac38c58e857a2916-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ddd6b8e576ba6d9e37bd3ef39d9472178ef87a7b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/12345ed652bc760d28cf21a4500be0700f2d4492-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca0ce5b04bfe9b883a3480a268bf180e5298d2e4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00589FCT-A004_camiseta-color-negro-castore-2a-fc-twente-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00589FCT-A004_camiseta-castore-2a-fc-twente-26-27-color-negro_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00589FCT-A004_camiseta-castore-2a-fc-twente-26-27-negra_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00589FCT-A004_camiseta-color-negro-castore-2a-fc-twente-26-27_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00589FCT-A004_camiseta-negra-castore-2a-fc-twente-26-27_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/68f7d06885b879831d9a8ae1e00ceaec460482d5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a51e4c8cbad45ba842b611d7ac38c58e857a2916-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ddd6b8e576ba6d9e37bd3ef39d9472178ef87a7b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/12345ed652bc760d28cf21a4500be0700f2d4492-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca0ce5b04bfe9b883a3480a268bf180e5298d2e4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

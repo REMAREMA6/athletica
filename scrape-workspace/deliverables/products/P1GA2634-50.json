@@ -38,22 +38,22 @@
   "traction": "FG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2634-50_botas-de-futbol-color-blanco-mizuno-morelia-neo-4-pro-fg_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2634-50_botas-de-futbol-color-blanco-mizuno-morelia-neo-4-pro-fg_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/df8fe9679e2812b0eb294aa27b7007472252fd63-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/df8fe9679e2812b0eb294aa27b7007472252fd63-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2634-50_botas-de-futbol-con-tacos-blancas-mizuno-morelia-neo-4-pro-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2634-50_botas-futbol-mizuno-morelia-neo-4-pro-fg-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2634-50_botas-de-futbol-tacos-mizuno-morelia-neo-4-pro-fg-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2634-50_zapatillas-futbol-color-blanco-mizuno-morelia-neo-4-pro-fg_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2634-50_botas-de-futbol-blancas-mizuno-morelia-neo-4-pro-fg_6_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dbd6d1961ea660e56948fbccbdf231cbfc5db740-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f243b28ce27c8a28792027d47210a56d8d3eebe4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/78c5a2cb2e0c266a117951b90639d54635c7ab04-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1130f5d7b7972d8dc8ba310f68b50616dc12a7a5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/212cba8fd4088ddcb42b9cb4782a625d5f48d2d1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2634-50_botas-de-futbol-color-blanco-mizuno-morelia-neo-4-pro-fg_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2634-50_botas-de-futbol-con-tacos-blancas-mizuno-morelia-neo-4-pro-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2634-50_botas-futbol-mizuno-morelia-neo-4-pro-fg-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2634-50_botas-de-futbol-tacos-mizuno-morelia-neo-4-pro-fg-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2634-50_zapatillas-futbol-color-blanco-mizuno-morelia-neo-4-pro-fg_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2634-50_botas-de-futbol-blancas-mizuno-morelia-neo-4-pro-fg_6_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df8fe9679e2812b0eb294aa27b7007472252fd63-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dbd6d1961ea660e56948fbccbdf231cbfc5db740-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f243b28ce27c8a28792027d47210a56d8d3eebe4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/78c5a2cb2e0c266a117951b90639d54635c7ab04-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1130f5d7b7972d8dc8ba310f68b50616dc12a7a5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/212cba8fd4088ddcb42b9cb4782a625d5f48d2d1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

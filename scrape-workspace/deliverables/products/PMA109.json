@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/M/PMA109_pantalon-largo-color-negro-rinat-portero-moya-protec_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/M/PMA109_pantalon-largo-color-negro-rinat-portero-moya-protec_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/293fa90f14efc186e1396e8a31c725f44413d4db-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/293fa90f14efc186e1396e8a31c725f44413d4db-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/M/PMA109_pantalon-chandal-negro-rinat-portero-moya-protec_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/M/PMA109_pantalon-chandal-rinat-portero-moya-protec-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/M/PMA109_pantalon-chandal-color-negro-rinat-portero-moya-protec_5_detalle-protecciones.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86b0ddc70344d3d98e518fbb62f0e7fd0238a719-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/034dbddd49013792f3b275d17b65c2bc1b6dfdae-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bab30a178cfb8aa1d8261efab5b241fb166a2ce8-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/M/PMA109_pantalon-largo-color-negro-rinat-portero-moya-protec_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/M/PMA109_pantalon-chandal-negro-rinat-portero-moya-protec_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/M/PMA109_pantalon-chandal-rinat-portero-moya-protec-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/M/PMA109_pantalon-chandal-color-negro-rinat-portero-moya-protec_5_detalle-protecciones.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/293fa90f14efc186e1396e8a31c725f44413d4db-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86b0ddc70344d3d98e518fbb62f0e7fd0238a719-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/034dbddd49013792f3b275d17b65c2bc1b6dfdae-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bab30a178cfb8aa1d8261efab5b241fb166a2ce8-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

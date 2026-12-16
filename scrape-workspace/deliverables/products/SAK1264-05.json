@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/A/SAK1264-05_venda-adhesiva-color-blanco-sak-7-5cm-x-4-5m_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/A/SAK1264-05_venda-adhesiva-color-blanco-sak-7-5cm-x-4-5m_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e0e97651da7a828b968fe8f7bc1c9f120f421b30-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e0e97651da7a828b968fe8f7bc1c9f120f421b30-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/A/SAK1264-05_rollo-vendas-blanca-sak-7-5cm-x-4-5m_2_detalle-packaging.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/A/SAK1264-05_venda-adhesiva-sak-7-5cm-x-4-5m-color-blanco_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/A/SAK1264-05_venda-adhesiva-futbol-sak-7-5cm-x-4-5m-blanca_4_detalle-uso.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8adaa6eaff1ac33b3892c8c96435449040b935dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c06429a413d656428dd61c4775956a921d496595-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5231b62d32b6cf2df7c1906edfc257355d9499a6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/A/SAK1264-05_venda-adhesiva-color-blanco-sak-7-5cm-x-4-5m_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/A/SAK1264-05_rollo-vendas-blanca-sak-7-5cm-x-4-5m_2_detalle-packaging.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/A/SAK1264-05_venda-adhesiva-sak-7-5cm-x-4-5m-color-blanco_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/A/SAK1264-05_venda-adhesiva-futbol-sak-7-5cm-x-4-5m-blanca_4_detalle-uso.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e0e97651da7a828b968fe8f7bc1c9f120f421b30-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8adaa6eaff1ac33b3892c8c96435449040b935dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c06429a413d656428dd61c4775956a921d496595-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5231b62d32b6cf2df7c1906edfc257355d9499a6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

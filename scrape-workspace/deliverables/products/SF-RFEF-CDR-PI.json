@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-CDR-PI_pin-rfef-copa-del-rey-30-mm-color-plata_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-CDR-PI_pin-rfef-copa-del-rey-30-mm-color-plata_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/06c8904c00e605536554ca681c7113e27b277fcc-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/06c8904c00e605536554ca681c7113e27b277fcc-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-CDR-PI_pin-rfef-copa-del-rey-30-mm-color-plata_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-CDR-PI_pin-rfef-copa-del-rey-30-mm-color-plata_3_aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-CDR-PI_pin-rfef-copa-del-rey-30-mm-color-plata_4_escala.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dcd687737e8c78b2d37f3d1c2f60d40abc53d5fc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61b12d19f5c9f767e9862dc10f4e0e0109e13b36-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c530bdac34349c9fe918ef64c69100af678e1d4c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-CDR-PI_pin-rfef-copa-del-rey-30-mm-color-plata_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-CDR-PI_pin-rfef-copa-del-rey-30-mm-color-plata_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-CDR-PI_pin-rfef-copa-del-rey-30-mm-color-plata_3_aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-CDR-PI_pin-rfef-copa-del-rey-30-mm-color-plata_4_escala.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/06c8904c00e605536554ca681c7113e27b277fcc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dcd687737e8c78b2d37f3d1c2f60d40abc53d5fc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61b12d19f5c9f767e9862dc10f4e0e0109e13b36-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c530bdac34349c9fe918ef64c69100af678e1d4c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

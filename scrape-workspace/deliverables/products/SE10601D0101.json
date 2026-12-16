@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/E/SE10601D0101_camiseta-color-amarillo-joma-norwich-city-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/E/SE10601D0101_camiseta-color-amarillo-joma-norwich-city-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9bf6286242e710a8855dd37ae445f9e97cce1cf2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9bf6286242e710a8855dd37ae445f9e97cce1cf2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/E/SE10601D0101_camiseta-amarilla-joma-norwich-city-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/E/SE10601D0101_camiseta-joma-norwich-city-26-27-color-amarillo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e31d50f6ff8d8628861e0b6f6258cb1c01a8a4f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0154f36d25cbc7b0066f33343b654ace47494558-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/E/SE10601D0101_camiseta-color-amarillo-joma-norwich-city-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/E/SE10601D0101_camiseta-amarilla-joma-norwich-city-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/E/SE10601D0101_camiseta-joma-norwich-city-26-27-color-amarillo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9bf6286242e710a8855dd37ae445f9e97cce1cf2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e31d50f6ff8d8628861e0b6f6258cb1c01a8a4f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0154f36d25cbc7b0066f33343b654ace47494558-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

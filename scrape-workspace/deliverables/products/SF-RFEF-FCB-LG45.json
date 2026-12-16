@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-FCB-LG45_trofeo-color-plata-rfef-laliga-fc-barcelona-de-45-mm-con-pedestal_1_frontal-delantera.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-FCB-LG45_trofeo-color-plata-rfef-laliga-fc-barcelona-de-45-mm-con-pedestal_1_frontal-delantera.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e1aab9a6b1b4b7b5dcc47225704ca1d5dc5d4e23-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e1aab9a6b1b4b7b5dcc47225704ca1d5dc5d4e23-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-FCB-LG45_copa-plateado-rfef-laliga-fc-barcelona-de-45-mm-con-pedestal_2_frontal-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-FCB-LG45_trofeo-campeon-rfef-laliga-fc-barcelona-de-45-mm-con-pedestal-color-plata_3_escala.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-FCB-LG45_trofeo-rfef-laliga-fc-barcelona-de-45-mm-con-pedestal-plateado_4_packaging.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86b56a27e4feb880ca80d9548f4a563e31fb30b8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35fe15ea89baec59af854db0e7a45679a720e04b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c6fbb0d25ced986e5394c3a2af7cd3a43799f6f1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-FCB-LG45_trofeo-color-plata-rfef-laliga-fc-barcelona-de-45-mm-con-pedestal_1_frontal-delantera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-FCB-LG45_copa-plateado-rfef-laliga-fc-barcelona-de-45-mm-con-pedestal_2_frontal-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-FCB-LG45_trofeo-campeon-rfef-laliga-fc-barcelona-de-45-mm-con-pedestal-color-plata_3_escala.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-FCB-LG45_trofeo-rfef-laliga-fc-barcelona-de-45-mm-con-pedestal-plateado_4_packaging.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e1aab9a6b1b4b7b5dcc47225704ca1d5dc5d4e23-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86b56a27e4feb880ca80d9548f4a563e31fb30b8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35fe15ea89baec59af854db0e7a45679a720e04b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c6fbb0d25ced986e5394c3a2af7cd3a43799f6f1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

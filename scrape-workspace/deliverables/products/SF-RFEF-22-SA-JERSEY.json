@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-22-SA-JERSEY_llavero-color-rojo-rfef-espana-camiseta-2d_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-22-SA-JERSEY_llavero-color-rojo-rfef-espana-camiseta-2d_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cfe0038460693f9465bf5dabdd7eb8acc67fbf35-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cfe0038460693f9465bf5dabdd7eb8acc67fbf35-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-22-SA-JERSEY_llavero-rojo-rfef-espana-camiseta-2d_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-22-SA-JERSEY_llavero-rfef-espana-camiseta-2d-color-rojo_3_escala.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-22-SA-JERSEY_llavero-rfef-espana-camiseta-2d-rojo_4_packaging.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0609855ed743587c7b1ad22dfa1246d914905318-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8bc3be79477135fc57c30acd4e1f033b18fbe2fb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86249ac927ea9a1b3ea1abc2923c25645896ca21-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-22-SA-JERSEY_llavero-color-rojo-rfef-espana-camiseta-2d_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-22-SA-JERSEY_llavero-rojo-rfef-espana-camiseta-2d_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-22-SA-JERSEY_llavero-rfef-espana-camiseta-2d-color-rojo_3_escala.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-22-SA-JERSEY_llavero-rfef-espana-camiseta-2d-rojo_4_packaging.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cfe0038460693f9465bf5dabdd7eb8acc67fbf35-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0609855ed743587c7b1ad22dfa1246d914905318-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8bc3be79477135fc57c30acd4e1f033b18fbe2fb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86249ac927ea9a1b3ea1abc2923c25645896ca21-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

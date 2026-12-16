@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/1/S12241-4_balon-de-futbol-color-blanco-adidas-tango-glider-talla-4_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/1/S12241-4_balon-de-futbol-color-blanco-adidas-tango-glider-talla-4_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5324b619e7a786bc0736227b864f81c80fb6fecb-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5324b619e7a786bc0736227b864f81c80fb6fecb-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/1/S12241-4_pelota-de-futbol-adidas-tango-glider-talla-4-color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/1/S12241-4_balon-futbol-7-adidas-tango-glider-talla-4-blanco--negro_4_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/1/S12241-4_pelota-futbol-7-blanco--negro-adidas-tango-glider-talla-4_2_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb3763d93fb6f81533f3add2f7205b001e67c632-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c9748392324222fe09f36a08123099835f8344b9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/51c5c72bf7759f9f84513026bd09f91136eaf63d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/1/S12241-4_balon-de-futbol-color-blanco-adidas-tango-glider-talla-4_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/1/S12241-4_pelota-de-futbol-adidas-tango-glider-talla-4-color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/1/S12241-4_balon-futbol-7-adidas-tango-glider-talla-4-blanco--negro_4_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/1/S12241-4_pelota-futbol-7-blanco--negro-adidas-tango-glider-talla-4_2_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5324b619e7a786bc0736227b864f81c80fb6fecb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb3763d93fb6f81533f3add2f7205b001e67c632-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c9748392324222fe09f36a08123099835f8344b9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/51c5c72bf7759f9f84513026bd09f91136eaf63d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

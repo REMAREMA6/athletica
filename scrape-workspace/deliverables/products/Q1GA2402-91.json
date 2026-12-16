@@ -34,22 +34,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GA2402-91_zapatillas-futbol-sala-color-blanco-mizuno-morelia-sala-classic-in_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GA2402-91_zapatillas-futbol-sala-color-blanco-mizuno-morelia-sala-classic-in_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e9ca114175e3ecbe510f5b1cab1c1751452e2b4a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e9ca114175e3ecbe510f5b1cab1c1751452e2b4a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GA2402-91_zapatillas-de-futbol-sala-blancas--rojas-mizuno-morelia-sala-classic-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GA2402-91_botas-futbol-sala-mizuno-morelia-sala-classic-in-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GA2402-91_bambas-futbol-sala-mizuno-morelia-sala-classic-in-blancas--rojas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GA2402-91_tenis-futbol-sala-color-blanco-mizuno-morelia-sala-classic-in_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GA2402-91_zapatillas-futbol-sala-blancas--rojas-mizuno-morelia-sala-classic-in_6_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9944a726e28ff5364fb524b7cf6b21bffb25c6bd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1abac24521f2b46c4f1537b775606e7365557c1b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ef5abd62c9917923570c77017d2166c78e418f6a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e0cd1813a6d3d855d483e583e3d2a654f88f5722-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bde9cce77217332f3dfd73586c676e1fe3246096-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GA2402-91_zapatillas-futbol-sala-color-blanco-mizuno-morelia-sala-classic-in_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GA2402-91_zapatillas-de-futbol-sala-blancas--rojas-mizuno-morelia-sala-classic-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GA2402-91_botas-futbol-sala-mizuno-morelia-sala-classic-in-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GA2402-91_bambas-futbol-sala-mizuno-morelia-sala-classic-in-blancas--rojas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GA2402-91_tenis-futbol-sala-color-blanco-mizuno-morelia-sala-classic-in_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GA2402-91_zapatillas-futbol-sala-blancas--rojas-mizuno-morelia-sala-classic-in_6_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9ca114175e3ecbe510f5b1cab1c1751452e2b4a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9944a726e28ff5364fb524b7cf6b21bffb25c6bd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1abac24521f2b46c4f1537b775606e7365557c1b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ef5abd62c9917923570c77017d2166c78e418f6a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e0cd1813a6d3d855d483e583e3d2a654f88f5722-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bde9cce77217332f3dfd73586c676e1fe3246096-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/A/SAK2100-05-1_espinilleras-color-negro-sak-shape-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/A/SAK2100-05-1_espinilleras-color-negro-sak-shape-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b6861dee5a804453f9355fbc4d540ea28438d1ba-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b6861dee5a804453f9355fbc4d540ea28438d1ba-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/A/SAK2100-05-1_canilleras-negras-sak-shape-nino_2_completa-frontal-y-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/A/SAK2100-05-1_espinilleras-sak-shape-nino-color-negro_3_detalle-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/A/SAK2100-05-1_espinilleras-sak-shape-nino-negras_4_detalle-medias.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/A/SAK2100-05-1_canilleras-color-negro-sak-shape-nino_5_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/A/SAK2100-05-1_espinilleras-negras-sak-shape-nino_6_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/99eb9d0dad85c490b2ffc15a97f8099bbb3b27d3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9c0d30180fabdc8545b6614e479806e2ba179cbc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/53e80b21837863f579b4e9ff82dd8c0869227927-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2faa744b5bb50408fcdbc6c84444152775334842-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/62dad7b713277ab5ca599f0d878ecfe4f760493f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/A/SAK2100-05-1_espinilleras-color-negro-sak-shape-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/A/SAK2100-05-1_canilleras-negras-sak-shape-nino_2_completa-frontal-y-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/A/SAK2100-05-1_espinilleras-sak-shape-nino-color-negro_3_detalle-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/A/SAK2100-05-1_espinilleras-sak-shape-nino-negras_4_detalle-medias.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/A/SAK2100-05-1_canilleras-color-negro-sak-shape-nino_5_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/A/SAK2100-05-1_espinilleras-negras-sak-shape-nino_6_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6861dee5a804453f9355fbc4d540ea28438d1ba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/99eb9d0dad85c490b2ffc15a97f8099bbb3b27d3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9c0d30180fabdc8545b6614e479806e2ba179cbc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/53e80b21837863f579b4e9ff82dd8c0869227927-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2faa744b5bb50408fcdbc6c84444152775334842-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/62dad7b713277ab5ca599f0d878ecfe4f760493f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

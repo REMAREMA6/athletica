@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-LIGA-45_trofeo-color-z-plata-rfef-copa-de-laliga-45-mm_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-LIGA-45_trofeo-color-z-plata-rfef-copa-de-laliga-45-mm_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/995bf2fc2e587cf4b3d6671d58ce08b786a14a20-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/995bf2fc2e587cf4b3d6671d58ce08b786a14a20-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-LIGA-45_copa-plateada-rfef-copa-de-laliga-45-mm_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-LIGA-45_trofeo-campeon-rfef-copa-de-laliga-45-mm-color-z-plata_3_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-LIGA-45_trofeo-rfef-copa-de-laliga-45-mm-plateada_4_escala.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ce86507c6158c0dc11471d57519ecf37c3e9740-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ad53d3057284f70ed83d2ebe7d3f47b3020bfb7f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1fb5dfe3149fa61487083dcc17ad66239aa4526a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-LIGA-45_trofeo-color-z-plata-rfef-copa-de-laliga-45-mm_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-LIGA-45_copa-plateada-rfef-copa-de-laliga-45-mm_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-LIGA-45_trofeo-campeon-rfef-copa-de-laliga-45-mm-color-z-plata_3_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF-RFEF-LIGA-45_trofeo-rfef-copa-de-laliga-45-mm-plateada_4_escala.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/995bf2fc2e587cf4b3d6671d58ce08b786a14a20-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ce86507c6158c0dc11471d57519ecf37c3e9740-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ad53d3057284f70ed83d2ebe7d3f47b3020bfb7f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1fb5dfe3149fa61487083dcc17ad66239aa4526a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

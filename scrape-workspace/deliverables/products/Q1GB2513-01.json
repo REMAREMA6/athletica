@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GB2513-01_botas-multitaco-color-negro-mizuno-morelia-sala-pro-tf_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GB2513-01_botas-multitaco-color-negro-mizuno-morelia-sala-pro-tf_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e0dbe1f8e6970565ebcf93d0adf8a19717bbe870-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e0dbe1f8e6970565ebcf93d0adf8a19717bbe870-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GB2513-01_multitaco-negras-mizuno-morelia-sala-pro-tf_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GB2513-01_zapatillas-multitaco-mizuno-morelia-sala-pro-tf-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GB2513-01_botas-turf-mizuno-morelia-sala-pro-tf-negras_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GB2513-01_botas-taco-turf-color-negro-mizuno-morelia-sala-pro-tf_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GB2513-01_botas-multitaco-negras-mizuno-morelia-sala-pro-tf_6_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ff7304055c4db502d82423a263a78cdb49453c5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a83d1d8c3d4a93938c68ef18f0a49faba9a29721-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/067067cf1c51bc17c2bcbd2812481d15a782a45c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6ccef8ef7513b7144fec3f23672238c38ae1770e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/088b025c9d9d3ff84607019c67b0a9a3a45785cc-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GB2513-01_botas-multitaco-color-negro-mizuno-morelia-sala-pro-tf_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GB2513-01_multitaco-negras-mizuno-morelia-sala-pro-tf_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GB2513-01_zapatillas-multitaco-mizuno-morelia-sala-pro-tf-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GB2513-01_botas-turf-mizuno-morelia-sala-pro-tf-negras_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GB2513-01_botas-taco-turf-color-negro-mizuno-morelia-sala-pro-tf_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/Q/1/Q1GB2513-01_botas-multitaco-negras-mizuno-morelia-sala-pro-tf_6_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e0dbe1f8e6970565ebcf93d0adf8a19717bbe870-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ff7304055c4db502d82423a263a78cdb49453c5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a83d1d8c3d4a93938c68ef18f0a49faba9a29721-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/067067cf1c51bc17c2bcbd2812481d15a782a45c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6ccef8ef7513b7144fec3f23672238c38ae1770e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/088b025c9d9d3ff84607019c67b0a9a3a45785cc-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

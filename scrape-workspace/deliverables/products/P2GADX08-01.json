@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/2/P2GADX08-01_camiseta-color-blanco-mizuno-2a-lazio-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/2/P2GADX08-01_camiseta-color-blanco-mizuno-2a-lazio-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1fbc4e0237d76e3db60ace1f6556f70621a68bb3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1fbc4e0237d76e3db60ace1f6556f70621a68bb3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/2/P2GADX08-01_camiseta-blanca-mizuno-2a-lazio-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/2/P2GADX08-01_camiseta-mizuno-2a-lazio-26-27-blanca_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/2/P2GADX08-01_camiseta-color-blanco-mizuno-2a-lazio-26-27_5_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/2/P2GADX08-01_camiseta-mizuno-2a-lazio-26-27-color-blanco_3_detalle-cuello-pecho-escudo-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df0deb90c1449b0e6df40241f350c357353a4331-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cdfe517b1d6512a6c32ac714ae339b1376e5235d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c139757e6bb13c6b30da0699863fe84239441077-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ad24b59a4728c4802e259e3af8038e8d3a76756-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/2/P2GADX08-01_camiseta-color-blanco-mizuno-2a-lazio-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/2/P2GADX08-01_camiseta-blanca-mizuno-2a-lazio-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/2/P2GADX08-01_camiseta-mizuno-2a-lazio-26-27-blanca_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/2/P2GADX08-01_camiseta-color-blanco-mizuno-2a-lazio-26-27_5_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/2/P2GADX08-01_camiseta-mizuno-2a-lazio-26-27-color-blanco_3_detalle-cuello-pecho-escudo-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1fbc4e0237d76e3db60ace1f6556f70621a68bb3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df0deb90c1449b0e6df40241f350c357353a4331-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cdfe517b1d6512a6c32ac714ae339b1376e5235d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c139757e6bb13c6b30da0699863fe84239441077-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ad24b59a4728c4802e259e3af8038e8d3a76756-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00512ACB-A004_camiseta-color-negro-castore-2a-athletic-club-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00512ACB-A004_camiseta-color-negro-castore-2a-athletic-club-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7ec60cba41d30de83b36feb806a37de82790c7cd-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7ec60cba41d30de83b36feb806a37de82790c7cd-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00512ACB-A004_camiseta-negra-castore-2a-athletic-club-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00512ACB-A004_camiseta-castore-2a-athletic-club-26-27-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00512ACB-A004_camiseta-castore-2a-athletic-club-26-27-negra_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00512ACB-A004_camiseta-color-negro-castore-2a-athletic-club-26-27_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e018f701590df9ac4bbdb3f750909d32ec51794e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/775b627fafa071f8e5414e8059c8d1568b6bc9fd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b4e655381da75a7a3c81850e46afcb09ec6f562a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5e46e21728a570f50ece8962b42438a6ef72d896-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00512ACB-A004_camiseta-color-negro-castore-2a-athletic-club-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00512ACB-A004_camiseta-negra-castore-2a-athletic-club-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00512ACB-A004_camiseta-castore-2a-athletic-club-26-27-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00512ACB-A004_camiseta-castore-2a-athletic-club-26-27-negra_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00512ACB-A004_camiseta-color-negro-castore-2a-athletic-club-26-27_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7ec60cba41d30de83b36feb806a37de82790c7cd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e018f701590df9ac4bbdb3f750909d32ec51794e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/775b627fafa071f8e5414e8059c8d1568b6bc9fd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b4e655381da75a7a3c81850e46afcb09ec6f562a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5e46e21728a570f50ece8962b42438a6ef72d896-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

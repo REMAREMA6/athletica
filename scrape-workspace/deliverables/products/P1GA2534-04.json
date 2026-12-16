@@ -34,22 +34,22 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-04_botas-de-futbol-color-plata-mizuno-morelia-neo-4-pro-md_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-04_botas-de-futbol-color-plata-mizuno-morelia-neo-4-pro-md_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e3022164890d7b0d2536551093113b3b8e2d5bc6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e3022164890d7b0d2536551093113b3b8e2d5bc6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-04_botas-de-futbol-con-tacos-plateadas-mizuno-morelia-neo-4-pro-md_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-04_botas-futbol-mizuno-morelia-neo-4-pro-md-color-plata_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-04_botas-de-futbol-tacos-mizuno-morelia-neo-4-pro-md-plateadas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-04_zapatillas-futbol-color-plata-mizuno-morelia-neo-4-pro-md_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-04_botas-de-futbol-plateadas-mizuno-morelia-neo-4-pro-md_6_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5cc7c9d354f992a0097e6817e7ad35eeb6d3f09d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/361ff843dc285c9bbe810640f93b4266b0db0cf0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cbdd0dc0caa465830d8425ee515151018c30e10e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d789f22572d3e5c5cf29fd600b0ff80661f7cc7b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/361ff843dc285c9bbe810640f93b4266b0db0cf0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-04_botas-de-futbol-color-plata-mizuno-morelia-neo-4-pro-md_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-04_botas-de-futbol-con-tacos-plateadas-mizuno-morelia-neo-4-pro-md_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-04_botas-futbol-mizuno-morelia-neo-4-pro-md-color-plata_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-04_botas-de-futbol-tacos-mizuno-morelia-neo-4-pro-md-plateadas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-04_zapatillas-futbol-color-plata-mizuno-morelia-neo-4-pro-md_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-04_botas-de-futbol-plateadas-mizuno-morelia-neo-4-pro-md_6_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e3022164890d7b0d2536551093113b3b8e2d5bc6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5cc7c9d354f992a0097e6817e7ad35eeb6d3f09d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/361ff843dc285c9bbe810640f93b4266b0db0cf0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cbdd0dc0caa465830d8425ee515151018c30e10e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d789f22572d3e5c5cf29fd600b0ff80661f7cc7b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/361ff843dc285c9bbe810640f93b4266b0db0cf0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

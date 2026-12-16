@@ -1,6 +1,6 @@
 # futbolmania front-end capture
 
-Captured: 2026-12-16 22:38 UTC
+Captured: 2026-12-16 22:39 UTC
 
 | page | desktop | tablet | mobile |
 |---|---|---|---|
@@ -18,6 +18,7 @@ Captured: 2026-12-16 22:38 UTC
 | product-gloves | ok, 1415 looks, 1 states | ok, 1319 looks, 0 states | ok, 1351 looks, 1 states |
 | product-ball | ok, 880 looks, 1 states | ok, 813 looks, 0 states | ok, 844 looks, 1 states |
 | product-socks | ok, 904 looks, 1 states | ok, 837 looks, 0 states | ok, 881 looks, 1 states |
+| site-es-customer-account-login | ok, 516 looks, 0 states | ok, 477 looks, 0 states | - |
 
 ## Not captured (by design or by limit)
 

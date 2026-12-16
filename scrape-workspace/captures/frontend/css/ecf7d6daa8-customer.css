@@ -1,0 +1,1183 @@
+/* source: https://www.futbolmania.com/skin/frontend/rwd/futbolmania/css/customer.css */
+/* ============================================ *
+ * Custom REGISTER
+ * ============================================ */
+.customer-account-create .account-create{ padding:0 20%; background-color:#E6E7E8; color:#000000; padding-top:20px; font-family: 'Open Sans', sans-serif !important;}
+.customer-account-create .account-create h1{ font-size:20px; font-weight:bold; line-height:20px; text-transform:uppercase; display:table-cell; vertical-align:middle; color:#000000; padding-top:20px; border:none; padding-bottom:10px; }
+.customer-account-create .account-create #register-form-validate{ padding-left:25px; }
+.customer-account-create .account-create #register-form-validate .col-1-set{width: 100%;}
+.customer-account-create .account-create #register-form-validate .col-1-set .buttons-set{ max-width:515px; padding-bottom:50px; margin:0;}
+.customer-account-create .account-create #register-form-validate .col-1-set .buttons-set button{ background-color:#000000; color:#ffffff; }
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list h2{ font-size:16px; font-weight:bold; line-height:16px; text-transform:uppercase; display:table-cell; vertical-align:middle; padding-bottom:10px; padding-top:20px; }
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li label{ display:table-cell; text-align:right; min-width:150px; width:auto;}
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box{ position:relative; text-align:right; min-width:205px; padding-right:5px; /*height:30px;*/  }
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box .validation-advice{ position:absolute; top:3px; left: 16px; color: #df280a; pointer-events: none;}
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.required-entry.validation-failed{ background-color:#EAC5C5 !important; }
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed.active + .validation-advice{ display: none; }
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input[type=email],
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input[type=search],
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input[type=number],
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input[type=password],
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input[type=tel],
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input[type=text]{
+    max-width:375px;
+    min-width:375px;
+    background-color:#FFFFFF;
+    color:#000000;
+    height:32px;
+    border:1px solid #c0c0c0;
+    background-clip:padding-box !important; padding: 4px 6px;
+}
+
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input:hover,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input:active,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input:focus,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .form-list select:hover,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .form-list select:active,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .form-list select:focus,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .birthday-input:hover,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .birthday-input:active,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .birthday-input:focus{
+    -webkit-box-shadow:inset 0 1px 1px rgba(0,0,0,0.075),0 0 8px rgba(82,168,236,0.6);
+    -moz-box-shadow:inset 0 1px 1px rgba(0,0,0,0.075),0 0 8px rgba(82,168,236,0.6);
+    box-shadow:inset 0 1px 1px rgba(0,0,0,0.075),0 0 8px rgba(82,168,236,0.6);
+}
+
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li.input-checkbox{position:relative}
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li.input-checkbox .validation-advice{ position:absolute; top:12px; left:140px; }
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li input[type=checkbox]{ display:none; }
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li input[type="checkbox"] + label::before,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li input[type="checkbox"] + label::before {
+    content: ' ';
+    display: inline-block;
+    vertical-align: middle;
+    left: -25px;
+    top: 0;
+    width: 20px;
+    height: 20px;
+    background-position: 0 0;
+    /*border: 1px solid #c0c0c0;*/
+    border-radius: 2px;
+    background-color: #FFFFFF;
+    margin-right: 5px;
+    margin-bottom: 5px;
+    border: 1px solid #c0c0c0;
+}
+
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li input[type="checkbox"]:checked + label::before,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li input[type="checkbox"]:checked + label::before{
+    background: url(../images/sprite-checkbox.png) 50% no-repeat;
+    letter-spacing: 5px;
+    background-color: #FFFFFF;
+    border: 1px solid #c0c0c0;
+}
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li.checkbox-box-upper{ padding-top:20px; }
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li.checkbox-box-bottom{ padding-bottom:20px; }
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .checkbox_label{ padding-left:160px; font-size:14px; font-weight:normal; text-transform:inherit;}
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .checkbox_label #privacy-policy{ font-size:14px; font-weight:600; color:#3a54a1; padding-left:3px; float:right; text-decoration:underline; cursor:pointer; }
+
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-password-password,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-email-email_address,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-cpassword-confirmation,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-email-email,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-confirmemail-confirmemail{
+    display: block;
+    position: absolute;
+    width: 280px;
+    padding: 5px;
+    background: #FFFFFF;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    border-radius: 5px;
+    left: 400px;
+    top: -2px;
+    border: 1px solid #c0c0c0;
+    text-align: center;
+}
+
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-password-password:after,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-email-email_address:after,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-cpassword-confirmation:after,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-email-email:after,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-confirmemail-confirmemail:after{
+    content: "";
+    position: absolute;
+    top: 25px;
+    left: -10px;
+    border-style: solid;
+    border-width: 10px 10px 10px 0;
+    border-color: transparent #c0c0c0;
+    display: block;
+    width: 0;
+    z-index: 1;
+}
+
+/* css para la versión mobile */
+body.is-mobile.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-password-password,
+body.is-mobile.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-email-email_address,
+body.is-mobile.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-cpassword-confirmation,
+body.is-mobile.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-email-email,
+body.is-mobile.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-confirmemail-confirmemail{
+	display: block;
+    position: relative;
+    width: 280px;
+    padding: 5px;
+    background: #FFFFFF;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    border-radius: 5px;
+    left: 0px;
+    top: 3px;
+    border: 1px solid #c0c0c0;
+    text-align: center;
+}
+	
+body.is-mobile.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-password-password:after,
+body.is-mobile.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-email-email_address:after,
+body.is-mobile.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-cpassword-confirmation:after,
+body.is-mobile.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-email-email:after,
+body.is-mobile.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-confirmemail-confirmemail:after{
+	display: none;
+}
+body.is-mobile.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-password-password:before,
+body.is-mobile.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-email-email_address:before,
+body.is-mobile.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-cpassword-confirmation:before,
+body.is-mobile.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-email-email:before,
+body.is-mobile.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-confirmemail-confirmemail:before{
+    content: "";
+    position: absolute;
+    top: -15px !important;
+    left: 6px;
+    border-style: solid;
+    border-width: 10px 10px 10px 0;
+    border-color: transparent #c0c0c0;
+    display: block;
+    width: 0;
+    z-index: 1;
+    transform: rotate(90deg);
+}
+
+/* fin version mobile */
+
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-email-email:after,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-confirmemail-confirmemail:after{
+    top: initial;
+    bottom: 5px;
+}
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-cpassword-confirmation { height:50px !important; }
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-cpassword-confirmation,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.validation-failed + .validation-advice#advice-validate-cpassword-confirmation:after{ top:5px !important; text-align:center; }
+/*Scroll selects*/
+.account-create .mCSB_scrollTools .mCSB_dragger .mCSB_dragger_bar{background-color: #5e5e5e; margin-right: 1px; width: 3px;}
+.account-create .mCSB_inside>.mCSB_container{margin-right: 0px;}
+.account-create .mCSB_scrollTools .mCSB_draggerRail{margin-right: 2px; width: 1px;}
+.account-create .mCSB_scrollTools .mCSB_dragger.mCSB_dragger_onDrag .mCSB_dragger_bar,.account-create .mCSB_scrollTools .mCSB_dragger:active .mCSB_dragger_bar{background-color: #5e5e5e}
+/*Radio buttons*/
+/*.account-create input[type="radio"] { margin:10px; margin-right:5px; }*/
+/*.account-create input[type="radio"]+label { font-size:12px; margin:10px; margin-left:5px; }*/
+/*.account-create .know legend{ font-size:16px; text-transform:uppercase; margin-top:20px; margin-bottom:0.7em; }*/
+/*.account-create div.occasionally, .account-create div.regullary { padding-left:35px; margin-bottom:10px; }*/
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li.better-know{width: 100%; float: left; padding-left: 130px;}
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li.better-know .know{ width:48%; padding:0; padding-left:5; padding-bottom:10px; }
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li.better-know .know > input{position: relative; top: 2px; margin: 5px;}
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li.better-know .know > label{ display:inline-block; text-align:left; padding-bottom:5px; }
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li.better-know .know .regullary,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li.better-know .know .occasionally{margin: 5px 10px;}
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li.better-know .know .regullary > label,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li.better-know .know .occasionally > label{ display:inline-block; padding:0; min-width:inherit; }
+/*Chrome yellow field*/
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input:-webkit-autofill { -webkit-box-shadow:0 0 0 500px white inset; }
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li .input-box input.required-entry.validation-failed:-webkit-autofill { -webkit-box-shadow:0 0 0 500px #EAC5C5 inset; }
+/*BIRTHDAY BOX*/
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li .select-container { position: relative; float: left; min-width: 60px; position:relative; }
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li .select-container#day { margin-left: 10px; }
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li .select-container-mid{ position: relative; float: left; margin: 0 5px; min-width: 60px; position:relative; }
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li #year{margin-bottom: 10px; min-width: 66px;}
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li .title-birthday{float: left; line-height: 34px; vertical-align: middle; font-size: 13px; font-weight: 600; width:152px; position:relative; text-align:right; }
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li .birthday-input, body.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li select{
+    width: 100%;
+    height: 30px;
+    background-color: #FFFFFF;
+    border: 1px solid #BBB;
+    webkit-border-radius: 2px;
+    -moz-border-radius: 2px;
+    -ms-border-radius: 2px;
+    -o-border-radius: 2px;
+    border-radius: 2px;
+    box-shadow: 0 2px 2px 0 #9999;
+    }
+
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li .birthday-input:hover{
+    background-color: #E5E5E5;
+    border: 1px solid #E5E5E5;
+}
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li .birthday-input:active{
+    border: 1px solid #CCC;
+    box-shadow: none;
+}
+
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li .option-opened > .birthday-input{
+    box-shadow: none;
+}
+
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li .simulate-input{position: absolute; width: 100%; height: 30px; top:5px; left: 8px; color: #000; font-size: 15px;}
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li .image-arrow{background: url(../images/select-box.png); position: absolute; right: 4px;width: 13px;height: 13px;z-index: 2;top: 8px;}
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li .for-scroll{max-height: 300px; position: absolute; width: 100%; z-index: 12; background-color: #ffffff; display: none;overflow: hidden;}
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li .day-table,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li .month-table,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li .year-table{display: none; width: 100%; cursor: pointer;}
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li .day-table tr td,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li .month-table tr td,
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li .year-table tr td { padding-left: 5px; }
+body:not(.is-responsive).customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li select{display: none !important;}
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday{ width:100%; float:left; }
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li{ list-style-type: none;}
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li option{display: none;}
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday .validation-advice{position:absolute; width:110px;  }
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday .birthday-input.incorrect-input{ background-color:#EAC5C5; }
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday #dob-custom-validation { color: #df280a; font-size: 13px; width: 100%; font-weight: 400; }
+
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list .box-birthday > li #month{
+    width: 100px;
+}
+#month > .simulate-option,
+.month-table .simulate-option{
+    text-align: center;
+    text-transform: capitalize;
+    padding-left: 0px;
+}
+
+.customer-account-create .account-create #register-form-validate #month span.simulate-input{
+    text-transform: capitalize;
+}
+
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li label.required { max-width:150px;}
+.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li.captcha-img-container {padding-left: 160px;}
+
+/* CUSTOMER FORGOT PASSWORD */
+.customer-account-forgotpassword .page-title h1 { font-size: 20px; font-weight: bold; line-height: 20px; text-transform: uppercase; display: table-cell; vertical-align: middle; color: #000000; padding-top: 20px;border: none; padding-bottom: 10px; }
+.customer-account-forgotpassword .col-main-menu { max-width: 660px;  margin: 0 auto; }
+
+    /* ============================================ *
+     * Custom USER PANEL
+     * ============================================ */
+
+/*Padding sidebar*/
+.col-left.sidebar{/*padding-left: 25px;*/ width: 265px;}
+.col-left.col-left-first.sidebar { width: 100%; background-color: #FFFFFF; }
+.customer-account .col-main{ width: calc(100% - 265px); }
+body.customer-account .page .main-container{min-height: 385px; /*padding-top: 86px;*/ min-height:inherit; }
+/*body.customer-account .page .main-container .col-main { margin-top: 41px; }*/
+.customer-account .main-container { background-color:#E6E7E8; }
+.customer-account .col-main{padding: 0;}
+.customer-account .validation-advice{ position:absolute; top:3px; left: 16px; color: #df280a; pointer-events: none;}
+/*---*/
+.my-account{color: #030303; padding-top: 0px; margin: 0 5% 10%; }
+.my-account-content > div {padding: 10px; }
+.my-account .page-title h1{color: black; font-size: 31px; font-weight: 600; margin: 0; padding: 0; text-transform: uppercase; margin-bottom: 15px; padding-bottom: 3px;}
+.my-account .dashboard h2,.my-account .dashboard h3{ color: black; font-size: 25px;}
+.my-account .dashboard h2{border-bottom: 1px solid #ededed;  margin-bottom: 15px; padding-bottom: 7px;  }
+.my-account .form-list select{width: 100%; max-width: 935px; color: #000000; background-color: #ffffff; border: 1px solid #c0c0c0; height: 32px; padding-left: 5px;}
+/*.my-account #primary_billing,.my-account #primary_shipping{display: block; margin-left: 0;}*/
+.col-2 h2{border: none;}
+.my-account a{color: #898989; text-decoration: none;}
+.col-left a{ text-decoration: none;}
+.my-account .input-box{height: 30px; position: relative; padding-left: 10px;}
+
+.my-account #firstname::-webkit-input-placeholder,.my-account #lastname::-webkit-input-placeholder {color: white;} /* WebKit, Blink, Edge */
+.my-account #firstname:-moz-placeholder,.my-account #lastname:-moz-placeholder{color: white;opacity: 1;} /* Mozilla Firefox 4 to 18 */
+.my-account #firstname::-moz-placeholder,.my-account #lastname::-moz-placeholder{color: white;opacity: 1;} /* Mozilla Firefox 19+ */
+.my-account #firstname:-ms-input-placeholder,.my-account #lastname:-ms-input-placeholder{color: white;}  /* Internet Explorer 10-11 */
+.my-account #telephone::-webkit-inner-spin-button,
+.my-account #telephone::-webkit-outer-spin-button {-webkit-appearance: none;margin: 0;}
+.my-account .required-entry.validation-failed{ background-color:#EAC5C5; }
+.my-account input.validation-failed.active + .validation-advice{ display: none; }
+.my-account input.validation-failed + .validation-advice#advice-validate-password-password,
+.my-account input.validation-failed + .validation-advice#advice-validate-cpassword-confirmation{
+    display: block;
+    position: absolute;
+    width: 185px;
+    height: 70px;
+    padding: 5px;
+    background: #FFFFFF;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    border-radius: 5px;
+    left: 400px;
+    top: -22px;
+    border: 1px solid #c0c0c0;
+}
+
+.my-account input.validation-failed + .validation-advice#advice-validate-password-password:after,
+.my-account input.validation-failed + .validation-advice#advice-validate-cpassword-confirmation:after{
+    content: "";
+    position: absolute;
+    top: 25px;
+    left: -10px;
+    border-style: solid;
+    border-width: 10px 10px 10px 0;
+    border-color: transparent #c0c0c0;
+    display: block;
+    width: 0;
+    z-index: 1;
+}
+.my-account input.validation-failed + .validation-advice#advice-validate-cpassword-confirmation{ height:50px !important; }
+.my-account input.validation-failed + .validation-advice#advice-validate-cpassword-confirmation,
+.my-account input.validation-failed + .validation-advice#advice-validate-cpassword-confirmation:after{ top:5px !important; text-align:center; }
+
+.my-account input[type=email],
+.my-account input[type=search],
+.my-account input[type=number],
+.my-account input[type=password],
+.my-account input[type=tel],
+.my-account input[type=text]{
+    max-width:375px;
+    min-width:375px;
+    background-color:#FFFFFF;
+    color:#000000;
+    height:32px;
+    border:1px solid #c0c0c0;
+    background-clip:padding-box !important; padding: 4px 6px;}
+.my-account input:hover,
+.my-account input:active,
+.my-account input:focus,
+.my-account .form-list select:hover,
+.my-account .form-list select:active,
+.my-account .form-list select:focus,
+.my-account .birthday-input:hover,
+.my-account .birthday-input:active,
+.my-account .birthday-input:focus{
+    -webkit-box-shadow:inset 0 1px 1px rgba(0,0,0,0.075),0 0 8px rgba(82,168,236,0.6);
+    -moz-box-shadow:inset 0 1px 1px rgba(0,0,0,0.075),0 0 8px rgba(82,168,236,0.6);
+    box-shadow:inset 0 1px 1px rgba(0,0,0,0.075),0 0 8px rgba(82,168,236,0.6);
+}
+.my-account .form-list select:focus{outline: none;}
+
+.customer-account .my-account input[readonly],
+.customer-account .my-account input[readonly]:hover,
+.customer-account .my-account input[readonly]:focus,
+.customer-account .my-account input[readonly]:active{background: transparent;-webkit-box-shadow: none;-moz-box-shadow: none; box-shadow: none;}
+
+
+.customer-account .my-account .page-title{display: table;}
+/*Panel de control de la cuenta*/
+.welcome-msg strong{font-size: 14px;}
+.block-subtitle{color: black;}
+
+/*scroll MCSB en el menu i favoritos*/
+/*.customer-account .mCSB_scrollTools .mCSB_dragger .mCSB_dragger_bar,.customer-account .mCSB_scrollTools .mCSB_dragger.mCSB_dragger_onDrag .mCSB_dragger_bar{background-color: #5e5e5e; margin-right: 1px; width: 3px;}*/
+/*.customer-account .mCSB_inside>.mCSB_container{margin-right: 4px;}*/
+/*.customer-account .mCSB_scrollTools .mCSB_draggerRail{margin-right: 2px; width: 1px;}*/
+
+
+/*Menu*/
+.customer-account .block-account{width: 265px; height: 100%; position: fixed; background-color: #fafafa; box-shadow: 3px 0px 3px rgba(0, 0, 0, 0.35); -webkit-box-shadow: 3px 0px 3px rgba(0, 0, 0, 0.35); -moz-box-shadow: 3px 0px 3px rgba(0, 0, 0, 0.35); z-index: 4;}
+.customer-account .col-left .block-account .account-menu .item-account-menu{width: 100%;  height: 40px !important; background-color: #fafafa; font-size: 12px; font-weight: bold; line-height: 15px; text-transform: uppercase; color: #1d1d1d; margin: 0; border-top: 1px #dadada solid; cursor: pointer; padding-left: 10px; display: table;}
+.customer-account .col-left .block-account .account-menu .item-account-menu > div{display: table-cell; vertical-align: middle; margin: 0 5px;}
+.customer-account .col-left .block-account .account-menu .item-account-menu .icon-item-account{width: 30px; margin: 0; margin-right: 5px;}
+.customer-account .col-left .block-account .account-menu .item-account-menu .icon-arrow-item-menu{width: 30px;}
+.customer-account .col-left .block-account .account-menu .item-account-menu.last{border-bottom: 1px #dadada solid;}
+.customer-account .col-left .block-account .account-menu .item-account-menu:hover{opacity: 0.7; color: #3351c8; opacity: 0.7;}
+.customer-account .col-left .block-account .account-menu .item-account-menu.current{background-color: #3351c8; color: #fafafa;}
+/*.customer-account .block-account .block-title{margin: 0 10px; display: table;}*/
+/*.customer-account .block-account .block-title > div{display: table-cell; vertical-align: bottom;}*/
+.customer-account .block-account .block-title strong{color: #1d1d1d; font-size:14px; font-weight: bold;}
+.customer-account .block-account .block-title .icon-title{width: 50px; height: 50px; background-position: -2px -70px;}
+
+.customer-account .sprite-user{background: url(../images/sprite-user.png); width: 30px; height: 30px; float: left;}
+.customer-account .col-left .block-account .account-menu .item-account-menu .sprite-user.account_edit,
+.customer-account .col-left .block-account .account-menu .item-account-menu.current:hover .sprite-user.account_edit{background-position: -2px -2px;}
+.customer-account .col-left .block-account .account-menu .item-account-menu .sprite-user.account_changepassword,
+.customer-account .col-left .block-account .account-menu .item-account-menu.current:hover .sprite-user.account_changepassword{background-position: -36px -2px;}
+.customer-account .col-left .block-account .account-menu .item-account-menu .sprite-user.address_book,
+.customer-account .col-left .block-account .account-menu .item-account-menu.current:hover .sprite-user.address_book{background-position: -70px -2px;}
+.customer-account .col-left .block-account .account-menu .item-account-menu .sprite-user.orders,
+.customer-account .col-left .block-account .account-menu .item-account-menu.current:hover .sprite-user.orders{background-position: -104px -2px;}
+.customer-account .col-left .block-account .account-menu .item-account-menu .sprite-user.wishlist,
+.customer-account .col-left .block-account .account-menu .item-account-menu.current:hover .sprite-user.wishlist{ background: url(../images/icono-favoritos-desktop-desactivado-47.svg);}
+.customer-account .col-left .block-account .account-menu .item-account-menu .sprite-user.arrow,
+.customer-account .col-left .block-account .account-menu .item-account-menu.current:hover .sprite-user.arrow{background-position: -240px -2px;}
+.customer-account .col-left .block-account .account-menu .item-account-menu .sprite-user.comparator,
+.customer-account .col-left .block-account .account-menu .item-account-menu.current:hover .sprite-user.comparator{background-position: -172px -2px;}
+.customer-account .col-left .block-account .account-menu .item-account-menu .sprite-user.logout,
+.customer-account .col-left .block-account .account-menu .item-account-menu.current:hover .sprite-user.logout{background-position: -206px -2px;}
+
+.customer-account .col-left .block-account .account-menu .item-account-menu:hover .sprite-user.account_edit{background-position: -2px -36px;}
+.customer-account .col-left .block-account .account-menu .item-account-menu:hover .sprite-user.account_changepassword{background-position: -36px -36px;}
+.customer-account .col-left .block-account .account-menu .item-account-menu:hover .sprite-user.address_book{background-position: -70px -36px;}
+.customer-account .col-left .block-account .account-menu .item-account-menu:hover .sprite-user.orders{background-position: -104px -36px;}
+.customer-account .col-left .block-account .account-menu .item-account-menu:hover .sprite-user.wishlist{ background: url(../images/icono-favoritos-desktop-activado-48.svg);}
+.customer-account .col-left .block-account .account-menu .item-account-menu:hover .sprite-user.arrow{background-position: -240px -36px;}
+.customer-account .col-left .block-account .account-menu .item-account-menu:hover .sprite-user.comparator{background-position: -172px -36px;}
+.customer-account .col-left .block-account .account-menu .item-account-menu:hover .sprite-user.logout{background-position: -206px -36px;}
+
+
+/*Pag. account incial*/
+.customer-account-index  .my-account{margin: 0 5% 10%;}
+.customer-account-index  .my-account a:hover,.customer-account-index  .my-account a:focus{color: #3351c8;}
+
+/*Informacion de la cuenta*/
+.customer-account-edit #formValidate{padding-left: 25px;}
+/*.customer-account-edit .col-left-first { padding-top: 55px; }*/
+.customer-account-edit .my-account .buttons-set.changePWD-button{ max-width:585px; }
+.customer-account-edit .my-account .fieldset.form-edit{overflow:hidden; margin-bottom: 10px;}
+.customer-account-edit .my-account .fieldset .form-list .list_item_margin_special{margin: 10px 0px;}
+.customer-account-edit .my-account .pager {display: inherit;}
+.customer-account-edit .my-account .data-table thead th, .data-table tbody td{border: none;}
+.customer-account-edit .my-account .buttons-set{ border-top:inherit; max-width:442px; margin-bottom:10px; }
+.customer-account-edit .my-account .buttons-set button{background: #000000; color: #ffffff;}
+.customer-account-edit .customer-account .my-account form .fieldset{margin-top: 0px;}
+.customer-account-edit .my-account .list_item_margin.edit_account_info > label{min-width: 57px; text-align: center;}
+.customer-account-edit .my-account .list_item_margin.edit_account_info > label, .customer-account-edit .my-account .list_item_margin .input-box{display: table-cell; text-align: right;}
+.customer-account-edit .my-account .list_item_margin.edit_account_info > label.title-birthday { text-align:left; }
+.customer-account-edit .my-account .list_item_margin .field{display: table;}
+.customer-account-edit .my-account .list_item_margin .field > div{display:table-cell; text-align:right; min-width:205px; padding-right:5px; }
+.customer-account-edit .my-account .page-title > p{font-size: 20px;font-weight: bold;line-height: 20px;text-transform: uppercase; display: table-cell; vertical-align: middle;}
+.customer-account-edit .my-account-content{max-width: 935px;}
+.customer-account-edit .my-account .edit-icon{background: url(../images/sprite-user.png); width: 30px; height: 30px; float: left; background-position: -2px -124px; display: table-cell; vertical-align: middle;}
+.customer-account-edit .my-account .pass-icon{background: url(../images/sprite-user.png); width: 30px; height: 30px; float: left; background-position: -36px -124px; display: table-cell; vertical-align: middle;}
+.customer-account-edit .my-account .futbolmaniaco-icon{ background:url(../images/sprite-user.png) !important; width:30px; height:30px; float:right; background-position:-275px -2px !important; position:relative; top:-5px; }
+.customer-account-edit .my-account .list_item_margin.edit_account_info > label.checkbox-newsletter{text-align: left; padding-left: 67px;}
+.customer-account-edit .my-account .list_item_margin.edit_account_info.box-checkbox-newsletter{margin-bottom: 10px;}
+.customer-account-edit .my-account .better-know{width: 100%; float: left; padding-left: 62px;}
+.customer-account-edit .my-account .better-know .know{ width:48%; padding:10px 5px; }
+.customer-account-edit .my-account .better-know .know > input{position: relative; top: 2px; margin: 5px;}
+.customer-account-edit .my-account .better-know .know .regullary,.customer-account-edit .my-account .better-know .know .occasionally{margin: 5px 10px;}
+.customer-account-edit .my-account .better-know .validation-advice{ position:relative; left:0; }
+.customer-account-edit .my-account .text-member-box{ padding-left:67px; }
+.customer-account-edit .my-account .text-member-box .text-member{ font-size:14px; font-weight:400; padding-bottom:10px; }
+.customer-account-edit .my-account .text-member-box .text-member h4{ font-size:14px; font-weight:600; }
+
+.customer-account-edit .my-account .select-container{ position: relative; float: left; min-width: 60px;position:relative; left:-12px;}
+.customer-account-edit .my-account .select-container-mid{ position: relative; float: left; margin: 0 5px; min-width: 60px;position:relative; left:-12px;}
+.customer-account-edit .my-account #year{margin-bottom: 10px; min-width: 66px;}
+.customer-account-edit .my-account .title-birthday{float: left; line-height: 34px; vertical-align: middle; padding:0 10px; font-size: 13px; font-weight: 600; position:relative; left:-12px;}
+.customer-account-edit .my-account .birthday-input{
+    width: 100%;
+    height: 30px;
+    background-color: #FFFFFF;
+    border: 1px solid silver;
+    webkit-border-radius: 2px;
+    -moz-border-radius: 2px;
+    -ms-border-radius: 2px;
+    -o-border-radius: 2px;
+    border-radius: 2px;
+}
+.customer-account-edit .my-account .birthday-input.incorrect-input{ background-color:#EAC5C5; }
+.customer-account-edit .my-account .simulate-input{position: absolute; width: 100%; height: 30px; top:5px; left: 8px; color: #808080; font-size: 15px;}
+.customer-account-edit .my-account .image-arrow{background: url(../images/select-box.png); position: absolute; right: 4px;width: 13px;height: 13px;z-index: 2;top: 8px;}
+.customer-account-edit .my-account .for-scroll{max-height: 300px; position: absolute; width: 100%; z-index: 12; background-color: #ffffff; display: none;}
+.customer-account-edit .my-account .day-table,.customer-account-edit .my-account .month-table, .customer-account-edit .my-account .year-table{display: none; width: 100%; cursor: pointer;}
+body:not(.is-responsive).customer-account.customer-account-edit .my-account .box-birthday select{display: none;}
+
+.customer-account-edit .my-account .box-birthday{ width:100%; float:left; position:relative;  }
+.customer-account-edit .my-account .box-birthday > li{ padding:0px 5px 0px; list-style-type: none;}
+body:not(.is-responsive).customer-account-edit .my-account .box-birthday > li option{display: none;}
+.customer-account-edit .my-account .box-birthday .validation-advice{ top:30px; left:0; width:110px; }
+
+.customer-account-edit .my-account .upper-box-wholesale{ display:none; }
+.customer-account-edit .my-account .upper-box-wholesale.checked{ display:block; }
+.customer-account-edit .my-account .list_item_margin.edit_account_info > label.checkbox-wholesale{text-align: left; padding-left: 67px;}
+
+/*Libreta de direcciones*/
+.customer-address-index .my-account .address-input{width: 100%; height: 32px; background-color: #FFFFFF;position: relative; top: 13px; max-width: 935px; color: #000000;border: 1px solid #c0c0c0;background-clip: padding-box !important;padding: 4px 6px;}
+.customer-address-index .my-account .address-input.no-options{background-color: transparent;}
+.customer-address-index .my-account .address-input.no-options .image-arrow{display: none;}
+.customer-address-index .my-account .simulate-input{position: absolute; width: 100%; height: 30px; color: #000000; font-size: 15px;}
+.customer-address-index .my-account .address-input:active,
+.customer-address-index .my-account .address-input:hover,
+.customer-address-index .my-account .address-input:focus{-webkit-box-shadow: inset 0 1px 1px rgba(0,0,0,0.075),0 0 8px rgba(82,168,236,0.6);-moz-box-shadow: inset 0 1px 1px rgba(0,0,0,0.075),0 0 8px rgba(82,168,236,0.6); box-shadow: inset 0 1px 1px rgba(0,0,0,0.075),0 0 8px rgba(82,168,236,0.6);}
+.customer-address-index .my-account .simulate-input.empty-input{font-size: 13px; font-weight: bold;}
+.customer-address-index .my-account .simulate-input.empty-input em{color: #df280a;font-weight: normal; font-family: "Helvetica Neue", Verdana, Arial, sans-serif; font-size: 12px;}
+.customer-address-index .my-account .image-arrow{background: url(../images/select-box.png); position: absolute; right: 5px;width: 13px;height: 13px;z-index: 2;top: 7px;}
+.customer-address-index .my-account .for-scroll{max-height: 300px; position: absolute; width: 100%; z-index: 12; background-color: #ffffff; display: none; top: 13px; left: 1px;}
+.customer-address-index .my-account .via-table,
+.customer-account-edit .my-account .country-table,
+.customer-account-edit .my-account .region-table{width: 100%; cursor: pointer;}
+
+
+.customer-address-index .my-account input[required] + label {color: #000000; position: relative; left: 10px; top: -25px}
+.customer-address-index .my-account input[required] + label:after {content:'*'; color: red;}
+/* show the placeholder when input has no content (no content = invalid) */
+.customer-address-index .my-account input[required]:invalid + label{display: inline-block;}
+/* hide the placeholder when input has some text typed in */
+.customer-address-index .my-account input[required]:valid + label, .my-account select:focus + label{display: none;}
+input[required] + label {/*color: #999; position: relative; left: 5px; top: -25px;*/ display: none;}
+.customer-address-index .my-account .address-icon{background: url(../images/sprite-user.png); width: 30px; height: 30px; float: left; background-position: -70px -124px; position: relative; top: -5px;}
+.customer-address-index .my-account .select-table select {
+    padding-left: 1%;
+    width: 347px;
+    height: 30px;
+    max-width: 100%;
+    line-height: 28px;
+    margin-left: 1%;
+    margin-top: 0px;
+    font-size: 12px;
+    text-transform: uppercase;
+    cursor: pointer;
+    appearance: none;
+    -moz-appearance: none; /* Firefox */
+    -webkit-appearance: none; /* Safari and Chrome */
+    background: rgb(34,34,34) url(../images/select-box.png) no-repeat;
+    background-position: 98%;
+    border: 1px solid silver;
+    border-radius: 2px;
+}
+
+.customer-address-index .my-account .limiter select{
+    width: 40px;
+    height: 25px;
+    max-width: 100%;
+    line-height: 19px;
+    font-size: 12px;
+    text-transform: uppercase;
+    cursor: pointer;
+    appearance: none;
+    -moz-appearance: none;
+    -webkit-appearance: none;
+    background: rgb(34,34,34) url(../images/select-box.png) no-repeat;
+    background-position: 96%;
+    border: 1px solid silver;
+    border-radius: 2px;
+}
+.customer-address-index.customer-account .my-account .fieldset{ margin: 0;}
+.customer-address-index .my-account .fieldset .fields{ width:100%; margin-bottom:5px; height:36px; }
+.customer-address-index .my-account .fieldset .fields#name-address{ height:100%; }
+.customer-address-index .my-account .fieldset .fields#via-input-additional { clear: both; }
+.customer-address-index .my-account .fieldset .fields#via-input-additional .field{ width: 50%; float:left; }
+
+.customer-address-index .my-account .fieldset .fields .field{margin: 0;}
+.customer-address-index .my-account .col2-set .col-1{ float:left; display:table-cell; width:48%; padding:20px 40px 20px 20px; position:relative; }
+.customer-address-index .my-account .col2-set .col-1.has-addresses{ border-right:1px #898989 solid; }
+.customer-address-index .my-account .col2-set .col-2{display: table; width: 50%;position: relative;}
+.customer-address-index .special-label{color: #000000; position: absolute; left: 10px; top: -12px; display: none !important;}
+.customer-address-index .col2-set .form-list .control label{width: 100%}
+.customer-address-index .col2-set{display: table;}
+.customer-address-index .my-account .col2-set .col-2.editing,.customer-address-index .my-account .col2-set .col-1.editing{opacity: 0.7;}
+.customer-address-index .my-account .col2-set .col-2 .form-list{width: calc( 100% - 40px ); float: right;}
+.customer-address-index .my-account .col2-set .col-2 .icon-address-list{width: 30px; float: left;}
+.customer-address-index .my-account .col2-set .col-2 .message-info{height: 35px;}
+.customer-address-index .my-account .col2-set .col-2 .message-info > p{background-color: #008000; color: #ffffff; text-align: center; font-size: 20px; font-weight: bold; padding: 2px;}
+.customer-address-index .my-account .col2-set .col-2 .message-info .message-new{display: none}
+.customer-address-index .buttons-set{border: none}
+.customer-address-index .buttons-set button{color: #ffffff; background-color: #000000;}
+
+
+.customer-address-index .my-account .addresses-list .address-list-title{overflow: hidden;}
+.customer-address-index .my-account .addresses-list .address-list-title p{float: left;font-size: 20px; font-weight: bold; line-height: 20px;text-transform: uppercase;}
+.customer-address-index .my-account .addresses-list .address-list-title #cont-addresses{font-weight: normal;}
+.customer-address-index .my-account .addresses-list .address-list-title button, .customer-address-index .my-account #formValidate button{float: right; color: #ffffff; background-color: #000000;}
+.customer-address-index .my-account .addresses-list .address-list-title button:hover, .customer-address-index .my-account .addresses-list .address-list-title button:active{opacity: 0.7; background-color: black;}
+.customer-address-index .my-account .addresses-list .item{padding-bottom: 20px; margin-bottom: 10px; border-bottom: 1px #898989 solid;}
+.customer-address-index .my-account .addresses-list .item .title-address p{color: #1d1d1d; font-size: 16px; font-weight: bold; line-height: 16px;}
+.customer-address-index .my-account .addresses-list .item .title-address{display: table;}
+.customer-address-index .my-account .addresses-list .item .manage-address{overflow: hidden;}
+.customer-address-index .my-account .addresses-list .item .upper-chb-address{margin-top: 10px; margin-left: 30px;}
+.customer-address-index .my-account .addresses-list .item .manage-address p{float: right;}
+.customer-address-index .my-account .addresses-list .item .manage-address p a{color: black;}
+.customer-address-index .my-account .addresses-list .item .manage-address p a:hover,.customer-address-index .my-account .addresses-list .item .manage-address p .edit-address:hover{opacity: 0.7; color: black; cursor: pointer}
+.customer-address-index .my-account .addresses-list .item .item-address{background-color: #ffffff; color: #1d1d1d; font-size: 14px; font-weight: normal; line-height: 14px; box-shadow: 2px 2px 10px #888888; margin-left: 30px;}
+.customer-address-index .my-account .addresses-list .item .item-address .box-info{padding: 5px;}
+.customer-address-index .my-account .addresses-list .item .item-address .box-change{position: relative}
+.customer-address-index .my-account .addresses-list .item .item-address .successful-change{color: white;position: absolute; top: 0; left: 0; width: 100%; text-align: center; background-color: green; display: none;}
+.customer-address-index .my-account .addresses-list .item .item-address .box-attention{font-weight: bold; padding-bottom: 5px;}
+.customer-address-index .my-account .addresses-list .item p{margin: 5px;}
+.customer-address-index .my-account .addresses-list .item.selected .item-address{background-color: #3351c8; color: #ffffff;}
+.customer-address-index .my-account .address-1{background: url(../images/onestepcheckout/1-2345.png); width: 30px; height: 30px; display: table-cell; vertical-align: bottom;}
+.customer-address-index .my-account .address-2{background: url(../images/onestepcheckout/1-2-345.png); width: 30px; height: 30px; display: table-cell; vertical-align: bottom;}
+.customer-address-index .my-account .address-3{background: url(../images/onestepcheckout/12-3-45.png); width: 30px; height: 30px; display: table-cell; vertical-align: bottom;}
+.customer-address-index .my-account .address-4{background: url(../images/onestepcheckout/123-4-5.png); width: 30px; height: 30px; display: table-cell; vertical-align: bottom;}
+.customer-address-index .my-account .address-5{background: url(../images/onestepcheckout/1234-5.png); width: 30px; height: 30px; display: table-cell; vertical-align: bottom;}
+.customer-address-index .overlay .loading-address{z-index:10; background: url(../images/ajax-loader.gif); width: 48px; height: 48px;position: absolute; top: 50%; right: 50%;}
+.customer-address-index .overlay, .customer-address-index .overlay2{position: absolute; width: 100%; height: 100%; opacity: 0.7; display: none; left: 0; top: 0; z-index: 5;}
+.customer-address-index .my-account .addresses-list .item .chb-address input[type='checkbox'], .customer-address-index .my-account .checkbox-control input[type='checkbox']{display: none;}
+
+.customer-address-index .my-account .checkbox-control .control label{padding: 0; margin: 0;}
+.customer-address-index .my-account .checkbox-control .control{padding: 0 5px;}
+
+.customer-account .main-container input[type="checkbox"] + label::before,.customer-account .main-container input[type="checkbox"] + label::before {
+    content: ' ';
+    display: inline-block;
+    vertical-align: middle;
+    left: -25px;
+    top: 0;
+    width: 20px;
+    height: 20px;
+    background-position: 0 0;
+    /*border: 1px solid #c0c0c0;*/
+    border-radius: 2px;
+    background-color: #FFFFFF;
+    margin-right: 5px;
+    margin-bottom: 5px;
+    border: 1px solid #c0c0c0;
+}
+
+.customer-account .main-container input[type="checkbox"]:checked + label::before,.customer-account .main-container input[type="checkbox"]:checked + label::before{
+    background: url(../images/sprite-checkbox.png) 50% no-repeat;
+    background-color: #FFFFFF;
+    border: 1px solid #c0c0c0;
+    background-position-x: 1px;
+}
+
+.customer-account .main-container input[type="checkbox"]:checked + label:hover::before,.customer-account .main-container input[type="checkbox"]:checked + label:hover::before{
+    background: url(../images/sprite-checkbox-white.png) 50% no-repeat;
+    background-color: #000;   
+    background-position-x: 1px;
+}
+
+.my-account .new-address input[required] + label,.my-account .new-address .special-label{left: -930px; top: 0; position: relative;}
+.special-case{position: relative;}
+.special-case .validation-advice{position: absolute; top: -19px; right: 20px;}
+.customer-address-index #register-form-validate.no-display{display: none;}
+
+.customer-address-index .my-account input[type=email],
+.customer-address-index .my-account input[type=search],
+.customer-address-index .my-account input[type=number],
+.customer-address-index .my-account input[type=password],
+.customer-address-index .my-account input[type=tel],
+.customer-address-index .my-account input[type=text] {min-width:inherit; max-width: inherit;}
+.customer-address-index .form-list select{margin: 0;}
+.customer-address-index .my-account .input-box{ display:table; width:100%; padding:0; }
+.customer-address-index.customer-account .validation-advice{ left:81px;}
+.customer-address-index #advice-required-entry-street_3{ display:none !important; }
+.customer-address-index #advice-required-entry-street_2{ left:6px; }
+.customer-address-index #advice-required-entry-name_address{ top:22px ; left:6px; ; }
+.customer-address-index .my-account #via-input #street_1,
+.customer-address-index .my-account #country,
+.customer-address-index .my-account #region_id{ -webkit-border-radius:2px; -moz-border-radius:2px; -ms-border-radius:2px; -o-border-radius:2px; border-radius:2px; }
+
+.customer-address-index .my-account #via-input #street_1{ max-width:65px; display:none; }
+.customer-address-index .my-account #via-input #street_3{ max-width:65px; }
+.customer-address-index .my-account #via-input .field:nth-child(1) .input-box > label{ width:85px; padding:0 5px; }
+.customer-address-index .my-account #via-input .field:nth-child(3) .input-box > label{padding: 0 5px;}
+.customer-address-index .my-account #via-input .input-box{ display:table; padding:0; width:100%; padding:2px 0; }
+.customer-address-index .my-account #via-input .field:nth-child(1){ width:155px; float:left; }
+.customer-address-index .my-account #via-input .field:nth-child(2){ width:calc( 100% - 280px ); float:left; min-width: 100px; }
+.customer-address-index .my-account #via-input .field:nth-child(3){ width:125px; float:left;}
+
+.customer-address-index .my-account #name-address .input-box > label,.customer-address-index .my-account #name-address .input-box > input{ width:100%; float:left; }
+
+.customer-address-index .my-account #via-input-additional .input-box > label,
+.customer-address-index .my-account #cityCP .field:nth-child(1) .input-box > label,
+.customer-address-index .my-account #cityCP .field:nth-child(2) .input-box > label,
+.customer-address-index .my-account #country-input .field:nth-child(1) .input-box > label,
+.customer-address-index .my-account #country-input .field:nth-child(2) .input-box > label,
+.customer-address-index .my-account #attention .field:nth-child(1) .input-box > label,
+.customer-address-index .my-account #attention .field:nth-child(2) .input-box > label{ display:table-cell; width:83px; text-align: right; padding:0 2px; vertical-align:middle; }
+
+.customer-address-index .my-account #via-input-additional .input-box > label{
+    line-height: 11px !important;
+}
+
+.customer-address-index .my-account #via-input-additional .input-box > input,
+.customer-address-index .my-account #cityCP .field:nth-child(1) .input-box > input,
+.customer-address-index .my-account #cityCP .field:nth-child(2) .input-box > input,
+.customer-address-index .my-account #country-input .field:nth-child(1) .input-box > input,
+.customer-address-index .my-account #attention .field:nth-child(1) .input-box > input,
+.customer-address-index .my-account #attention .field:nth-child(2) .input-box > input{ display:table-cell; margin:2px; width:calc( 100% - 4px ); }
+
+.customer-address-index .my-account #name-address .input-box > label, .customer-address-index .my-account #name-address .input-box > input{ vertical-align:bottom; }
+
+.customer-address-index .my-account #cityCP .field,
+.customer-address-index .my-account #country-input .field,
+.customer-address-index .my-account #attention .field{ width:50%; float:left; }
+.customer-address-index .my-account #name-address .input-box,
+.customer-address-index .my-account #via-input-additional .input-box,
+.customer-address-index .my-account #cityCP .input-box,
+.customer-address-index .my-account #country-input .input-box,
+.customer-address-index .my-account #attention .input-box{ display:table; width:100%; }
+.customer-address-index .my-account #name-address .input-box{ display:table; padding:2px; width:100%; }
+
+.customer-address-index .my-account select,
+.customer-address-index .my-account #country-input div:not(.chosen-search) > input{  }
+.customer-address-index .my-account #via-input #street_1_chosen{ max-width:70px; }
+.customer-address-index .my-account #via-input #street_1_chosen .chosen-drop{ width:120px; }
+.customer-address-index .my-account #via-input .chosen-drop{z-index: 1;}
+
+/*Lista Deseos*/
+.my-account .button.button-secondary:focus{ background: #d0d0d0; color: black; outline: none;}
+.my-account .button.button-secondary:active{ background: #d0d0d0; color: black;}
+.my-account .button.button-secondary:hover{background: #d0d0d0; color: black;}
+.my-account .button.button-secondary{ background:rgb(34,34,34); color: white; padding: 7px 15px;}
+.my-account #wishlist-table textarea{background:rgb(34,34,34); color: white; overflow: hidden; width: 100%; min-height: 65px; resize: vertical;}
+
+
+/*Pedidos*/
+.sales-order-history .my-account .order-icon{background: url(../images/sprite-user.png); width: 30px; height: 30px; float: left; background-position: -104px -124px; display: table-cell; vertical-align: middle;}
+.sales-order-history .my-account{margin: 0 5% 10%;}
+.sales-order-history .my-account .data-table{margin-bottom: 20px;}
+.sales-order-history .my-account .data-table thead{background-color: #ffffff;}
+.sales-order-history .my-account .data-table thead tr th{border-bottom: inherit; text-align: center;}
+.sales-order-history .my-account .data-table td, .data-table th{width: 20%; height: 30px; vertical-align: middle; padding: 0;text-align: center;}
+.sales-order-history .my-account .data-table td.status{text-transform: uppercase; font-style: normal;}
+.sales-order-history .my-account .data-table td.status a,
+.sales-order-view .order-info .status-order a { text-decoration: underline; color: #00f; }
+.sales-order-history .my-account .data-table tbody td .item-options{float: right;}
+.sales-order-history .my-account .data-table tbody td .item-options dt{font-style: inherit;}
+.sales-order-history .my-account .config_table td{text-align: right;}
+.sales-order-history .my-account .first_th{font-size:13px; padding:3px 9px;text-align: left;}
+.sales-order-history .my-account .th_table{font-size:13px; padding:3px 9px;text-align: center;}
+.sales-order-history .my-account .page-title > p{font-size: 20px; font-weight: bold; line-height: 20px;text-transform: uppercase; display: table-cell; vertical-align: middle;}
+.sales-order-history .my-account .page-title > p span{font-weight: 400;}
+.sales-order-history .pager{display: table; width: 100%;}
+.sales-order-history .pager > .count-container{display: table-cell; float: inherit; width:80% }
+.sales-order-history .pager > .count-container div.limiter { text-align: right; }
+.sales-order-history .pager > .count-container select{background-color: #ffffff; color: #000000;}
+.sales-order-history .pager .pages{display: table-cell; overflow: inherit; vertical-align:middle; }
+.sales-order-history .pager .pages > strong{ float:left; margin-right:30px; }
+.sales-order-history .pager .pages > ol{ display:table; }
+.sales-order-history .pager .pages li:not(.current) a:not(.next),
+.sales-order-history .pager .pages li:not(.current) a:not(.previous){ display:none;}
+.sales-order-history .pager .pages li:not(.current) a.next,
+.sales-order-history .pager .pages li:not(.current) a.previous{ display:block; height:10px; background: url(../images/sprite.png) -53px -230px no-repeat transparent; width: 14px; height: 13px;}
+.sales-order-history .pager .pages li:not(.current) a.next{ transform:rotate(-90deg); float:right; }
+.sales-order-history .pager .pages li:not(.current) a.previous{ transform:rotate(90deg); float:left; }
+.sales-order-history .pager .pages li:not(.current):first-child,
+.sales-order-history .pager .pages li:not(.current):last-child{ background-color:transparent; -webkit-box-shadow:none; -moz-box-shadow:none; box-shadow:none; display:table-cell !important; }
+.sales-order-history .pager .pages li:not(:first-child):not(.current),
+.sales-order-history .pager .pages li:not(:last-child):not(.current){ display:none; }
+.sales-order-history .pager .pages li{ display:table-cell; vertical-align:middle; text-align:center; background-color: #ffffff; -webkit-box-shadow: 0px 0px 3px 0px rgba(136,136,136,1); -moz-box-shadow: 0px 0px 3px 0px rgba(136,136,136,1); box-shadow: 0px 0px 3px 0px rgba(136,136,136,1); width:30px; }
+.sales-order-history .pager  .pager-txt { display: none; }
+.sales-order-history .my-account .data-table td .nobr a:hover,.sales-order-history .my-account .data-table td .nobr a:focus{color: #3351c8}
+.sales-order-history .buttons-set{display: none;}
+
+/*Info pedido*/
+.sales-order-view .my-account,
+.sales-order-shipment .my-account,
+.sales-order-invoice .my-account,
+.sales-order-creditmemo .my-account{margin: 0 5% 10%;}
+
+.sales-order-shipment .my-account > div,
+.sales-order-creditmemo .my-account > div,
+.sales-order-invoice .my-account > div{padding: 0 20px;}
+
+
+.my-account .sales-order-view .order-items.order-details,
+.my-account .order-detail-timeline{
+    padding-top: 20px !important;
+    padding-bottom: 20px !important;
+}
+
+.my-account .order-detail-timeline{
+    padding-bottom: 10px !important;
+}
+
+/*.sales-order-view .my-account > div.order-items.order-details .order-table { overflow-x: scroll; }*/
+
+.sales-order-view .my-account .page-title > p,
+.sales-order-shipment .my-account .page-title > p,
+.sales-order-creditmemo .my-account .page-title > p,
+.sales-order-invoice .my-account .page-title > p{font-size: 20px; font-weight: bold; line-height: 20px; text-transform: uppercase; margin-bottom: 20px;}
+
+body.sales-order-view.customer-account .my-account .title-buttons a,body.sales-order-view.customer-account .my-account .title-buttons,
+body.sales-order-shipment.customer-account .my-account .title-buttons a,body.sales-order-shipment.customer-account .my-account .title-buttons,
+body.sales-order-creditmemo.customer-account .my-account .title-buttons a,body.sales-order-creditmemo.customer-account .my-account .title-buttons,
+body.sales-order-invoice.customer-account .my-account .title-buttons a,body.sales-order-invoice.customer-account .my-account .title-buttons{position: inherit;}
+
+body.sales-order-view.customer-account .my-account  div.page-title { width: 100%; }
+body.sales-order-view.customer-account .my-account  div.page-title > p { margin-bottom: 0px; }
+.sales-order-view .order-info,
+.sales-order-shipment .order-info,
+.sales-order-creditmemo .order-info,
+.sales-order-invoice .order-info{background-color: #ffffff; display: table; height: 40px; margin-bottom: 10px;}
+
+.sales-order-view .order-info .id-order,.sales-order-view .order-info .status-order,
+.sales-order-shipment .order-info .id-order,.sales-order-shipment .order-info .status-order,
+.sales-order-creditmemo .order-info .id-order,.sales-order-creditmemo .order-info .status-order,
+.sales-order-invoice .order-info .id-order,.sales-order-invoice .order-info .status-order{display: table-cell; vertical-align: middle; text-align: left; font-size: 16px; font-weight: bold;}
+
+.sales-order-view .order-info .id-order,
+.sales-order-shipment .order-info .id-order,
+.sales-order-creditmemo .order-info .id-order,
+.sales-order-invoice .order-info .id-order{width: 60%;}
+
+.sales-order-view .order-info .status-order,
+.sales-order-shipment .order-info .status-order,
+.sales-order-creditmemo .order-info .status-order,
+.sales-order-invoice .order-info .status-order{width: 40%}
+
+.sales-order-view .order-info .status-order span,
+.sales-order-shipment .order-info .status-order span,
+.sales-order-creditmemo .order-info .status-order span,
+.sales-order-invoice .order-info .status-order span{text-transform: uppercase;}
+
+.sales-order-view .col2-set.order-info-box,
+.sales-order-shipment .col2-set.order-info-box,
+.sales-order-creditmemo .col2-set.order-info-box,
+.sales-order-invoice .col2-set.order-info-box{display: table; margin-top: 10px; margin-bottom: 0;    background: #FFF;
+    padding: 20px;
+    margin: 0px;}
+
+.sales-order-view .order-info-box .box .box-item,
+.sales-order-shipment .order-info-box .box .box-item,
+.sales-order-creditmemo .order-info-box .box .box-item,
+.sales-order-invoice .order-info-box .box .box-item{overflow: hidden; width: 100%;}
+
+.sales-order-view .col2-set.order-info-box .col-1,.sales-order-view .col2-set.order-info-box .col-2,
+.sales-order-shipment .col2-set.order-info-box .col-1,.sales-order-shipment .col2-set.order-info-box .col-2,
+.sales-order-creditmemo .col2-set.order-info-box .col-1,.sales-order-creditmemo .col2-set.order-info-box .col-2,
+.sales-order-invoice .col2-set.order-info-box .col-1,.sales-order-invoice .col2-set.order-info-box .col-2{display: table-cell; padding: 0; padding-bottom: 20px; float: inherit; vertical-align: top; border-bottom: 1px #EDEDED solid; }
+
+.sales-order-view .col2-set.order-info-box .col-1,
+.sales-order-shipment .col2-set.order-info-box .col-1,
+.sales-order-creditmemo .col2-set.order-info-box .col-1,
+.sales-order-invoice .col2-set.order-info-box .col-1{width: 60%}
+
+.sales-order-view .col2-set.order-info-box .col-1.address { width: 100%; }
+
+.sales-order-view .col2-set.order-info-box .col-2,
+.sales-order-shipment .col2-set.order-info-box .col-2,
+.sales-order-creditmemo .col2-set.order-info-box .col-2,
+.sales-order-invoice .col2-set.order-info-box .col-2{width: 40%;}
+
+
+.sales-order-view .col2-set.order-info-box .col-3,
+.sales-order-shipment .col2-set.order-info-box .col-3,
+.sales-order-creditmemo .col2-set.order-info-box .col-3,
+.sales-order-invoice .col2-set.order-info-box .col-3{width: 40%;}
+
+.sales-order-view .order-info-box .box-title h2,
+.sales-order-shipment .order-info-box .box-title h2,
+.sales-order-creditmemo .order-info-box .box-title h2,
+.sales-order-invoice .order-info-box .box-title h2{text-transform: inherit;}
+
+.sales-order-view .order-info-box .box-content,
+.sales-order-shipment .order-info-box .box-content,
+.sales-order-creditmemo .order-info-box .box-content,
+.sales-order-invoice .order-info-box .box-content{font-size: 14px;}
+
+.sales-order-view .order-info-box .box-title h2:after,
+.sales-order-shipment .order-info-box .box-title h2:after,
+.sales-order-creditmemo .order-info-box .box-title h2:after,
+.sales-order-invoice .order-info-box .box-title h2:after{content: '';}
+
+.sales-order-view .order-info-box .box-title,
+.sales-order-shipment .order-info-box .box-title,
+.sales-order-creditmemo .order-info-box .box-title,
+.sales-order-invoice .order-info-box .box-title{width: 175px;}
+
+.sales-order-shipment .order-items.order-details h2,
+.sales-order-creditmemo .order-items.order-details h2,
+.sales-order-invoice .order-items.order-details h2{text-align: left;font-size: 16px; font-weight: bold; text-transform: inherit; padding-top: 10px;}
+
+.sales-order-view .data-table.orders th,
+.sales-order-shipment .data-table.orders th,
+.sales-order-invoice .data-table.linearize-table th{text-align: left; padding: 5px; text-transform: none; width: 15%; font-size: 13px;}
+.sales-order-creditmemo .data-table.linearize-table th{text-align: left; padding: 5px; text-transform: none; width: 11%; font-size: 13px;}
+
+.sales-order-view .data-table.orders tbody.config_table,
+.sales-order-shipment .data-table.orders tbody.config_table,
+.sales-order-creditmemo .data-table.linearize-table tbody.config_table,
+.sales-order-invoice .data-table.linearize-table tbody.config_table{background-color: transparent}
+
+.sales-order-view .data-table.orders .config_table td,
+.sales-order-shipment .data-table.orders .config_table td,
+.sales-order-creditmemo .data-table.linearize-table .config_table td,
+.sales-order-invoice .data-table.linearize-table .config_table td{text-align: left;padding: 5px; height: 30px; vertical-align: middle; border-bottom: 1px #898989 solid;}
+.sales-order-view .data-table.orders thead th { text-align: center; }
+.sales-order-view .data-table.orders thead th.product-img { width: auto; }
+.sales-order-view .data-table.orders .config_table td { text-align: center; }
+.sales-order-view .data-table.orders thead th.product-name,
+.sales-order-view .data-table.orders .config_table td.product-name { text-align: left; width: 30% }
+.sales-order-view .data-table.orders thead th.product-total,
+.sales-order-view .data-table.orders .config_table td.product-total { text-align: right; }
+
+
+.sales-order-view .data-table.orders thead th,
+.sales-order-shipment .data-table.orders thead th,
+.sales-order-creditmemo .data-table.linearize-table thead th,
+.sales-order-invoice .data-table.linearize-table thead th{border-bottom: 1px #898989 solid;}
+
+.sales-order-view .data-table.orders td .item-options dt,
+.sales-order-view .data-table.orders td .item-options dd,
+.sales-order-view .data-table.orders td span,
+.sales-order-view .data-table.orders td p.product-name,
+.sales-order-view .data-table.orders td.product-size .item-options,
+.sales-order-shipment .data-table.orders td .item-options dt,
+.sales-order-shipment .data-table.orders td .item-options dd,
+.sales-order-shipment .data-table.orders td span,
+.sales-order-shipment .data-table.orders td p.product-name,
+.sales-order-shipment .data-table.orders td.product-size .item-options,
+.sales-order-creditmemo .data-table.linearize-table td .item-options dt,
+.sales-order-creditmemo .data-table.linearize-table td .item-options dd,
+.sales-order-creditmemo .data-table.linearize-table.orders td span,
+.sales-order-creditmemo .data-table.linearize-table td p.product-name,
+.sales-order-creditmemo .data-table.linearize-table td.product-size .item-options,
+.sales-order-invoice .data-table.linearize-table td .item-options dt,
+.sales-order-invoice .data-table.linearize-table td .item-options dd,
+.sales-order-invoice .data-table.linearize-table td span,
+.sales-order-invoice .data-table.linearize-table td p.product-name,
+.sales-order-invoice .data-table.linearize-table td.product-size .item-options{font-size: 13px; font-style: normal; text-transform: inherit; font-weight: normal; color: #000000;font-family: 'Open Sans', sans-serif;}
+
+.sales-order-view .data-table.orders tbody td .item-options,
+.sales-order-shipment .data-table.orders tbody td .item-options,
+.sales-order-creditmemo .data-table.linearize-table tbody td .item-options,
+.sales-order-invoice .data-table.linearize-table tbody td .item-options{margin: 0;}
+
+.sales-order-view .data-table.orders td.product-quantity,
+.sales-order-shipment .data-table.orders td.product-quantity,
+.sales-order-creditmemo .data-table.linearize-table td.product-quantity,
+.sales-order-invoice .data-table.linearize-table td.product-quantity{text-align: center;}
+
+.sales-order-view .data-table.orders td.product-total,
+.sales-order-shipment .data-table.orders td.product-total,
+.sales-order-creditmemo .data-table.linearize-table td.product-total,
+.sales-order-invoice .data-table.linearize-table td.product-total{text-align: right}
+
+.sales-order-view .prices,
+.sales-order-shipment .prices,
+.sales-order-creditmemo .prices,
+.sales-order-invoice .prices{margin-top: 30px;  float: right;}
+
+.sales-order-view .prices{
+    margin-bottom: 20px;
+}
+
+.sales-order-view .prices tbody.odd td,
+.sales-order-shipment .prices tbody.odd td,
+.sales-order-creditmemo .prices tbody.odd td,
+.sales-order-invoice .prices tbody.odd td{border: none;}
+
+.sales-order-view .prices .odd,
+.sales-order-shipment .prices .odd,
+.sales-order-creditmemo .prices .odd,
+.sales-order-invoice .prices .odd{margin-top: 30px; font-size: 13px;}
+
+.sales-order-view .prices .odd td,
+.sales-order-shipment .prices .odd td,
+.sales-order-creditmemo .prices .odd td,
+.sales-order-invoice .prices .odd td{padding: 5px;}
+
+.sales-order-view .prices .odd td{
+    padding: 3px 5px;
+}
+
+.sales-order-view .prices .odd tr.grand_total,
+.sales-order-shipment .prices .odd tr.grand_total,
+.sales-order-creditmemo .prices .odd tr.grand_total,
+.sales-order-invoice .prices .odd tr.grand_total{border-top: 1px #898989 solid; }
+
+.sales-order-view .back-link a:hover,
+.sales-order-view .back-link a:focus,
+.sales-order-view #order-info-tabs li a:hover,
+.sales-order-view #order-info-tabs li a:focus,
+body.customer-account.sales-order-view .my-account .title-buttons a:hover,
+body.customer-account.sales-order-view .my-account .title-buttons a:focus,
+.sales-order-shipment .back-link a:hover,
+.sales-order-shipment .back-link a:focus,
+.sales-order-shipment #order-info-tabs li a:hover,
+.sales-order-shipment #order-info-tabs li a:focus,
+body.customer-account.sales-order-shipment .my-account .title-buttons a:hover,
+body.customer-account.sales-order-shipment .my-account .title-buttons a:focus,
+.sales-order-creditmemo .back-link a:hover,
+.sales-order-creditmemo .back-link a:focus,
+.sales-order-creditmemo #order-info-tabs li a:hover,
+.sales-order-creditmemo #order-info-tabs li a:focus,
+body.customer-account.sales-order-creditmemo .my-account .title-buttons a:hover,
+body.customer-account.sales-order-creditmemo .my-account .title-buttons a:focus,
+.sales-order-invoice .back-link a:hover,
+.sales-order-invoice .back-link a:focus,
+.sales-order-invoice #order-info-tabs li a:hover,
+.sales-order-invoice #order-info-tabs li a:focus,
+body.customer-account.sales-order-invoice .my-account .title-buttons a:hover,
+body.customer-account.sales-order-invoice .my-account .title-buttons a:focus,
+.sales-order-invoice .order-links a:hover,
+.sales-order-invoice .order-links a:focus,
+.sales-order-invoice .sub-title a:hover,
+.sales-order-invoice .sub-title a:focus{color: #3351c8;}
+
+.sales-order-view #order-info-tabs .order-info li,
+.sales-order-shipment #order-info-tabs .order-info li,
+.sales-order-creditmemo #order-info-tabs .order-info li,
+.sales-order-invoice #order-info-tabs .order-info li{margin: 0 10px 0 20px}
+
+.sales-order-view #order-info-tabs,
+.sales-order-shipment #order-info-tabs,
+.sales-order-creditmemo #order-info-tabs,
+.sales-order-invoice #order-info-tabs{float: right;}
+
+.sales-order-invoice .order-items{margin-top:10px;}
+.sales-order-creditmemo .data-table.linearize-table .config_table td.discount-price{text-align: center;}
+
+
+/* ============================================ *
+ * Custom   CHECKBOX
+ * ============================================ */
+
+
+.my-account .form-list .control .checkbox_span{margin-right: 20%;}
+.my-account .form-list .control .checkbox_span2{margin-right: 8%;}
+.my-account .form-list .control label{padding: 6px 10px 6px 20px;}
+
+.col-left #cart-sidebar-reorder .odd label span{width: 100%;}
+.col-left #cart-sidebar-reorder .odd label{width: 24px; padding: 0;}
+.col-left #cart-sidebar-reorder a{padding-left: 2%}
+
+
+body.customer-account.wishlist-index-index .my-account .fieldset{margin-top: 0;}
+body.customer-account.wishlist-index-index .my-account { padding: 0 5% 10%; max-width: 1800px; margin: 0 auto; }
+body.customer-account.wishlist-index-index .my-account .my-wishlist { padding: 0; }
+body.customer-account.wishlist-index-index .my-account .my-wishlist h1 { padding: 6px 3px 16px; font-size: 20px; text-transform: uppercase; font-weight: 700; margin-bottom: 0; }
+
+
+/**============================================ *
+* Custom Reset PASSWORD
+* ============================================ */
+
+.customer-account-changeforgotten .main-container form  {/* margin: 70px 0 150px 0; */}
+.customer-account-changeforgotten .main-container .page-title h1 { color: #000000; padding: 6px 0; font-size: 36px; font-weight: 700; border: none; }
+.customer-account-changeforgotten .main-container .buttons-set { border: none; /*margin-bottom: 150px;*/ }
+.customer-account-changeforgotten .main-container .buttons-set button{ background-color:#000000; color:#ffffff; }
+
+/*LOGIN */
+/*CUSTOMER ACCOUNT*/
+.customer-account-login input[type=email],
+.customer-account-login input#pass,
+.customer-account-changeforgotten input#password,
+.customer-account-changeforgotten input#confirmation { padding-right: 22px; }
+.customer-account-login .main-container,
+.customer-account-logoutsuccess .page .main-container,
+.customer-account-forgotpassword .page .main-container { background-color:#E6E7E8; color: black; padding: 0 4%; padding-top: 20px;}
+.customer-account-login .main-container .account-login .signin .button.fb-button { display: inherit; list-style-type: none; border: none; background: none; text-align: left; padding-left: 0; }
+.customer-account-forgotpassword .back-link a{color: #000000;}
+.customer-account-forgotpassword .buttons-set { margin-bottom:20px; }
+.customer-account-create .main-container .fieldset { padding:0; }
+.customer-account-forgotpassword .main-container .fieldset,
+.customer-account-forgotpassword .main-container .buttons-set { margin-left:0; }
+
+.customer-account .my-account .data-table th{font-weight: bold;}
+#wishlist-table .truncated .details{display: none;}
+
+.customer-account,
+.customer-account .dashboard .box-account p,.customer-account .dashboard .box-account address,
+.customer-account .block-account li,
+.customer-account .block-title strong,
+body.customer-account .data-table td a,
+.customer-account .price,
+.customer-account label,
+.customer-account .pager .amount,
+.customer-account #wishlist-table .product-name,
+.customer-account #wishlist-table.clean-table,
+.customer-account #wishlist-table .wishlist-sku,
+.customer-account #wishlist-table textarea,
+.customer-account #wishlist-table.clean-table thead th,
+.customer-account form .legend{font-family: 'Open Sans', sans-serif !important;}
+
+.customer-account .pager .amount span.pager_item_name:after{ content: "pedido"; }
+.customer-account .pager .amount span.pager_items_name:after{ content: "pedidos"; }
+
+.customer-address-index .cant-remove-box{
+    margin:auto;
+    padding: 30px 40px;
+    position:relative;
+    background-color: #FFFFFF;
+    border: 1px solid #FFFFFF;
+    overflow-y: auto;
+    max-height: 750px;
+    width: 720px;
+    -moz-box-shadow: 0 0 8px rgba(0,0,0,0.6);
+    -webkit-box-shadow: 0 0 8px rgba(0,0,0,0.6);
+    box-shadow: 0 0 8px rgba(0,0,0,0.6);
+}
+
+.customer-address-index .cant-remove-box .close.close_button{
+    position: absolute;
+    right: 0px;
+    top: 0px;
+    line-height:1;
+    padding: 9px;
+    margin-right: 20px;
+    color: #000000;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+/* ============================================ *
+ * Custom Register DEPRECATED
+ * ============================================ */
+/*.account-create .col-1-set .backgr_offers .sprite-register{ width:75px; height:83px; background:url(../images/register.png) no-repeat transparent; float:left; text-align:center; font-size:11px; background-color:rgb(42,44,50); padding-top:67px; }*/
+/*.account-create .col-1-set .backgr_offers .sprite-register.adulto{ background-position: -2px -2px;}*/
+/*.account-create .col-1-set .backgr_offers .sprite-register.nino{ background-position: -81px -2px;}*/
+/*.account-create .col-1-set .backgr_offers .sprite-register.jugador{ background-position: -160px -2px;}*/
+/*.account-create .col-1-set .backgr_offers .sprite-register.portero{ background-position: -239px -2px;}*/
+/*.account-create .col-1-set .backgr_offers .sprite-register.fub11{ background-position: -318px -2px;}*/
+/*.account-create .col-1-set .backgr_offers .sprite-register.fubsala{ background-position: -2px -181px;}*/
+/*.account-create .col-1-set .backgr_offers .sprite-register.atmadrid{ background-position: -81px -181px; width: 76px;}*/
+/*.account-create .col-1-set .backgr_offers .sprite-register.barcelona{ background-position: -160px -181px; width: 76px;}*/
+/*.account-create .col-1-set .backgr_offers .sprite-register.madrid{ background-position: -239px -181px; width: 76px;}*/
+/*.account-create .col-1-set .backgr_offers .block_teams{width:54%;}*/
+/*.account-create .col-1-set .backgr_offers .title_teams{padding-bottom: 7%;}*/
+/*.account-create .col-1-set .backgr_offers{ background-color: rgb(56,58,63); width: 92%; overflow: hidden;}*/
+/*.account-create .col-1-set .backgr_offers .position_offers_block{ float: left;}*/
+/*.account-create .col-1-set .backgr_offers .position_offers_block_left{padding-right: 6%;}*/
+/*.account-create .col-1-set .backgr_offers .position_offers_block_pair{padding-top: 6%;}*/
+/*.account-create .col-1-set .backgr_offers .tittle_offers{font-style: italic; padding-bottom: 10px; width: auto;}*/
+/*.account-create .col-1-set .backgr_offers .font_offers_b{font-style: italic; font-size: 142%;}*/
+/*.account-create .col-1-set .backgr_offers .tittle_font_offers{font-size: 175%;}*/
+/*.account-create .col-1-set .backgr_offers .font_others_teams{width: 15%; color: rgb(162,162,161); float: left;}*/
+/*.account-create .col-1-set .backgr_offers .font_input_box{background-color: rgb(215,216,217); width: 84%; vertical-align: bottom; height: 30px; color: #000000; font-weight: bold; font-size: medium;}*/
+/*.account-create .col-1-set .backgr_offers .text_box_other_teams{background-color: rgb(215,216,217); width: 80%; vertical-align: bottom; color: #000000;}*/
+/*.account-create .col-1-set .backgr_offers .block_teams{width:54%;}*/
+/*.account-create .col-1-set .backgr_offers .title_teams{padding-bottom: 7%;}*/
+/*.account-create .col-1-set .backgr_offers .position_offers_block{ float: left; text-align: center; margin-right: 20px;}*/
+/*.account-create .col-1-set .backgr_offers .position_offers_block_left{padding-right: 6%;}*/
+/*.account-create .col-1-set .backgr_offers .position_offers_block_pair{padding-top: 6%;}*/
+/*.account-create .col-1-set .checkbox_required_block{  display: none;  padding: 2%;  width: 100%;  overflow: hidden;  float: left;  }*/
+/*.account-create .col-1-set .checbox_position_register{padding-left: 5%;}*/
+/*.account-create .col-1-set .list_item_padding2{margin-bottom: 10px;}*/
+/*.account-create .col-1-set .display_div{display: none;}*/
+/*.account-create .col-1-set .checkbox_required{ display: none;  padding: 2% 0% 0% 2%;  width: 100%;  overflow: hidden;}*/
+/*.account-create .col-1-set .checkbox_required_block{  display: none;  padding: 2%;  width: 100%; overflow: hidden; float: left;}*/
+/*.account-create .col-1-set .futbolmaniaco-checkbox{float: right; margin-left: 100px;}*/
+/*.account-create .form-list .customer-dob .dob-month, .account-create .form-list .customer-dob .dob-day,.account-create .form-list .customer-dob .dob-year{width: 29.1%}*/
+/*.account-create .col-1-set .button_set_margin button.width_button{width: 20%; background-color: #231F20; color: #ffffff;}*/
+/*.account-create .col-1-set div .backgr_offers{background-color:#E6E7E8; color: #000000}*/
+/*.account-create .no-visible{width: 20px;}*/
+/*.account-create .checkbox{vertical-align: middle;}*/
+/*.account-create .list_item_padding{margin-top: 20px;}*/
+/*.col-main-menu .account-create .page-title{padding:0; margin-bottom: 20px;}*/
+/*.account-create .span-title{color: #000000; font-size: 12pt; margin-bottom: 5px;}*/
+/*.account-create .sub-title{color: #000000; font-size: 14pt; text-transform: uppercase;margin-top: 20px;}*/
+/*.account-create .text2-title-register{display: none;}*/
+/*.account-create .checkbox + label{text-transform: uppercase; font-weight: bold;}*/
+/*.account-create a{color: #3a54a1; text-decoration: none; font-size: 13px;}*/
+/*.account-create a:hover,.account-create a:focus{color: #3a54a1;}*/
+/*.account-create a.align{line-height: 30px;vertical-align: middle;display: inline; float: right}*/
+/*.account-create .buttons-set #privacy-policy{float: right; padding-top: 0; width: 100%;}*/
+/*.account-create .buttons-set #privacy-policy a{text-transform: inherit;}*/
+/*.account-create .form-list select{height: 30px; background-color: #FFFFFF;width: 100%; color: gray;padding: 0 5px; -webkit-appearance: none; -moz-appearance: none; margin: 0; display: none;}*/
+/*.account-create .form-list select.color-select{color: #000000}*/
+/*.account-create .select{width: 30%; float: left; position: relative;}*/
+/*.account-create .select-mid{width: 29%; float: left; margin: 0 5px; position: relative;}*/
+/*.account-create .compose-box{width: 89.6%;float: left}*/
+/*.account-create .align2{width: 10%; text-align: right;}*/
+/*.account-create .image-arrow{background: url(../images/select-box.png); position: absolute; right: 4px;width: 13px;height: 13px;z-index: 2;top: 8px;}*/
+
+/*.account-create .select-container{width: 30%; position: relative; float: left;}*/
+/*.account-create .select-container-mid{width: 29%; position: relative; float: left; margin: 0 5px;}*/
+/*.account-create .select-container table,.account-create .select-container-mid table{width: 100%; border: 1px solid silver; display: none; z-index: 4;}*/
+/*.account-create .simulate-input{position: absolute; width: 100%; height: 30px; top:5px; left: 8px; color: #808080; font-size: 15px;}*/
+/*.account-create .simulate-option{display: block; background-color: #FFFFFF; cursor: pointer;}*/
+/*.account-create .birthday-input{width: 100%; height: 30px; background-color: #FFFFFF; border: 1px solid silver;}*/
+/*.account-create .birthday-input .option-selected{color: black;}*/
+/*.account-create .incorrect-input{border: 1px solid red;}*/
+/*.account-create .for-scroll{height: 300px; position: absolute; width: 100%; z-index: 4; display: none;}*/
+
+/*.customer-account-create .account-create .col-1-set .button_set_margin{margin-top: 2%;}*/
+/*.customer-account-create .account-create .col-1-set .button_set_margin .width_button{width: 100%;}*/
+
+@media (max-width: 1024px) {
+    body.customer-account.wishlist-index-index .my-account .my-wishlist h1 { font-size: 20px; }
+	body.customer-account.wishlist-index-index .my-account { padding: 10px 20px 100px 20px; }
+	body.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li label.required { max-width: 100%; }
+	body.customer-account-create .account-create #register-form-validate .col-1-set .form-list > li.captcha-img-container {padding-left: 0px;}
+
+}
+
+@media (max-width: 767px) {
+	body.customer-account.wishlist-index-index .my-account { padding: 0px 10px 100px 10px; }
+    body.customer-account.wishlist-index-index .my-account .my-wishlist h1 { font-size: 20px; }
+	body.customer-account.wishlist-index-index .my-account .my-wishlist { padding-top: 0px; }
+}

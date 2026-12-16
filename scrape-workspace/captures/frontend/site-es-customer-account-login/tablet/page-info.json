@@ -1,0 +1,430 @@
+{
+ "title": "Identificador de cliente",
+ "lang": "es",
+ "canonical": "",
+ "viewportMeta": "initial-scale=1.0, maximum-scale=1.0, width=device-width, user-scalable=no",
+ "themeColor": "",
+ "docHeight": 1327,
+ "docWidth": 805,
+ "elements": 3168,
+ "images": 30,
+ "links": 733,
+ "buttons": 17,
+ "forms": 6,
+ "inputs": 15,
+ "fonts": [
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "italic",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "italic",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "italic",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "italic",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "italic",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "italic",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "italic",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "italic",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "italic",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "italic",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "italic",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "400",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "VideoJS",
+   "weight": "normal",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "300",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "300",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "300",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "300",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "300",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "300",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "300",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "300",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "300",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "300",
+   "style": "normal",
+   "status": "loaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "400",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "400",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "400",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "400",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "400",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "400",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "400",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "400",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "400",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "400",
+   "style": "normal",
+   "status": "loaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "600",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "600",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "600",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "600",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "600",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "600",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "600",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "600",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "600",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "600",
+   "style": "normal",
+   "status": "loaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "loaded"
+  }
+ ],
+ "selects": [
+  {
+   "name": "age",
+   "options": [
+    "adulto",
+    "infantil"
+   ]
+  },
+  {
+   "name": "age",
+   "options": [
+    "adulto",
+    "infantil"
+   ]
+  },
+  {
+   "name": "age",
+   "options": [
+    "Adulto",
+    "Infantil"
+   ]
+  }
+ ]
+}

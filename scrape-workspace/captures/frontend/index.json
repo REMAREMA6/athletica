@@ -840,5 +840,38 @@
     "css_files": 64
    }
   }
+ },
+ {
+  "slug": "site-es-customer-account-login",
+  "url": "/es/customer/account/login/",
+  "kind": "other",
+  "viewports": {
+   "desktop": {
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [],
+     "failed": []
+    },
+    "elements": 3245,
+    "distinct_looks": 516,
+    "doc_height": 1346,
+    "requests": 147,
+    "css_files": 23
+   },
+   "tablet": {
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [],
+     "failed": []
+    },
+    "elements": 3168,
+    "distinct_looks": 477,
+    "doc_height": 1327,
+    "requests": 147,
+    "css_files": 23
+   }
+  }
  }
 ]

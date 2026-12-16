@@ -10,11 +10,11 @@
   ],
   [
    "(max-width: 1024px)",
-   21
+   22
   ],
   [
    "(max-width: 767px)",
-   20
+   21
   ],
   [
    "only screen and (min-width: 923px)",
@@ -840,6 +840,7 @@
   "3279c501ba-amzoom.css": "https://www.futbolmania.com/skin/frontend/rwd/futbolmania/js/amasty/amzoom/css/amzoom.css",
   "54b6e7f728-css2.css": "https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap",
   "64f5da4ae3-css.css": "https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700",
-  "6de45be3a0-css.css": "https://fonts.googleapis.com/css?family=Titillium+Web:400,700"
+  "6de45be3a0-css.css": "https://fonts.googleapis.com/css?family=Titillium+Web:400,700",
+  "ecf7d6daa8-customer.css": "https://www.futbolmania.com/skin/frontend/rwd/futbolmania/css/customer.css"
  }
 }

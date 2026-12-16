@@ -4,8 +4,8 @@
   "name": "Reusch Active Padded Goalkeeper Knee Pad",
   "model": "",
   "brand": "Reusch",
-  "category": "",
-  "category_slug": "",
+  "category": "Shin Guards",
+  "category_slug": "shin-guards",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/5277000-7700"
   },
   "classification": {
-    "category": "accessories",
+    "category": "shin-guards",
     "confidence": "medium",
     "rule": "source fallback 'accesorios'",
     "root_model": "Rodillera",

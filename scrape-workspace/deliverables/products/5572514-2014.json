@@ -4,8 +4,8 @@
   "name": "Reusch Attrakt Starter Solid Junior",
   "model": "",
   "brand": "Reusch",
-  "category": "",
-  "category_slug": "",
+  "category": "Boots",
+  "category_slug": "boots",
   "audience": "kids",
   "gender": "Kids",
   "color": "Yellow",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/5572514-2014"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "boots",
     "confidence": "medium",
     "rule": "source fallback 'porteros'",
     "root_model": "Attrakt",

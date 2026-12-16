@@ -4,8 +4,8 @@
   "name": "Reusch Attrakt Fusion Guardian Goalkeeper Gloves",
   "model": "",
   "brand": "Reusch",
-  "category": "",
-  "category_slug": "",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Orange",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/5470985-2211"
   },
   "classification": {
-    "category": "accessories",
+    "category": "goalkeeper-gloves",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Attrakt",

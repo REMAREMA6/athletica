@@ -4,8 +4,8 @@
   "name": "McDavid Adjustable Wrist Support",
   "model": "",
   "brand": "Mc David",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -64,7 +64,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/513"
   },
   "classification": {
-    "category": "apparel",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'top'",
     "root_model": "Doll",

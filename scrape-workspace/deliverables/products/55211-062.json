@@ -4,8 +4,8 @@
   "name": "Kelme Precision World Cup Indoor Football Shoes",
   "model": "",
   "brand": "Kelme",
-  "category": "",
-  "category_slug": "",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/55211-062"
   },
   "classification": {
-    "category": "accessories",
+    "category": "indoor-shoes",
     "confidence": "medium",
     "rule": "source fallback 'ofertas'",
     "root_model": "Precision",

@@ -4,8 +4,8 @@
   "name": "Reusch Ultimate Padded Goalkeeper Knee Pads",
   "model": "",
   "brand": "Reusch",
-  "category": "",
-  "category_slug": "",
+  "category": "Shin Guards",
+  "category_slug": "shin-guards",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -67,7 +67,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/5177500-7700"
   },
   "classification": {
-    "category": "accessories",
+    "category": "shin-guards",
     "confidence": "medium",
     "rule": "source fallback 'accesorios'",
     "root_model": "Rodillera",

@@ -4,8 +4,8 @@
   "name": "Munich Continental V2 Indoor Football Shoes",
   "model": "",
   "brand": "Munich",
-  "category": "",
-  "category_slug": "",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue / Black",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/4104066"
   },
   "classification": {
-    "category": "accessories",
+    "category": "indoor-shoes",
     "confidence": "medium",
     "rule": "source fallback 'ofertas'",
     "root_model": "Continental",

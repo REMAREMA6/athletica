@@ -1,5 +1,5 @@
-import { find, img, pick, pickRe, type Card, type Filters } from "@/lib/data";
-import { BANNERS } from "@/lib/banners";
+import { pick, pickRe, type Card, type Filters } from "@/lib/data";
+import { BANNERS, PHOTO } from "@/lib/banners";
 import { Hero, type Slide } from "./Hero";
 import { Row } from "./Row";
 import { BannerRow } from "./BannerRow";
@@ -21,13 +21,13 @@ function Products({ r }: { r: PRow }) {
 }
 
 export function Home() {
-  const boot = (re: RegExp) => find(re, { ...A, cat: "boots" }) ?? pick({ ...A, cat: "boots" }, 1)[0];
+  const big = (p: string) => p.replace("w=900", "w=1800");
   const slides: Slide[] = [
-    { kicker: "New season", title: "Own\nthe pitch", text: "adidas Predator — control and precision built into every touch.", cta: "Shop adidas", href: "/brand/adidas", image: img(boot(/predator/i).m, 1000) },
-    { kicker: "Speed", title: "Born\nto fly", text: "Nike Mercurial — lightweight and explosive for the fastest players.", cta: "Shop Nike", href: "/brand/nike", image: img(boot(/mercurial/i).m, 1000) },
-    { kicker: "Touch", title: "Feel\nthe ball", text: "Nike Tiempo — soft leather and a classic first touch.", cta: "Shop Tiempo", href: q("tiempo"), image: img(boot(/tiempo/i).m, 1000) },
-    { kicker: "Precision", title: "Play\nit sharp", text: "Puma Future and Ultra — fast, flexible and made to win.", cta: "Shop Puma", href: "/brand/puma", image: img(boot(/future|ultra/i).m, 1000) },
-    { kicker: "Classics", title: "Never\nout of style", text: "Copa, King and the boots that never go out of fashion.", cta: "Shop boots", href: "/c/boots", image: img(boot(/copa|king/i).m, 1000) },
+    { title: "Born to fly", text: "Boots built for speed from Nike, adidas, Puma and more.", cta: "Shop boots", href: "/c/boots", photo: big(PHOTO.whiteBoots) },
+    { title: "Own the pitch", text: "The new season’s boots, ready for every surface.", cta: "Shop Nike", href: "/brand/nike", photo: big(PHOTO.cleatsNight) },
+    { title: "Match day ready", text: "Club and national team jerseys, home, away and retro.", cta: "Shop jerseys", href: "/c/jerseys", photo: big(PHOTO.stadium) },
+    { title: "Safe hands", text: "Goalkeeper gloves with the grip to hold on to everything.", cta: "Shop gloves", href: "/c/goalkeeper-gloves", photo: big(PHOTO.keeper) },
+    { title: "Play for the crowd", text: "Balls, kits and gear for the biggest nights.", cta: "Shop balls", href: "/c/balls", photo: big(PHOTO.crowd) },
   ];
   const nat = /spain|españa|argentina|france|brazil|germany|portugal|italy|netherlands|england/i;
   return (

@@ -38,20 +38,20 @@
   "traction": "FG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2640-25_botas-de-futbol-color-azul-mizuno-morelia-neo-4-beta-japan-fg_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2640-25_botas-de-futbol-color-azul-mizuno-morelia-neo-4-beta-japan-fg_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5a298e9dd60e4cd8040bd5a0383e18f7811f65ec-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5a298e9dd60e4cd8040bd5a0383e18f7811f65ec-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2640-25_botas-de-futbol-con-tacos-azul-celeste-mizuno-morelia-neo-4-beta-japan-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2640-25_botas-de-futbol-tacos-mizuno-morelia-neo-4-beta-japan-fg-azul-celeste_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2640-25_botas-futbol-mizuno-morelia-neo-4-beta-japan-fg-color-azul_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2640-25_zapatillas-futbol-color-azul-mizuno-morelia-neo-4-beta-japan-fg_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/84d0981edc54ec5148675ea07ac2edf94ac23ccd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b4b8309a74c97422c2bd2a1ca997b5d310c196e4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8adb8ce464f7e5d61dd8caa88becada291173605-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3027ca7fd38e3deadd13d4fd90d70d0a365b6410-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2640-25_botas-de-futbol-color-azul-mizuno-morelia-neo-4-beta-japan-fg_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2640-25_botas-de-futbol-con-tacos-azul-celeste-mizuno-morelia-neo-4-beta-japan-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2640-25_botas-de-futbol-tacos-mizuno-morelia-neo-4-beta-japan-fg-azul-celeste_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2640-25_botas-futbol-mizuno-morelia-neo-4-beta-japan-fg-color-azul_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2640-25_zapatillas-futbol-color-azul-mizuno-morelia-neo-4-beta-japan-fg_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5a298e9dd60e4cd8040bd5a0383e18f7811f65ec-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/84d0981edc54ec5148675ea07ac2edf94ac23ccd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b4b8309a74c97422c2bd2a1ca997b5d310c196e4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8adb8ce464f7e5d61dd8caa88becada291173605-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3027ca7fd38e3deadd13d4fd90d70d0a365b6410-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

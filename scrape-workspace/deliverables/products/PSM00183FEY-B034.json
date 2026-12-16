@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00183FEY-B034_camiseta-color-rojo-y-blanco-castore-feyenoord-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00183FEY-B034_camiseta-color-rojo-y-blanco-castore-feyenoord-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f68056c4db05aebc36ee7676b7e651cbd30dac3b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f68056c4db05aebc36ee7676b7e651cbd30dac3b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00183FEY-B034_camiseta-roja--blanca-castore-feyenoord-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00183FEY-B034_camiseta-castore-feyenoord-26-27-color-rojo-y-blanco_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00183FEY-B034_camiseta-castore-feyenoord-26-27-roja--blanca_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00183FEY-B034_camiseta-color-rojo-y-blanco-castore-feyenoord-26-27_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c768045738567da093defb6cc0047676ee7d1472-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/646d061a2e41fa7e2a3381c3471a8c42516eb80e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8049dcceecfe10e166094f3208db6deed1cde3c3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/15149752a2cd5d1d8ac0970a4c35d54a740939d3-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00183FEY-B034_camiseta-color-rojo-y-blanco-castore-feyenoord-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00183FEY-B034_camiseta-roja--blanca-castore-feyenoord-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00183FEY-B034_camiseta-castore-feyenoord-26-27-color-rojo-y-blanco_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00183FEY-B034_camiseta-castore-feyenoord-26-27-roja--blanca_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/S/PSM00183FEY-B034_camiseta-color-rojo-y-blanco-castore-feyenoord-26-27_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f68056c4db05aebc36ee7676b7e651cbd30dac3b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c768045738567da093defb6cc0047676ee7d1472-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/646d061a2e41fa7e2a3381c3471a8c42516eb80e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8049dcceecfe10e166094f3208db6deed1cde3c3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/15149752a2cd5d1d8ac0970a4c35d54a740939d3-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

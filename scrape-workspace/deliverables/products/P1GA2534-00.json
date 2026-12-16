@@ -40,22 +40,22 @@
   "traction": "FG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-00_botas-de-futbol-color-negro-mizuno-morelia-neo-4-pro-fg_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-00_botas-de-futbol-color-negro-mizuno-morelia-neo-4-pro-fg_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b2fae945ff1d661e0f9c75b0c11bbdce0d53e876-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b2fae945ff1d661e0f9c75b0c11bbdce0d53e876-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-00_botas-de-futbol-con-tacos-negras-mizuno-morelia-neo-4-pro-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-00_botas-de-futbol-tacos-mizuno-morelia-neo-4-pro-fg-negras_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-00_botas-futbol-mizuno-morelia-neo-4-pro-fg-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-00_botas-de-futbol-negras-mizuno-morelia-neo-4-pro-fg_6_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-00_zapatillas-futbol-color-negro-mizuno-morelia-neo-4-pro-fg_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b8e791c009770461049e337f7dddeef0da0a8b09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5dd16f5777664d5a22e081b85216911fb736e626-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c6ef6f21752cd124082385cd1b25b1f62feb0bd1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fa7c3b15ef2cc70162dc712484189cf7c105e6ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd5c5f061f3a98b880ff4bcaf5a3be5f2109aa7e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-00_botas-de-futbol-color-negro-mizuno-morelia-neo-4-pro-fg_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-00_botas-de-futbol-con-tacos-negras-mizuno-morelia-neo-4-pro-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-00_botas-de-futbol-tacos-mizuno-morelia-neo-4-pro-fg-negras_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-00_botas-futbol-mizuno-morelia-neo-4-pro-fg-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-00_botas-de-futbol-negras-mizuno-morelia-neo-4-pro-fg_6_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/P/1/P1GA2534-00_zapatillas-futbol-color-negro-mizuno-morelia-neo-4-pro-fg_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b2fae945ff1d661e0f9c75b0c11bbdce0d53e876-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b8e791c009770461049e337f7dddeef0da0a8b09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5dd16f5777664d5a22e081b85216911fb736e626-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c6ef6f21752cd124082385cd1b25b1f62feb0bd1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fa7c3b15ef2cc70162dc712484189cf7c105e6ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd5c5f061f3a98b880ff4bcaf5a3be5f2109aa7e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

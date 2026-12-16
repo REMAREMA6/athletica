@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/4/S410601D0102_camiseta-color-marron-joma-espana-futbol-sala-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/4/S410601D0102_camiseta-color-marron-joma-espana-futbol-sala-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d05618e571432a9770e5f447d777e44d71181c6c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d05618e571432a9770e5f447d777e44d71181c6c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/4/S410601D0102_camiseta-beige-joma-espana-futbol-sala-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/4/S410601D0102_camiseta-joma-2a-espana-futbol-sala-26-color-marron_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/4/S410601D0102_camiseta-joma-2a-espana-futbol-sala-26-beige_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a1de45e0ca864b8ef25ef5a4df87d1eddb9d14b4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c72ea0e599f28e607a1fdf81e91eaf114dad0b67-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/18d5558c6410d8b51292497105d2af6cfafdb93c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/4/S410601D0102_camiseta-color-marron-joma-espana-futbol-sala-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/4/S410601D0102_camiseta-beige-joma-espana-futbol-sala-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/4/S410601D0102_camiseta-joma-2a-espana-futbol-sala-26-color-marron_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/4/S410601D0102_camiseta-joma-2a-espana-futbol-sala-26-beige_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d05618e571432a9770e5f447d777e44d71181c6c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a1de45e0ca864b8ef25ef5a4df87d1eddb9d14b4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c72ea0e599f28e607a1fdf81e91eaf114dad0b67-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/18d5558c6410d8b51292497105d2af6cfafdb93c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

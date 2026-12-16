@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/H/SHSI109_pantalon-corto-color-negro-rinat-egotiko-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/H/SHSI109_pantalon-corto-color-negro-rinat-egotiko-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/82ef08b647758a1a0b2216a1f2fc7e0a33580164-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/82ef08b647758a1a0b2216a1f2fc7e0a33580164-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/H/SHSI109_short-negro-rinat-egotiko-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/H/SHSI109_pantalon-corto-rinat-egotiko-nino-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/H/SHSI109_short-rinat-egotiko-nino-negro_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/H/SHSI109_pantalon-corto-color-negro-rinat-egotiko-nino_5_detalle-protecciones.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/H/SHSI109_pantalon-corto-negro-rinat-egotiko-nino_6_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6691e8b3d499eb799f8f136401a35d2991d1acf0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/796f268d7b1df51d0cafa2939896639c379619a6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e241cd11c5fae55f24f02f6b54a52134186a84b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c6e653735bd95faf884a0c1767fa689f1fcf69a6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9844da90abd1f561cf2cf3d515a0604c47e12378-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/H/SHSI109_pantalon-corto-color-negro-rinat-egotiko-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/H/SHSI109_short-negro-rinat-egotiko-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/H/SHSI109_pantalon-corto-rinat-egotiko-nino-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/H/SHSI109_short-rinat-egotiko-nino-negro_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/H/SHSI109_pantalon-corto-color-negro-rinat-egotiko-nino_5_detalle-protecciones.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/H/SHSI109_pantalon-corto-negro-rinat-egotiko-nino_6_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/82ef08b647758a1a0b2216a1f2fc7e0a33580164-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6691e8b3d499eb799f8f136401a35d2991d1acf0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/796f268d7b1df51d0cafa2939896639c379619a6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e241cd11c5fae55f24f02f6b54a52134186a84b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c6e653735bd95faf884a0c1767fa689f1fcf69a6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9844da90abd1f561cf2cf3d515a0604c47e12378-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

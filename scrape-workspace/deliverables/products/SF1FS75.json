@@ -34,22 +34,22 @@
   "traction": "FG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF1FS75_botas-de-futbol-color-azul-new-balance-furon-pro-fg-v7-_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF1FS75_botas-de-futbol-color-azul-new-balance-furon-pro-fg-v7-_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c8c3a17e25b5aefac96faf5b0568ceab0eb016f0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c8c3a17e25b5aefac96faf5b0568ceab0eb016f0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF1FS75_botas-de-futbol-con-tacos-azul-cian-new-balance-furon-pro-fg-v7-_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF1FS75_botas-de-futbol-tacos-new-balance-furon-pro-fg-v7--azul-cian_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF1FS75_botas-futbol-new-balance-furon-pro-fg-v7--color-azul_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF1FS75_zapatillas-futbol-color-azul-new-balance-furon-pro-fg-v7-_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF1FS75_botas-de-futbol-con-tacos-new-balance-furon-pro-fg-v7--color-azul_7_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c6f58cb879647dc40308a985f1e815f21032db2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7dd8a295fe679f5daf6fe86a521502f12c4d3f0d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db47316fb9f567dd789b4079232eea48c94f06e5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/171271061add0eca0671839ac051d51848b523c0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fcf88a2938ae0ea085ee69229cbc88895587c868-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF1FS75_botas-de-futbol-color-azul-new-balance-furon-pro-fg-v7-_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF1FS75_botas-de-futbol-con-tacos-azul-cian-new-balance-furon-pro-fg-v7-_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF1FS75_botas-de-futbol-tacos-new-balance-furon-pro-fg-v7--azul-cian_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF1FS75_botas-futbol-new-balance-furon-pro-fg-v7--color-azul_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF1FS75_zapatillas-futbol-color-azul-new-balance-furon-pro-fg-v7-_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF1FS75_botas-de-futbol-con-tacos-new-balance-furon-pro-fg-v7--color-azul_7_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c8c3a17e25b5aefac96faf5b0568ceab0eb016f0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c6f58cb879647dc40308a985f1e815f21032db2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7dd8a295fe679f5daf6fe86a521502f12c4d3f0d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db47316fb9f567dd789b4079232eea48c94f06e5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/171271061add0eca0671839ac051d51848b523c0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fcf88a2938ae0ea085ee69229cbc88895587c868-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

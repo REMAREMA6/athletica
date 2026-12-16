@@ -34,20 +34,20 @@
   "traction": "FG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF2FB-B7_botas-de-futbol-color-negro-new-balance-furon-v7-destroy-fg_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF2FB-B7_botas-de-futbol-color-negro-new-balance-furon-v7-destroy-fg_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/804c58b5fed32121967732fb17df079c2abf9f6a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/804c58b5fed32121967732fb17df079c2abf9f6a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF2FB-B7_botas-de-futbol-con-tacos-negras-new-balance-furon-v7-destroy-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF2FB-B7_botas-de-futbol-tacos-new-balance-furon-v7-destroy-fg-negras_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF2FB-B7_botas-futbol-new-balance-furon-v7-destroy-fg-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF2FB-B7_botas-de-futbol-con-tacos-new-balance-furon-v7-destroy-fg-color-negro_7_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f3e00698b2f74c41c08b29476b0c67aa9c752083-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aeb0a3aaa4328635d2d013b8eb6eb37152fb2345-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6c662d6872ec6cf919242dfd5ae83e1f3a0d830-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/11cabfb720191ed66e4aaad982f8b0fe5d20884d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF2FB-B7_botas-de-futbol-color-negro-new-balance-furon-v7-destroy-fg_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF2FB-B7_botas-de-futbol-con-tacos-negras-new-balance-furon-v7-destroy-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF2FB-B7_botas-de-futbol-tacos-new-balance-furon-v7-destroy-fg-negras_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF2FB-B7_botas-futbol-new-balance-furon-v7-destroy-fg-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/F/SF2FB-B7_botas-de-futbol-con-tacos-new-balance-furon-v7-destroy-fg-color-negro_7_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/804c58b5fed32121967732fb17df079c2abf9f6a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f3e00698b2f74c41c08b29476b0c67aa9c752083-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aeb0a3aaa4328635d2d013b8eb6eb37152fb2345-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6c662d6872ec6cf919242dfd5ae83e1f3a0d830-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/11cabfb720191ed66e4aaad982f8b0fe5d20884d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

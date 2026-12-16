@@ -34,18 +34,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780348-02_camiseta-color-negro-puma-2a-manchester-city-authentic-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780348-02_camiseta-color-negro-puma-2a-manchester-city-authentic-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/973129c586bb9865cca92eb5a348140eeb43e04a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/973129c586bb9865cca92eb5a348140eeb43e04a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780348-02_camiseta-negra-puma-2a-manchester-city-authentic-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780348-02_camiseta-puma-2a-manchester-city-authentic-25-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780348-02_camiseta-puma-2a-manchester-city-authentic-25-26-negra_4_detalle-hombro-derecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b278339ab5838dd8f8ea08aac49610a5f01d21f9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f24acde098f3f7e86d6844a2243c8f07405264ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c4614d031dd01554a1e7f8e640b545f7492ec602-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780348-02_camiseta-color-negro-puma-2a-manchester-city-authentic-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780348-02_camiseta-negra-puma-2a-manchester-city-authentic-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780348-02_camiseta-puma-2a-manchester-city-authentic-25-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780348-02_camiseta-puma-2a-manchester-city-authentic-25-26-negra_4_detalle-hombro-derecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/973129c586bb9865cca92eb5a348140eeb43e04a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b278339ab5838dd8f8ea08aac49610a5f01d21f9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f24acde098f3f7e86d6844a2243c8f07405264ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c4614d031dd01554a1e7f8e640b545f7492ec602-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

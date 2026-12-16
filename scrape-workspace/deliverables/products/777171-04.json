@@ -33,16 +33,16 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777171-04_camiseta-color-verde-puma-senegal-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777171-04_camiseta-color-verde-puma-senegal-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cafbd44f0d352944942ee476efc447a4f7fea8fb-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cafbd44f0d352944942ee476efc447a4f7fea8fb-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777171-04_camiseta-verde-puma-senegal-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777171-04_camiseta-puma-senegal-pre-match-color-verde_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f7c858fc69cf0aa6f296a77b04a0ac6776877738-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b9fb953b28b1916361c08c5a90db113ad9289ec-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777171-04_camiseta-color-verde-puma-senegal-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777171-04_camiseta-verde-puma-senegal-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777171-04_camiseta-puma-senegal-pre-match-color-verde_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cafbd44f0d352944942ee476efc447a4f7fea8fb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f7c858fc69cf0aa6f296a77b04a0ac6776877738-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b9fb953b28b1916361c08c5a90db113ad9289ec-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

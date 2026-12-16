@@ -34,18 +34,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780375-22_pantalon-corto-color-blanco-puma-manchester-city-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780375-22_pantalon-corto-color-blanco-puma-manchester-city-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3528b6994c1cc3f4033f46260055c2c1de76f5b1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3528b6994c1cc3f4033f46260055c2c1de76f5b1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780375-22_pantalon-corto-puma-manchester-city-25-26-color-blanco_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780375-22_short-puma-manchester-city-25-26-blanco_4_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780375-22_short-blanco-puma-manchester-city-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5d6dc9abff91b2c50cb01fbd512b77d09df5c06-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b09eee1a4221b3cb632e0e9f83f9878c35c19f1c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6380b4ff6005eba86777695784f08ab48ecc9c04-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780375-22_pantalon-corto-color-blanco-puma-manchester-city-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780375-22_pantalon-corto-puma-manchester-city-25-26-color-blanco_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780375-22_short-puma-manchester-city-25-26-blanco_4_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780375-22_short-blanco-puma-manchester-city-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3528b6994c1cc3f4033f46260055c2c1de76f5b1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5d6dc9abff91b2c50cb01fbd512b77d09df5c06-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b09eee1a4221b3cb632e0e9f83f9878c35c19f1c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6380b4ff6005eba86777695784f08ab48ecc9c04-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

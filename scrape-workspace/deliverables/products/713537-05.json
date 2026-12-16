@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713537-05_polo-color-blanco-puma-marsella-125-aniversario_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713537-05_polo-color-blanco-puma-marsella-125-aniversario_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ff37d68930a1b2fc08cbb6e31d8162f01fcf7a55-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ff37d68930a1b2fc08cbb6e31d8162f01fcf7a55-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713537-05_niqui-blanca-puma-marsella-125-aniversario_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713537-05_polo-puma-marsella-125-aniversario-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713537-05_niqui-puma-marsella-125-aniversario-blanca_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713537-05_polo-color-blanco-puma-marsella-125-aniversario_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ce94bbe59dfd348795bd29cc01a3f66c682dca3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff889d5a4ff33129669e817ab41234a86fced0ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ec145ff050e3e46f25b1252df5bd97e51f3823e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a38c96bc1b6f66a143a5bc4c8f2673153d787621-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713537-05_polo-color-blanco-puma-marsella-125-aniversario_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713537-05_niqui-blanca-puma-marsella-125-aniversario_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713537-05_polo-puma-marsella-125-aniversario-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713537-05_niqui-puma-marsella-125-aniversario-blanca_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713537-05_polo-color-blanco-puma-marsella-125-aniversario_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff37d68930a1b2fc08cbb6e31d8162f01fcf7a55-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ce94bbe59dfd348795bd29cc01a3f66c682dca3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff889d5a4ff33129669e817ab41234a86fced0ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ec145ff050e3e46f25b1252df5bd97e51f3823e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a38c96bc1b6f66a143a5bc4c8f2673153d787621-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

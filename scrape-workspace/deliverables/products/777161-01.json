@@ -28,20 +28,20 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777161-01_camiseta-color-blanco-puma-senegal-2025_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777161-01_camiseta-color-blanco-puma-senegal-2025_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/bf23291ba2f7ffdd63c30ab8a05a86eed4f7e361-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/bf23291ba2f7ffdd63c30ab8a05a86eed4f7e361-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777161-01_camiseta-blanca-puma-senegal-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777161-01_camiseta-puma-senegal-2025-blanca_4_tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777161-01_camiseta-color-blanco-puma-senegal-2025_5_logo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777161-01_camiseta-puma-senegal-2025-color-blanco_3_detalle-cuello-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f03ff989365a1201a5f2628f9524777e99f5f9c8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e34b0e4b863490eb88d1e3474fd2983c1862d82-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ae8389bef27b944e857d3cdfeccb3442af552beb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b1b003b849b4b4c390f0a70187e612b865852aca-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777161-01_camiseta-color-blanco-puma-senegal-2025_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777161-01_camiseta-blanca-puma-senegal-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777161-01_camiseta-puma-senegal-2025-blanca_4_tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777161-01_camiseta-color-blanco-puma-senegal-2025_5_logo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777161-01_camiseta-puma-senegal-2025-color-blanco_3_detalle-cuello-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf23291ba2f7ffdd63c30ab8a05a86eed4f7e361-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f03ff989365a1201a5f2628f9524777e99f5f9c8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e34b0e4b863490eb88d1e3474fd2983c1862d82-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ae8389bef27b944e857d3cdfeccb3442af552beb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b1b003b849b4b4c390f0a70187e612b865852aca-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

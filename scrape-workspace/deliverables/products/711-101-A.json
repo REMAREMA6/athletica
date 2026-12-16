@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/711101-a_imagen-de-los-pantalones-cortos-de-portero-de-futbol-joma-protect-negro_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/711101-a_imagen-de-los-pantalones-cortos-de-portero-de-futbol-joma-protect-negro_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7629d4905d2d8f59e1da4406e4716f2c535b462b-800x800.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7629d4905d2d8f59e1da4406e4716f2c535b462b-800x800.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/711101-a_imagen-de-los-pantalones-cortos-de-portero-de-futbol-joma-protect-negro_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/711101-a_imagen-de-los-pantalones-cortos-de-portero-de-futbol-joma-protect-negro_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/711101-a_imagen-de-los-pantalones-cortos-de-portero-de-futbol-joma-protect-negro_4_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/711101-a_imagen-de-los-pantalones-cortos-de-portero-de-futbol-joma-protect-negro_5_detalle-tejido.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2eb985427de32effa4907087f1cfd3caee8d8867-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee0867f39773087800cb24703b8c6715adb33282-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/207d6226397757653ad529458c455c24a50a1854-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b132ebdb675b0ed580ae92aa2f330013b5e9b38f-800x800.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/711101-a_imagen-de-los-pantalones-cortos-de-portero-de-futbol-joma-protect-negro_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/711101-a_imagen-de-los-pantalones-cortos-de-portero-de-futbol-joma-protect-negro_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/711101-a_imagen-de-los-pantalones-cortos-de-portero-de-futbol-joma-protect-negro_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/711101-a_imagen-de-los-pantalones-cortos-de-portero-de-futbol-joma-protect-negro_4_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/711101-a_imagen-de-los-pantalones-cortos-de-portero-de-futbol-joma-protect-negro_5_detalle-tejido.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7629d4905d2d8f59e1da4406e4716f2c535b462b-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2eb985427de32effa4907087f1cfd3caee8d8867-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee0867f39773087800cb24703b8c6715adb33282-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/207d6226397757653ad529458c455c24a50a1854-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b132ebdb675b0ed580ae92aa2f330013b5e9b38f-800x800.jpg"
   ],
   "sanity_assets": [],
   "source": {

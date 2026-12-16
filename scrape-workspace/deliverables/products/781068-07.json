@@ -34,18 +34,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781068-07_camiseta-color-blanco-puma-kidsuper-manchester-city-fcwc-25_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781068-07_camiseta-color-blanco-puma-kidsuper-manchester-city-fcwc-25_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/575c7602a337a1e377ab201133b500be5d79d3c2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/575c7602a337a1e377ab201133b500be5d79d3c2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781068-07_camiseta-blanca-puma-kidsuper-manchester-city-fcwc-25_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781068-07_camiseta-puma-kidsuper-manchester-city-fcwc-25-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781068-07_camiseta-puma-kidsuper-manchester-city-fcwc-25-blanca_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/182545af6a2325dc86cdf5a09fde2349522c2dea-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eafe4eb8cec71d8eb0ef6dfd047453d8058ffaf2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/80f831604633c1112c76628569a3ef581219b877-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781068-07_camiseta-color-blanco-puma-kidsuper-manchester-city-fcwc-25_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781068-07_camiseta-blanca-puma-kidsuper-manchester-city-fcwc-25_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781068-07_camiseta-puma-kidsuper-manchester-city-fcwc-25-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781068-07_camiseta-puma-kidsuper-manchester-city-fcwc-25-blanca_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/575c7602a337a1e377ab201133b500be5d79d3c2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/182545af6a2325dc86cdf5a09fde2349522c2dea-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eafe4eb8cec71d8eb0ef6dfd047453d8058ffaf2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/80f831604633c1112c76628569a3ef581219b877-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

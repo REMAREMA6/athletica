@@ -34,16 +34,16 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780375-02_pantalon-corto-color-negro-puma-2a-manchester-city-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780375-02_pantalon-corto-color-negro-puma-2a-manchester-city-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1dfa4c1193b7f596db6a0bc58db4fb111bc4ecd6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1dfa4c1193b7f596db6a0bc58db4fb111bc4ecd6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780375-02_pantalon-corto-puma-2a-manchester-city-25-26-color-negro_3_detalle-logotipo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780375-02_short-negro-puma-2a-manchester-city-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/36242b0aa52ef2127d6836cc2da22e076850c8a4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2f94e7a58abda230ce6bb2000a387b1d221b53d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780375-02_pantalon-corto-color-negro-puma-2a-manchester-city-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780375-02_pantalon-corto-puma-2a-manchester-city-25-26-color-negro_3_detalle-logotipo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780375-02_short-negro-puma-2a-manchester-city-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1dfa4c1193b7f596db6a0bc58db4fb111bc4ecd6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/36242b0aa52ef2127d6836cc2da22e076850c8a4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2f94e7a58abda230ce6bb2000a387b1d221b53d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

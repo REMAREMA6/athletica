@@ -34,14 +34,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/3/7301-a-arquer-frontal-800.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/3/7301-a-arquer-frontal-800.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/009a2875a79019efb34b7fbdb67be8dd03ce0265-800x800.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/009a2875a79019efb34b7fbdb67be8dd03ce0265-800x800.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/3/7301-a-arquer-detalle-800.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9877283ee676b641aa6b5b3493d30dba87312c18-800x800.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/3/7301-a-arquer-frontal-800.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/3/7301-a-arquer-detalle-800.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/009a2875a79019efb34b7fbdb67be8dd03ce0265-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9877283ee676b641aa6b5b3493d30dba87312c18-800x800.jpg"
   ],
   "sanity_assets": [],
   "source": {

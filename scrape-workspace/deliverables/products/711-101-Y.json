@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/711101-y_pantalon-corto-portero-joma-negro_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/711101-y_pantalon-corto-portero-joma-negro_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/72aa97f437d7ed456866007d13bf7beb63db2dd4-800x800.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/72aa97f437d7ed456866007d13bf7beb63db2dd4-800x800.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/711101-y_pantalon-corto-portero-joma-negro_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/711101-pantalon-corto-portero-joma-negro_4_detalle-cintura_1.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/711101-pantalon-corto-portero-joma-negro_3_detalle_1.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aff11bf831fecb01679483657ab8dce732f4eafe-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d4780d52011e0b2d90373b3f763fd916e84b5bf8-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e6c9e06588b66a5a0bb516e1ffdbb1d56a43172c-800x800.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/711101-y_pantalon-corto-portero-joma-negro_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/711101-y_pantalon-corto-portero-joma-negro_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/711101-pantalon-corto-portero-joma-negro_4_detalle-cintura_1.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/711101-pantalon-corto-portero-joma-negro_3_detalle_1.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72aa97f437d7ed456866007d13bf7beb63db2dd4-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aff11bf831fecb01679483657ab8dce732f4eafe-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d4780d52011e0b2d90373b3f763fd916e84b5bf8-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e6c9e06588b66a5a0bb516e1ffdbb1d56a43172c-800x800.jpg"
   ],
   "sanity_assets": [],
   "source": {

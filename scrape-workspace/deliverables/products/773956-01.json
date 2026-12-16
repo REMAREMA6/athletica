@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/773956-01_camiseta-color-rojo-puma-suiza-2024_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/773956-01_camiseta-color-rojo-puma-suiza-2024_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cb70877f64c37ca1c5a5646d139892f22f16aaa2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cb70877f64c37ca1c5a5646d139892f22f16aaa2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/773956-01_camiseta-puma-suiza-2024-color-rojo_3_escudo-y-cuello.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/773956-01_camiseta-puma-suiza-2024-roja_4_tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/773956-01_camiseta-color-rojo-puma-suiza-2024_5_logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/773956-01_camiseta-roja-puma-suiza-2024_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/476e42027aa55f55f7aabf7c696b7b0c93c32ecd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/be724959341345ee600883916b14c6dca8106457-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ce3561308e00962dafb88056c75e112c14fd6bf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a420b3b5d4b23e3a19e9598fae6b31250833a9a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/773956-01_camiseta-color-rojo-puma-suiza-2024_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/773956-01_camiseta-puma-suiza-2024-color-rojo_3_escudo-y-cuello.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/773956-01_camiseta-puma-suiza-2024-roja_4_tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/773956-01_camiseta-color-rojo-puma-suiza-2024_5_logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/773956-01_camiseta-roja-puma-suiza-2024_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cb70877f64c37ca1c5a5646d139892f22f16aaa2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/476e42027aa55f55f7aabf7c696b7b0c93c32ecd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/be724959341345ee600883916b14c6dca8106457-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ce3561308e00962dafb88056c75e112c14fd6bf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a420b3b5d4b23e3a19e9598fae6b31250833a9a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

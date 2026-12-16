@@ -28,18 +28,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/775114-06_pantalon-corto-color-azul-puma-2a-manchester-city-2024-2025-_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/775114-06_pantalon-corto-color-azul-puma-2a-manchester-city-2024-2025-_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ee10c19a10701c8d4a0907222a202e4427595199-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ee10c19a10701c8d4a0907222a202e4427595199-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/775114-06_pantalon-corto-puma-2a-manchester-city-2024-2025--color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/775114-06_short-azul-marino-puma-2a-manchester-city-2024-2025-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/775114-06_short-puma-2a-manchester-city-2024-2025--azul-marino_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91041096029f809e92d3217bac442dbfc7022b6a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6e3b00c6ffc13dbbd7618864e640c17d0571b79-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5cc340ae7cf22e77cab7f55ca1dad9c51893e681-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/775114-06_pantalon-corto-color-azul-puma-2a-manchester-city-2024-2025-_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/775114-06_pantalon-corto-puma-2a-manchester-city-2024-2025--color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/775114-06_short-azul-marino-puma-2a-manchester-city-2024-2025-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/775114-06_short-puma-2a-manchester-city-2024-2025--azul-marino_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee10c19a10701c8d4a0907222a202e4427595199-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91041096029f809e92d3217bac442dbfc7022b6a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6e3b00c6ffc13dbbd7618864e640c17d0571b79-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5cc340ae7cf22e77cab7f55ca1dad9c51893e681-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

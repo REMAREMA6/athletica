@@ -34,14 +34,14 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779974-02_camiseta-color-blanco-puma-2a-milan-nino-24-25_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779974-02_camiseta-color-blanco-puma-2a-milan-nino-24-25_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8b3198e4cb17cf4ff2fd36ce7155b827d721d5f2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8b3198e4cb17cf4ff2fd36ce7155b827d721d5f2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779974-02_camiseta-blanca-puma-2a-milan-nino-24-25_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4c0bb2f0e09fc634734ccb1b8c5900b00210a6d7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779974-02_camiseta-color-blanco-puma-2a-milan-nino-24-25_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779974-02_camiseta-blanca-puma-2a-milan-nino-24-25_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8b3198e4cb17cf4ff2fd36ce7155b827d721d5f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4c0bb2f0e09fc634734ccb1b8c5900b00210a6d7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

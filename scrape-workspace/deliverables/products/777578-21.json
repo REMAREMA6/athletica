@@ -28,18 +28,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777578-21_camiseta-color-azul-puma-manchester-city-pre-partido_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777578-21_camiseta-color-azul-puma-manchester-city-pre-partido_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d6522e7cc4a80a1413bfd8f8793510bb0ccc824f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d6522e7cc4a80a1413bfd8f8793510bb0ccc824f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777578-21_camiseta-azul-claro-puma-manchester-city-pre-partido_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777578-21_camiseta-puma-manchester-city-pre-match-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777578-21_camiseta-puma-manchester-city-pre-match-azul-claro_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3b919f8379ddd220937410092a46ceb2316f93da-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8b521f012cd3a43f2657ece81ef89193debf0f1b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e25b5217250f1c894298fc55a8cf93966b191b8d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777578-21_camiseta-color-azul-puma-manchester-city-pre-partido_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777578-21_camiseta-azul-claro-puma-manchester-city-pre-partido_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777578-21_camiseta-puma-manchester-city-pre-match-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777578-21_camiseta-puma-manchester-city-pre-match-azul-claro_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d6522e7cc4a80a1413bfd8f8793510bb0ccc824f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3b919f8379ddd220937410092a46ceb2316f93da-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8b521f012cd3a43f2657ece81ef89193debf0f1b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e25b5217250f1c894298fc55a8cf93966b191b8d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

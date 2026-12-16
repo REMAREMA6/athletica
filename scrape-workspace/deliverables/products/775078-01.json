@@ -28,18 +28,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/775078-01_camiseta-color-azul-puma-manchester-city-nino-2024-2025_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/775078-01_camiseta-color-azul-puma-manchester-city-nino-2024-2025_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/95598067dd49fa8e17e6902c1c47c22ff5c81c8c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/95598067dd49fa8e17e6902c1c47c22ff5c81c8c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/775078-01_camiseta-azul-celeste-puma-manchester-city-nino-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/775078-01_camiseta-puma-manchester-city-nino-2024-2025-azul-celeste_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/775078-01_camiseta-puma-manchester-city-nino-2024-2025-color-azul_3_cuello-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e21021fea860d9f6d216402dbf4c1b3665a0ba14-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/682f081aa03577a5cd91975043d53251ca444da1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c759a9872615c806c9f8eaff0ca22e64818c59ce-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/775078-01_camiseta-color-azul-puma-manchester-city-nino-2024-2025_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/775078-01_camiseta-azul-celeste-puma-manchester-city-nino-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/775078-01_camiseta-puma-manchester-city-nino-2024-2025-azul-celeste_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/775078-01_camiseta-puma-manchester-city-nino-2024-2025-color-azul_3_cuello-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/95598067dd49fa8e17e6902c1c47c22ff5c81c8c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e21021fea860d9f6d216402dbf4c1b3665a0ba14-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/682f081aa03577a5cd91975043d53251ca444da1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c759a9872615c806c9f8eaff0ca22e64818c59ce-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

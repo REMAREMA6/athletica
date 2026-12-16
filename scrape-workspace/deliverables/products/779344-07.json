@@ -28,18 +28,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779344-07_camiseta-color-negro-puma-milan-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779344-07_camiseta-color-negro-puma-milan-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ffb97682205f61c453c0c84a8309f8446889ee41-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ffb97682205f61c453c0c84a8309f8446889ee41-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779344-07_camiseta-negra-puma-milan-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779344-07_camiseta-puma-milan-pre-match-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779344-07_camiseta-puma-milan-pre-match-negra_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e6ccfee067a8ab3eb304ac04b8114b0bfd3e0be3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9c21911125e0c6f7cde3de598d52df49a396c88-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f3c024ac696c118dd70c7c5c524288fd3918328-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779344-07_camiseta-color-negro-puma-milan-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779344-07_camiseta-negra-puma-milan-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779344-07_camiseta-puma-milan-pre-match-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779344-07_camiseta-puma-milan-pre-match-negra_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ffb97682205f61c453c0c84a8309f8446889ee41-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e6ccfee067a8ab3eb304ac04b8114b0bfd3e0be3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9c21911125e0c6f7cde3de598d52df49a396c88-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f3c024ac696c118dd70c7c5c524288fd3918328-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

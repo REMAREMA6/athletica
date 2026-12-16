@@ -33,16 +33,16 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779988-04_pantalon-corto-color-negro-puma-milan-nino-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779988-04_pantalon-corto-color-negro-puma-milan-nino-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a3c87ddebcdf5c8bbe8067bddf5f847820ab7784-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a3c87ddebcdf5c8bbe8067bddf5f847820ab7784-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779988-04_short-negro-puma-milan-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779988-04_pantalon-corto-puma-milan-nino-25-26-color-negro_3_detalle-escudo-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3bda7eda39fb3affe7f2eb000a3a78adcf35e4f7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/694dfb15aff38e372533833567e261f534fbd841-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779988-04_pantalon-corto-color-negro-puma-milan-nino-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779988-04_short-negro-puma-milan-nino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779988-04_pantalon-corto-puma-milan-nino-25-26-color-negro_3_detalle-escudo-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a3c87ddebcdf5c8bbe8067bddf5f847820ab7784-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3bda7eda39fb3affe7f2eb000a3a78adcf35e4f7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/694dfb15aff38e372533833567e261f534fbd841-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

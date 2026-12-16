@@ -28,18 +28,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779334-11_sudadera-con-capucha-color-gris-puma-milan-ftblenergy-_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779334-11_sudadera-con-capucha-color-gris-puma-milan-ftblenergy-_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6543517be8b19ee8ca56da82af6e32d443ec9133-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6543517be8b19ee8ca56da82af6e32d443ec9133-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779334-11_sudadera-con-capucha-gris-puma-milan-ftblenergy-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779334-11_sudadera-con-capucha-puma-milan-ftblenergy--color-gris_3_detalle-cuello-pecho-y-capucha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779334-11_sudadera-con-capucha-puma-milan-ftblenergy--gris_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/68d4ef98524dc4b4666c8bec323399c454df78d7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8205542d7ad1cb63392cceb31d0f59bfd20c29de-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/789ba5ca8b8e967e0f431611a290cb1333286278-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779334-11_sudadera-con-capucha-color-gris-puma-milan-ftblenergy-_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779334-11_sudadera-con-capucha-gris-puma-milan-ftblenergy-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779334-11_sudadera-con-capucha-puma-milan-ftblenergy--color-gris_3_detalle-cuello-pecho-y-capucha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779334-11_sudadera-con-capucha-puma-milan-ftblenergy--gris_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6543517be8b19ee8ca56da82af6e32d443ec9133-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/68d4ef98524dc4b4666c8bec323399c454df78d7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8205542d7ad1cb63392cceb31d0f59bfd20c29de-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/789ba5ca8b8e967e0f431611a290cb1333286278-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

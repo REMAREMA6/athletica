@@ -34,14 +34,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/704-BL_mallas-cortas-color-negro-mcdavid-mujer-compression_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/704-BL_mallas-cortas-color-negro-mcdavid-mujer-compression_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/301894f1c34042dc323489ee55672b28b402b345-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/301894f1c34042dc323489ee55672b28b402b345-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/704-BL_licras-cortas-negras-mcdavid-mujer-compression_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/24bdde237ae3750266348ba5b72b26c62c454e5b-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/704-BL_mallas-cortas-color-negro-mcdavid-mujer-compression_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/704-BL_licras-cortas-negras-mcdavid-mujer-compression_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/301894f1c34042dc323489ee55672b28b402b345-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/24bdde237ae3750266348ba5b72b26c62c454e5b-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

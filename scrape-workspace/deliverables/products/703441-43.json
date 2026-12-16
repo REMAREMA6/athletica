@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-43_medias-color-gris-puma-team-core_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-43_medias-color-gris-puma-team-core_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6973907475590b76488616c29b6ac5766e84d041-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6973907475590b76488616c29b6ac5766e84d041-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-43_medias-grises-puma-team-core_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-43_medias-puma-team-core-color-gris_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6b63b62904c48432a41750d8bec4dea47ae1fbc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67dffb4767cd6a942e58d787c3d417b073437949-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-43_medias-color-gris-puma-team-core_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-43_medias-grises-puma-team-core_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-43_medias-puma-team-core-color-gris_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6973907475590b76488616c29b6ac5766e84d041-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6b63b62904c48432a41750d8bec4dea47ae1fbc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67dffb4767cd6a942e58d787c3d417b073437949-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

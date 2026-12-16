@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/6/7651TX1920-9000_camiseta-color-negro-kelme-3a-jordania-26-player_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/6/7651TX1920-9000_camiseta-color-negro-kelme-3a-jordania-26-player_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/52b7bd125e7392cb83b7edf565349db2a7d2ae39-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/52b7bd125e7392cb83b7edf565349db2a7d2ae39-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/6/7651TX1920-9000_camiseta-kelme-3a-jordania-26-player-color-negro_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/6/7651TX1920-9000_camiseta-kelme-3a-jordania-26-player-negra_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/6/7651TX1920-9000_camiseta-negra-kelme-3a-jordania-26-player_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8e4f2adf12ddc9308f50802cfc130891f1eb8f64-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f3883cfd7f47e664197301009bc6043283d14840-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/905dc243e3a34074cf235d600a020cc17604e4a3-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/6/7651TX1920-9000_camiseta-color-negro-kelme-3a-jordania-26-player_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/6/7651TX1920-9000_camiseta-kelme-3a-jordania-26-player-color-negro_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/6/7651TX1920-9000_camiseta-kelme-3a-jordania-26-player-negra_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/6/7651TX1920-9000_camiseta-negra-kelme-3a-jordania-26-player_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/52b7bd125e7392cb83b7edf565349db2a7d2ae39-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8e4f2adf12ddc9308f50802cfc130891f1eb8f64-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f3883cfd7f47e664197301009bc6043283d14840-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/905dc243e3a34074cf235d600a020cc17604e4a3-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

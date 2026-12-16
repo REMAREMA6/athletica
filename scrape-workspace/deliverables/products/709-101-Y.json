@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/709-101-Y_pantalon-largo-color-negro-joma-protec-gk-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/709-101-Y_pantalon-largo-color-negro-joma-protec-gk-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/027f53e8aa12fcc2bd36200d09612edfd120f17d-800x800.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/027f53e8aa12fcc2bd36200d09612edfd120f17d-800x800.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/709-101-Y_pantalon-chandal-negro-joma-protec-gk-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/709-101-Y_pantalon-chandal-joma-protec-gk-nino-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/709-101-Y_pantalon-largo-joma-protec-gk-nino-negro_4_vista-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aef56ea9abef563902b6354f16d566b3a9e2cce7-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a93afbabcd1dbf9ec467826c315d386d25f60e61-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c3a5dfa554e6a9cac54a2164a97f6b50b95fbea9-800x800.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/709-101-Y_pantalon-largo-color-negro-joma-protec-gk-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/709-101-Y_pantalon-chandal-negro-joma-protec-gk-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/709-101-Y_pantalon-chandal-joma-protec-gk-nino-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/709-101-Y_pantalon-largo-joma-protec-gk-nino-negro_4_vista-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/027f53e8aa12fcc2bd36200d09612edfd120f17d-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aef56ea9abef563902b6354f16d566b3a9e2cce7-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a93afbabcd1dbf9ec467826c315d386d25f60e61-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c3a5dfa554e6a9cac54a2164a97f6b50b95fbea9-800x800.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,18 +34,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780608-01_pantalon-corto-color-blanco-puma-olympique-marsella-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780608-01_pantalon-corto-color-blanco-puma-olympique-marsella-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7a0c5a5ac13ca973b3351114e5193dcd7abd686c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7a0c5a5ac13ca973b3351114e5193dcd7abd686c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780608-01_short-blanco-puma-olympique-marsella-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780608-01_pantalon-corto-puma-olympique-marsella-25-26-color-blanco_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780608-01_short-puma-olympique-marsella-25-26-blanco_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ef729a0bc26614e054d3140de93b72b38632935-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7ef6273a3737d6740a62f20a7c013bafa8bffc2b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0fed3488c70862ddc3294d9c0acab672687942bd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780608-01_pantalon-corto-color-blanco-puma-olympique-marsella-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780608-01_short-blanco-puma-olympique-marsella-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780608-01_pantalon-corto-puma-olympique-marsella-25-26-color-blanco_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780608-01_short-puma-olympique-marsella-25-26-blanco_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a0c5a5ac13ca973b3351114e5193dcd7abd686c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ef729a0bc26614e054d3140de93b72b38632935-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7ef6273a3737d6740a62f20a7c013bafa8bffc2b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0fed3488c70862ddc3294d9c0acab672687942bd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -28,14 +28,14 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779614-18_camiseta-color-verde-y-negro-puma-portugal-nino-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779614-18_camiseta-color-verde-y-negro-puma-portugal-nino-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/831ab9a2ac31c6343a805dd95ecec69ff9d731fb-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/831ab9a2ac31c6343a805dd95ecec69ff9d731fb-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779614-18_camiseta-verde-claro--negra-puma-portugal-nino-pre-match_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e83a69c853ce70eaf3fd4d690fee95fec3cd73ba-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779614-18_camiseta-color-verde-y-negro-puma-portugal-nino-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779614-18_camiseta-verde-claro--negra-puma-portugal-nino-pre-match_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/831ab9a2ac31c6343a805dd95ecec69ff9d731fb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e83a69c853ce70eaf3fd4d690fee95fec3cd73ba-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

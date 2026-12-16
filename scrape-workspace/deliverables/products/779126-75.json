@@ -28,18 +28,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779126-75_camiseta-color-azul-puma-manchester-city-ftblenergy--retro_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779126-75_camiseta-color-azul-puma-manchester-city-ftblenergy--retro_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f20040dbac905abade914004666d860864cad67a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f20040dbac905abade914004666d860864cad67a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779126-75_camiseta-azul-puma-manchester-city-ftblenergy--retro_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779126-75_camiseta-puma-manchester-city-ftblenergy--retro-azul_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779126-75_camiseta-puma-manchester-city-ftblenergy--retro-color-azul_3_detalle-cuello.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec51afb875659abc262449a49640e1594bb23825-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/abb925cc442ac8c818e82cb269287a4ffcd4f0a8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5a078e64f19bd869d8c5ec9e29c570dccd4a88b0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779126-75_camiseta-color-azul-puma-manchester-city-ftblenergy--retro_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779126-75_camiseta-azul-puma-manchester-city-ftblenergy--retro_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779126-75_camiseta-puma-manchester-city-ftblenergy--retro-azul_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779126-75_camiseta-puma-manchester-city-ftblenergy--retro-color-azul_3_detalle-cuello.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f20040dbac905abade914004666d860864cad67a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec51afb875659abc262449a49640e1594bb23825-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/abb925cc442ac8c818e82cb269287a4ffcd4f0a8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5a078e64f19bd869d8c5ec9e29c570dccd4a88b0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -28,18 +28,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780775-01_camiseta-color-negro-y-blanco-puma-parma-2024-2025_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780775-01_camiseta-color-negro-y-blanco-puma-parma-2024-2025_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6a33038c24b14bac2f0d22f787219fa71a308afd-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6a33038c24b14bac2f0d22f787219fa71a308afd-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780775-01_camiseta-negra--blanca-puma-parma-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780775-01_camiseta-puma-parma-2024-2025-blanca--negra_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780775-01_camiseta-puma-parma-2024-2025-color-negro-y-blanco_3_detalle-cuello-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a18983a344c6c03a6ee78d84f3189a41cc063b34-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c649b93cfad3faed9866857fe1a4c9f8397935b7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81e85d9389351ad1211b02b02635d69502eebe09-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780775-01_camiseta-color-negro-y-blanco-puma-parma-2024-2025_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780775-01_camiseta-negra--blanca-puma-parma-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780775-01_camiseta-puma-parma-2024-2025-blanca--negra_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780775-01_camiseta-puma-parma-2024-2025-color-negro-y-blanco_3_detalle-cuello-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a33038c24b14bac2f0d22f787219fa71a308afd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a18983a344c6c03a6ee78d84f3189a41cc063b34-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c649b93cfad3faed9866857fe1a4c9f8397935b7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81e85d9389351ad1211b02b02635d69502eebe09-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -28,20 +28,20 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779190-01_camiseta-color-rojo-puma-portugal-2025_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779190-01_camiseta-color-rojo-puma-portugal-2025_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ffd6b63b48b2004c3af71f81b29bdf66490c1e32-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ffd6b63b48b2004c3af71f81b29bdf66490c1e32-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779190-01_camiseta-roja-puma-portugal-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779190-01_camiseta-puma-portugal-2025-color-rojo_3_dealle-cuello-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779190-01_camiseta-puma-portugal-2025-roja_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779190-01_camiseta-color-rojo-puma-portugal-2025_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/374d92deb447fba5e3b0d6a2e7ef99d5a1e66bd7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3154412951d38ca1cc807d019ed57ca127af4921-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e79a71679aa81f41348eea8870622988f9e4fd94-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/003a5ff4794204807959c01981aae882d047f4b3-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779190-01_camiseta-color-rojo-puma-portugal-2025_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779190-01_camiseta-roja-puma-portugal-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779190-01_camiseta-puma-portugal-2025-color-rojo_3_dealle-cuello-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779190-01_camiseta-puma-portugal-2025-roja_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779190-01_camiseta-color-rojo-puma-portugal-2025_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ffd6b63b48b2004c3af71f81b29bdf66490c1e32-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/374d92deb447fba5e3b0d6a2e7ef99d5a1e66bd7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3154412951d38ca1cc807d019ed57ca127af4921-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e79a71679aa81f41348eea8870622988f9e4fd94-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/003a5ff4794204807959c01981aae882d047f4b3-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

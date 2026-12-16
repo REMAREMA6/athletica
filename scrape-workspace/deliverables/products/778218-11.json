@@ -28,18 +28,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/778218-11_camiseta-color-blanco-puma-olympique-marsella-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/778218-11_camiseta-color-blanco-puma-olympique-marsella-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/78d63b13c5de371d46843b23dd76b7e054454eb2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/78d63b13c5de371d46843b23dd76b7e054454eb2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/778218-11_camiseta-blanca-puma-olympique-marsella-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/778218-11_camiseta-puma-olympique-marsella-entrenamiento-blanca_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/778218-11_camiseta-puma-olympique-marsella-entrenamiento-color-blanco_3_detalle-cuello-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac712e57218f0f4ca7e7159f5430d5a55758f807-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/25390ef00e8e3dc6a1595a39668a8caa0a528ed7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81abdac4031c4e3e7ded51d895ec6d6ec4e23a4d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/778218-11_camiseta-color-blanco-puma-olympique-marsella-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/778218-11_camiseta-blanca-puma-olympique-marsella-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/778218-11_camiseta-puma-olympique-marsella-entrenamiento-blanca_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/778218-11_camiseta-puma-olympique-marsella-entrenamiento-color-blanco_3_detalle-cuello-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/78d63b13c5de371d46843b23dd76b7e054454eb2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac712e57218f0f4ca7e7159f5430d5a55758f807-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/25390ef00e8e3dc6a1595a39668a8caa0a528ed7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81abdac4031c4e3e7ded51d895ec6d6ec4e23a4d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

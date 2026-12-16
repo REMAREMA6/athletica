@@ -28,18 +28,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/7746_imagen-de-las-mallas-portero-de-futbol-3-4-mc-david-2019-negro_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/7746_imagen-de-las-mallas-portero-de-futbol-3-4-mc-david-2019-negro_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f942af3cb87dd39677dc03ea8849566aa4972dc9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f942af3cb87dd39677dc03ea8849566aa4972dc9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/7746_imagen-de-las-mallas-portero-de-futbol-3-4-mc-david-2019-negro_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/7746_imagen-de-las-mallas-portero-de-futbol-3-4-mc-david-2019-negro_3_cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/7746_imagen-de-las-mallas-portero-de-futbol-3-4-mc-david-2019-negro_4_proteccion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a49aeae289fa9a3c97ce9b8230a0b06ababede59-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/414f9934768fe89b8b7ee4e4472086c25c0099e0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5a645c41caf1df965fab123e703a9e0e1e9289f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/7746_imagen-de-las-mallas-portero-de-futbol-3-4-mc-david-2019-negro_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/7746_imagen-de-las-mallas-portero-de-futbol-3-4-mc-david-2019-negro_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/7746_imagen-de-las-mallas-portero-de-futbol-3-4-mc-david-2019-negro_3_cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/7746_imagen-de-las-mallas-portero-de-futbol-3-4-mc-david-2019-negro_4_proteccion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f942af3cb87dd39677dc03ea8849566aa4972dc9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a49aeae289fa9a3c97ce9b8230a0b06ababede59-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/414f9934768fe89b8b7ee4e4472086c25c0099e0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5a645c41caf1df965fab123e703a9e0e1e9289f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

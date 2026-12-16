@@ -33,18 +33,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777726-06_camiseta-color-rojo-puma-marruecos-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777726-06_camiseta-color-rojo-puma-marruecos-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5c538d8d4008cdf8f17135b290df904b46f492ad-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5c538d8d4008cdf8f17135b290df904b46f492ad-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777726-06_camiseta-granate-puma-marruecos-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777726-06_camiseta-puma-marruecos-pre-match-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777726-06_camiseta-puma-marruecos-pre-match-granate_4_detalle-trasero.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ae74a296acfb5668ef08ec1c13dc40fb19298e6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/038a9bc3730f9dcc1a617d04f232a270d4c578b1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8e1ac608faf2446b481b7408c38d0475cba055e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777726-06_camiseta-color-rojo-puma-marruecos-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777726-06_camiseta-granate-puma-marruecos-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777726-06_camiseta-puma-marruecos-pre-match-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/777726-06_camiseta-puma-marruecos-pre-match-granate_4_detalle-trasero.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5c538d8d4008cdf8f17135b290df904b46f492ad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ae74a296acfb5668ef08ec1c13dc40fb19298e6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/038a9bc3730f9dcc1a617d04f232a270d4c578b1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8e1ac608faf2446b481b7408c38d0475cba055e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

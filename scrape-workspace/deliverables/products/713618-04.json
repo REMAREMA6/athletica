@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713618-04_camiseta-color-oro-puma-olympique-marsella-25-26-se_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713618-04_camiseta-color-oro-puma-olympique-marsella-25-26-se_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/64b2f2effc618c011abea22845960eefd12097c0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/64b2f2effc618c011abea22845960eefd12097c0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713618-04_camiseta-dorada-puma-olympique-marsella-25-26-se_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713618-04_camiseta-puma-olympique-marsella-25-26-se-color-oro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713618-04_camiseta-puma-olympique-marsella-25-26-se-dorada_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/99150edaf7248a49e50b5f413692e47098fbfd9e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/22610bd6274fdfcd56de185083cd7f4593b53a27-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/07ae2d910715b6a9d0a57b257d7892aef101d5e9-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713618-04_camiseta-color-oro-puma-olympique-marsella-25-26-se_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713618-04_camiseta-dorada-puma-olympique-marsella-25-26-se_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713618-04_camiseta-puma-olympique-marsella-25-26-se-color-oro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713618-04_camiseta-puma-olympique-marsella-25-26-se-dorada_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/64b2f2effc618c011abea22845960eefd12097c0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/99150edaf7248a49e50b5f413692e47098fbfd9e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/22610bd6274fdfcd56de185083cd7f4593b53a27-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/07ae2d910715b6a9d0a57b257d7892aef101d5e9-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -28,16 +28,16 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779333-07_camiseta-color-negro-puma-milan-ftblenergy-_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779333-07_camiseta-color-negro-puma-milan-ftblenergy-_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4c9fc50dc10b9ee38bbe4005598720c17e90a7fc-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4c9fc50dc10b9ee38bbe4005598720c17e90a7fc-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779333-07_camiseta-negra-puma-milan-ftblenergy-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779333-07_camiseta-puma-milan-ftblenergy--color-negro_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/20dfe79bd7475eeedc0ab88f504dccd2d7e932cf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7fc191ea5ced4a7d4aaf12456e90089f4887596c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779333-07_camiseta-color-negro-puma-milan-ftblenergy-_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779333-07_camiseta-negra-puma-milan-ftblenergy-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/779333-07_camiseta-puma-milan-ftblenergy--color-negro_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4c9fc50dc10b9ee38bbe4005598720c17e90a7fc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/20dfe79bd7475eeedc0ab88f504dccd2d7e932cf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7fc191ea5ced4a7d4aaf12456e90089f4887596c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

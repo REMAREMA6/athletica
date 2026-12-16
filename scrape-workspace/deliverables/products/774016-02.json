@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/774016-02_camiseta-color-blanco-puma-2a-austria-2024_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/774016-02_camiseta-color-blanco-puma-2a-austria-2024_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/27ee4b38102c8529b9c55abff264490555040c23-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/27ee4b38102c8529b9c55abff264490555040c23-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/774016-02_camiseta-negra-puma-2a-austria-2024_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/774016-02_camiseta-puma-2a-austria-2024-color-negro_3_escudo-y-cuello.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/774016-02_camiseta-color-negro-puma-2a-austria-2024_5_logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/774016-02_camiseta-puma-2a-austria-2024-negra_4_tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ffee3c8c400bc8ff2d292e683eb29bd8316e190-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8cec21314ee6891b4c63ad6aefb8f3c1ae1dcc03-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/80a1e4bc8cf0a9c10cd1e8e595c61504fa4d95b0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ae9590b6c001e503f06e6af7c97b47d3baec2f6a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/774016-02_camiseta-color-blanco-puma-2a-austria-2024_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/774016-02_camiseta-negra-puma-2a-austria-2024_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/774016-02_camiseta-puma-2a-austria-2024-color-negro_3_escudo-y-cuello.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/774016-02_camiseta-color-negro-puma-2a-austria-2024_5_logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/7/774016-02_camiseta-puma-2a-austria-2024-negra_4_tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/27ee4b38102c8529b9c55abff264490555040c23-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ffee3c8c400bc8ff2d292e683eb29bd8316e190-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8cec21314ee6891b4c63ad6aefb8f3c1ae1dcc03-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/80a1e4bc8cf0a9c10cd1e8e595c61504fa4d95b0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ae9590b6c001e503f06e6af7c97b47d3baec2f6a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,14 +34,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/3/7308-a-rodillera-anatomica-arquer-detalle-tejido-800.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/3/7308-a-rodillera-anatomica-arquer-detalle-tejido-800.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/73ec615bd05c4890db4903f7d1caa91097a536b5-800x800.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/73ec615bd05c4890db4903f7d1caa91097a536b5-800x800.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/3/7308-a-rodillera-anatomica-arquer-frontal-800.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d40aca4585f293d1d51473c152eafab2dff787dd-800x800.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/3/7308-a-rodillera-anatomica-arquer-detalle-tejido-800.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/3/7308-a-rodillera-anatomica-arquer-frontal-800.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73ec615bd05c4890db4903f7d1caa91097a536b5-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d40aca4585f293d1d51473c152eafab2dff787dd-800x800.jpg"
   ],
   "sanity_assets": [],
   "source": {

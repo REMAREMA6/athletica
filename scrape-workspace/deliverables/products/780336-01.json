@@ -34,18 +34,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780336-01_camiseta-color-azul-puma-manchester-city-authentic-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780336-01_camiseta-color-azul-puma-manchester-city-authentic-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2e58c5e6eb91c731000648099c21a25824c0f090-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2e58c5e6eb91c731000648099c21a25824c0f090-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780336-01_camiseta-azul-claro-puma-manchester-city-authentic-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780336-01_camiseta-puma-manchester-city-authentic-25-26-azul-claro_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780336-01_camiseta-puma-manchester-city-authentic-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc9a57534af286e470ad60147a4456098656f6d9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/60e60d8113ed984251803e33e756bc2194c474b8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c87e0c8f0151966cf0fbb6123713d1e52e3da101-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780336-01_camiseta-color-azul-puma-manchester-city-authentic-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780336-01_camiseta-azul-claro-puma-manchester-city-authentic-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780336-01_camiseta-puma-manchester-city-authentic-25-26-azul-claro_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780336-01_camiseta-puma-manchester-city-authentic-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2e58c5e6eb91c731000648099c21a25824c0f090-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc9a57534af286e470ad60147a4456098656f6d9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/60e60d8113ed984251803e33e756bc2194c474b8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c87e0c8f0151966cf0fbb6123713d1e52e3da101-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

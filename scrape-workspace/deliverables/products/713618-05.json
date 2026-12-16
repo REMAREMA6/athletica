@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713618-05_camiseta-color-azul-puma-olympique-marsella-25-26-se_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713618-05_camiseta-color-azul-puma-olympique-marsella-25-26-se_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/676e2fb7f1604395336c2e3151d2768ade570358-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/676e2fb7f1604395336c2e3151d2768ade570358-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713618-05_camiseta-azul-claro-puma-olympique-marsella-25-26-se_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713618-05_camiseta-puma-olympique-marsella-25-26-se-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713618-05_camiseta-puma-olympique-marsella-25-26-se-azul-claro_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fcf2bad4aa4f56fd85312f8084d162d2e0f83b7f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f7b764873586d1377e717a12c1c83bfe626faa93-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0559efef8e7e5a41651e48a2e71e6ba13173eada-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713618-05_camiseta-color-azul-puma-olympique-marsella-25-26-se_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713618-05_camiseta-azul-claro-puma-olympique-marsella-25-26-se_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713618-05_camiseta-puma-olympique-marsella-25-26-se-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/1/713618-05_camiseta-puma-olympique-marsella-25-26-se-azul-claro_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/676e2fb7f1604395336c2e3151d2768ade570358-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fcf2bad4aa4f56fd85312f8084d162d2e0f83b7f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f7b764873586d1377e717a12c1c83bfe626faa93-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0559efef8e7e5a41651e48a2e71e6ba13173eada-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

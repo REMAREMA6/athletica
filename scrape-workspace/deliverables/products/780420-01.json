@@ -34,20 +34,20 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780420-01_camiseta-color-blanco-y-rojo-puma-psv-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780420-01_camiseta-color-blanco-y-rojo-puma-psv-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4f124fdc54d10629fcebadfb42781a853b99051b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4f124fdc54d10629fcebadfb42781a853b99051b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780420-01_camiseta-blanca--roja-puma-psv-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780420-01_camiseta-puma-psv-25-26-blanca--roja_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780420-01_camiseta-color-blanco-y-rojo-puma-psv-25-26_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780420-01_camiseta-puma-psv-25-26-color-blanco-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4d92dba6a35075db63726173c9aa2b2529feaf21-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c45dfeebbe206109491a3f787a1a7c4bc76095b7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a2116477e71f009019ed6b19e8f9d7fe702288a1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61c4873e1f84283ae6f09e283e528db3f9b11b10-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780420-01_camiseta-color-blanco-y-rojo-puma-psv-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780420-01_camiseta-blanca--roja-puma-psv-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780420-01_camiseta-puma-psv-25-26-blanca--roja_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780420-01_camiseta-color-blanco-y-rojo-puma-psv-25-26_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/780420-01_camiseta-puma-psv-25-26-color-blanco-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4f124fdc54d10629fcebadfb42781a853b99051b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4d92dba6a35075db63726173c9aa2b2529feaf21-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c45dfeebbe206109491a3f787a1a7c4bc76095b7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a2116477e71f009019ed6b19e8f9d7fe702288a1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61c4873e1f84283ae6f09e283e528db3f9b11b10-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

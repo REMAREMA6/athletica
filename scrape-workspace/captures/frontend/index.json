@@ -939,5 +939,38 @@
     "css_files": 28
    }
   }
+ },
+ {
+  "slug": "site-es-adulto-complementos-accesorios-i",
+  "url": "/es/adulto/complementos/accesorios/infladores",
+  "kind": "other",
+  "viewports": {
+   "desktop": {
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [],
+     "failed": []
+    },
+    "elements": 3750,
+    "distinct_looks": 626,
+    "doc_height": 2733,
+    "requests": 205,
+    "css_files": 28
+   },
+   "tablet": {
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [],
+     "failed": []
+    },
+    "elements": 3673,
+    "distinct_looks": 578,
+    "doc_height": 2774,
+    "requests": 206,
+    "css_files": 28
+   }
+  }
  }
 ]

@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DR5347-254_pantalon-largo-color-gris-nike-tottenham-dri-fit-strike-ucl_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DR5347-254_pantalon-largo-color-gris-nike-tottenham-dri-fit-strike-ucl_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8e762e64fa82467d30496757be17d1a095b0ea00-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8e762e64fa82467d30496757be17d1a095b0ea00-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DR5347-254_pantalon-chandal-gris-nike-tottenham-dri-fit-strike-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DR5347-254_pantalon-chandal-nike-tottenham-dri-fit-strike-ucl-color-gris_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DR5347-254_pantalon-largo-nike-tottenham-dri-fit-strike-ucl-gris_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cb82addba22d286758ace08c5337b70197f43502-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/17b413ea184059bedcdf4d5ce5cd1cbc8b6eaef5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/07fa090ab0af30ffcada565bea1610ecaa499a42-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DR5347-254_pantalon-largo-color-gris-nike-tottenham-dri-fit-strike-ucl_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DR5347-254_pantalon-chandal-gris-nike-tottenham-dri-fit-strike-ucl_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DR5347-254_pantalon-chandal-nike-tottenham-dri-fit-strike-ucl-color-gris_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DR5347-254_pantalon-largo-nike-tottenham-dri-fit-strike-ucl-gris_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8e762e64fa82467d30496757be17d1a095b0ea00-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cb82addba22d286758ace08c5337b70197f43502-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/17b413ea184059bedcdf4d5ce5cd1cbc8b6eaef5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/07fa090ab0af30ffcada565bea1610ecaa499a42-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

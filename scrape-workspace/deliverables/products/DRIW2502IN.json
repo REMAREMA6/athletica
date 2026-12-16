@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DRIW2502IN_zapatillas-futbol-sala-color-blanco-joma-dribling-in_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DRIW2502IN_zapatillas-futbol-sala-color-blanco-joma-dribling-in_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a8012fe34d26dbebdc3008d799c94683bccc162f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a8012fe34d26dbebdc3008d799c94683bccc162f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DRIW2502IN_zapatillas-de-futbol-sala-blancas-joma-dribling-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DRIW2502IN_botas-futbol-sala-joma-dribling-in-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DRIW2502IN_bambas-futbol-sala-joma-dribling-in-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DRIW2502IN_tenis-futbol-sala-color-blanco-joma-dribling-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f241965e3abda06d3609092024dd3a94a400ac51-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1df2db5740a3bda10e679345f06405d371bd59c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c6a08bb541141f34fb2cc57661fce9d6827776e6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/385ad9e5af5223cd95f34c6142d790aafe489585-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DRIW2502IN_zapatillas-futbol-sala-color-blanco-joma-dribling-in_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DRIW2502IN_zapatillas-de-futbol-sala-blancas-joma-dribling-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DRIW2502IN_botas-futbol-sala-joma-dribling-in-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DRIW2502IN_bambas-futbol-sala-joma-dribling-in-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DRIW2502IN_tenis-futbol-sala-color-blanco-joma-dribling-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a8012fe34d26dbebdc3008d799c94683bccc162f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f241965e3abda06d3609092024dd3a94a400ac51-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1df2db5740a3bda10e679345f06405d371bd59c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c6a08bb541141f34fb2cc57661fce9d6827776e6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/385ad9e5af5223cd95f34c6142d790aafe489585-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,22 +34,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ6142-010_sudadera-con-capucha-color-negro-nike-inglaterra-sportswear-hoodie-fleece_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ6142-010_sudadera-con-capucha-color-negro-nike-inglaterra-sportswear-hoodie-fleece_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/53b715904fb8948cf29ad71fd31ef27de1233ee8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/53b715904fb8948cf29ad71fd31ef27de1233ee8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ6142-010_sudadera-con-capucha-negra-nike-inglaterra-sportswear-hoodie-fleece_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ6142-010_sudadera-con-capucha-nike-inglaterra-sportswear-hoodie-fleece-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ6142-010_sudadera-con-capucha-nike-inglaterra-sportswear-hoodie-fleece-negra_4_detalle-manga-y-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ6142-010_sudadera-con-capucha-color-negro-nike-inglaterra-sportswear-hoodie-fleece_5_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ6142-010_sudadera-con-capucha-negra-nike-inglaterra-sportswear-hoodie-fleece_6_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/00c0a5853a403efe8d61e0b0fcdb309f6636a16d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7babcd8ad73ab4b15884bb62a1f8e2c026a1b76e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/489e50f569349fb82f1168fa937273668c1e5db4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a27c0347117518c28135276ec0a536690c159118-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73ba7d964d6899ee1515746f615aa746481fca41-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ6142-010_sudadera-con-capucha-color-negro-nike-inglaterra-sportswear-hoodie-fleece_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ6142-010_sudadera-con-capucha-negra-nike-inglaterra-sportswear-hoodie-fleece_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ6142-010_sudadera-con-capucha-nike-inglaterra-sportswear-hoodie-fleece-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ6142-010_sudadera-con-capucha-nike-inglaterra-sportswear-hoodie-fleece-negra_4_detalle-manga-y-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ6142-010_sudadera-con-capucha-color-negro-nike-inglaterra-sportswear-hoodie-fleece_5_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ6142-010_sudadera-con-capucha-negra-nike-inglaterra-sportswear-hoodie-fleece_6_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/53b715904fb8948cf29ad71fd31ef27de1233ee8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/00c0a5853a403efe8d61e0b0fcdb309f6636a16d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7babcd8ad73ab4b15884bb62a1f8e2c026a1b76e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/489e50f569349fb82f1168fa937273668c1e5db4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a27c0347117518c28135276ec0a536690c159118-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73ba7d964d6899ee1515746f615aa746481fca41-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

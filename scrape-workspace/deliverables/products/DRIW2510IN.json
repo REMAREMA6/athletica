@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DRIW2510IN_zapatillas-futbol-sala-color-rosa-joma-dribling-in_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DRIW2510IN_zapatillas-futbol-sala-color-rosa-joma-dribling-in_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9d4d06c4a6525623e263e8d33b639ecceb76dbec-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9d4d06c4a6525623e263e8d33b639ecceb76dbec-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DRIW2510IN_zapatillas-de-futbol-sala-rosas-joma-dribling-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DRIW2510IN_botas-futbol-sala-joma-dribling-in-color-rosa_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DRIW2510IN_bambas-futbol-sala-joma-dribling-in-rosas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DRIW2510IN_tenis-futbol-sala-color-rosa-joma-dribling-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/52749e4df5d923a67f7d09889eeda89e024e13c2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fce985053ddf33a01efe917a8c89ff92ac9d8a65-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7f19398782d302bb667c893cf397404d202a6388-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61f75b5be1c3d9c75e45dbd772eb3b1f88a7424e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DRIW2510IN_zapatillas-futbol-sala-color-rosa-joma-dribling-in_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DRIW2510IN_zapatillas-de-futbol-sala-rosas-joma-dribling-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DRIW2510IN_botas-futbol-sala-joma-dribling-in-color-rosa_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DRIW2510IN_bambas-futbol-sala-joma-dribling-in-rosas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DRIW2510IN_tenis-futbol-sala-color-rosa-joma-dribling-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d4d06c4a6525623e263e8d33b639ecceb76dbec-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/52749e4df5d923a67f7d09889eeda89e024e13c2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fce985053ddf33a01efe917a8c89ff92ac9d8a65-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7f19398782d302bb667c893cf397404d202a6388-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61f75b5be1c3d9c75e45dbd772eb3b1f88a7424e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

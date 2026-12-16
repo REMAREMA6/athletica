@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ5193-010_pantalon-largo-color-negro-nike-therma-fit-strike-winter-warrior_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ5193-010_pantalon-largo-color-negro-nike-therma-fit-strike-winter-warrior_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ede5341d2e031c659d872c2d5baf0ab587b9a9d3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ede5341d2e031c659d872c2d5baf0ab587b9a9d3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ5193-010_pantalon-chandal-negro-nike-therma-fit-strike-winter-warrior_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ5193-010_pantalon-chandal-nike-therma-fit-strike-winter-warrior-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ5193-010_pantalon-largo-nike-therma-fit-strike-winter-warrior-negro_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4da8dbf893dcc33c425a77f3a1548c9f781245cd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7d9a2b123dc0b4bd58d1501a2183c1756216503b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5e9130886d3425e658918ae62399d1184de1775-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ5193-010_pantalon-largo-color-negro-nike-therma-fit-strike-winter-warrior_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ5193-010_pantalon-chandal-negro-nike-therma-fit-strike-winter-warrior_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ5193-010_pantalon-chandal-nike-therma-fit-strike-winter-warrior-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ5193-010_pantalon-largo-nike-therma-fit-strike-winter-warrior-negro_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ede5341d2e031c659d872c2d5baf0ab587b9a9d3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4da8dbf893dcc33c425a77f3a1548c9f781245cd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7d9a2b123dc0b4bd58d1501a2183c1756216503b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5e9130886d3425e658918ae62399d1184de1775-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

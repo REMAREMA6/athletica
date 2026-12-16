@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/N/DN1056-833_chaqueta-color-naranja-nike-holanda-academy-pro-himno_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/N/DN1056-833_chaqueta-color-naranja-nike-holanda-academy-pro-himno_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c730972126433670e074aa9efcfa8b09ad3fa43d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c730972126433670e074aa9efcfa8b09ad3fa43d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/N/DN1056-833_chaqueta-chandal-naranja-nike-holanda-academy-pro-himno_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/N/DN1056-833_chaqueta-entretiempo-nike-holanda-academy-pro-himno-color-naranja_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/N/DN1056-833_chaqueta-nike-holanda-academy-pro-himno-naranja_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cedc4da3001d9839d2e3f96fc771c02452a91e6c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a0368e27ebe8a840fbc212960bc44bd47afc6679-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af20bfcf71802f56e0a6627ac1e470518d65207a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/N/DN1056-833_chaqueta-color-naranja-nike-holanda-academy-pro-himno_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/N/DN1056-833_chaqueta-chandal-naranja-nike-holanda-academy-pro-himno_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/N/DN1056-833_chaqueta-entretiempo-nike-holanda-academy-pro-himno-color-naranja_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/N/DN1056-833_chaqueta-nike-holanda-academy-pro-himno-naranja_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c730972126433670e074aa9efcfa8b09ad3fa43d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cedc4da3001d9839d2e3f96fc771c02452a91e6c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a0368e27ebe8a840fbc212960bc44bd47afc6679-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af20bfcf71802f56e0a6627ac1e470518d65207a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

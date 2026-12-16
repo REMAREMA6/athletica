@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/O/DO9193-010_bolsa-deporte-color-negro-nike-brasilia-mediana_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/O/DO9193-010_bolsa-deporte-color-negro-nike-brasilia-mediana_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/718a78270b95769193927343baf672a4aa18949b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/718a78270b95769193927343baf672a4aa18949b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/O/DO9193-010_bolsa-negra-nike-brasilia-mediana_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/O/DO9193-010_bolsa-para-deporte-nike-brasilia-mediana-color-negro_3_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/O/DO9193-010_bolsa-deporte-nike-brasilia-mediana-negra_4_detalle-protector-con-velcro.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/O/DO9193-010_bolsa-color-negro-nike-brasilia-mediana_5_detalle-enganche-asa.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/O/DO9193-010_bolsa-deporte-negra-nike-brasilia-mediana_6_detalle-uso.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ce81e251d06005dcd8f58de6b1f4fb179f1ec5f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e42f63fad4398b6fe09f5302ecadc2d18545b6f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c9dc0a5da864fb0118feda3687a6fda5870e7f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/30da24d765a769b0d7215c04f20d3d5815f82960-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d54fcff62b0bfef0d089bb028a51c7c8b1b015bf-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/O/DO9193-010_bolsa-deporte-color-negro-nike-brasilia-mediana_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/O/DO9193-010_bolsa-negra-nike-brasilia-mediana_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/O/DO9193-010_bolsa-para-deporte-nike-brasilia-mediana-color-negro_3_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/O/DO9193-010_bolsa-deporte-nike-brasilia-mediana-negra_4_detalle-protector-con-velcro.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/O/DO9193-010_bolsa-color-negro-nike-brasilia-mediana_5_detalle-enganche-asa.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/O/DO9193-010_bolsa-deporte-negra-nike-brasilia-mediana_6_detalle-uso.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/718a78270b95769193927343baf672a4aa18949b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ce81e251d06005dcd8f58de6b1f4fb179f1ec5f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e42f63fad4398b6fe09f5302ecadc2d18545b6f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c9dc0a5da864fb0118feda3687a6fda5870e7f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/30da24d765a769b0d7215c04f20d3d5815f82960-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d54fcff62b0bfef0d089bb028a51c7c8b1b015bf-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

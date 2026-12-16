@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ9624-100_chanclas-color-blanco-nike-offcourt-adjust_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ9624-100_chanclas-color-blanco-nike-offcourt-adjust_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f1cc27e1f56d933347596de9c71ac5005c9e3d94-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f1cc27e1f56d933347596de9c71ac5005c9e3d94-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ9624-100_sandalias-ducha-blancas--negras-nike-offcourt-adjust_2_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ9624-100_chancletas-nike-offcourt-adjust-color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ9624-100_chanclas-nike-offcourt-adjust-blancas--negras_4_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cec5afe119b89365d357a9ae3582a795af762ca4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac70387f1e91a81abf869a9d4d759ec6958500f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/165c7f194d99c1da106265c026f39ad6f7746b7a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ9624-100_chanclas-color-blanco-nike-offcourt-adjust_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ9624-100_sandalias-ducha-blancas--negras-nike-offcourt-adjust_2_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ9624-100_chancletas-nike-offcourt-adjust-color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ9624-100_chanclas-nike-offcourt-adjust-blancas--negras_4_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1cc27e1f56d933347596de9c71ac5005c9e3d94-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cec5afe119b89365d357a9ae3582a795af762ca4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac70387f1e91a81abf869a9d4d759ec6958500f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/165c7f194d99c1da106265c026f39ad6f7746b7a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

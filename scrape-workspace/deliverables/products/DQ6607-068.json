@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ6607-068_camiseta-manga-larga-color-gris-nike-pro-warm-mock_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ6607-068_camiseta-manga-larga-color-gris-nike-pro-warm-mock_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/54744ee60c2ad71f36229cf09ff41b7f3553df52-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/54744ee60c2ad71f36229cf09ff41b7f3553df52-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ6607-068_camiseta-manga-larga-gris-nike-pro-warm-mock_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ6607-068_camiseta-manga-larga-nike-pro-warm-mock-color-gris_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b25861ef17289ca16fcc978c6ab684e1a8aa2671-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/42da35ed44824207f4fb01f7fed091444fd60e64-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ6607-068_camiseta-manga-larga-color-gris-nike-pro-warm-mock_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ6607-068_camiseta-manga-larga-gris-nike-pro-warm-mock_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/Q/DQ6607-068_camiseta-manga-larga-nike-pro-warm-mock-color-gris_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/54744ee60c2ad71f36229cf09ff41b7f3553df52-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b25861ef17289ca16fcc978c6ab684e1a8aa2671-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/42da35ed44824207f4fb01f7fed091444fd60e64-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

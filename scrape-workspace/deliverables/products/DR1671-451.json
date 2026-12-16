@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DR1671-451_pantalon-largo-color-azul-nike-mujer-dri-fit-academy_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DR1671-451_pantalon-largo-color-azul-nike-mujer-dri-fit-academy_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b714129eae566029df6c60f392c02073ba496d6b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b714129eae566029df6c60f392c02073ba496d6b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DR1671-451_pantalon-chandal-azul-marino-nike-mujer-dri-fit-academy_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DR1671-451_pantalon-chandal-nike-mujer-dri-fit-academy-color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DR1671-451_pantalon-largo-nike-mujer-dri-fit-academy-azul-marino_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e2a98e6b8850963d896a5f7140693f84d726d025-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7e1cc7108943213c2a85b2e02954e8630d583fff-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/59931bb4c6a2e7c1ae5a0de7346aa305d5cffbee-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DR1671-451_pantalon-largo-color-azul-nike-mujer-dri-fit-academy_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DR1671-451_pantalon-chandal-azul-marino-nike-mujer-dri-fit-academy_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DR1671-451_pantalon-chandal-nike-mujer-dri-fit-academy-color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/R/DR1671-451_pantalon-largo-nike-mujer-dri-fit-academy-azul-marino_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b714129eae566029df6c60f392c02073ba496d6b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e2a98e6b8850963d896a5f7140693f84d726d025-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7e1cc7108943213c2a85b2e02954e8630d583fff-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/59931bb4c6a2e7c1ae5a0de7346aa305d5cffbee-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

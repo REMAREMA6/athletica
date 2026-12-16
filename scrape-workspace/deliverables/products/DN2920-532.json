@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/N/DN2920-532_camiseta-color-z-lila-nike-liverpool-dri-fit-pre-match-visitante_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/N/DN2920-532_camiseta-color-z-lila-nike-liverpool-dri-fit-pre-match-visitante_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e1ae39ff112cdb10e4755219a523578113fb35ae-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e1ae39ff112cdb10e4755219a523578113fb35ae-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/N/DN2920-532_camiseta-lila-nike-liverpool-dri-fit-pre-match-visitante_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/N/DN2920-532_camiseta-nike-liverpool-dri-fit-pre-match-visitante-color-z-lila_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a712c0368459f74ceb628c845c2fee4150771a70-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b65fbff4a5b70ca36cd08187e60a3655139347b8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/N/DN2920-532_camiseta-color-z-lila-nike-liverpool-dri-fit-pre-match-visitante_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/N/DN2920-532_camiseta-lila-nike-liverpool-dri-fit-pre-match-visitante_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/D/N/DN2920-532_camiseta-nike-liverpool-dri-fit-pre-match-visitante-color-z-lila_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e1ae39ff112cdb10e4755219a523578113fb35ae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a712c0368459f74ceb628c845c2fee4150771a70-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b65fbff4a5b70ca36cd08187e60a3655139347b8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0073-100_camiseta-color-blanco-nike-inglaterra-nino-crest_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0073-100_camiseta-color-blanco-nike-inglaterra-nino-crest_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/319d8e730d80e2d30ec050bd3008b2de1bfa7f51-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/319d8e730d80e2d30ec050bd3008b2de1bfa7f51-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0073-100_camiseta-blanco-nike-inglaterra-nino-crest_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0073-100_camiseta-nike-inglaterra-nino-crest-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0073-100_camiseta-nike-inglaterra-nino-crest-blanco_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0073-100_camiseta-color-blanco-nike-inglaterra-nino-crest_5_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9dfa2edd501ece7595d9265ddf850ee0840f2b45-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/018c598daefbfe2daa721b640957f4d728d75a93-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cbeff892d8596ba24cbab005836f96966a2e453d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a2dc665f6f8d23d5720869beb2436a11a5c4e479-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0073-100_camiseta-color-blanco-nike-inglaterra-nino-crest_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0073-100_camiseta-blanco-nike-inglaterra-nino-crest_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0073-100_camiseta-nike-inglaterra-nino-crest-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0073-100_camiseta-nike-inglaterra-nino-crest-blanco_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0073-100_camiseta-color-blanco-nike-inglaterra-nino-crest_5_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/319d8e730d80e2d30ec050bd3008b2de1bfa7f51-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9dfa2edd501ece7595d9265ddf850ee0840f2b45-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/018c598daefbfe2daa721b640957f4d728d75a93-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cbeff892d8596ba24cbab005836f96966a2e453d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a2dc665f6f8d23d5720869beb2436a11a5c4e479-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

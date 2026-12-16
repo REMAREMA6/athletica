@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ4027-100_medias-color-blanco-nike-inglaterra-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ4027-100_medias-color-blanco-nike-inglaterra-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9134638fa6fbb14e22632b04558db38f1222a6f2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9134638fa6fbb14e22632b04558db38f1222a6f2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ4027-100_medias-blanco-nike-inglaterra-strike_2_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ4027-100_medias-nike-inglaterra-strike-color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ4027-100_medias-nike-inglaterra-strike-blanco_4_detalle-medias-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ4027-100_medias-color-blanco-nike-inglaterra-strike_5_detalle-medias-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4d69413a575b8f76ca5bffe18c38ea9a5a3f5b97-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1179c5b8d586353d1f15b4c6c2d6ba21d1b6e2f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db72987d4717d65d879b046497e440608d7c74cf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13e2ecd8c48a87cc40854057456fdef0b8c65fec-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ4027-100_medias-color-blanco-nike-inglaterra-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ4027-100_medias-blanco-nike-inglaterra-strike_2_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ4027-100_medias-nike-inglaterra-strike-color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ4027-100_medias-nike-inglaterra-strike-blanco_4_detalle-medias-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ4027-100_medias-color-blanco-nike-inglaterra-strike_5_detalle-medias-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9134638fa6fbb14e22632b04558db38f1222a6f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4d69413a575b8f76ca5bffe18c38ea9a5a3f5b97-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1179c5b8d586353d1f15b4c6c2d6ba21d1b6e2f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db72987d4717d65d879b046497e440608d7c74cf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13e2ecd8c48a87cc40854057456fdef0b8c65fec-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

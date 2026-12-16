@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0186-417_camiseta-color-azul-nike-noruega-pre-match-stadium-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0186-417_camiseta-color-azul-nike-noruega-pre-match-stadium-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d19644a567551927b1134c47bf0b0aa91940ce80-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d19644a567551927b1134c47bf0b0aa91940ce80-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0186-417_camiseta-azul-nike-noruega-pre-match-stadium-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0186-417_camiseta-nike-noruega-pre-match-stadium-dri-fit-color-azul_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d2d5c70506d3a071459ccdb60caa781442666431-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9ae3d147ab016643b061f20655edc02acc840aa-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0186-417_camiseta-color-azul-nike-noruega-pre-match-stadium-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0186-417_camiseta-azul-nike-noruega-pre-match-stadium-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0186-417_camiseta-nike-noruega-pre-match-stadium-dri-fit-color-azul_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d19644a567551927b1134c47bf0b0aa91940ce80-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d2d5c70506d3a071459ccdb60caa781442666431-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9ae3d147ab016643b061f20655edc02acc840aa-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

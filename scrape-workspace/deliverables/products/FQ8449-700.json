@@ -34,26 +34,26 @@
   "traction": "TF",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8449-700_zapatillas-multitaco-nike-mercurial-zoom-vapor-16-academy-tf-amarillas-fluor_8_detalle.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8449-700_zapatillas-multitaco-nike-mercurial-zoom-vapor-16-academy-tf-amarillas-fluor_8_detalle.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/33f7500e974c04400d1858f134710b8c1977ebe3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/33f7500e974c04400d1858f134710b8c1977ebe3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8449-700_botas-multitaco-color-amarillo-nike-mercurial-zoom-vapor-16-academy-tf_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8449-700_multitaco-amarillas-fluor-nike-mercurial-zoom-vapor-16-academy-tf_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8449-700_zapatillas-multitaco-nike-mercurial-zoom-vapor-16-academy-tf-color-amarillo_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8449-700_botas-turf-nike-mercurial-zoom-vapor-16-academy-tf-amarillas-fluor_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8449-700_botas-taco-turf-color-amarillo-nike-mercurial-zoom-vapor-16-academy-tf_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8449-700_botas-multitaco-amarillas-fluor-nike-mercurial-zoom-vapor-16-academy-tf_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8449-700_multitaco-nike-mercurial-zoom-vapor-16-academy-tf-color-amarillo_7_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4257051058aa44b6ad698d8196c985048c15f7d4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee4b94faebe8cdd47f4807ae18fe88cf8d38e354-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1e007fb94af56ac0c8377536c7cdd0a58355f584-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7c52923f50f69415febd80922efd8a67d53fc041-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aab5433f41b51b558bbac7863acfd27178444c09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3bbd8e6474248f13ce913b4e9c4eba60abd71d40-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5804f01cc1e0b7eff3c9382b719a47f768078494-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8449-700_zapatillas-multitaco-nike-mercurial-zoom-vapor-16-academy-tf-amarillas-fluor_8_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8449-700_botas-multitaco-color-amarillo-nike-mercurial-zoom-vapor-16-academy-tf_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8449-700_multitaco-amarillas-fluor-nike-mercurial-zoom-vapor-16-academy-tf_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8449-700_zapatillas-multitaco-nike-mercurial-zoom-vapor-16-academy-tf-color-amarillo_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8449-700_botas-turf-nike-mercurial-zoom-vapor-16-academy-tf-amarillas-fluor_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8449-700_botas-taco-turf-color-amarillo-nike-mercurial-zoom-vapor-16-academy-tf_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8449-700_botas-multitaco-amarillas-fluor-nike-mercurial-zoom-vapor-16-academy-tf_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8449-700_multitaco-nike-mercurial-zoom-vapor-16-academy-tf-color-amarillo_7_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/33f7500e974c04400d1858f134710b8c1977ebe3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4257051058aa44b6ad698d8196c985048c15f7d4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee4b94faebe8cdd47f4807ae18fe88cf8d38e354-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1e007fb94af56ac0c8377536c7cdd0a58355f584-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7c52923f50f69415febd80922efd8a67d53fc041-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aab5433f41b51b558bbac7863acfd27178444c09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3bbd8e6474248f13ce913b4e9c4eba60abd71d40-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5804f01cc1e0b7eff3c9382b719a47f768078494-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

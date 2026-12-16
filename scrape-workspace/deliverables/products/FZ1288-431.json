@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1288-431_chandal-color-azul-nike-barcelona-nino-woven_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1288-431_chandal-color-azul-nike-barcelona-nino-woven_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b8037928511da8c6399b0a95c31b9cc2ab31ea6a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b8037928511da8c6399b0a95c31b9cc2ab31ea6a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1288-431_chandal-azul-nike-barcelona-nino-woven_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1288-431_chandal-nike-barcelona-nino-woven-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1288-431_chandal-nike-barcelona-nino-woven-azul_4_detalle-manga-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1fdf513be46ec53f49bfd3ed3acf7a433582fb47-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5b7cdb13ec130edb77d80ed3690f264a36c3661c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f4844382880df66ae513781fc5896876579f6f11-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1288-431_chandal-color-azul-nike-barcelona-nino-woven_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1288-431_chandal-azul-nike-barcelona-nino-woven_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1288-431_chandal-nike-barcelona-nino-woven-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1288-431_chandal-nike-barcelona-nino-woven-azul_4_detalle-manga-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b8037928511da8c6399b0a95c31b9cc2ab31ea6a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1fdf513be46ec53f49bfd3ed3acf7a433582fb47-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5b7cdb13ec130edb77d80ed3690f264a36c3661c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f4844382880df66ae513781fc5896876579f6f11-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0034-010_camiseta-color-negro-nike-barcelona-nino-crest-_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0034-010_camiseta-color-negro-nike-barcelona-nino-crest-_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b80bab3b49981cfc51b5cc730bd5bdff84cc9004-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b80bab3b49981cfc51b5cc730bd5bdff84cc9004-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0034-010_camiseta-negra-nike-barcelona-nino-crest-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0034-010_camiseta-nike-barcelona-nino-crest--color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0034-010_camiseta-nike-barcelona-nino-crest--negra_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/98021988179dc892a3a5181c53436ee41cae489b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f5fec1e9f4510eb297e53107b9376be587204374-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c32f3bd84c5afc0b5c741ed132aa4349baf5ad11-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0034-010_camiseta-color-negro-nike-barcelona-nino-crest-_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0034-010_camiseta-negra-nike-barcelona-nino-crest-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0034-010_camiseta-nike-barcelona-nino-crest--color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0034-010_camiseta-nike-barcelona-nino-crest--negra_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b80bab3b49981cfc51b5cc730bd5bdff84cc9004-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/98021988179dc892a3a5181c53436ee41cae489b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f5fec1e9f4510eb297e53107b9376be587204374-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c32f3bd84c5afc0b5c741ed132aa4349baf5ad11-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

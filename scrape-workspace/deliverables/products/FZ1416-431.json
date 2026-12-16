@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1416-431_pantalon-corto-color-azul-nike-barcelona-nino-entrenamiento-dri-fit-strike-se_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1416-431_pantalon-corto-color-azul-nike-barcelona-nino-entrenamiento-dri-fit-strike-se_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c99a2043eeda8b6d2b901389fbaac0833207bfd2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c99a2043eeda8b6d2b901389fbaac0833207bfd2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1416-431_short-azul-nike-barcelona-nino-entrenamiento-dri-fit-strike-se_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1416-431_pantalon-corto-nike-barcelona-nino-entrenamiento-dri-fit-strike-se-color-azul_3_detalle-cintura-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1416-431_short-nike-barcelona-nino-entrenamiento-dri-fit-strike-se-azul_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c4cb99485dc597815dc6b3ba24378bdd1136298-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2dfb25e9d2f08d737885b5c8e6d0188e28d4dda-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f254af91daf495d357d2b27b20bb6f83ea10b334-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1416-431_pantalon-corto-color-azul-nike-barcelona-nino-entrenamiento-dri-fit-strike-se_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1416-431_short-azul-nike-barcelona-nino-entrenamiento-dri-fit-strike-se_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1416-431_pantalon-corto-nike-barcelona-nino-entrenamiento-dri-fit-strike-se-color-azul_3_detalle-cintura-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1416-431_short-nike-barcelona-nino-entrenamiento-dri-fit-strike-se-azul_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c99a2043eeda8b6d2b901389fbaac0833207bfd2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c4cb99485dc597815dc6b3ba24378bdd1136298-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2dfb25e9d2f08d737885b5c8e6d0188e28d4dda-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f254af91daf495d357d2b27b20bb6f83ea10b334-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

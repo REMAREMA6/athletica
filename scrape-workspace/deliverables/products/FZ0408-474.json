@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0408-474_camiseta-color-azul-nike-academy-23-_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0408-474_camiseta-color-azul-nike-academy-23-_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b44c538aff95f931f6f38f4f2f3dda1e4c13c624-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b44c538aff95f931f6f38f4f2f3dda1e4c13c624-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0408-474_camiseta-azul-claro-nike-academy-23-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0408-474_camiseta-nike-academy-23--color-azul_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/604405396103c90fabc61666bdcad1d179be853d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5638e551c3f502ad8e01a59daf9eb64eb4c0e889-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0408-474_camiseta-color-azul-nike-academy-23-_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0408-474_camiseta-azul-claro-nike-academy-23-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0408-474_camiseta-nike-academy-23--color-azul_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b44c538aff95f931f6f38f4f2f3dda1e4c13c624-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/604405396103c90fabc61666bdcad1d179be853d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5638e551c3f502ad8e01a59daf9eb64eb4c0e889-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

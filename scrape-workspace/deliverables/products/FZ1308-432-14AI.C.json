@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1308-432-14AI.C_camiseta-color-azul-y-rojo-nike-4a-barcelona-aitana-mujer-25-26-df-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1308-432-14AI.C_camiseta-color-azul-y-rojo-nike-4a-barcelona-aitana-mujer-25-26-df-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a95f66bd6c40c4d30fe1c5bde096bf088afd1f0d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a95f66bd6c40c4d30fe1c5bde096bf088afd1f0d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1308-432-14AI.C_camiseta-azulgrana-nike-4a-barcelona-aitana-mujer-25-26-df-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1308-432-14AI.C_camiseta-nike-4a-barcelona-aitana-mujer-25-26-df-stadium-color-azul-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9b05643c9c6c1f88e14502f6ff7e0d3920b03e09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5a08e2efb067ab741008ae798c8536918ab3a001-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1308-432-14AI.C_camiseta-color-azul-y-rojo-nike-4a-barcelona-aitana-mujer-25-26-df-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1308-432-14AI.C_camiseta-azulgrana-nike-4a-barcelona-aitana-mujer-25-26-df-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1308-432-14AI.C_camiseta-nike-4a-barcelona-aitana-mujer-25-26-df-stadium-color-azul-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a95f66bd6c40c4d30fe1c5bde096bf088afd1f0d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9b05643c9c6c1f88e14502f6ff7e0d3920b03e09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5a08e2efb067ab741008ae798c8536918ab3a001-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1311-432-08P.L_camiseta-color-azul-y-rojo-nike-4a-barcelona-pedri-match-25-26-dfadv-liga_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1311-432-08P.L_camiseta-color-azul-y-rojo-nike-4a-barcelona-pedri-match-25-26-dfadv-liga_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ad1a6a8bf420b34103d01424dbe9aa2ae2e2f14a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ad1a6a8bf420b34103d01424dbe9aa2ae2e2f14a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1311-432-08P.L_camiseta-azulgrana-nike-4a-barcelona-pedri-match-25-26-dfadv-liga_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1311-432-08P.L_camiseta-nike-4a-barcelona-pedri-match-25-26-dfadv-liga-color-azul-y-rojo_3_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1311-432-08P.L_camiseta-nike-4a-barcelona-pedri-match-25-26-dfadv-liga-azulgrana_4_detalle-hombro-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1311-432-08P.L_camiseta-color-azul-y-rojo-nike-4a-barcelona-pedri-match-25-26-dfadv-liga_5_detalle-uso.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/410800d8358bbb20aad057abe7b1443198012bbf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/416d52c12c55361b88c0386adb6835c17947a7f9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/39770c40475a46282a6f07649631fc2f36b1fd1e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7bf778bf8a26de936a51eda9956375027605effc-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1311-432-08P.L_camiseta-color-azul-y-rojo-nike-4a-barcelona-pedri-match-25-26-dfadv-liga_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1311-432-08P.L_camiseta-azulgrana-nike-4a-barcelona-pedri-match-25-26-dfadv-liga_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1311-432-08P.L_camiseta-nike-4a-barcelona-pedri-match-25-26-dfadv-liga-color-azul-y-rojo_3_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1311-432-08P.L_camiseta-nike-4a-barcelona-pedri-match-25-26-dfadv-liga-azulgrana_4_detalle-hombro-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ1311-432-08P.L_camiseta-color-azul-y-rojo-nike-4a-barcelona-pedri-match-25-26-dfadv-liga_5_detalle-uso.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ad1a6a8bf420b34103d01424dbe9aa2ae2e2f14a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/410800d8358bbb20aad057abe7b1443198012bbf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/416d52c12c55361b88c0386adb6835c17947a7f9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/39770c40475a46282a6f07649631fc2f36b1fd1e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7bf778bf8a26de936a51eda9956375027605effc-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

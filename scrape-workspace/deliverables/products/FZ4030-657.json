@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ4030-657_medias-color-rojo-nike-francia-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ4030-657_medias-color-rojo-nike-francia-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9d55308af772dbbe4ded28f813c0d60ad6e80ff4-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9d55308af772dbbe4ded28f813c0d60ad6e80ff4-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ4030-657_medias-rojo-nike-francia-strike_2_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ4030-657_medias-nike-francia-strike-color-rojo_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ4030-657_medias-nike-francia-strike-rojo_4_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ4030-657_medias-color-rojo-nike-francia-strike_5_detalle-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/821b2ee5ee5c94ef94d3f09cb7e00fe387929f6b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a7a3b9fcada64b2cfaad9a094fe6bc59c0d7397-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/854f9556bedb88c61922540e35cba85fdbd7d7c8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c40dad653321939b3af7f73a2835c6604e182709-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ4030-657_medias-color-rojo-nike-francia-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ4030-657_medias-rojo-nike-francia-strike_2_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ4030-657_medias-nike-francia-strike-color-rojo_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ4030-657_medias-nike-francia-strike-rojo_4_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ4030-657_medias-color-rojo-nike-francia-strike_5_detalle-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d55308af772dbbe4ded28f813c0d60ad6e80ff4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/821b2ee5ee5c94ef94d3f09cb7e00fe387929f6b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a7a3b9fcada64b2cfaad9a094fe6bc59c0d7397-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/854f9556bedb88c61922540e35cba85fdbd7d7c8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c40dad653321939b3af7f73a2835c6604e182709-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

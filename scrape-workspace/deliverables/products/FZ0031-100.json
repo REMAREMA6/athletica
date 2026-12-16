@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0031-100_camiseta-color-blanco-nike-psg-nino-crest_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0031-100_camiseta-color-blanco-nike-psg-nino-crest_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/13cd18f2aa59510dbd68439a25844e57ac49a3c2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/13cd18f2aa59510dbd68439a25844e57ac49a3c2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0031-100_camiseta-blanco-nike-psg-nino-crest_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0031-100_camiseta-nike-psg-nino-crest-color-blanco_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c0e4ba79860b74f2a918f4f25a09c7898e836e6b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e35995e506c8104795485f9bd0078e4c66c8fc48-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0031-100_camiseta-color-blanco-nike-psg-nino-crest_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0031-100_camiseta-blanco-nike-psg-nino-crest_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0031-100_camiseta-nike-psg-nino-crest-color-blanco_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13cd18f2aa59510dbd68439a25844e57ac49a3c2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c0e4ba79860b74f2a918f4f25a09c7898e836e6b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e35995e506c8104795485f9bd0078e4c66c8fc48-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

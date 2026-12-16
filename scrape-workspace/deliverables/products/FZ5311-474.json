@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ5311-474_pantalon-corto-color-azul-nike-academy-23-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ5311-474_pantalon-corto-color-azul-nike-academy-23-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/25cbcc127a4d9b9c129d70a566cbddf897fc712b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/25cbcc127a4d9b9c129d70a566cbddf897fc712b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ5311-474_short-azul-claro-nike-academy-23-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ5311-474_pantalon-corto-nike-academy-23-nino-color-azul_3_detalle-lateral-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ5311-474_short-nike-academy-23-nino-azul-claro_4_detalle-cintura-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c15816dcbd73585545758e4e9a86309c02dfc2d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/02f93adfd16583af7e6a92406119d2539af9163b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a140fa9330974ae3a52598482272473a985ebd15-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ5311-474_pantalon-corto-color-azul-nike-academy-23-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ5311-474_short-azul-claro-nike-academy-23-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ5311-474_pantalon-corto-nike-academy-23-nino-color-azul_3_detalle-lateral-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ5311-474_short-nike-academy-23-nino-azul-claro_4_detalle-cintura-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/25cbcc127a4d9b9c129d70a566cbddf897fc712b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c15816dcbd73585545758e4e9a86309c02dfc2d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/02f93adfd16583af7e6a92406119d2539af9163b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a140fa9330974ae3a52598482272473a985ebd15-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

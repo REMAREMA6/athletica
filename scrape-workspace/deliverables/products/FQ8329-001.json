@@ -39,26 +39,26 @@
   "traction": "AG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8329-001_botas-de-futbol-para-cesped-artificial-color-negro-nike-mercurial-zoom-superfly-10-academy-ag_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8329-001_botas-de-futbol-para-cesped-artificial-color-negro-nike-mercurial-zoom-superfly-10-academy-ag_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a9c1242a2e70d59077f244fbf0e7534352d456e7-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a9c1242a2e70d59077f244fbf0e7534352d456e7-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8329-001_botas-de-futbol-cesped-artificial-negras-nike-mercurial-zoom-superfly-10-academy-ag_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8329-001_botas-de-futbol-hierba-artificial-nike-mercurial-zoom-superfly-10-academy-ag-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8329-001_zapatillas-de-futbol-para-hierba-sintetica-nike-mercurial-zoom-superfly-10-academy-ag-negras_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8329-001_botas-de-futbol-con-tacos-color-negro-nike-mercurial-zoom-superfly-10-academy-ag_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8329-001_botas-de-futbol-para-cesped-artificial-negras-nike-mercurial-zoom-superfly-10-academy-ag_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8329-001_botas-de-futbol-cesped-artificial-nike-mercurial-zoom-superfly-10-academy-ag-color-negro_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8329-001_botas-de-futbol-hierba-artificial-nike-mercurial-zoom-superfly-10-academy-ag-negras_8_detalle-lateral-y-suela.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4affd69d29a8852ba66982f2e45e2262ff2f0ccd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9297f7fc70bfbaa02e8f125e9a93f2875788bde5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7889b44a83fbfd280e9450fbba8308532d0f450c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f850aab54c15aa478b5d5dfdd8ff07ecc67ffdd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8d1260c0cda7269f82ec04ca17b6fd39f296239e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/212c2666503a06645321ca87df61e36e6f31256a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/88cddd6d3c069b183018560524218ddbae42b9b1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8329-001_botas-de-futbol-para-cesped-artificial-color-negro-nike-mercurial-zoom-superfly-10-academy-ag_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8329-001_botas-de-futbol-cesped-artificial-negras-nike-mercurial-zoom-superfly-10-academy-ag_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8329-001_botas-de-futbol-hierba-artificial-nike-mercurial-zoom-superfly-10-academy-ag-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8329-001_zapatillas-de-futbol-para-hierba-sintetica-nike-mercurial-zoom-superfly-10-academy-ag-negras_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8329-001_botas-de-futbol-con-tacos-color-negro-nike-mercurial-zoom-superfly-10-academy-ag_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8329-001_botas-de-futbol-para-cesped-artificial-negras-nike-mercurial-zoom-superfly-10-academy-ag_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8329-001_botas-de-futbol-cesped-artificial-nike-mercurial-zoom-superfly-10-academy-ag-color-negro_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8329-001_botas-de-futbol-hierba-artificial-nike-mercurial-zoom-superfly-10-academy-ag-negras_8_detalle-lateral-y-suela.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a9c1242a2e70d59077f244fbf0e7534352d456e7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4affd69d29a8852ba66982f2e45e2262ff2f0ccd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9297f7fc70bfbaa02e8f125e9a93f2875788bde5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7889b44a83fbfd280e9450fbba8308532d0f450c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f850aab54c15aa478b5d5dfdd8ff07ecc67ffdd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8d1260c0cda7269f82ec04ca17b6fd39f296239e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/212c2666503a06645321ca87df61e36e6f31256a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/88cddd6d3c069b183018560524218ddbae42b9b1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

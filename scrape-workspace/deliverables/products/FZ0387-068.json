@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0387-068_pantalon-corto-color-gris-nike-academy-23-_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0387-068_pantalon-corto-color-gris-nike-academy-23-_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/bb33954b27923af1e90a5847fd0f8fa9cbf28c38-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/bb33954b27923af1e90a5847fd0f8fa9cbf28c38-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0387-068_short-gris-nike-academy-23-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0387-068_pantalon-corto-nike-academy-23--color-gris_3_detalle-cintura-y-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0387-068_short-nike-academy-23--gris_4_detalle-lateral-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c158c6552ce17d14b48152c39f20662d1471ac64-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/47f84d81a804d1ee85f83fa2ab86bfe62f4976b9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/becfc8d0c4bcaf4901ea2711be945e970f89f6cc-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0387-068_pantalon-corto-color-gris-nike-academy-23-_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0387-068_short-gris-nike-academy-23-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0387-068_pantalon-corto-nike-academy-23--color-gris_3_detalle-cintura-y-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0387-068_short-nike-academy-23--gris_4_detalle-lateral-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bb33954b27923af1e90a5847fd0f8fa9cbf28c38-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c158c6552ce17d14b48152c39f20662d1471ac64-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/47f84d81a804d1ee85f83fa2ab86bfe62f4976b9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/becfc8d0c4bcaf4901ea2711be945e970f89f6cc-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

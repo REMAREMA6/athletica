@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/V/FV6940-415_camiseta-color-azul-nike-francia-pre-match-_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/V/FV6940-415_camiseta-color-azul-nike-francia-pre-match-_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6b0a433a93827f841ded364f2eae69d9dea4f8d5-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6b0a433a93827f841ded364f2eae69d9dea4f8d5-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/V/FV6940-415_camiseta-azul-nike-francia-pre-match-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/V/FV6940-415_camiseta-nike-francia-pre-match--color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/V/FV6940-415_camiseta-nike-francia-pre-match--azul_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/V/FV6940-415_camiseta-color-azul-nike-francia-pre-match-_5_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/49f88f32204b29bbdbd895de09684dd0aca9292f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bce919ccb2fa63c80be5c62e5792d5fca87b5a4f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2878da44e24a0dc5365d41ec9b9de107e11de49f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9c84b8d9900b5675f62f0b01fb43b93e7ac36133-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/V/FV6940-415_camiseta-color-azul-nike-francia-pre-match-_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/V/FV6940-415_camiseta-azul-nike-francia-pre-match-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/V/FV6940-415_camiseta-nike-francia-pre-match--color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/V/FV6940-415_camiseta-nike-francia-pre-match--azul_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/V/FV6940-415_camiseta-color-azul-nike-francia-pre-match-_5_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b0a433a93827f841ded364f2eae69d9dea4f8d5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/49f88f32204b29bbdbd895de09684dd0aca9292f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bce919ccb2fa63c80be5c62e5792d5fca87b5a4f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2878da44e24a0dc5365d41ec9b9de107e11de49f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9c84b8d9900b5675f62f0b01fb43b93e7ac36133-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

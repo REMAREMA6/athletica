@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0079-100_camiseta-color-blanco-nike-holanda-nino-crest_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0079-100_camiseta-color-blanco-nike-holanda-nino-crest_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/74b530b8abc4734a29dda3e4ed0b1b8db6589a27-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/74b530b8abc4734a29dda3e4ed0b1b8db6589a27-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0079-100_camiseta-blanco-nike-holanda-nino-crest_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0079-100_camiseta-nike-holanda-nino-crest-color-blanco_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/573160abb5916df3fe6c04938d2288ee44210520-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ccfeb80e2897ecf8af7dd9a72499ee480c60e6a8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0079-100_camiseta-color-blanco-nike-holanda-nino-crest_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0079-100_camiseta-blanco-nike-holanda-nino-crest_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ0079-100_camiseta-nike-holanda-nino-crest-color-blanco_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/74b530b8abc4734a29dda3e4ed0b1b8db6589a27-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/573160abb5916df3fe6c04938d2288ee44210520-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ccfeb80e2897ecf8af7dd9a72499ee480c60e6a8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

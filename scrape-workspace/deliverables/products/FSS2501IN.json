@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/S/FSS2501IN_zapatillas-futbol-sala-color-negro-joma-fs-reactive-in_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/S/FSS2501IN_zapatillas-futbol-sala-color-negro-joma-fs-reactive-in_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/60ef379b139c3ee1fe058675396778c18ce70a12-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/60ef379b139c3ee1fe058675396778c18ce70a12-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/S/FSS2501IN_zapatillas-de-futbol-sala-negras-joma-fs-reactive-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/S/FSS2501IN_botas-futbol-sala-joma-fs-reactive-in-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/S/FSS2501IN_bambas-futbol-sala-joma-fs-reactive-in-negras_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/S/FSS2501IN_tenis-futbol-sala-color-negro-joma-fs-reactive-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5404c869b97b7a6ee7b70c58c227fed38db1534-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a9cdefc0d6d055b770f896434c2da7d34f834654-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd4aad608ded41da919366d612853ac15ccebf9d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e43b91e2acfe6347f72c85009fbf99c2a05b9c25-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/S/FSS2501IN_zapatillas-futbol-sala-color-negro-joma-fs-reactive-in_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/S/FSS2501IN_zapatillas-de-futbol-sala-negras-joma-fs-reactive-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/S/FSS2501IN_botas-futbol-sala-joma-fs-reactive-in-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/S/FSS2501IN_bambas-futbol-sala-joma-fs-reactive-in-negras_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/S/FSS2501IN_tenis-futbol-sala-color-negro-joma-fs-reactive-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/60ef379b139c3ee1fe058675396778c18ce70a12-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5404c869b97b7a6ee7b70c58c227fed38db1534-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a9cdefc0d6d055b770f896434c2da7d34f834654-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd4aad608ded41da919366d612853ac15ccebf9d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e43b91e2acfe6347f72c85009fbf99c2a05b9c25-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

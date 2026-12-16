@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ5312-010_camiseta-color-negro-nike-dri-fit-academy-nino-23-_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ5312-010_camiseta-color-negro-nike-dri-fit-academy-nino-23-_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fd3fcd3d696a58bec91896fa3a346dbf6463fcae-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fd3fcd3d696a58bec91896fa3a346dbf6463fcae-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ5312-010_camiseta-negra-nike-dri-fit-academy-nino-23-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ5312-010_camiseta-nike-dri-fit-academy-nino-23--color-negro_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bbd1d614762107673d9d7f27f02c9777d5550831-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0bc8ba9481640a0691f0f64b2f9df8bf64a430bd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ5312-010_camiseta-color-negro-nike-dri-fit-academy-nino-23-_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ5312-010_camiseta-negra-nike-dri-fit-academy-nino-23-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Z/FZ5312-010_camiseta-nike-dri-fit-academy-nino-23--color-negro_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fd3fcd3d696a58bec91896fa3a346dbf6463fcae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bbd1d614762107673d9d7f27f02c9777d5550831-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0bc8ba9481640a0691f0f64b2f9df8bf64a430bd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

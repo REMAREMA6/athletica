@@ -1,10 +1,10 @@
 # futbolmania front-end capture
 
-Captured: 2026-12-16 21:33 UTC
+Captured: 2026-12-16 21:37 UTC
 
 | page | desktop | tablet | mobile |
 |---|---|---|---|
-| home | ERROR: blocked or not a normal page: status=403 title='Un momento…' | ERROR: blocked or not a normal page: status=403 title='Un momento…' | ERROR: Page.evaluate: TypeError: Cannot read properties of undefine |
+| home | ERROR: BLOCKED by the site's human check (not bypassed): status=403 | ERROR: BLOCKED by the site's human check (not bypassed): status=403 | ok, 691 looks, 2 states |
 
 ## Not captured (by design or by limit)
 

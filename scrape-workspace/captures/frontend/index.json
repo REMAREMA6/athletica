@@ -6,16 +6,33 @@
   "viewports": {
    "desktop": {
     "status": 403,
-    "error": "blocked or not a normal page: status=403 title='Un momento…'"
+    "error": "BLOCKED by the site's human check (not bypassed): status=403 title='Un momento…'"
    },
    "tablet": {
     "status": 403,
-    "error": "blocked or not a normal page: status=403 title='Un momento…'"
+    "error": "BLOCKED by the site's human check (not bypassed): status=403 title='Un momento…'"
    },
    "mobile": {
     "status": 200,
-    "error": "Page.evaluate: TypeError: Cannot read properties of undefined (reading 'includes')",
-    "cookie_banner": "dismissed"
+    "error": null,
+    "cookie_banner": "dismissed",
+    "states": {
+     "applied": [
+      "search-typing",
+      "cart-hover"
+     ],
+     "failed": [
+      {
+       "name": "mobile-menu-open",
+       "error": "nothing visible for button[aria-label*=\"enú\" i] | button[aria-label*=\"menu\" i] | [class*=\"burger\" i] | [class*=\"menu-tog"
+      }
+     ]
+    },
+    "elements": 7349,
+    "distinct_looks": 691,
+    "doc_height": 11486,
+    "requests": 761,
+    "css_files": 54
    }
   }
  }

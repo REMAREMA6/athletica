@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-302-A_medias-nike-verde_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-302-A_medias-nike-verde_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2555d28c432a6a7e94aaeb6ab7860f7e776f39fe-800x800.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2555d28c432a6a7e94aaeb6ab7860f7e776f39fe-800x800.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-302-A_medias-nike-verde_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d275d667e89e7fa4ab3e4d76cfe027d79e5df2ea-800x800.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-302-A_medias-nike-verde_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-302-A_medias-nike-verde_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2555d28c432a6a7e94aaeb6ab7860f7e776f39fe-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d275d667e89e7fa4ab3e4d76cfe027d79e5df2ea-800x800.jpg"
   ],
   "sanity_assets": [],
   "source": {

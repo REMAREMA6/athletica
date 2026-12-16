@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/s/x/sx7664-010_imagen-del-pack-calcetines-3-nike-cuchion-everyday-2019-negro_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/s/x/sx7664-010_imagen-del-pack-calcetines-3-nike-cuchion-everyday-2019-negro_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c4c0635392c286583fd91e55e10f40d105c54a74-2500x2500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c4c0635392c286583fd91e55e10f40d105c54a74-2500x2500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX7664-010_imagen-del-pack-calcetines-3-nike-cuchion-everyday-2019-negro_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX7664-010_imagen-del-pack-calcetines-3-nike-cuchion-everyday-2019-negro_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX7664-010_imagen-del-pack-calcetines-3-nike-cuchion-everyday-2019-negro_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/77de9ae71dbb1c18337ee28d2403482fb6bae5ae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/059ead0f662a12f4a70087f67ba116bbc76a0182-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5b44f3409465f81c1dfa65ebc1e4b5b38da3d0b2-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/s/x/sx7664-010_imagen-del-pack-calcetines-3-nike-cuchion-everyday-2019-negro_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX7664-010_imagen-del-pack-calcetines-3-nike-cuchion-everyday-2019-negro_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX7664-010_imagen-del-pack-calcetines-3-nike-cuchion-everyday-2019-negro_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX7664-010_imagen-del-pack-calcetines-3-nike-cuchion-everyday-2019-negro_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c4c0635392c286583fd91e55e10f40d105c54a74-2500x2500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/77de9ae71dbb1c18337ee28d2403482fb6bae5ae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/059ead0f662a12f4a70087f67ba116bbc76a0182-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5b44f3409465f81c1dfa65ebc1e4b5b38da3d0b2-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

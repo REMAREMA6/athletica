@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMPA6C09360LIE_camiseta-color-blanco-errea-3a-liechtenstein-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMPA6C09360LIE_camiseta-color-blanco-errea-3a-liechtenstein-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/07d980e0a1ee25b2c39650bde27ab61575aea85b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/07d980e0a1ee25b2c39650bde27ab61575aea85b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMPA6C09360LIE_camiseta-blanca-errea-3a-liechtenstein-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMPA6C09360LIE_camiseta-errea-3a-liechtenstein-26-color-blanco_3_detalle-cu.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMPA6C09360LIE_camiseta-errea-3a-liechtenstein-26-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf809e5669d2936287901c5c8e93ca691799728c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e50746f8c11efdb387bde8a96fc76f8d69a55f1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3e44044c01cf5f37c3f8e4dfa4e9ca8737626a68-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMPA6C09360LIE_camiseta-color-blanco-errea-3a-liechtenstein-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMPA6C09360LIE_camiseta-blanca-errea-3a-liechtenstein-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMPA6C09360LIE_camiseta-errea-3a-liechtenstein-26-color-blanco_3_detalle-cu.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMPA6C09360LIE_camiseta-errea-3a-liechtenstein-26-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/07d980e0a1ee25b2c39650bde27ab61575aea85b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf809e5669d2936287901c5c8e93ca691799728c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e50746f8c11efdb387bde8a96fc76f8d69a55f1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3e44044c01cf5f37c3f8e4dfa4e9ca8737626a68-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

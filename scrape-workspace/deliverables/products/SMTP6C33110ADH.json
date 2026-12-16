@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMTP6C33110ADH_camiseta-color-amarillo-y-verde-errea-ado-den-haag-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMTP6C33110ADH_camiseta-color-amarillo-y-verde-errea-ado-den-haag-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/518c8d916c1cfa1a5e3f87f1bf042adf6f558874-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/518c8d916c1cfa1a5e3f87f1bf042adf6f558874-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMTP6C33110ADH_camiseta-amarilla--verde-errea-ado-den-haag-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMTP6C33110ADH_camiseta-errea-ado-den-haag-25-26-color-amarillo-y-verde_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMTP6C33110ADH_camiseta-errea-ado-den-haag-25-26-amarilla--verde_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce54cb4209535d528b95616cd02803929bd09c78-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e2317a67266132f07588c3cc1880467c716b0f6e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e15c9b8c06c3467a58cf704904673eedc26ef707-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMTP6C33110ADH_camiseta-color-amarillo-y-verde-errea-ado-den-haag-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMTP6C33110ADH_camiseta-amarilla--verde-errea-ado-den-haag-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMTP6C33110ADH_camiseta-errea-ado-den-haag-25-26-color-amarillo-y-verde_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMTP6C33110ADH_camiseta-errea-ado-den-haag-25-26-amarilla--verde_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/518c8d916c1cfa1a5e3f87f1bf042adf6f558874-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce54cb4209535d528b95616cd02803929bd09c78-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e2317a67266132f07588c3cc1880467c716b0f6e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e15c9b8c06c3467a58cf704904673eedc26ef707-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

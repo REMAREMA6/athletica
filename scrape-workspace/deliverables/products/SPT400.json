@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/P/SPT400_I_1.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/P/SPT400_I_1.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2f2d806e0c875d947aec5ef5b14de3a737ab6993-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2f2d806e0c875d947aec5ef5b14de3a737ab6993-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/P/SPT400_I_2_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4d226c41e54424f5bebd87fa60dfb10048c802c7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/P/SPT400_I_1.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/P/SPT400_I_2_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f2d806e0c875d947aec5ef5b14de3a737ab6993-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4d226c41e54424f5bebd87fa60dfb10048c802c7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

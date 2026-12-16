@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMTY6CA3030LUZ_camiseta-color-azul-errea-lucerna-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMTY6CA3030LUZ_camiseta-color-azul-errea-lucerna-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b263806c743f7fd8caa90a8e06f0750f665d4dd4-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b263806c743f7fd8caa90a8e06f0750f665d4dd4-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMTY6CA3030LUZ_camiseta-azul-errea-lucerna-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMTY6CA3030LUZ_camiseta-errea-lucerna-25-26-azul_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMTY6CA3030LUZ_camiseta-errea-lucerna-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3548d0f881e9e8e73180cb3f4b465b929b6e8aba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c6f7152d61b539470f5ae874f8c6b303c97bb05-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f4d3441a49d3bcce42fddfe2d2dc4ed10fb643a5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMTY6CA3030LUZ_camiseta-color-azul-errea-lucerna-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMTY6CA3030LUZ_camiseta-azul-errea-lucerna-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMTY6CA3030LUZ_camiseta-errea-lucerna-25-26-azul_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMTY6CA3030LUZ_camiseta-errea-lucerna-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b263806c743f7fd8caa90a8e06f0750f665d4dd4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3548d0f881e9e8e73180cb3f4b465b929b6e8aba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c6f7152d61b539470f5ae874f8c6b303c97bb05-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f4d3441a49d3bcce42fddfe2d2dc4ed10fb643a5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

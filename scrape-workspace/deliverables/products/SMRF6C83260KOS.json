@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMRF6C83260KOS_camiseta-color-negro-errea-3a-kosovo-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMRF6C83260KOS_camiseta-color-negro-errea-3a-kosovo-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e3eb2a5ee2098d861f2ca1d08fe28668f8f99ca8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e3eb2a5ee2098d861f2ca1d08fe28668f8f99ca8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMRF6C83260KOS_camiseta-errea-3a-kosovo-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMRF6C83260KOS_camiseta-errea-3a-kosovo-26-negra_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMRF6C83260KOS_camiseta-negra-errea-3a-kosovo-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c0e3eb2eea2b93ab0a776ba4c321aaf056caa06a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14c26c0c4f193f6b9e1dbc3f799f4310463b9cc0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/baa55df3122627e067bd4a3131643f471364482f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMRF6C83260KOS_camiseta-color-negro-errea-3a-kosovo-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMRF6C83260KOS_camiseta-errea-3a-kosovo-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMRF6C83260KOS_camiseta-errea-3a-kosovo-26-negra_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMRF6C83260KOS_camiseta-negra-errea-3a-kosovo-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e3eb2a5ee2098d861f2ca1d08fe28668f8f99ca8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c0e3eb2eea2b93ab0a776ba4c321aaf056caa06a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14c26c0c4f193f6b9e1dbc3f799f4310463b9cc0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/baa55df3122627e067bd4a3131643f471364482f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/K/SKILW2502IN_zapatillas-futbol-sala-color-blanco-joma-skilful-in_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/K/SKILW2502IN_zapatillas-futbol-sala-color-blanco-joma-skilful-in_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b4894bc87e5ddcbf0f2882840e1773c97ce7a019-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b4894bc87e5ddcbf0f2882840e1773c97ce7a019-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/K/SKILW2502IN_zapatillas-de-futbol-sala-blancas-joma-skilful-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/K/SKILW2502IN_botas-futbol-sala-joma-skilful-in-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/K/SKILW2502IN_bambas-futbol-sala-joma-skilful-in-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/K/SKILW2502IN_tenis-futbol-sala-color-blanco-joma-skilful-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a9344f1bcd0a5aaf4593693f5c42622bce5512c3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8f970e359721ad4589ce991de9270de7dd1d8576-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7422a5971fb1bc2cdd4a934ec1b3181c6cac072e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/89ad5938d9d91cd632c55624614ab32815ce32ff-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/K/SKILW2502IN_zapatillas-futbol-sala-color-blanco-joma-skilful-in_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/K/SKILW2502IN_zapatillas-de-futbol-sala-blancas-joma-skilful-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/K/SKILW2502IN_botas-futbol-sala-joma-skilful-in-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/K/SKILW2502IN_bambas-futbol-sala-joma-skilful-in-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/K/SKILW2502IN_tenis-futbol-sala-color-blanco-joma-skilful-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b4894bc87e5ddcbf0f2882840e1773c97ce7a019-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a9344f1bcd0a5aaf4593693f5c42622bce5512c3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8f970e359721ad4589ce991de9270de7dd1d8576-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7422a5971fb1bc2cdd4a934ec1b3181c6cac072e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/89ad5938d9d91cd632c55624614ab32815ce32ff-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

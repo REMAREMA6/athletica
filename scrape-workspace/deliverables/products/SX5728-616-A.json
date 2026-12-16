@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-616-A_medias-color-rosa-nike-classic-2-acolchados_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-616-A_medias-color-rosa-nike-classic-2-acolchados_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/501dbe87d0b90b1f0b15c098927c76bfa60e35d0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/501dbe87d0b90b1f0b15c098927c76bfa60e35d0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-616-A_medias-nike-classic-2-acolchados-color-rosa_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-616-A_medias-rosas-nike-classic-2-acolchados_2_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1d0dafe4c91396763cc00961fcfee2492cbcb862-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e237983e813b091e39b49f35243dc14fa61f45f0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-616-A_medias-color-rosa-nike-classic-2-acolchados_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-616-A_medias-nike-classic-2-acolchados-color-rosa_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-616-A_medias-rosas-nike-classic-2-acolchados_2_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/501dbe87d0b90b1f0b15c098927c76bfa60e35d0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1d0dafe4c91396763cc00961fcfee2492cbcb862-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e237983e813b091e39b49f35243dc14fa61f45f0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -41,20 +41,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMSM6C0026100CYP_camiseta-color-blanco-errea-chipre-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMSM6C0026100CYP_camiseta-color-blanco-errea-chipre-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/07f1f5da0a98467ac1e9ddfda86f81c347d3e8c9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/07f1f5da0a98467ac1e9ddfda86f81c347d3e8c9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMSM6C0026100CYP_camiseta-blanca-errea-chipre-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMSM6C0026100CYP_camiseta-errea-chipre-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMSM6C0026100CYP_camiseta-errea-chipre-26-blanca_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMSM6C0026100CYP_camiseta-color-blanco-errea-chipre-26_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db6f33cd7edcbd443885bbc4864e81cf83994bdf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/085a7c00a264250d57d7cbecd2fdbd9eda10bad1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3b55ce64b395b797e95590c23d33ea865ae4d22e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3f2d1c2dae9fbd7b032f6bb599591beca80bd8f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMSM6C0026100CYP_camiseta-color-blanco-errea-chipre-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMSM6C0026100CYP_camiseta-blanca-errea-chipre-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMSM6C0026100CYP_camiseta-errea-chipre-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMSM6C0026100CYP_camiseta-errea-chipre-26-blanca_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMSM6C0026100CYP_camiseta-color-blanco-errea-chipre-26_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/07f1f5da0a98467ac1e9ddfda86f81c347d3e8c9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db6f33cd7edcbd443885bbc4864e81cf83994bdf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/085a7c00a264250d57d7cbecd2fdbd9eda10bad1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3b55ce64b395b797e95590c23d33ea865ae4d22e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3f2d1c2dae9fbd7b032f6bb599591beca80bd8f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

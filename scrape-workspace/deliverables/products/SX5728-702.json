@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-702_medias-nike-amarillo-fluor_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-702_medias-nike-amarillo-fluor_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5128c25fe155298edbcae555f06aab703afb695d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5128c25fe155298edbcae555f06aab703afb695d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-702_medias-nike-amarillo-fluor_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-702_medias-nike-amarillo-fluor_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ec8a87a3360e831cd675926a8528187c7ec7c95-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2904aedfd99ab23d3af8ef7cce48c84910b127e7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-702_medias-nike-amarillo-fluor_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-702_medias-nike-amarillo-fluor_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-702_medias-nike-amarillo-fluor_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5128c25fe155298edbcae555f06aab703afb695d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ec8a87a3360e831cd675926a8528187c7ec7c95-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2904aedfd99ab23d3af8ef7cce48c84910b127e7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

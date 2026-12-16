@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/S/SSTRAP01_Malla-de-entrenamiento-Shortystrap-negro_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/S/SSTRAP01_Malla-de-entrenamiento-Shortystrap-negro_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/27c50d4bd37866dfa794b7c8f983ff0f2f6bec02-800x800.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/27c50d4bd37866dfa794b7c8f983ff0f2f6bec02-800x800.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/S/SSTRAP01_Malla-de-entrenamiento-Shortystrap-negro_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/S/SSTRAP01_Malla-de-entrenamiento-Shortystrap-negro_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/833034c34719af733f4ef91cf2f969ed02d98360-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/614ecc23dfa6e65a0a70480e24a15080c367f92a-800x800.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/S/SSTRAP01_Malla-de-entrenamiento-Shortystrap-negro_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/S/SSTRAP01_Malla-de-entrenamiento-Shortystrap-negro_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/S/SSTRAP01_Malla-de-entrenamiento-Shortystrap-negro_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/27c50d4bd37866dfa794b7c8f983ff0f2f6bec02-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/833034c34719af733f4ef91cf2f969ed02d98360-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/614ecc23dfa6e65a0a70480e24a15080c367f92a-800x800.jpg"
   ],
   "sanity_assets": [],
   "source": {

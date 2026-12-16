@@ -41,18 +41,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMSM6C0150100CYP_camiseta-color-azul-errea-2a-chipre-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMSM6C0150100CYP_camiseta-color-azul-errea-2a-chipre-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/47dffbf3cb6534cccd04d0f9a36be91613cb3fa4-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/47dffbf3cb6534cccd04d0f9a36be91613cb3fa4-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMSM6C0150100CYP_camiseta-azul-errea-2a-chipre-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMSM6C0150100CYP_camiseta-errea-2a-chipre-26-azul_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMSM6C0150100CYP_camiseta-errea-2a-chipre-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1f12017d0e646389678890d19a9cd5af56091606-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c9460097a416ce9b30e7a1cc5cfbb8904a49c7f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/89593b9a05d4dc25325177316ba89a3cf8cc6e9e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMSM6C0150100CYP_camiseta-color-azul-errea-2a-chipre-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMSM6C0150100CYP_camiseta-azul-errea-2a-chipre-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMSM6C0150100CYP_camiseta-errea-2a-chipre-26-azul_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/M/SMSM6C0150100CYP_camiseta-errea-2a-chipre-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/47dffbf3cb6534cccd04d0f9a36be91613cb3fa4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1f12017d0e646389678890d19a9cd5af56091606-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c9460097a416ce9b30e7a1cc5cfbb8904a49c7f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/89593b9a05d4dc25325177316ba89a3cf8cc6e9e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

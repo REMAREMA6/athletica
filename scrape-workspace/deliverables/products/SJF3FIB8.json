@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/J/SJF3FIB8_botas-de-futbol-color-blanco-new-balance-furon-v8-team-jr-fg_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/J/SJF3FIB8_botas-de-futbol-color-blanco-new-balance-furon-v8-team-jr-fg_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c93b78ac1696ed2bcffe4008b4ada76b4737a741-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c93b78ac1696ed2bcffe4008b4ada76b4737a741-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/J/SJF3FIB8_botas-de-futbol-con-tacos-blancas-new-balance-furon-v8-team-jr-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/J/SJF3FIB8_botas-futbol-new-balance-furon-v8-team-jr-fg-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/J/SJF3FIB8_botas-de-futbol-tacos-new-balance-furon-v8-team-jr-fg-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/J/SJF3FIB8_zapatillas-futbol-color-blanco-new-balance-furon-v8-team-jr-fg_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b1252f75099a468f7d0d62e2b75d627482150d7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/01dc85ac42d8ef5acba18e65183875380eda528a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af281d1694b8f32f0eacd0704fb35f0bf9ff2c1f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b6522019f83e152b576b764bbc6841e55a7cb16-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/J/SJF3FIB8_botas-de-futbol-color-blanco-new-balance-furon-v8-team-jr-fg_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/J/SJF3FIB8_botas-de-futbol-con-tacos-blancas-new-balance-furon-v8-team-jr-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/J/SJF3FIB8_botas-futbol-new-balance-furon-v8-team-jr-fg-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/J/SJF3FIB8_botas-de-futbol-tacos-new-balance-furon-v8-team-jr-fg-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/J/SJF3FIB8_zapatillas-futbol-color-blanco-new-balance-furon-v8-team-jr-fg_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c93b78ac1696ed2bcffe4008b4ada76b4737a741-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b1252f75099a468f7d0d62e2b75d627482150d7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/01dc85ac42d8ef5acba18e65183875380eda528a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af281d1694b8f32f0eacd0704fb35f0bf9ff2c1f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b6522019f83e152b576b764bbc6841e55a7cb16-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": "MG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/T/ST2MLSP5_botas-de-futbol-para-cesped-artificial-color-blanco-new-balance-tekela-v5-pro-low-laced-mg_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/T/ST2MLSP5_botas-de-futbol-para-cesped-artificial-color-blanco-new-balance-tekela-v5-pro-low-laced-mg_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/23aec0c64868c3df396388905908798729a3ec9d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/23aec0c64868c3df396388905908798729a3ec9d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/T/ST2MLSP5_botas-de-futbol-cesped-artificial-blancas-new-balance-tekela-v5-pro-low-laced-mg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/T/ST2MLSP5_botas-de-futbol-hierba-artificial-new-balance-tekela-v5-pro-low-laced-mg-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/T/ST2MLSP5_zapatillas-de-futbol-para-hierba-sintetica-new-balance-tekela-v5-pro-low-laced-mg-blancas_4_superior.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/59d8d3b8ea2164ce0fb35f52b5855f492d209b03-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c3ea0363728230edb2712d973b6088dd638e7dcb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e93c35475a4d67418b22c876dc79ef4f8913856e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/T/ST2MLSP5_botas-de-futbol-para-cesped-artificial-color-blanco-new-balance-tekela-v5-pro-low-laced-mg_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/T/ST2MLSP5_botas-de-futbol-cesped-artificial-blancas-new-balance-tekela-v5-pro-low-laced-mg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/T/ST2MLSP5_botas-de-futbol-hierba-artificial-new-balance-tekela-v5-pro-low-laced-mg-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/T/ST2MLSP5_zapatillas-de-futbol-para-hierba-sintetica-new-balance-tekela-v5-pro-low-laced-mg-blancas_4_superior.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/23aec0c64868c3df396388905908798729a3ec9d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/59d8d3b8ea2164ce0fb35f52b5855f492d209b03-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c3ea0363728230edb2712d973b6088dd638e7dcb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e93c35475a4d67418b22c876dc79ef4f8913856e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

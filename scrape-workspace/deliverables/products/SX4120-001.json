@@ -34,14 +34,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX4120-001_medias-color-negro-nike-academy-otc_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX4120-001_medias-color-negro-nike-academy-otc_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4d7bb095ccf36bce9a2f3267c7da835cc71dc9ff-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4d7bb095ccf36bce9a2f3267c7da835cc71dc9ff-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX4120-001_medias-negras-nike-academy-otc_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b70d8aa87fd3bf2a08b37982574d29a6d7a8605d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX4120-001_medias-color-negro-nike-academy-otc_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX4120-001_medias-negras-nike-academy-otc_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4d7bb095ccf36bce9a2f3267c7da835cc71dc9ff-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b70d8aa87fd3bf2a08b37982574d29a6d7a8605d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

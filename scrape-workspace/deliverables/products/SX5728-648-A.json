@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-648-A_medias-nike-Classic-II-rojas_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-648-A_medias-nike-Classic-II-rojas_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/feb53156eb253d6d2ee0f40f21e5501ee7e7e05b-800x800.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/feb53156eb253d6d2ee0f40f21e5501ee7e7e05b-800x800.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-648-A_medias-nike-Classic-II-rojas_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-648-A_medias-nike-Classic-II-rojas_3_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-648-A_medias-nike-Classic-II-rojas_4_empeine.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-648-A_medias-nike-Classic-II-rojas_5_talon.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/048da672723ae3f9ab2154bb06e7dd33c9347653-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f32ceb784dc3c4deb5581a287bab864aefeaa5b-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/00b13e9951b353b019fd6ef2ab5614e305e3c0ee-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f467e13b324ca9c6bdb9fb8c0a75921e5356ab1b-800x800.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-648-A_medias-nike-Classic-II-rojas_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-648-A_medias-nike-Classic-II-rojas_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-648-A_medias-nike-Classic-II-rojas_3_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-648-A_medias-nike-Classic-II-rojas_4_empeine.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-648-A_medias-nike-Classic-II-rojas_5_talon.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/feb53156eb253d6d2ee0f40f21e5501ee7e7e05b-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/048da672723ae3f9ab2154bb06e7dd33c9347653-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f32ceb784dc3c4deb5581a287bab864aefeaa5b-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/00b13e9951b353b019fd6ef2ab5614e305e3c0ee-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f467e13b324ca9c6bdb9fb8c0a75921e5356ab1b-800x800.jpg"
   ],
   "sanity_assets": [],
   "source": {

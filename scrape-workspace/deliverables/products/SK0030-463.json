@@ -34,14 +34,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/K/SK0030-463_imagen-del-calcetin-de-futbol-media-cana-nike-SQUAD-CREW-2021-azul_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/K/SK0030-463_imagen-del-calcetin-de-futbol-media-cana-nike-SQUAD-CREW-2021-azul_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7ed9bbf7fd641de81f7f14c006a5b2e41c47c84b-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7ed9bbf7fd641de81f7f14c006a5b2e41c47c84b-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/K/SK0030-463_imagen-del-calcetin-de-futbol-media-cana-nike-SQUAD-CREW-2021-azul_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/46a8d359825ac09c9b43cb752fcadfb12f7267b7-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/K/SK0030-463_imagen-del-calcetin-de-futbol-media-cana-nike-SQUAD-CREW-2021-azul_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/K/SK0030-463_imagen-del-calcetin-de-futbol-media-cana-nike-SQUAD-CREW-2021-azul_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7ed9bbf7fd641de81f7f14c006a5b2e41c47c84b-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/46a8d359825ac09c9b43cb752fcadfb12f7267b7-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

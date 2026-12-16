@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-010-A_medias-nike-Classic-II-negras_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-010-A_medias-nike-Classic-II-negras_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/aaf470b05c1b90ca84cd39390cd6d1a9d8f3d3c3-800x800.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/aaf470b05c1b90ca84cd39390cd6d1a9d8f3d3c3-800x800.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-010-A_medias-color-negro-nike-classic-2-acolchados_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-010-A_medias-negras-nike-classic-2-acolchados_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-010-A_medias-nike-classic-2-acolchados-color-negro_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-010-A_medias-nike-Classic-II-negras_5_talon.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-010-A_medias-nike-classic-2-acolchados-negras_4_vista-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aaf470b05c1b90ca84cd39390cd6d1a9d8f3d3c3-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/89ebbe8cc633352b7d0e3fabaa4b0c329ec60860-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bfcf5896048b16efac08bef567aa9bee30102d76-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b8dcb5349755d37aa491ea3b74f9b3a98397552c-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd25136585dc52487954d0f7a5b1fa2fdf38163f-800x800.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-010-A_medias-nike-Classic-II-negras_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-010-A_medias-color-negro-nike-classic-2-acolchados_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-010-A_medias-negras-nike-classic-2-acolchados_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-010-A_medias-nike-classic-2-acolchados-color-negro_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-010-A_medias-nike-Classic-II-negras_5_talon.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/S/X/SX5728-010-A_medias-nike-classic-2-acolchados-negras_4_vista-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aaf470b05c1b90ca84cd39390cd6d1a9d8f3d3c3-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aaf470b05c1b90ca84cd39390cd6d1a9d8f3d3c3-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/89ebbe8cc633352b7d0e3fabaa4b0c329ec60860-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bfcf5896048b16efac08bef567aa9bee30102d76-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b8dcb5349755d37aa491ea3b74f9b3a98397552c-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd25136585dc52487954d0f7a5b1fa2fdf38163f-800x800.jpg"
   ],
   "sanity_assets": [],
   "source": {

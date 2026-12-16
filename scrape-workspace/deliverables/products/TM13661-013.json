@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM13661-013_camiseta-color-azul-y-negro-castore-club-brugge-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM13661-013_camiseta-color-azul-y-negro-castore-club-brugge-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f2b2bf4ed0a0e400b02328b7204f8b4d2fa46855-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f2b2bf4ed0a0e400b02328b7204f8b4d2fa46855-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM13661-013_camiseta-azul--negra-castore-club-brugge-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM13661-013_camiseta-castore-club-brugge-25-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM13661-013_camiseta-castore-club-brugge-25-26-negra_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM13661-013_camiseta-color-negro-castore-club-brugge-25-26_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4e2dcd5925516f141d0a96c6a103a785cf740ea1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc9b9662ff2c35e5e7a1181e77c4f39ff54d7868-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/edf4c4c5e470c86a87fe5ce07f1d0d5d6560cb60-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec2362387f1123c6b38baa48f89470163a8696ae-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM13661-013_camiseta-color-azul-y-negro-castore-club-brugge-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM13661-013_camiseta-azul--negra-castore-club-brugge-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM13661-013_camiseta-castore-club-brugge-25-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM13661-013_camiseta-castore-club-brugge-25-26-negra_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM13661-013_camiseta-color-negro-castore-club-brugge-25-26_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2b2bf4ed0a0e400b02328b7204f8b4d2fa46855-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4e2dcd5925516f141d0a96c6a103a785cf740ea1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc9b9662ff2c35e5e7a1181e77c4f39ff54d7868-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/edf4c4c5e470c86a87fe5ce07f1d0d5d6560cb60-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec2362387f1123c6b38baa48f89470163a8696ae-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

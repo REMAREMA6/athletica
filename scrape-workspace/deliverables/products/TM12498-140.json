@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM12498-140_camiseta-color-marron-umbro-2a-west-ham-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM12498-140_camiseta-color-marron-umbro-2a-west-ham-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f668eb2daa94149eaaf7c919bd50d9f00ff78978-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f668eb2daa94149eaaf7c919bd50d9f00ff78978-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM12498-140_camiseta-beige-umbro-2a-west-ham-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM12498-140_camiseta-umbro-2a-west-ham-25-26-beige_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM12498-140_camiseta-umbro-2a-west-ham-25-26-color-marron_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9c65389e752757510903967340d118ff0bd376e4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0389f609900afe534a3ac2062d3953ddeb606ec8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/abe2e02c0354f72720ccec23918c256c0fd54fa8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM12498-140_camiseta-color-marron-umbro-2a-west-ham-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM12498-140_camiseta-beige-umbro-2a-west-ham-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM12498-140_camiseta-umbro-2a-west-ham-25-26-beige_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM12498-140_camiseta-umbro-2a-west-ham-25-26-color-marron_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f668eb2daa94149eaaf7c919bd50d9f00ff78978-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9c65389e752757510903967340d118ff0bd376e4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0389f609900afe534a3ac2062d3953ddeb606ec8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/abe2e02c0354f72720ccec23918c256c0fd54fa8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

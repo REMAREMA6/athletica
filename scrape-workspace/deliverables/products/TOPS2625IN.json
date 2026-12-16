@@ -39,20 +39,20 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPS2625IN_zapatillas-futbol-sala-color-marron-joma-top-flex-in_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPS2625IN_zapatillas-futbol-sala-color-marron-joma-top-flex-in_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/453569a6fed25141d205f0b47fc615cd207e007a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/453569a6fed25141d205f0b47fc615cd207e007a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPS2625IN_zapatillas-de-futbol-sala-beige-joma-top-flex-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPS2625IN_botas-futbol-sala-joma-top-flex-in-color-marron_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPS2625IN_bambas-futbol-sala-joma-top-flex-in-beige_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPS2625IN_tenis-futbol-sala-color-marron-joma-top-flex-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c941a787d0aa20ddbb1f746e6001b8cc7bb6d266-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dad03286ec8e07e01fbfa8fc26a515889cd2307f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e697d4edb9057d086e31c462f8cb2fe215d2a31c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8903ca3ab5f5cc311733307a221dac00d5a0fdd8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPS2625IN_zapatillas-futbol-sala-color-marron-joma-top-flex-in_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPS2625IN_zapatillas-de-futbol-sala-beige-joma-top-flex-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPS2625IN_botas-futbol-sala-joma-top-flex-in-color-marron_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPS2625IN_bambas-futbol-sala-joma-top-flex-in-beige_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPS2625IN_tenis-futbol-sala-color-marron-joma-top-flex-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/453569a6fed25141d205f0b47fc615cd207e007a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c941a787d0aa20ddbb1f746e6001b8cc7bb6d266-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dad03286ec8e07e01fbfa8fc26a515889cd2307f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e697d4edb9057d086e31c462f8cb2fe215d2a31c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8903ca3ab5f5cc311733307a221dac00d5a0fdd8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM12365-075_camiseta-color-rojo-castore-fc-twente-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM12365-075_camiseta-color-rojo-castore-fc-twente-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/901e79f93c7b8719302e703ac824afe751065158-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/901e79f93c7b8719302e703ac824afe751065158-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM12365-075_camiseta-castore-fc-twente-25-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM12365-075_camiseta-castore-fc-twente-25-26-roja_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM12365-075_camiseta-color-rojo-castore-fc-twente-25-26_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM12365-075_camiseta-roja-castore-fc-twente-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b16ce63a4bc434888f622afd69c9627075eccc11-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/44201f03601738bc9d9d8fd6af91e0ff38086e0f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7e6946452aae56444f119e7bc8eca2fde23881a0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fdab442a13733f9c647606248926ab3bf891b9dd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM12365-075_camiseta-color-rojo-castore-fc-twente-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM12365-075_camiseta-castore-fc-twente-25-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM12365-075_camiseta-castore-fc-twente-25-26-roja_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM12365-075_camiseta-color-rojo-castore-fc-twente-25-26_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM12365-075_camiseta-roja-castore-fc-twente-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/901e79f93c7b8719302e703ac824afe751065158-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b16ce63a4bc434888f622afd69c9627075eccc11-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/44201f03601738bc9d9d8fd6af91e0ff38086e0f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7e6946452aae56444f119e7bc8eca2fde23881a0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fdab442a13733f9c647606248926ab3bf891b9dd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

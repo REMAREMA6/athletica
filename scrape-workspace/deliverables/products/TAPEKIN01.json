@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/A/TAPEKIN01_I_5.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/A/TAPEKIN01_I_5.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9f55741a1cc89e40892c3a7d1c10be6e66c2d34d-2500x1200.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9f55741a1cc89e40892c3a7d1c10be6e66c2d34d-2500x1200.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/A/TAPEKIN01_MED1_10.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2cb107c863f27c7e7a9828cc2ea5d94169d0c7cd-2500x1200.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/A/TAPEKIN01_I_5.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/A/TAPEKIN01_MED1_10.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f55741a1cc89e40892c3a7d1c10be6e66c2d34d-2500x1200.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2cb107c863f27c7e7a9828cc2ea5d94169d0c7cd-2500x1200.jpg"
   ],
   "sanity_assets": [],
   "source": {

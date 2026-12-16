@@ -39,20 +39,20 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/P/TPJW2602IN_zapatillas-futbol-sala-color-blanco-joma-top-flex-jr-in_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/P/TPJW2602IN_zapatillas-futbol-sala-color-blanco-joma-top-flex-jr-in_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/df4852fc06655c63c499275634aa6d53df175925-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/df4852fc06655c63c499275634aa6d53df175925-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/P/TPJW2602IN_zapatillas-de-futbol-sala-blancas-joma-top-flex-jr-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/P/TPJW2602IN_botas-futbol-sala-joma-top-flex-jr-in-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/P/TPJW2602IN_bambas-futbol-sala-joma-top-flex-jr-in-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/P/TPJW2602IN_tenis-futbol-sala-color-blanco-joma-top-flex-jr-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7e209a6a53d847e74c0a69be15f3b0343dfc07ad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a0b9afd4aae335f92346a3fbe374adc4f3f4e052-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a63c7f6a3057f63f8e7fd29b15f9afd6a9ef9bc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/985c0b1ff91b3e99c9680071a2acd72a96b5f78b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/P/TPJW2602IN_zapatillas-futbol-sala-color-blanco-joma-top-flex-jr-in_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/P/TPJW2602IN_zapatillas-de-futbol-sala-blancas-joma-top-flex-jr-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/P/TPJW2602IN_botas-futbol-sala-joma-top-flex-jr-in-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/P/TPJW2602IN_bambas-futbol-sala-joma-top-flex-jr-in-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/P/TPJW2602IN_tenis-futbol-sala-color-blanco-joma-top-flex-jr-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df4852fc06655c63c499275634aa6d53df175925-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7e209a6a53d847e74c0a69be15f3b0343dfc07ad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a0b9afd4aae335f92346a3fbe374adc4f3f4e052-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a63c7f6a3057f63f8e7fd29b15f9afd6a9ef9bc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/985c0b1ff91b3e99c9680071a2acd72a96b5f78b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

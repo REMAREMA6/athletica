@@ -39,20 +39,20 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPW2631IN_zapatillas-futbol-sala-color-negro-joma-top-flex-in_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPW2631IN_zapatillas-futbol-sala-color-negro-joma-top-flex-in_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/30037d31ad878a50d892948e5d11d744f8adce49-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/30037d31ad878a50d892948e5d11d744f8adce49-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPW2631IN_zapatillas-de-futbol-sala-negras-joma-top-flex-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPW2631IN_botas-futbol-sala-joma-top-flex-in-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPW2631IN_bambas-futbol-sala-joma-top-flex-in-negras_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPW2631IN_tenis-futbol-sala-color-negro-joma-top-flex-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/691220dd255a2cd288961bd7ae4a25c2ef20261d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5634b5f3561d95d07ca7e80a24395204a822939c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a9cb76442ac7a7d72af45cdf15fa2bf6356baa1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9b733eae8a19aa73313f20aa22945d6251f7f99e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPW2631IN_zapatillas-futbol-sala-color-negro-joma-top-flex-in_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPW2631IN_zapatillas-de-futbol-sala-negras-joma-top-flex-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPW2631IN_botas-futbol-sala-joma-top-flex-in-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPW2631IN_bambas-futbol-sala-joma-top-flex-in-negras_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPW2631IN_tenis-futbol-sala-color-negro-joma-top-flex-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/30037d31ad878a50d892948e5d11d744f8adce49-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/691220dd255a2cd288961bd7ae4a25c2ef20261d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5634b5f3561d95d07ca7e80a24395204a822939c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a9cb76442ac7a7d72af45cdf15fa2bf6356baa1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9b733eae8a19aa73313f20aa22945d6251f7f99e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

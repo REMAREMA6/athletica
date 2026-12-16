@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM11145-033_sudadera-color-azul-castore-athletic-club--25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM11145-033_sudadera-color-azul-castore-athletic-club--25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d821026562dc163cd95bbbe92fea46c9b0e457c3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d821026562dc163cd95bbbe92fea46c9b0e457c3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM11145-033_sudadera-castore-athletic-club-entrenamiento--25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM11145-033_sudadera-castore-athletic-club-entrenamiento--25-26-turquesa_4_detalle-acabado-mangas.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM11145-033_sudadera-turquesa-castore-athletic-club--25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8247ef2c5331cd57d8e0660f4567cb270a722cc0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d2248e7d487a1ffbb1a5bf863743b2b776257190-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b0806c59ea839952452a2dc07c017b2f97221707-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM11145-033_sudadera-color-azul-castore-athletic-club--25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM11145-033_sudadera-castore-athletic-club-entrenamiento--25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM11145-033_sudadera-castore-athletic-club-entrenamiento--25-26-turquesa_4_detalle-acabado-mangas.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM11145-033_sudadera-turquesa-castore-athletic-club--25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d821026562dc163cd95bbbe92fea46c9b0e457c3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8247ef2c5331cd57d8e0660f4567cb270a722cc0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d2248e7d487a1ffbb1a5bf863743b2b776257190-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b0806c59ea839952452a2dc07c017b2f97221707-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM1155-RO_pantalon-corto-color-rojo-castore-sevilla-entrenamiento-jugadores_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM1155-RO_pantalon-corto-color-rojo-castore-sevilla-entrenamiento-jugadores_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cce891485abd58e6b05485a3f90c27b96da01877-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cce891485abd58e6b05485a3f90c27b96da01877-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM1155-RO_short-rojo-castore-sevilla-entrenamiento-jugadores_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM1155-RO_pantalon-corto-castore-sevilla-entrenamiento-jugadores-color-rojo_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM1155-RO_short-castore-sevilla-entrenamiento-jugadores-rojo_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d058c3555724e9a77b17a2d6af640d346d6d6106-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4a02825ea67833122b1309b0630defb7d3f95a54-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df73173be661bcddc6de2f074eb3878a7c9f7796-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM1155-RO_pantalon-corto-color-rojo-castore-sevilla-entrenamiento-jugadores_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM1155-RO_short-rojo-castore-sevilla-entrenamiento-jugadores_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM1155-RO_pantalon-corto-castore-sevilla-entrenamiento-jugadores-color-rojo_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM1155-RO_short-castore-sevilla-entrenamiento-jugadores-rojo_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cce891485abd58e6b05485a3f90c27b96da01877-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d058c3555724e9a77b17a2d6af640d346d6d6106-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4a02825ea67833122b1309b0630defb7d3f95a54-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df73173be661bcddc6de2f074eb3878a7c9f7796-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

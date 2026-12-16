@@ -34,14 +34,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/J/TJ6576-030_camiseta-color-azul-castore-2a-utrecht-24-25_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/J/TJ6576-030_camiseta-color-azul-castore-2a-utrecht-24-25_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4bdd971d9c7ac190b4d147a643efe62eafa054ac-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4bdd971d9c7ac190b4d147a643efe62eafa054ac-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/J/TJ6576-030_camiseta-azul-oscuro-castore-2a-utrecht-24-25_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66a634a34afce11407c9a730319116930fbd6d4e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/J/TJ6576-030_camiseta-color-azul-castore-2a-utrecht-24-25_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/J/TJ6576-030_camiseta-azul-oscuro-castore-2a-utrecht-24-25_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4bdd971d9c7ac190b4d147a643efe62eafa054ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66a634a34afce11407c9a730319116930fbd6d4e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

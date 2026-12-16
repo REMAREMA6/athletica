@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM6413-071_camiseta-color-blanco-castore-sevilla-2024-2025_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM6413-071_camiseta-color-blanco-castore-sevilla-2024-2025_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/31a421651c6816913fa3a90966c4cc3e609efc63-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/31a421651c6816913fa3a90966c4cc3e609efc63-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM6413-071_camiseta-blanca-castore-sevilla-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM6413-071_camiseta-castore-sevilla-2024-2025-color-blanco_3_detalle-cuello-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM6413-071_camiseta-castore-sevilla-2024-2025-blanca_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM6413-071_camiseta-color-blanco-castore-sevilla-2024-2025_5_detalle-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f110bd11ba828fd825186afd22c7ad979694757-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b2a267fa633d6e9ddce339bd5af1f171e0cf0eb7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac55a3715e8318af932f121b762ef83b5e97e6d6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/deebb73a342773aca36f1501915e6428e6a877f0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM6413-071_camiseta-color-blanco-castore-sevilla-2024-2025_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM6413-071_camiseta-blanca-castore-sevilla-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM6413-071_camiseta-castore-sevilla-2024-2025-color-blanco_3_detalle-cuello-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM6413-071_camiseta-castore-sevilla-2024-2025-blanca_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/M/TM6413-071_camiseta-color-blanco-castore-sevilla-2024-2025_5_detalle-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/31a421651c6816913fa3a90966c4cc3e609efc63-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f110bd11ba828fd825186afd22c7ad979694757-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b2a267fa633d6e9ddce339bd5af1f171e0cf0eb7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac55a3715e8318af932f121b762ef83b5e97e6d6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/deebb73a342773aca36f1501915e6428e6a877f0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

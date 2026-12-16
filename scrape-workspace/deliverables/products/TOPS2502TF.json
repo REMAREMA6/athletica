@@ -34,20 +34,20 @@
   "traction": "TF",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPS2502TF_botas-multitaco-color-blanco-joma-top-flex-tf_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPS2502TF_botas-multitaco-color-blanco-joma-top-flex-tf_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4642da28fdbf922e3ec032cd6225b681040046c8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4642da28fdbf922e3ec032cd6225b681040046c8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPS2502TF_multitaco-blancas-joma-top-flex-tf_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPS2502TF_zapatillas-multitaco-joma-top-flex-tf-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPS2502TF_botas-turf-joma-top-flex-tf-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPS2502TF_botas-taco-turf-color-blanco-joma-top-flex-tf_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/16fbf1187c644c87a9f0847345a1329c4c9c5cca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/57b78b768b204bff2f9f3b611c8e4a36c5a107e4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a445d147bc301aab839aa1260980e1f32a4eb06-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3a9bbaf60e18533fb63fb56aca9af57d9c1fb969-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPS2502TF_botas-multitaco-color-blanco-joma-top-flex-tf_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPS2502TF_multitaco-blancas-joma-top-flex-tf_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPS2502TF_zapatillas-multitaco-joma-top-flex-tf-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPS2502TF_botas-turf-joma-top-flex-tf-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/T/O/TOPS2502TF_botas-taco-turf-color-blanco-joma-top-flex-tf_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4642da28fdbf922e3ec032cd6225b681040046c8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/16fbf1187c644c87a9f0847345a1329c4c9c5cca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/57b78b768b204bff2f9f3b611c8e4a36c5a107e4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a445d147bc301aab839aa1260980e1f32a4eb06-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3a9bbaf60e18533fb63fb56aca9af57d9c1fb969-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

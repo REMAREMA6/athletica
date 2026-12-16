@@ -4,8 +4,8 @@
   "name": "Uhlsport Goalkeeper Gloves Latex Cleaner Gel, 250 ml",
   "model": "Limpiador Gloves Uhlsport",
   "brand": "Uhlsport",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Grey",
@@ -82,7 +82,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/100130301"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'guante'",
     "root_model": "Limpiador",

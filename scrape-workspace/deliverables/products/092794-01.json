@@ -4,8 +4,8 @@
   "name": "Puma RollTop Sports Backpack",
   "model": "Backpack Puma RollTop",
   "brand": "Puma",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -98,7 +98,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/092794-01"
   },
   "classification": {
-    "category": "apparel",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'top'",
     "root_model": "Backpack",

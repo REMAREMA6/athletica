@@ -4,8 +4,8 @@
   "name": "Puma TeamGoal Medium Sports Bag with Shoe Compartment",
   "model": "Bolsa de deporte Puma TeamGoal mediana con zapatillero",
   "brand": "Puma",
-  "category": "Socks",
-  "category_slug": "socks",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue / Black",
@@ -100,7 +100,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/090236-02"
   },
   "classification": {
-    "category": "socks",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'media'",
     "root_model": "Bolsa",

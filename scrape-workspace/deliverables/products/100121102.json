@@ -4,8 +4,8 @@
   "name": "Uhlsport Tube It Tape Elastic Adhesive Shin Guard Tape, 7.5 cm × 4 m",
   "model": "Venda adhesiva Uhlsport Tube It Tape 7,5 cm",
   "brand": "Uhlsport",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -82,7 +82,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/100121102"
   },
   "classification": {
-    "category": "clothing",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'venda'",
     "root_model": "Venda",

@@ -1,0 +1,32 @@
+name: import-capture-bundle
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "URL of the git bundle"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: import-capture-bundle
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download and apply bundle
+        env:
+          URL: ${{ inputs.url }}
+        run: |
+          curl -fsSL "$URL" -o /tmp/cap.bundle
+          git bundle verify /tmp/cap.bundle
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git fetch /tmp/cap.bundle main:capture-incoming
+          git rebase main capture-incoming
+          git checkout main
+          git merge --ff-only capture-incoming
+          git push origin main

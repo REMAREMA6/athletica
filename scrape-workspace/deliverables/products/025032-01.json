@@ -4,8 +4,8 @@
   "name": "Puma Borussia Dortmund Baseball Cap",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -104,7 +104,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/025032-01"
   },
   "classification": {
-    "category": "balls",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'ball'",
     "root_model": "Borussia",

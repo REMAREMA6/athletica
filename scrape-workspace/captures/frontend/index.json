@@ -264,5 +264,46 @@
     "css_files": 56
    }
   }
+ },
+ {
+  "slug": "product-boots",
+  "url": "/es/im2513-102",
+  "kind": "product",
+  "viewports": {
+   "desktop": {
+    "error": "skipped: this width was stopped by the site's human check earlier (not bypassed)"
+   },
+   "tablet": {
+    "error": "skipped: this width was stopped by the site's human check earlier (not bypassed)"
+   },
+   "mobile": {
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [
+      "mobile-menu-open"
+     ],
+     "failed": [
+      {
+       "name": "gallery-thumb-click",
+       "error": "nothing visible for [class*=\"thumb\" i] img | [class*=\"gallery\" i] img | [class*=\"slick\" i] img"
+      },
+      {
+       "name": "size-option-click",
+       "error": "nothing visible for [class*=\"talla\" i] button | [class*=\"size\" i] button | [class*=\"talla\" i] label | [class*=\"size\" i] "
+      },
+      {
+       "name": "tab-click",
+       "error": "Locator.click: Timeout 5000ms exceeded."
+      }
+     ]
+    },
+    "elements": 9581,
+    "distinct_looks": 1406,
+    "doc_height": 10792,
+    "requests": 753,
+    "css_files": 64
+   }
+  }
  }
 ]

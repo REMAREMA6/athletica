@@ -2,62 +2,66 @@
  "media_queries": [
   [
    "only screen and (max-width: 922px)",
-   32
+   36
   ],
   [
    "only screen and (max-width: 479px)",
-   31
-  ],
-  [
-   "only screen and (min-width: 923px)",
-   17
+   34
   ],
   [
    "(max-width: 1024px)",
-   16
+   21
   ],
   [
    "(max-width: 767px)",
-   16
+   20
+  ],
+  [
+   "only screen and (min-width: 923px)",
+   19
   ],
   [
    "only screen and (max-width: 599px)",
-   13
+   14
   ],
   [
    "only screen and (max-width: 979px)",
    10
   ],
   [
+   "(min-width: 1025px)",
+   9
+  ],
+  [
    "screen and (min-width: 768px) and (max-width: 1024px)",
    8
+  ],
+  [
+   "(max-width:1024px)",
+   6
+  ],
+  [
+   "(max-width:767px)",
+   6
   ],
   [
    "only screen and (max-width: 767px)",
    6
   ],
   [
-   "(min-width: 768px) and (max-width: 1024px)",
+   "(min-width: 768px)",
    5
   ],
   [
-   "(max-width:1024px)",
-   4
-  ],
-  [
-   "(max-width:767px)",
-   4
-  ],
-  [
-   "(min-width: 768px)",
-   4
+   "(min-width: 768px) and (max-width: 1024px)",
+   5
   ],
   [
    "(max-width:480px)",
    3
   ],
   [
-   "(min-width: 1025px)",
+   "(max-width:320px)",
    3
   ],
   [
@@ -89,10 +93,6 @@
    2
   ],
   [
-   "(max-width:320px)",
-   2
-  ],
-  [
    "only screen and (min-width: 1025px)",
    2
   ],
@@ -117,11 +117,23 @@
    2
   ],
   [
+   "(max-width: 768px)",
+   2
+  ],
+  [
    "screen and (min-width: 768px)",
    2
   ],
   [
+   "(max-width:1279px)",
+   2
+  ],
+  [
    "(min-width:768px) and (max-width:1024px)",
+   2
+  ],
+  [
+   "(max-width:360px)",
    2
   ],
   [
@@ -150,6 +162,14 @@
   ],
   [
    "screen and (min-width:1200px)",
+   2
+  ],
+  [
+   "(max-width: 399px)",
+   2
+  ],
+  [
+   "(max-width: 375px)",
    2
   ],
   [
@@ -269,10 +289,6 @@
    1
   ],
   [
-   "(max-width: 768px)",
-   1
-  ],
-  [
    "only screen and (max-width: 400px)",
    1
   ],
@@ -341,10 +357,6 @@
    1
   ],
   [
-   "(max-width:1279px)",
-   1
-  ],
-  [
    "only screen and (max-width:1210px)",
    1
   ],
@@ -402,10 +414,6 @@
   ],
   [
    "(max-width:384px)",
-   1
-  ],
-  [
-   "(max-width:360px)",
    1
   ],
   [
@@ -679,6 +687,46 @@
   [
    "screen and (-ms-high-contrast:active),screen and (-ms-high-contrast:none)",
    1
+  ],
+  [
+   "screen and (max-width: 760px)",
+   1
+  ],
+  [
+   "only screen and (max-width: 420px)",
+   1
+  ],
+  [
+   "(min-width: 1025px) and (max-width: 1350px)",
+   1
+  ],
+  [
+   "(max-width:1400px)",
+   1
+  ],
+  [
+   "(max-width: 1024px) and (min-width: 768px)",
+   1
+  ],
+  [
+   "(max-width:850px)",
+   1
+  ],
+  [
+   "(min-width:768px) and (max-width:898px)",
+   1
+  ],
+  [
+   "(min-width:768px) and (max-width:977px)",
+   1
+  ],
+  [
+   "(max-width:359px)",
+   1
+  ],
+  [
+   "(max-width:977px)",
+   1
   ]
  ],
  "css_variables": {
@@ -780,6 +828,14 @@
   "cfdde4cce0-css.css": "https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700",
   "2a1e71cfad-inline.css": "inline <style>",
   "f440175252-filters.css": "https://www.futbolmania.com/skin/frontend/rwd/futbolmania/css/filters.css",
-  "75aff1973a-nouislider.css": "https://www.futbolmania.com/skin/frontend/rwd/futbolmania/css/nouislider.css"
+  "75aff1973a-nouislider.css": "https://www.futbolmania.com/skin/frontend/rwd/futbolmania/css/nouislider.css",
+  "22bdbf3899-calendar-win2k-1.css": "https://www.futbolmania.com/js/calendar/calendar-win2k-1.css",
+  "72ddd1adea-amconf.css": "https://www.futbolmania.com/skin/frontend/base/default/js/amasty/amconf/css/amconf.css",
+  "3279c501ba-amzoom.css": "https://www.futbolmania.com/skin/frontend/rwd/futbolmania/js/amasty/amzoom/css/amzoom.css",
+  "e34fc2990c-customization-fonts.css": "https://www.futbolmania.com/skin/frontend/rwd/futbolmania/css/customization-fonts.css",
+  "07a071dfde-product-view.css": "https://www.futbolmania.com/skin/frontend/rwd/futbolmania/css/product-view.css",
+  "000d77e225-customization.css": "https://www.futbolmania.com/skin/frontend/rwd/futbolmania/css/customization.css",
+  "d2df0d6bda-css.css": "https://fonts.googleapis.com/css?family=Titillium+Web:400,700",
+  "3581a3dba7-inline.css": "inline <style>"
  }
 }

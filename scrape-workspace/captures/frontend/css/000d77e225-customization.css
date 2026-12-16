@@ -1,0 +1,2324 @@
+/* source: https://www.futbolmania.com/skin/frontend/rwd/futbolmania/css/customization.css */
+
+/*******************************/
+/** PERSONALITZACIO PRODUCTES **/
+/*******************************/
+.customized-images { position: relative; width: 2500px; }
+.custom-image { position: relative; width: 2500px; }
+.product-view-main .main-image #customizable-img{position: absolute; top: 0; z-index: 1; width: 70%;}
+#cboxmain {
+    /*display: none;*/
+    /*width: 2500px;*/
+    /*height: 2500px;*/
+    /*visibility: hidden;*/
+    position: absolute;
+    left: -2500px;
+}
+
+.product-view-right-as-header .box-header-right > div.customization-block{
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 300;
+    text-decoration: none;
+    position: absolute;
+    right:301px;
+    bottom:0;
+}
+/*
+
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 5px;
+    background: #FFF;
+    top: -3px;
+
+*/
+
+
+.product-view-right-as-header .customization-block .customization-options-container {
+    position: absolute;
+    /*padding: 10px;*/
+    /*display: none;*/
+    right: 1px;
+    background-color: #FFFFFF;
+    /*width: 100%;*/
+    box-shadow: 0px 0px 2px #ADAFB1; -webkit-box-shadow: 0px 0px 2px #ADAFB1; -moz-box-shadow: 0px 0px 2px #ADAFB1;
+    z-index: -1;
+    /*min-width: 300px;*/
+}
+
+@media (min-width: 1025px) {
+    .product-view-right-as-header .customization-block .customization-options-container {
+        min-width: 350px;
+    }
+}
+
+.product-view-right-as-header .customization-block .customization-options-container .customization-color {
+    float: left;
+    margin-left: 5px;
+}
+
+.product-view-right-as-header .customization-block .customization-options-container .customization-color:hover,
+.product-view-right-as-header .customization-block .customization-options-container .customization-color.selected {
+    cursor: pointer;
+    outline: 2px solid #3f54a1;
+}
+
+.product-view-right-as-header .customization-block .customization-options-container .flags-block,
+.product-view-right-as-header .customization-block .customization-options-container .colours-block,
+.product-view-right-as-header .customization-block .customization-options-container .players-block {
+    /*position: absolute;*/
+    /*top: 0;*/
+    /*left: 0;*/
+    width: 100%;
+    display: none;
+    /*background-color: #ECECEC;*/
+}
+
+.product-view-right-as-header .customization-block .customization-options-container .flags-block ul,
+.product-view-right-as-header .customization-block .customization-options-container .colours-block ul,
+.product-view-right-as-header .customization-block .customization-options-container .players-block ul {
+    position: absolute;
+    z-index: 2;
+    width: 100%;
+    background-color: white;
+    border-left: 1px solid #DADADA;
+    border-right: 1px solid #DADADA;
+    border-bottom: 1px solid #DADADA;
+    max-height: 240px;
+}
+
+.grancontenedor .players-block ul {
+    border-left: 1px solid #000;
+    border-right: 1px solid #000;
+    /*border-bottom: 1px solid #000;*/
+    border-radius: 2px;
+}
+
+.product-view-right-as-header .customization-block .customization-options-container .flags-block ul .mCSB_inside>.mCSB_container,
+.product-view-right-as-header .customization-block .customization-options-container .colours-block ul .mCSB_inside>.mCSB_container,
+.product-view-right-as-header .customization-block .customization-options-container .players-block ul .mCSB_inside>.mCSB_container {
+    margin-right: 0px;
+}
+
+.product-view-right-as-header .customization-block .customization-options-container .flags-block ul .mCSB_scrollTools,
+.product-view-right-as-header .customization-block .customization-options-container .colours-block ul .mCSB_scrollTools,
+.product-view-right-as-header .customization-block .customization-options-container .players-block ul .mCSB_scrollTools {
+    width: 5px;
+}
+
+.product-view-right-as-header .customization-block .customization-options-container .flags-block ul .mCSB_scrollTools .mCSB_dragger .mCSB_dragger_bar,
+.product-view-right-as-header .customization-block .customization-options-container .colours-block ul .mCSB_scrollTools .mCSB_dragger .mCSB_dragger_bar,
+.product-view-right-as-header .customization-block .customization-options-container .players-block ul .mCSB_scrollTools .mCSB_dragger .mCSB_dragger_bar {
+    background-color: #5e5e5e;
+    margin-right: 1px;
+    width: 3px;
+}
+
+.product-view-right-as-header .customization-block .customization-options-container .flags-block ul .mCSB_scrollTools .mCSB_draggerRail,
+.product-view-right-as-header .customization-block .customization-options-container .colours-block ul .mCSB_scrollTools .mCSB_draggerRail,
+.product-view-right-as-header .customization-block .customization-options-container .players-block ul .mCSB_scrollTools .mCSB_draggerRail {
+    margin-right: 2px;
+    width: 1px;
+}
+
+.product-view-right-as-header .customization-block .customization-options-container .flags-block ul li,
+.product-view-right-as-header .customization-block .customization-options-container .colours-block ul li,
+.product-view-right-as-header .customization-block .customization-options-container .players-block ul li {
+    padding: 2px;
+    /*background-color: #DADADA;*/
+    height: 30px;
+    cursor: pointer;
+    display: table;
+    width: 100%;
+    position: relative;
+}
+
+.grancontenedor .players-block ul li {
+    line-height: 41px;
+    font-size: 16px;
+    font-weight: 700;
+    border-bottom: 1px solid #000;
+}
+
+.grancontenedor .players-block ul li:hover {
+    color: #fff;
+    background-color: #000;
+}
+
+.grancontenedor .flags-block div.choose-flag{
+	background-color: #666;
+    color: #fff;
+    text-align: center;
+    cursor: default;
+    width: 150%;
+    min-width: 120px;
+    /* font-size: 13px; */
+    clear: both;
+    right: -30%;
+    top: 35px;
+    line-height: 35px;
+    position: absolute;
+    z-index: 3;
+    display: block;
+}
+.grancontenedor .flags-block div.choose-flag:before {
+    /*content: ''; display: block; width: 0; height: 0; position: absolute; right: 22px; border-style: solid; border-width: -10px 7px 10px 7px; border-color: #FF0000 transparent transparent transparent;*/
+    content: '';
+    display: block;
+    position: absolute;
+    left: calc(50% - 10px);
+    top: -10px;
+    width: 0;
+    height: 0;
+    border-left: 7px solid transparent;
+    border-right: 7px solid transparent;
+    border-bottom: 10px solid #666;
+}
+
+.grancontenedor .colours-block div.choose-color{
+    background-color: #666;
+    color: #fff;
+    text-align: center;
+    cursor: default;
+    /* width: 160%; */
+    min-width: 140px;
+    /* font-size: 13px; */
+    clear: both;
+    right: -62%;
+    top: 35px;
+    line-height: 35px;
+    position: absolute;
+    z-index: 3;
+    display: block;
+}
+.grancontenedor .colours-block div.choose-color:before {
+    /*content: ''; display: block; width: 0; height: 0; position: absolute; right: 22px; border-style: solid; border-width: -10px 7px 10px 7px; border-color: #FF0000 transparent transparent transparent;*/
+    content: '';
+    display: block;
+    position: absolute;
+    left: calc(50% - 7px);
+    top: -10px;
+    width: 0;
+    height: 0;
+    border-left: 7px solid transparent;
+    border-right: 7px solid transparent;
+    border-bottom: 10px solid #666;
+}
+
+.product-view-right-as-header .customization-block .customization-options-container .flags-block ul li:hover,
+.product-view-right-as-header .customization-block .customization-options-container .colours-block ul li:hover,
+.product-view-right-as-header .customization-block .customization-options-container .players-block ul li:hover,
+.product-view-right-as-header .customization-block .customization-options-container .flags-block ul li.selected,
+.product-view-right-as-header .customization-block .customization-options-container .colours-block ul li.selected,
+.product-view-right-as-header .customization-block .customization-options-container .players-block ul li.selected {
+    background-color: #3a54a1;
+    color: #FFFFFF;
+}
+
+.product-view-right-as-header .customization-block .customization-options-container .flags-block ul li.no-clickable:hover {
+    background-color: #FFFFFF;
+    color: #000000;
+    cursor: auto;
+}
+
+.product-view-right-as-header .customization-block .customization-options-container .flags-block ul li .select-label-container,
+.product-view-right-as-header .customization-block .customization-options-container .colours-block ul li .select-label-container,
+.product-view-right-as-header .customization-block .customization-options-container .players-block ul li .select-label-container {
+    display: table-cell;
+    vertical-align: middle;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.product-view-right-as-header .customization-block .customization-options-container .flags-block ul li .select-label-container .select-label,
+.product-view-right-as-header .customization-block .customization-options-container .colours-block ul li .select-label-container .select-label,
+.product-view-right-as-header .customization-block .customization-options-container .players-block ul li .select-label-container .select-label {
+    display: table;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 14px;
+}
+
+.players-block ul li .select-label-container .select-label{
+	position: relative;
+    width: 100%;
+}
+
+.players-block ul li .select-label-container .select-label .prices_custo{
+	float: right;
+    width: 32% !important;
+    position: absolute !important;
+    top: 0;
+    right: 0;
+	font-weight: 400;	
+    font-size: 14px;	
+}
+
+.players-block ul li .select-label-container .select-label  .player_custo {
+    width: 68%;
+}
+
+.players-block ul li .select-label-container .select-label .prices_custo .pvp_custo,
+.players-block ul li .select-label-container .select-label .prices_custo .member_custo {
+    font-size: 12px;
+    line-height: 1.5;
+    height: 25px;
+	font-weight: 400;
+	text-transform: lowercase;
+}
+
+.customization-block .hide-shadow { display:block; position:absolute; width:100%; height:7px; background:#FFF; top:-3px; }
+
+/*.customization-block .customization-anchor {
+    height: 50px;
+    position: relative;
+}*/
+
+.customization-block.customization-info .customization-title-container {
+    width: 100%;
+    height: 40px;
+    padding-left: 2%;
+    display: table;
+}
+
+.customization-block .customization-title {
+    display: table;
+    font-size: 14px;
+    height: 50px;
+    margin: 0px 2%;
+    width: 98%;
+    position: relative;
+    /*cursor: pointer;*/
+    float: left;
+}
+
+.customization-block.customization-info .customization-title {
+    display: table;
+    font-size: 14px;
+    height: 40px;
+    margin: 0px 0px;
+    width: 98%;
+    position: relative;
+    float: left;
+    background-color: none;
+}
+
+.customization-block.customization-button .customization-title #player-customize-div {	line-height:20px; }
+.customization-block.customization-button .customization-title #player-customize-div .div-left{ width:68%;float:left; }
+.customization-block.customization-button .customization-title #player-customize-div .div-left #player-name-div { width:100%;line-height:20px; padding-left: 5px; }
+.customization-block.customization-button .customization-title #player-customize-div .div-left #player-custo-div { width:100%;float:left;line-height:20px }
+.customization-block.customization-button .customization-title #player-customize-div .div-right{ width:30%;float:left; }
+
+.customization-block.customization-button .customization-title #player-customize-div .div-right #player-pvp-div { width:100%;font-size:14px;line-height:20px;text-align:right; text-transform: lowercase; }
+.customization-block.customization-button .customization-title #player-customize-div .div-right #player-pvp-div  span { font-size:14px }
+.customization-block.customization-button .customization-title #player-customize-div .div-right #player-pvmember-div { width:100%;float:left;font-size:14px;line-height:20px;text-align:right; text-transform: lowercase; }
+.customization-block.customization-button .customization-title #player-customize-div .div-right #player-pvmember-div  span { font-size:12px;font-weight:400 }
+
+/*
+.customization-block.opened .customization-title {
+    display: table;
+}
+*/
+.customization-block .customization-title > span { display: table-cell; vertical-align: middle; color: #ADADAD; font-weight: 700 !important; }
+
+.customization-block .customization-title .customization-togglebutton { display: table-cell; vertical-align: middle; font-size: 32px; cursor: pointer; text-align: right; line-height: 1; color: #5D5D5D; }
+
+.customization-block .customization-prices {
+    font-weight: 300;
+    display: none;
+    width: 100%;
+    /*min-width: 300px;*/
+    height: 40px;
+    /*box-shadow: 0 1px 5px #ADAFB1;*/
+    /*-webkit-box-shadow: 0 1px 5px #ADAFB1;*/
+    /*-moz-box-shadow: 0 1px 5px #ADAFB1;*/
+    /*background-color: #ECECEC;*/
+}
+
+@media (min-width: 1025px) {
+    .customization-block .customization-prices {
+        min-width: 300px;
+    }
+}
+
+.customization-block.opened .customization-prices,
+.customization-block.customized .customization-prices { display: table; padding: 6px 2% 10px 2%; }
+
+.customization-block .customization-prices .customization-price-label {
+    /* display: table-cell; */
+    text-align: left;
+    vertical-align: middle;
+    /* color: #ADADAD; */
+    font-weight: 300;
+    line-height: 24px;
+    float:left;
+}
+
+.customization-block .customization-prices .customization-price-label span { font-size: 14px !important; font-weight: 400 !important; padding: 0px  !important; }
+.customization-block .customization-prices .customization-price-customization  span { padding: 0px !important; }
+
+.customization-block .customization-prices .customization-price-customization {
+    /* display: table-cell; */
+    vertical-align: middle;
+    font-weight: 400;
+    font-size: 14px;
+    text-align: right;
+    line-height: 24px;
+    text-transform:lowercase;
+}
+
+.customization-block .customization-prices .customization-price-customization  span.members { font-weight: 400 !important;  }
+
+.customization-block .customization-prices .customization-price-customization  span { font-size: 14px !important; font-weight: 700 !important; }
+
+.customization-block .customization-prices .customization-price-customization.pvp { font-weight: 700; }
+
+.customization-block .customization-prices .customization-price-customization.center-text { text-align: right; }
+
+.customization-block .customization-prices div span { font-size: 14px; font-weight:300; color:#000000; }
+
+.customization-block.opened .customization-options-container,
+.customization-block.customized .customization-options-container{
+    display: block;
+    /*margin-bottom: 15px;*/
+}
+
+.customization-block .customization-icon-container {
+    width: 30px;
+    display: table-cell;
+    vertical-align: top;
+}
+
+.customization-block .customization-icon-container .customization-icon {
+    background: url(../images/edit.svg) 50% no-repeat transparent;
+	background-size: 25px 25px;
+    width: 26px;
+    height: 100%;
+    margin: auto;
+}
+
+.customization-block .customization-arrow-container {
+    display: table-cell;
+    vertical-align: middle;
+    width: 5%;
+    /* padding-left: 5px; */
+    font-size: 22px;
+    text-align: center;
+    float: left;
+    line-height: 1.5;
+}
+
+.customization-block .customization-arrow-container a{
+    color: #0066c0;
+    font-weight: 700;
+}
+
+.dialog-content table{
+    border: 1px solid black; border-collapse: collapse; width: 100%; height: 186px;
+}
+
+.dialog-content table tr th, .dialog-content table tr td{
+    border: 1px solid black; padding: 8px;
+}
+
+.dialog-content table tr th.right, .dialog-content table tr td.right{
+    text-align: right;
+}
+
+/*.customization-block .customization-arrow-container:hover { opacity: 0.7; }*/
+.customization-block .customization-arrow-container .customization-arrow {
+    background: url(../images/sprite.png) -55px -230px no-repeat transparent;
+    width: 10px;
+    height: 13px;
+}
+
+.customization-block .customization-options-container .preview,
+.customization-block .customization-options-container .no-preview {
+    background: url(../images/sprite_product_view.png) -170px -77px no-repeat;
+    width: 13%;
+    height: 30px;
+    display: block;
+    float: left;
+    margin-right: 3%;
+}
+
+.customization-block .customization-options-container .preview{
+    background: url(../images/sprite_product_view.png) -170px -107px no-repeat;
+    cursor: pointer;
+    width: 28px;
+}
+
+.customization-block .customization-options-container .no-preview {
+    background: url(../images/sprite_product_view.png) -170px -77px no-repeat;
+}
+
+.customization-block .customization-options-container .customization-accept .button-block.noCustomize,
+.customization-block .customization-options-container .customization-accept .button-block.customize { width: 46%;float: left;margin: 2%;text-align: center;color: #fff }
+
+.customization-block .customization-options-container .customizable-boot .button-block, 
+.customization-block .customization-options-container .customization-accept .button-block, 
+.customization-block .customization-options-container .customizable-shirt-content .button-block { float: left; width: 15%; margin: 0 0 0 2%; padding-left: calc(8% - 16px); padding-top: 4px; background-color: #f1f1f1; border: 1px solid #f1f1f1; border-radius: 2px; height: 40px; color: #ddd;}
+
+.customization-block .customization-options-container .customizable-boot .button-block.edit { padding-top:0px;margin: 0 2% 2% 0;text-align: center; }
+.customization-block .customization-options-container .customizable-boot .button-block.reset { padding-top:0px;margin: 0 2% 0 0;text-align: center; }
+.customization-block .customization-options-container .customizable-boot .button-block .edit_view { width:100%;cursor:pointer; }
+.customization-block .customization-options-container .customizable-boot .button-block .edit_view img { display: initial;padding-right: 50%; }
+.customization-block .customization-options-container .customizable-boot .izquierda1_close,
+.customization-block .customization-options-container .customizable-boot .derecha1_close {right: 0px;width: 18px;position: absolute;background-color: #C6C5C5;font-style: normal;font-size: 1.2em; height: 40px; cursor:pointer; }
+
+.customization-block .customization-options-container .customizable-boot .izquierda1_close img, 
+.customization-block .customization-options-container .customizable-boot .derecha1_close img { width: 15px; /* font-weight: 700; */ margin-top: 13px; padding: 2px;}
+
+.customization-block .customization-options-container .customizable-boot .izquierda1_close img:hover, 
+.customization-block .customization-options-container .customizable-boot .derecha1_close img:hover { background-color: #ffffff;}
+
+
+.customization-block .customization-options-container .customizable-boot .izquierda1_close img:active, 
+.customization-block .customization-options-container .customizable-boot .derecha1_close img:active { background-color: #949494;}
+
+.customization-block .customization-options-container .customizable-shirt-content .button-block{
+    margin-left: 0%;
+	width: 17%;
+}
+.customization-block .customization-options-container .customization-accept .button-block {
+    line-height: 40px;
+    padding-left: 0px;
+    padding-top: 0px;
+    font-size: 16px;
+    font-weight: 700;
+}
+.customization-block .customization-options-container .customizable-boot .button-block.activated,
+.customization-block .customization-options-container .customization-accept .button-block.activated,
+.customization-block .customization-options-container .customizable-shirt-content .button-block.activated{
+    background-color: #000;
+    /*border: 1px solid #000;*/
+}
+
+.customization-block .customization-options-container .customizable-boot .button-block.show,
+.customization-block .customization-options-container .customization-accept .button-block.show,
+.customization-block .customization-options-container .customizable-shirt-content .button-block.show {
+	padding-left: 0px;
+	position: relative;
+    padding-top: 0px;	
+}
+
+.customization-block .customization-options-container .customizable-boot .button-block.show:hover,
+.customization-block .customization-options-container .customization-accept .button-block.show:hover,
+.customization-block .customization-options-container .customizable-shirt-content .button-block.show:hover {
+    cursor: default;
+}
+
+.customization-block .customization-options-container .customizable-boot .button-block.show div,
+.customization-block .customization-options-container .customization-accept .button-block.show div,
+.customization-block .customization-options-container .customizable-shirt-content .button-block.show div{
+    width: 100%;
+    text-align: center;
+    position: absolute;
+    line-height: 40px;
+}
+
+.customization-block .customization-options-container .customizable-boot .button-block.activated.show, 
+.customization-block .customization-options-container .customization-accept .button-block.activated.show { background-color: #fde254; cursor: pointer; font-weight: 600; color: #000; border: 1px solid #fde254; border-radius: 3px; box-shadow: 0 1px 2px 0 rgb(190 190 190 / 50%);}
+
+
+.customization-block .customization-options-container .customizable-boot .button-block.activated.show:hover, 
+.customization-block .customization-options-container .customization-accept .button-block.activated.show:hover {/* opacity: 0.7; */ background-color: #F7CC26; border: 1px solid #F7CC26;}
+
+.customization-block .customization-options-container .customizable-boot .button-block.activated.show:active, 
+.customization-block .customization-options-container .customization-accept .button-block.activated.show:hover {background-color: #fde254; border: 1px solid #fde254; box-shadow: none;}
+
+.customization-block .customization-options-container .customizable-shirt-content .button-block.activated.show { background-color: #Fde254; border: 1px solid #fde254; cursor: pointer; font-weight: 600; color: #000;}
+.customization-block .customization-options-container .customizable-shirt-content .button-block.activated.show:hover { /* opacity: 0.7; */ background-color: #F7CC26; border: 1px solid #f7cc26;}
+.customization-block .customization-options-container .customizable-shirt-content .button-block.activated.show:active { background-color: #fde254; border: 1px solid #fde254;}
+
+
+.customization-block .customization-options-container .activated .preview{
+    background: url(../images/sprite_product_view.png) -137px -107px no-repeat;
+}
+
+.customization-block .customization-options-container .no-preview{
+    background-position: -64px -103px;
+}
+
+.customization-block.opened .customization-arrow-container .customization-arrow {
+    background-position: -72px -230px;
+}
+
+.customization-block .customization-options-container div input:disabled { background-color: #DDDDDD; }
+
+.customization-block.opened .customization-options-container .customizable-boot {
+    display: block !important;
+    padding: 0 2%;
+    /*box-shadow: 0 1px 5px #ADAFB1;*/
+    /*-webkit-box-shadow: 0 1px 5px #ADAFB1;*/
+    /*-moz-box-shadow: 0 1px 5px #ADAFB1;*/
+    width: 100%;
+}
+.customization-block .customization-options-container .customizable-boot { display: none;}
+
+.customization-block .customization-options-container .customizable-boot .step1 { width:34%;float:left;font-size:12px;line-height:20px; }
+.customization-block .customization-options-container .customizable-boot .step2 { width:32%;float:left;font-size:12px;line-height:20px; }
+.customization-block .customization-options-container .customizable-boot .step3 { width:19%;float:left;font-size:12px;line-height:20px; }
+.customization-block .customization-options-container .customizable-boot .step4 { width:15%;float:left;font-size:12px;line-height:20px; }
+
+.customization-block.customized .customization-options-container .customizable-boot { display: none;}
+
+.customization-block .customization-options-container .customizable-boot input {
+    width: 100%;
+    float: left;
+    margin-bottom: 5px;
+    background-color: #FFFFFF;
+    border: 1px solid #DADADA;
+    /*border-radius: 5px;*/
+    color: #000000;
+    height: 40px;
+    /*text-transform: uppercase;*/
+    font-size:12px;
+}
+
+.customization-block .customization-options-container .customizable-boot .chooseColor{
+	background-color: #F7CC26;
+}
+
+.customization-block .customization-options-container .customizable-boot #derecha.chooseColor::placeholder {
+  color: #000;
+  font-weight: 400;
+}
+.customization-block .customization-options-container .customizable-boot #derecha.chooseColor::-webkit-input-placeholder { /* Chrome/Opera/Safari */
+  color: #000;
+  font-weight: 400;
+}
+.customization-block .customization-options-container .customizable-boot #derecha.chooseColor::-moz-placeholder { /* Firefox 19+ */
+  color: #000;
+  font-weight: 400;
+}
+.customization-block .customization-options-container .customizable-boot #derecha.chooseColor:-ms-input-placeholder { /* IE 10+ */
+  color: #000;
+  font-weight: 400;
+}
+.customization-block .customization-options-container .customizable-boot #derecha.chooseColor:-moz-placeholder { /* Firefox 18- */
+  color: #000;
+  font-weight: 400;
+}
+
+.customization-block .customization-options-container .customizable-boot #izquierda.chooseColor::placeholder {
+ color: #000;
+ font-weight: 400;
+}
+.customization-block .customization-options-container .customizable-boot #izquierda.chooseColor::-webkit-input-placeholder { /* Chrome/Opera/Safari */
+  color: #000;
+  font-weight: 400;
+}
+.customization-block .customization-options-container .customizable-boot #izquierda.chooseColor::-moz-placeholder { /* Firefox 19+ */
+  color: #000;
+  font-weight: 400;
+}
+.customization-block .customization-options-container .customizable-boot #izquierda.chooseColor:-ms-input-placeholder { /* IE 10+ */
+  color: #000;
+  font-weight: 400;
+}
+.customization-block .customization-options-container .customizable-boot #izquierda.chooseColor:-moz-placeholder { /* Firefox 18- */
+  color: #000;
+  font-weight: 400;
+}
+
+.customization-block .customization-options-container .customizable-boot .flag-select, 
+.customization-block .customization-options-container .customizable-boot .colour-select { /*width: 17%;*/ float: left; height: 40px; /*margin: 0 0% 5px 2%;*/ cursor: pointer; display: block; position: relative; background-color: #C6C5C5; border: 1px solid #dadada; border-radius: 3px; box-shadow: 0 1px 2px 0 rgb(229 229 229 / 50%);}
+
+.customization-block .customization-options-container .customizable-boot .flag-select:hover, 
+.customization-block .customization-options-container .customizable-boot .colour-select:hover { background-color: #fff;}
+
+.customization-block .customization-options-container .customizable-boot .flag-select:active, 
+.customization-block .customization-options-container .customizable-boot .colour-select:active { box-shadow: none; background-color: #c6c5c5;}
+
+.customization-block .customization-options-container .customizable-boot input:hover { border: 1px solid #808080;}
+.customization-block .customization-options-container .customizable-boot #derecha1, 
+.customization-block .customization-options-container .customizable-boot #izquierda1 { width: 100%; float: left; padding-left: 8px; margin-bottom: 5px; background-color: #C6C5C5; font-weight: 700; text-transform: uppercase; color: #000000; line-height: 40px; height: 40px; font-size: 14px;}
+
+.customization-block .customization-options-container .customizable-boot .flag-select.unselected,
+.customization-block .customization-options-container .customizable-boot .colour-select.unselected  { background-color: white; border-radius: 3px; box-shadow: 0 2px 2px 0 rgb(229 229 229 / 50%);}
+.customization-block .customization-options-container .customizable-boot .flag-select { margin: 0 0% 5px 2%; width:17%; padding-left: 0%; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-title,
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-title {
+    display: table;
+    cursor: pointer;
+    font-size: 14px;
+    float: left;
+    font-family: 'Open Sans',sans-serif;
+    font-weight: 300;
+    /*border: 1px solid #DADADA;*/
+    width: 100%;
+    height: 100%;
+    /* text-align: center; */
+    line-height: 100%;
+}
+
+/*
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-title .down-arrow,
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-title .down-arrow { position: absolute;top: -19px;right: 2px;transform: rotate(180deg); font-size:38px; font-weight: normal !important; }
+*/
+
+.customization-block .customization-options-container .customizable-boot .content-arrow { width: 50px; }
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-title .down-arrow,
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-title .down-arrow { position: absolute; display: inline-block; width: 12px; height: 12px; background: url(../images/icono-flecha-personalizacion.svg) no-repeat; /* border-style: solid; */ border-width: 8px 4px 0 4px; border-color: #505050 transparent transparent transparent;}
+
+.customization-block .customization-options-container .customizable-boot .down-arrow { /* width: 14px; */ /* height: 13px; */ /* position: absolute; */ right: 3px; top: 15px; /* z-index: 1; */}
+.customization-block .customization-options-container .customizable-boot .colour-title.opened .down-arrow,
+.customization-block .customization-options-container .customizable-boot .flag-title.opened .down-arrow { border-width: 0 4px 8px 4px; border-color: transparent transparent #000 transparent; transform: rotate(180deg);}
+
+.customization-block .customization-options-container .customizable-boot .flags-right.no-clickable { cursor:default; border:2px; background-color: #ececec; }
+.customization-block .customization-options-container .customizable-boot .flags-right.no-clickable .flag-bg-container:hover { border: 2px solid #ececec; }
+.customization-block .customization-options-container .customizable-boot .flag-select.unselected:hover, 
+.customization-block .customization-options-container .customizable-boot .colour-select.unselected:hover { background-color: #C6C5C5; border: 1px solid #dadada;}
+.customization-block .customization-options-container .customizable-boot .flag-select.unselected:active, 
+.customization-block .customization-options-container .customizable-boot .colour-select.unselected:active { background-color: #fff; box-shadow: none; }
+
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-title span,
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-title span {   line-height: 32px; font-weight:300; padding-left: 4px; }
+
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-title span img,
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-title span img { display:initial; }
+
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-title span img {
+    width: 20px;
+    top: 10px;
+    position: absolute;
+}
+
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-title span img { padding-top: 8px; width: 23px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-title span img.no-flag { padding-top: 7px; }
+
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg-container,
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-bg-container {
+    display: table-cell;
+    vertical-align: middle;
+    height: 100%;
+    text-align: center;
+    padding: 3px;
+    border: 2px solid transparent;
+}
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg-container div { margin-left: calc(47% - 13px); }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg-container:hover,
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-bg-container:hover {
+    border: 2px solid #000;
+}
+
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg-container.select-button,
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-bg-container.select-button,
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg-container.select-button:hover,
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-bg-container.select-button:hover{
+    border: 0px;
+    padding: 0px;
+}
+
+.customization-block .customization-options-container .customization-title-container #text-customization-span  #mobile_custo_der {
+	width: 50%;
+	float: left;
+	padding-left: 0px;
+	margin-top: -1px;
+}
+
+.customization-block .customization-options-container .customization-title-container #text-customization-span .mobile_custo_price_der,
+.customization-block .customization-options-container .customization-title-container #text-customization-span .mobile_custo_price_izq{
+    width: 38%;
+    float: right;
+    text-align: right;
+	font-size: 14px;
+    line-height: 20px;
+	padding-right: 6%;
+	text-transform: lowercase;
+}
+
+.customization-block .customization-options-container .customization-title-container #text-customization-span .mobile_custo_price_izq{ font-weight: 400; font-size: 12px; }
+
+.customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg {
+	margin-top: 4px !important;
+}
+
+.customization-block .customization-options-container .customization-title-container #text-customization-span  #mobile_custo_izq {
+	clear: both;
+    width: 50%;
+    float: left;
+    padding-left: 0px;
+}
+
+.customization-block .customization-options-container .customization-title-container #text-customization-span  .colour-bg span,
+.customization-block .customization-options-container .customization-title-container #text-customization-span  .colour-bg div  {
+	font-weight: 400;
+	text-transform: none;
+	font-size: 13px;
+	width: 25px;
+	float: left;
+	margin-top: 4px;
+	color: #000;
+}
+
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg-container .flag-bg,
+.customization-block .customization-options-container .customization-title-container #text-customization-span .flag-bg,
+.flag-select .flag-bg{
+	background: url(../images/customization/sprite_flagsv3.png);
+	width: 26px;
+	height: 16px;
+	margin: 0 auto;
+	float: left;
+}
+
+.customization-block .customization-options-container .customization-title-container #text-customization-span .no-flag-bg{
+    width: 26px;
+    height: 16px;
+    margin: 0 auto;
+    float: left;
+}
+
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg-container.select-button .flag-bg {
+    zoom: 1.1;
+}
+
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg-container .flag-txt{
+    text-align: left;
+    margin-left: 35px;
+    margin-top: -5px;
+}
+
+.customization-block .customization-options-container .customizable-boot .colour-select {
+    margin: 0 2% 2% 0;
+    width: 25%;
+}
+
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-bg-container .colour-bg {
+    width: 20px;
+    height: 20px;
+    /* margin: 0 auto; */
+    border: 1px solid #C6C6C6;
+    border-radius: 10px;
+    float: left;
+    margin-top: 2px;
+}
+
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-bg-container.select-button .colour-bg{
+    margin-left: 4px;
+    width: 26px;
+    height: 26px;
+    border-radius: 13px;
+}
+
+.customization-block .customization-options-container .customizable-boot div .select-arrow-container {
+    display: table-cell;
+    vertical-align: middle;
+    height: 100%;
+    width: 20px;
+}
+
+.customization-block .customization-options-container .customizable-boot div .select-arrow-container .select-arrow {
+    background: url(../images/sprite.png) -121px -230px no-repeat transparent;
+    width: 13px;
+    height: 13px;
+    /*position: absolute;*/
+    /*top: 30%;*/
+    /*right: 10%;*/
+}
+
+.customization-block .customization-options-container .customizable-boot div div.opened .select-arrow-container .select-arrow {
+    background-position: -138px -230px;
+}
+
+.customization-block .customization-options-container .customization-image { text-align: center; display:none; line-height: 20px; position: relative; }
+.customization-block .customization-options-container .customization-image img#customization-img { width: 100%; padding: 0 2%; }
+
+.customization-block .customization-options-container .customizable-shirt ,
+.customization-block.customized .customization-options-container .customizable-shirt,
+.customization-block ul.customization-options{ display: none;}
+
+.customization-block.opened ul.customization-options{ display: block; padding-left: 0px; }
+
+.customization-block.opened .customization-options-container .customizable-shirt {
+    display: block !important;
+    padding: 0 2%;
+    /*box-shadow: -2px 2px 2px #888888;*/
+    width: 100%;
+}
+@media (min-width: 1025px) {
+    .customization-block.opened .customization-options-container .customizable-shirt {
+        width: 100%;
+    }
+}
+
+.customization-block.opened .customization-options-container .customization-delay {
+    font-size: 0.9em;
+    line-height: 1.1em;
+    padding: 4px 2%;
+}
+
+@media (min-width: 1025px) {
+	.customization-block.opened .customization-options-container .customization-delay {
+		font-size: 0.8em;
+	}
+}
+
+.customization-block .customization-options-container .customizable-shirt input { width: 170px; float: left; margin-bottom: 5px; margin-right: 1%; background-color: #FFFFFF; border: 1px solid #dadada; border-radius: 2px; color: #000000; height: 40px; font-size: 12px; /* text-transform: uppercase; */}
+.customization-block .customization-options-container .customizable-shirt input:hover { border: 1px solid #808080;}
+
+@media (min-width: 1025px) {
+    .customization-block .customization-options-container .customizable-shirt input  {
+        width: 220px;
+    }
+}
+
+.customization-block .customization-options-container .customizable-shirt input#dorsal-number::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+}
+
+.customization-block .customization-options-container .customizable-shirt input#dorsal-number {
+    width: 100%;
+    margin-right: 0;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+.customization-block .customization-options-container .customizable-shirt input.short#dorsal-number{
+    /*width: calc(100% - 35px);*/
+	width: 100%;
+}
+
+.grancontenedor .cestacompra .clearable.dorsal-number.short { width: 32% !important; }
+
+.customization-block .customization-options-container .customizable-shirt input.solonombre{
+    width: calc(100% - 35px) !important;
+    margin-right: 0;
+    text-align: center;
+    text-transform: uppercase;
+}
+.customization-block .customization-options-container .customizable-shirt .player-select {
+    width: 100%;
+    height: 40px;
+    background-color: white;
+    margin-bottom: 5px;
+    cursor: pointer;
+    display: block;
+    position: relative;
+    background-color: #ECECEC;
+    /*border: 1px solid #ECECEC;*/
+    border-radius: 2px;
+}
+
+/*.customization-block .customization-options-container .customizable-shirt .player-select.powerline { border: 1px solid #3a54a1; }*/
+
+.customization-block .customization-options-container .customizable-shirt .player-select .player-title { display: table; cursor: pointer; font-size: 14px; float: left; font-family: 'Open Sans',sans-serif; font-weight: 300; width: 100%; text-align: center; background-color: #fff; border: 1px solid #b2b2b2; border-radius: 3px;}
+.customization-block .customization-options-container .customizable-shirt .player-select .player-title:hover { /* opacity: 0.7; */ border: 1px solid #000;}
+.customization-block .customization-options-container .customizable-shirt .player-select .player-title:active { border: 1px solid #b2b2b2;}
+
+.customization-block .customization-options-container .customizable-shirt .player-select .player-title.opened { border: 1px solid #000;}
+.customization-block .customization-options-container .customizable-shirt .player-select .player-title.opened .select-arrow { transform: rotate(180deg); top: 33%; right: 15%;}
+
+.customization-block .customization-options-container .customizable-shirt .player-select .player-title span {
+    line-height: 32px;
+    font-size: 16px;
+}
+
+.customization-block .customization-options-container .customizable-shirt .player-select .player-bg {
+    /*background: url(../images/customization/player-selector.png);*/
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    top: 5px;
+    left: 2px;
+}
+
+.customization-block .customization-options-container .customizable-shirt div .select-arrow { background: url(../images/icono-flecha-personalizacion.svg) no-repeat; width: 15px; height: 15px; position: absolute; top: 35%; right: 15%; /* opacity: 0.4; */ font-size: 0px; color: #000; /* font-weight: 700; */ /* transform: rotate(180deg); */}
+.customizable-shirt #dorsal-shirt-player.selected .content-arrow { display: none;}
+
+.customization-block .customization-options-container .customizable-shirt div div.opened .select-arrow { /* background-position: -138px -230px; */}
+
+ul.customization-options li {
+	padding-top: 0px; 
+	padding-bottom: 10px; 
+}
+ul.customization-options li .input-box{
+    position: relative;
+    margin: 0 2%;
+}
+ul.customization-options li .input-box input{
+    position: absolute;
+    top: calc(50% - 6.5px);
+}
+ul.customization-options li .input-box label{
+    margin-left: 32px;
+}
+ul.customization-options li .input-box label > * {
+    display: table-cell;
+    vertical-align: middle;
+}
+
+.char-container {
+    display: table-cell;
+    /*border: 2px solid #000000;*/
+}
+
+#elem1-container {
+    position: absolute;
+    /*top: 40px;*/
+    /*left: 40px;*/
+					
+					
+}
+#elem2-container {
+    position: absolute;
+    /*top: 80px;*/
+    /*left: 40px;*/
+					
+					
+}
+
+/********************/
+/***** BANDERES *****/
+/********************/
+/* Europa */
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-albania, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-albania, .product-option .flag-select .flag-bg.flag-albania { background-position: -2px -22px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-alemania, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-alemania, .product-option .flag-select .flag-bg.flag-alemania { background-position: -2px -42px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-andorra, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-andorra, .product-option .flag-select .flag-bg.flag-andorra { background-position: -2px -62px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-austria, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-austria, .product-option .flag-select .flag-bg.flag-austria { background-position: -2px -82px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-belgica, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-belgica, .product-option .flag-select .flag-bg.flag-belgica { background-position: -2px -102px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-bielorrusia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-bielorrusia, .product-option .flag-select .flag-bg.flag-bielorrusia { background-position: -2px -122px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-bosnia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-bosnia, .product-option .flag-select .flag-bg.flag-bosnia { background-position: -2px -142px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-bulgaria, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-bulgaria, .product-option .flag-select .flag-bg.flag-bulgaria { background-position: -2px -162px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-chipre, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-chipre, .product-option .flag-select .flag-bg.flag-chipre { background-position: -2px -182px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-croacia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-croacia, .product-option .flag-select .flag-bg.flag-croacia { background-position: -2px -202px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-dinamarca, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-dinamarca, .product-option .flag-select .flag-bg.flag-dinamarca { background-position: -2px -222px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-eslovaquia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-eslovaquia, .product-option .flag-select .flag-bg.flag-eslovaquia { background-position: -2px -242px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-eslovenia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-eslovenia, .product-option .flag-select .flag-bg.flag-eslovenia { background-position: -2px -262px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-espana, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-espana, .product-option .flag-select .flag-bg.flag-espana { background-position: -2px -282px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-estonia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-estonia, .product-option .flag-select .flag-bg.flag-estonia { background-position: -2px -302px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-finlandia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-finlandia, .product-option .flag-select .flag-bg.flag-finlandia { background-position: -2px -322px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-francia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-francia, .product-option .flag-select .flag-bg.flag-francia { background-position: -2px -342px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-gales, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-gales, .product-option .flag-select .flag-bg.flag-gales { background-position: -2px -362px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-grecia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-grecia, .product-option .flag-select .flag-bg.flag-grecia { background-position: -2px -382px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-holanda, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-holanda, .product-option .flag-select .flag-bg.flag-holanda { background-position: -2px -402px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-hungria, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-hungria, .product-option .flag-select .flag-bg.flag-hungria { background-position: -2px -422px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-inglaterra, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-inglaterra, .product-option .flag-select .flag-bg.flag-inglaterra { background-position: -2px -442px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-irlanda, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-irlanda, .product-option .flag-select .flag-bg.flag-irlanda { background-position: -2px -462px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-islandia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-islandia, .product-option .flag-select .flag-bg.flag-islandia { background-position: -2px -482px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-italia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-italia, .product-option .flag-select .flag-bg.flag-italia { background-position: -2px -502px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-lituania, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-lituania, .product-option .flag-select .flag-bg.flag-lituania { background-position: -2px -522px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-noruega, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-noruega, .product-option .flag-select .flag-bg.flag-noruega { background-position: -2px -542px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-polonia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-polonia, .product-option .flag-select .flag-bg.flag-polonia { background-position: -2px -562px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-portugal, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-portugal, .product-option .flag-select .flag-bg.flag-portugal { background-position: -2px -582px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-reino-unido, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-reino-unido, .product-option .flag-select .flag-bg.flag-reino-unido { background-position: -2px -602px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-republica-checa, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-republica-checa, .product-option .flag-select .flag-bg.flag-republica-checa { background-position: -2px -622px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-rumania, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-rumania, .product-option .flag-select .flag-bg.flag-rumania { background-position: -2px -642px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-rusia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-rusia, .product-option .flag-select .flag-bg.flag-rusia { background-position: -2px -662px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-suecia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-suecia, .product-option .flag-select .flag-bg.flag-suecia { background-position: -2px -682px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-suiza, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-suiza, .product-option .flag-select .flag-bg.flag-suiza { background-position: -2px -702px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-turquia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-turquia, .product-option .flag-select .flag-bg.flag-turquia { background-position: -2px -722px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-ucrania, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-ucrania, .product-option .flag-select .flag-bg.flag-ucrania { background-position: -2px -742px; }
+/* Espanya */
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-andalucia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-andalucia, .product-option .flag-select .flag-bg.flag-andalucia { background-position: -2px -782px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-aragon, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-aragon, .product-option .flag-select .flag-bg.flag-aragon { background-position: -2px -802px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-asturias, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-asturias, .product-option .flag-select .flag-bg.flag-asturias { background-position: -2px -822px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-baleares, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-baleares, .product-option .flag-select .flag-bg.flag-baleares { background-position: -2px -842px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-canarias, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-canarias, .product-option .flag-select .flag-bg.flag-canarias { background-position: -2px -862px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-cantabria, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-cantabria, .product-option .flag-select .flag-bg.flag-cantabria { background-position: -2px -882px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-castilla-la-mancha, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-castilla-la-mancha, .product-option .flag-select .flag-bg.flag-castilla-la-mancha { background-position: -2px -902px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-castilla-y-leon, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-castilla-y-leon, .product-option .flag-select .flag-bg.flag-castilla-y-leon { background-position: -2px -922px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-catalunya, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-catalunya, .product-option .flag-select .flag-bg.flag-catalunya { background-position: -2px -942px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-ceuta, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-ceuta, .product-option .flag-select .flag-bg.flag-ceuta { background-position: -2px -962px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-comunitat-valenciana, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-comunitat-valenciana, .product-option .flag-select .flag-bg.flag-comunitat-valenciana { background-position: -2px -982px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-euskadi, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-euskadi, .product-option .flag-select .flag-bg.flag-euskadi { background-position: -2px -1002px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-extremadura, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-extremadura, .product-option .flag-select .flag-bg.flag-extremadura { background-position: -2px -1022px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-galicia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-galicia, .product-option .flag-select .flag-bg.flag-galicia { background-position: -2px -1042px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-la-rioja, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-la-rioja, .product-option .flag-select .flag-bg.flag-la-rioja { background-position: -2px -1062px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-madrid, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-madrid, .product-option .flag-select .flag-bg.flag-madrid { background-position: -2px -1082px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-melilla, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-melilla, .product-option .flag-select .flag-bg.flag-melilla { background-position: -2px -1102px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-murcia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-murcia, .product-option .flag-select .flag-bg.flag-murcia { background-position: -2px -1122px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-navarra, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-navarra, .product-option .flag-select .flag-bg.flag-navarra { background-position: -2px -1142px; }
+/* America */
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-argentina, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-argentina, .product-option .flag-select .flag-bg.flag-argentina { background-position: -2px -1182px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-bahamas, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-bahamas, .product-option .flag-select .flag-bg.flag-bahamas { background-position: -2px -1202px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-bolivia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-bolivia, .product-option .flag-select .flag-bg.flag-bolivia { background-position: -2px -1222px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-brasil, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-brasil, .product-option .flag-select .flag-bg.flag-brasil { background-position: -2px -1242px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-canada, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-canada, .product-option .flag-select .flag-bg.flag-canada { background-position: -2px -1262px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-chile, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-chile, .product-option .flag-select .flag-bg.flag-chile { background-position: -2px -1282px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-colombia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-colombia, .product-option .flag-select .flag-bg.flag-colombia { background-position: -2px -1302px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-costa-rica, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-costa-rica, .product-option .flag-select .flag-bg.flag-costa-rica { background-position: -2px -1322px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-cuba, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-cuba, .product-option .flag-select .flag-bg.flag-cuba { background-position: -2px -1342px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-ecuador, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-ecuador, .product-option .flag-select .flag-bg.flag-ecuador { background-position: -2px -1362px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-guatemala, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-guatemala, .product-option .flag-select .flag-bg.flag-guatemala { background-position: -2px -1382px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-honduras, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-honduras, .product-option .flag-select .flag-bg.flag-honduras { background-position: -2px -1402px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-jamaica, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-jamaica, .product-option .flag-select .flag-bg.flag-jamaica { background-position: -2px -1422px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-mexico, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-mexico, .product-option .flag-select .flag-bg.flag-mexico { background-position: -2px -1442px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-nicaragua, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-nicaragua, .product-option .flag-select .flag-bg.flag-nicaragua { background-position: -2px -1462px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-panama, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-panama, .product-option .flag-select .flag-bg.flag-panama { background-position: -2px -1482px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-paraguay, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-paraguay, .product-option .flag-select .flag-bg.flag-paraguay { background-position: -2px -1502px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-peru, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-peru, .product-option .flag-select .flag-bg.flag-peru { background-position: -2px -1522px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-puerto-rico, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-puerto-rico, .product-option .flag-select .flag-bg.flag-puerto-rico { background-position: -2px -1542px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-rep-dominicana, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-rep-dominicana, .product-option .flag-select .flag-bg.flag-rep-dominicana { background-position: -2px -1562px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-trinidad-y-tobago, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-trinidad-y-tobago, .product-option .flag-select .flag-bg.flag-trinidad-y-tobago { background-position: -2px -1582px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-uruguay, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-uruguay, .product-option .flag-select .flag-bg.flag-uruguay { background-position: -2px -1602px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-USA, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-USA, .product-option .flag-select .flag-bg.flag-USA { background-position: -2px -1622px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-venezuela, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-venezuela, .product-option .flag-select .flag-bg.flag-venezuela { background-position: -2px -1642px; }
+/* Asia */
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-afganistan, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-afganistan, .product-option .flag-select .flag-bg.flag-afganistan { background-position: -2px -1682px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-arabia-saudi, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-arabia-saudi, .product-option .flag-select .flag-bg.flag-arabia-saudi { background-position: -2px -1702px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-china, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-china, .product-option .flag-select .flag-bg.flag-china { background-position: -2px -1722px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-corea-del-sur, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-corea-del-sur, .product-option .flag-select .flag-bg.flag-corea-del-sur { background-position: -2px -1742px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-emiratos-arabes, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-emiratos-arabes, .product-option .flag-select .flag-bg.flag-emiratos-arabes { background-position: -2px -1762px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-filipinas, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-filipinas, .product-option .flag-select .flag-bg.flag-filipinas { background-position: -2px -1782px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-india, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-india, .product-option .flag-select .flag-bg.flag-india { background-position: -2px -1802px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-irak, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-irak, .product-option .flag-select .flag-bg.flag-irak { background-position: -2px -1822px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-iran, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-iran, .product-option .flag-select .flag-bg.flag-iran { background-position: -2px -1842px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-israel, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-israel, .product-option .flag-select .flag-bg.flag-israel { background-position: -2px -1862px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-japon, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-japon, .product-option .flag-select .flag-bg.flag-japon { background-position: -2px -1882px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-pakistan, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-pakistan, .product-option .flag-select .flag-bg.flag-pakistan { background-position: -2px -1902px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-palestina, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-palestina, .product-option .flag-select .flag-bg.flag-palestina { background-position: -2px -1922px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-qatar, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-qatar, .product-option .flag-select .flag-bg.flag-qatar { background-position: -2px -1942px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-tailandia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-tailandia, .product-option .flag-select .flag-bg.flag-tailandia { background-position: -2px -1962px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-oman, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-oman, .product-option .flag-select .flag-bg.flag-oman { background-position: -2px -2462px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-uzbekistan, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-uzbekistan, .product-option .flag-select .flag-bg.flag-uzbekistan { background-position: -2px -2482px; }
+/* Africa */
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-argelia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-argelia, .product-option .flag-select .flag-bg.flag-argelia { background-position: -2px -2002px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-benin, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-benin, .product-option .flag-select .flag-bg.flag-benin { background-position: -2px -2022px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-camerun, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-camerun, .product-option .flag-select .flag-bg.flag-camerun { background-position: -2px -2042px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-congo, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-congo, .product-option .flag-select .flag-bg.flag-congo { background-position: -2px -2062px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-costa-de-marfil, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-costa-de-marfil, .product-option .flag-select .flag-bg.flag-costa-de-marfil { background-position: -2px -2082px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-egipto, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-egipto, .product-option .flag-select .flag-bg.flag-egipto { background-position: -2px -2102px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-etiopia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-etiopia, .product-option .flag-select .flag-bg.flag-etiopia { background-position: -2px -2122px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-ghana, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-ghana, .product-option .flag-select .flag-bg.flag-ghana { background-position: -2px -2142px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-guinea, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-guinea, .product-option .flag-select .flag-bg.flag-guinea { background-position: -2px -2162px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-guinea-Bisau, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-guinea-Bisau, .product-option .flag-select .flag-bg.flag-guinea-Bisau { background-position: -2px -2182px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-guinea-ecuatorial, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-guinea-ecuatorial, .product-option .flag-select .flag-bg.flag-guinea-ecuatorial { background-position: -2px -2202px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-kenia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-kenia, .product-option .flag-select .flag-bg.flag-kenia { background-position: -2px -2222px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-mali, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-mali, .product-option .flag-select .flag-bg.flag-mali { background-position: -2px -2242px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-marruecos, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-marruecos, .product-option .flag-select .flag-bg.flag-marruecos { background-position: -2px -2262px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-mauritania, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-mauritania, .product-option .flag-select .flag-bg.flag-mauritania { background-position: -2px -2282px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-niger, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-niger, .product-option .flag-select .flag-bg.flag-niger { background-position: -2px -2302px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-nigeria, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-nigeria, .product-option .flag-select .flag-bg.flag-nigeria { background-position: -2px -2322px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-senegal, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-senegal, .product-option .flag-select .flag-bg.flag-senegal { background-position: -2px -2342px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-sudafrica, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-sudafrica, .product-option .flag-select .flag-bg.flag-sudafrica { background-position: -2px -2362px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-tunez, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-tunez, .product-option .flag-select .flag-bg.flag-tunez { background-position: -2px -2382px; }
+/* Oceania */
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-australia, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-australia, .product-option .flag-select .flag-bg.flag-australia { background-position: -2px -2422px; }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-bg.flag-nueva-zelanda, .customization-block .customization-options-container .customization-title-container  #text-customization-span .flag-bg.flag-nueva-zelanda, .product-option .flag-select .flag-bg.flag-nueva-zelanda { background-position: -2px -2442px; }
+
+/*******************************
+/**** SELECTOR COLORS BOTES ****/
+/*******************************/
+
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-bg.colour-negro { background-color: #000000; }
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-title .colour-bg { margin-left: calc(50% - 10px) }
+.customization-block .customization-options-container .customizable-boot .flag-select .flag-title .flag-bg {margin-left: 4px;}
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-bg.colour-blanco { background-color: #FFFFFF; }
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-bg.colour-azul { background-color: #2094D2; }
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-bg.colour-amarillo { background-color: #FCFF00; }
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-bg.colour-rojo { background-color: #E30A12; }
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-bg.colour-fucsia { background-color: #ff0086; }
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-bg.colour-verdefluor { background-color: #00FF00; }
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-bg.colour-naranjafluor { background-color: #FF6600; }
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-bg.colour-plata { background: linear-gradient(135deg, rgba(223,223,223,1) 0%, rgba(223,223,223,1) 26%, rgba(148,149,152,1) 64%, rgba(148,149,152,1) 100%); }
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-bg.colour-oro { background: linear-gradient(135deg, rgba(243,226,199,1) 0%, rgba(243,226,199,1) 26%, rgba(175,151,62,1) 64%, rgba(175,151,62,1) 100%); }
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-bg.colour-mostaza { background-color: #FDCC02; }
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-bg.colour-gris { background-color: #9F9F9E; }
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-bg.colour-marino { background-color: #243679; }
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-bg.colour-celeste { background-color: #A9DCF7; }
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-bg.colour-verde { background-color: #0F6D37; }
+.customization-block .customization-options-container .customizable-boot .colour-select .colour-bg.colour-morado { background-color: #920086; }
+
+.customization-block .customization-options-container .customizable-boot .colour-select .txt-colour-negro { color: #000000; text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black; }
+.customization-block .customization-options-container .customizable-boot .colour-select .txt-colour-blanco { color: #FFFFFF; text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black; }
+.customization-block .customization-options-container .customizable-boot .colour-select .txt-colour-azul { color: #2094D2; text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black; }
+.customization-block .customization-options-container .customizable-boot .colour-select .txt-colour-amarillo { color: #FCFF00; text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black; }
+.customization-block .customization-options-container .customizable-boot .colour-select .txt-colour-rojo { color: #E30A12; text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black; }
+.customization-block .customization-options-container .customizable-boot .colour-select .txt-colour-fucsia { color: #ff0086; text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black; }
+.customization-block .customization-options-container .customizable-boot .colour-select .txt-colour-verdefluor { color: #00FF00; text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black; }
+.customization-block .customization-options-container .customizable-boot .colour-select .txt-colour-naranjafluor { color: #FF6600; text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black; }
+.customization-block .customization-options-container .customizable-boot .colour-select .txt-colour-plata { color: #85909A; text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black; }
+.customization-block .customization-options-container .customizable-boot .colour-select .txt-colour-oro { color: #DAA520; text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black; }
+.customization-block .customization-options-container .customizable-boot .colour-select .txt-colour-mostaza { color: #FDCC02; text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black; }
+.customization-block .customization-options-container .customizable-boot .colour-select .txt-colour-gris { color: #9F9F9E; text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black; }
+.customization-block .customization-options-container .customizable-boot .colour-select .txt-colour-marino { color: #243679; text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black; }
+.customization-block .customization-options-container .customizable-boot .colour-select .txt-colour-celeste { color: #A9DCF7; text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black; }
+.customization-block .customization-options-container .customizable-boot .colour-select .txt-colour-verde { color: #0F6D37; text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black; }
+.customization-block .customization-options-container .customizable-boot .colour-select .txt-colour-morado { color: #920086; text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black; }
+
+.customization-block .customization-options-container .customizable-boot .text-colour-bg.colour-negro { color: #000000 !important; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container .customizable-boot .text-colour-bg.colour-blanco { color: #FFFFFF !important; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container .customizable-boot .text-colour-bg.colour-azul { color: #2094D2 !important; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container .customizable-boot .text-colour-bg.colour-amarillo { color: #FCFF00 !important; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container .customizable-boot .text-colour-bg.colour-rojo { color: #E30A12 !important; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container .customizable-boot .text-colour-bg.colour-fucsia { color: #ff0086 !important; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container .customizable-boot .text-colour-bg.colour-verdefluor { color: #00FF00 !important; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container .customizable-boot .text-colour-bg.colour-naranjafluor { color: #FF6600 !important; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container .customizable-boot .text-colour-bg.colour-plata { color: #85909A !important; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container .customizable-boot .text-colour-bg.colour-oro { color: #DAA520 !important; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container .customizable-boot .text-colour-bg.colour-mostaza { color: #FDCC02 !important; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container .customizable-boot .text-colour-bg.colour-gris { color: #9F9F9E !important; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container .customizable-boot .text-colour-bg.colour-marino { color: #243679 !important; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container .customizable-boot .text-colour-bg.colour-celeste { color: #A9DCF7 !important; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container .customizable-boot .text-colour-bg.colour-verde { color: #0F6D37 !important; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container .customizable-boot .text-colour-bg.colour-morado { color: #920086 !important; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+
+.customization-block .customization-options-container #text-customization-span { padding-left: 10px; }
+
+.customization-block .customization-options-container #text-customization-span .colour-bg.colour-negro { color: #000000 !important; text-transform: uppercase; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container #text-customization-span .colour-bg.colour-blanco { color: #FFFFFF !important; text-transform: uppercase; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container #text-customization-span .colour-bg.colour-azul { color: #2094D2 !important; text-transform: uppercase; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container #text-customization-span .colour-bg.colour-amarillo { color: #FCFF00 !important; text-transform: uppercase; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container #text-customization-span .colour-bg.colour-rojo { color: #E30A12 !important; text-transform: uppercase; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container #text-customization-span .colour-bg.colour-fucsia { color: #ff0086 !important; text-transform: uppercase; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container #text-customization-span .colour-bg.colour-verdefluor { color: #00FF00 !important; text-transform: uppercase; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container #text-customization-span .colour-bg.colour-naranjafluor { color: #FF6600 !important; text-transform: uppercase; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container #text-customization-span .colour-bg.colour-plata { color: #85909A !important; text-transform: uppercase; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container #text-customization-span .colour-bg.colour-oro { color: #DAA520 !important; text-transform: uppercase; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container #text-customization-span .colour-bg.colour-mostaza { color: #FDCC02 !important; text-transform: uppercase; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container #text-customization-span .colour-bg.colour-gris { color: #9F9F9E !important; text-transform: uppercase; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container #text-customization-span .colour-bg.colour-marino { color: #243679 !important; text-transform: uppercase; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container #text-customization-span .colour-bg.colour-celeste { color: #A9DCF7 !important; text-transform: uppercase; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container #text-customization-span .colour-bg.colour-verde { color: #0F6D37 !important; text-transform: uppercase; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+.customization-block .customization-options-container #text-customization-span .colour-bg.colour-morado { color: #920086 !important; text-transform: uppercase; /*text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;*/ }
+
+
+/*******************************/
+/**** PARCHES ****/
+/*******************************/
+
+.customization-block .customization-options .input-box input { width: inherit; height: inherit; }
+.customization-block .customization-options .input-box label{
+    width: calc(100% - 32px);
+    display: block;
+    /* margin: auto; */
+    /* padding-left: 10px; */
+    margin-right: 0;
+}
+.customization-block .customization-options .input-box label div.custom-option { font-weight: 400 !important; font-size: 14px !important; width: calc(100% - 30px) !important; line-height: 14px; }
+.customization-block .customization-options .input-box  .option-check-container {
+    float: left;
+    /* vertical-align: middle; */
+    height: 100%;
+    width: 25px;
+    /* text-align: left; */
+    /* position: relative; */
+    /* top: 0; */
+    /* left: 0; */
+    margin: auto;
+}
+
+.customization-block .customization-options .input-box  .option-check-container { height: 100%; margin: auto; }
+.customization-block .customization-options div.input-box  { cursor: pointer; }
+.customization-block .customization-options .input-box  .option-check-div {
+    display: block;
+    margin: auto;
+    width: 25px;
+    height: 25px;
+    border: 1px solid #000;
+    background-color: #fff;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+}
+.customization-block .customization-options .input-box:not(.disabled):hover  .option-check-div { background-color: #000; }
+.customization-block .customization-options .input-box  .option-check-div.selected{ background: url(//www.futbolmania.com/skin/frontend/rwd/futbolmania/images/sprite.png) -256px 0 no-repeat #000;display: block;margin:auto;width: 25px;height: 25px;border: 1px solid #000;}
+.customization-block #dorsal-text {
+    font-weight: 300;
+    width: 100%;
+    /*font-size: 16px;*/
+    padding: 8px;
+}
+.customization-block #dorsal-number { font-weight: 300; /*font-size:16px;*/ }
+
+/** Icones capsa personalitzacions **/
+#player-custo-div div { float: left; }
+
+.customization-options .parche-fifa,
+#player-custo-div .parche-fifa  {
+    width: 30px;
+    height: 30px;
+    background: url(../images/customization/parche-fifa.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-fifa1617-madrid-adulto,
+#player-custo-div .parche-fifa1617-madrid-adulto {
+    width: 30px;
+    height: 30px;
+    background: url(../images/customization/parche-fifa.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-fifa1617-madrid-bebe,
+#player-custo-div .parche-fifa1617-madrid-bebe {
+    width: 30px;
+    height: 30px;
+    background: url(../images/customization/parche-fifa.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-fifa1617-madrid-infantil,
+#player-custo-div .parche-fifa1617-madrid-infantil{
+    width: 30px;
+    height: 30px;
+    background: url(../images/customization/parche-fifa.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .LA-LIGA-RMA-GUIDELINES-17-18,
+#player-custo-div .LA-LIGA-RMA-GUIDELINES-17-18 {
+    width: 30px;
+    height: 30px;
+    background: url(../images/customization/LA-LIGA-RMA-GUIDELINES-17-18.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .premier-league-champions-2016-17,
+#player-custo-div .premier-league-champions-2016-17 {
+    width: 30px;
+    height: 30px;
+    background: url(../images/customization/premier-league-champions-2016-17.png) 50% no-repeat transparent;
+	margin-right: 5px;
+}			
+
+.customization-options .ligue-1-temporada-2017-18,
+#player-custo-div .ligue-1-temporada-2017-18 {
+    width: 30px;
+    height: 30px;
+    background: url(../images/customization/ligue-1-temporada-2017-18.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}       									  						
+
+.customization-options .serie-a-temporada-2017-18,
+#player-custo-div .serie-a-temporada-2017-18 {
+    width: 30px;
+    height: 30px;
+    background: url(../images/customization/serie-a-temporada-2017-18.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+} 
+
+.customization-options .premier-league-generic-temporada-2017-18,
+#player-custo-div .premier-league-generic-temporada-2017-18 {
+    width: 30px;
+    height: 30px;
+    background: url(../images/customization/premier-league-generic-temporada-2017-18.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+} 
+
+.customization-options .bundesliga-temporada-2017-18,
+#player-custo-div .bundesliga-temporada-2017-18 {
+    width: 30px;
+    height: 30px;
+    background: url(../images/customization/bundesliga-temporada-2017-18.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+} 
+
+.customization-options .SCUDETTO18,
+#player-custo-div .SCUDETTO18 {
+    width: 30px;
+    height: 30px;
+    background: url(../images/customization/SCUDETTO18.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+} 
+
+.customization-options .TRLIGACAMPEON18,
+#player-custo-div .TRLIGACAMPEON18 {
+    width: 30px;
+    height: 30px;
+    background: url(../images/customization/TRLIGACAMPEON18.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+} 
+
+.customization-options .STARBALL18,
+#player-custo-div .STARBALL18 {
+    width: 30px;
+    height: 30px;
+    background: url(../images/customization/STARBALL18.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+} 
+
+.customization-options .PREMIER16,
+#player-custo-div .PREMIER16 {
+    width: 30px;
+    height: 30px;
+    background: url(../images/customization/PREMIER16.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+} 
+
+.customization-options .RESPECTUEFA18,
+#player-custo-div .RESPECTUEFA18 {
+    width: 30px;
+    height: 30px;
+    background: url(../images/customization/RESPECTUEFA18-04.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .copa-ucl-femenino,
+#player-custo-div .copa-ucl-femenino {
+    width: 70px;
+    height: 40px;
+    background: url(../images/customization/copa-ucl-femenino.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-Laliga,
+#player-custo-div .parche-Laliga {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-Laliga.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .copa14-fundation,
+#player-custo-div .copa14-fundation {
+    width: 90px;
+    height: 40px;
+    background: url(../images/customization/copa14-fundation.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .premier-dorado,
+#player-custo-div .premier-dorado {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/premier-dorado.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .campeon-laliga,
+#player-custo-div .campeon-laliga {
+    width: 70px;
+    height: 40px;
+    background: url(../images/customization/campeon-laliga.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .premier-lila,
+#player-custo-div .premier-lila {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/premier-lila.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .balon6-fundation,
+#player-custo-div .balon6-fundation {
+    width: 90px;
+    height: 40px;
+    background: url(../images/customization/balon6-fundation.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-campeon,
+#player-custo-div .parche-campeon {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-campeon.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-balon-fundation,
+#player-custo-div .parche-balon-fundation {
+    width: 90px;
+    height: 40px;
+    background: url(../images/customization/parche-balon-fundation.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-uefa-fundation-women,
+#player-custo-div .parche-uefa-fundation-women {
+    width: 120px;
+    height: 40px;
+    background: url(../images/customization/parche-women-UEFA-fundation-2022.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-scudetto-22,
+#player-custo-div .parche-scudetto-22 {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-scudetto.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-scudetto-22-balon7,
+#player-custo-div .parche-scudetto-22-balon7 {
+    width: 120px;
+    height: 40px;
+    background: url(../images/customization/parche-scudetto-balon7-foundation.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-scudetto-22-serieA,
+#player-custo-div .parche-scudetto-22-serieA {
+    width: 70px;
+    height: 40px;
+    background: url(../images/customization/parche-scudetto-serieA.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-scudetto-22-serieA-2,
+#player-custo-div .parche-scudetto-22-serieA-2 {
+    width: 70px;
+    height: 40px;
+    background: url(../images/customization/parche-scudetto-serieA-2.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-ligue-1,
+#player-custo-div .parche-ligue-1 {
+	width: 40px;
+	height: 40px;
+	background: url(../images/customization/parche-ligue-1.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-seriea-2324,
+#player-custo-div .parche-seriea-2324 {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-seriea2324.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-ganador-copa-italia-seriea2324,
+#player-custo-div .parche-ganador-copa-italia-seriea2324 {
+    width: 65px;
+    height: 40px;
+    background: url(../images/customization/parche-ganador-copa-italia-seriea2324.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-escudetto-seriea2324,
+#player-custo-div .parche-escudetto-seriea2324 {
+    width: 65px;
+    height: 40px;
+    background: url(../images/customization/parche-escudetto-seriea2324.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-mundial-clubes2022,
+#player-custo-div .parche-mundial-clubes2022 {
+	width: 40px;
+	height: 40px;
+	background: url(../images/customization/parche-mundial-clubes2022.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-balon14-foundation,
+#player-custo-div .parche-balon14-foundation {
+	width: 107px;
+	height: 40px;
+	background: url(../images/customization/parche-balon14-foundation.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+/* parche hp real madrid */
+
+.customization-options .parche-hp-azul,
+#player-custo-div .parche-hp-azul {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-hp-azul.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-hp-blanco,
+#player-custo-div .parche-hp-blanco {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-hp-blanco.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-hp-plateado,
+#player-custo-div .parche-hp-plateado {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-hp-plateado.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-hp-amarillo,
+#player-custo-div .parche-hp-amarillo {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-hp-amarillo.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+/* parche copa italia 23/24 */
+.customization-options .parche-copa-italia,
+#player-custo-div .parche-copa-italia {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-copa-italia.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+/* -------------------------------------------------------------------------------------------- */
+/* 									PARCHES temporada 23-24 						        	*/
+/* -------------------------------------------------------------------------------------------- */
+
+
+.customization-options .parche-campeon-laliga,
+#player-custo-div .parche-campeon-laliga {
+    width: 56px;
+    height: 40px;
+    background: url(../images/customization/parche-campeon-laliga.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-laliga-campeon-laliga,
+#player-custo-div .parche-laliga-campeon-laliga {
+    width: 90px;
+    height: 40px;
+    background: url(../images/customization/parche-laliga-campeon-laliga.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .parche-mundial-clubes-balon14-foundation,
+#player-custo-div .parche-mundial-clubes-balon14-foundation {
+    width: 140px;
+    height: 40px;
+    background: url(../images/customization/parche-mundial-clubes-balon14-foundation.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-copa-foundation,
+#player-custo-div .parche-copa-foundation {
+    width: 90px;
+    height: 40px;
+    background: url(../images/customization/parche-copa-foundation.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .premier-dorado-2324,
+#player-custo-div .premier-dorado-2324 {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-premier-league-campeon-dorado.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .premier-lila-2324,
+#player-custo-div .premier-lila-2324 {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-premier-league-2324-lila.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .parche-bundesliga-campeon,
+#player-custo-div .parche-bundesliga-campeon {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-bundesliga-campeon.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .laliga-mundial-clubes,
+#player-custo-div .laliga-mundial-clubes {
+    width: 60px;
+    height: 40px;
+    background: url(../images/customization/parches-Laliga-mundial-clubes.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .parche-Laliga-2324,
+#player-custo-div .parche-Laliga-2324 {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parches-Laliga-2324.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .parche-balon5-foundation,
+#player-custo-div .parche-balon5-foundation {
+    width: 90px;
+    height: 40px;
+    background: url(../images/customization/parches-balon5-foundation.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .parche-copa-uwcl-foundation,
+#player-custo-div .parche-copa-uwcl-foundation {
+    width: 90px;
+    height: 40px;
+    background: url(../images/customization/parche-copauwcl-foundation.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .parche-bundesliga,
+#player-custo-div .parche-bundesliga {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-bundesliga.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .parche-uefa-europa-league-23,
+#player-custo-div .parche-uefa-europa-league-23 {
+    width: 34px;
+    height: 34px;
+    background: url(../images/customization/parche-uefa-europa-league.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-1-MLS-apple-tv,
+#player-custo-div .parche-1-MLS-apple-tv {
+    width: 90px;
+    height: 40px;
+    background: url(../images/customization/parche-1-MLS-apple-tv.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .parche-1-fracht-group,
+#player-custo-div .parche-1-fracht-group {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-1-fracht-group.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .parche-2-MLS-apple-tv,
+#player-custo-div .parche-2-MLS-apple-tv {
+    width: 90px;
+    height: 40px;
+    background: url(../images/customization/parche-2-MLS-apple-tv.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .parche-2-fracht-group,
+#player-custo-div .parche-2-fracht-group {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-2-fracht-group.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-liga-femenina,
+#player-custo-div .parche-liga-femenina {
+	width: 40px;
+	height: 40px;
+	background: url(../images/customization/parche-liga-femenina.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-mundial-clubes-23,
+#player-custo-div .parche-mundial-clubes-23 {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-mundial-clubes-2023.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-euro2024-foundation,
+#player-custo-div .parche-euro2024-foundation {
+    width: 107px;
+    height: 40px;
+    background: url(../images/customization/parche-euro2024-foundation.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-europeanchampions-foundation,
+#player-custo-div .parche-europeanchampions-foundation {
+    width: 107px;
+    height: 40px;
+    background: url(../images/customization/parche-europeanchampions-foundation.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-nationsleague-euro2024-foundation,
+#player-custo-div .parche-nationsleague-euro2024-foundation {
+    width: 137px;
+    height: 40px;
+    background: url(../images/customization/parche-nationsleague-euro2024-foundation.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+/* -------------------------------------------------------------------------------------------- */
+/* 							FIN PARCHES temporada 23-24 								        */
+/* -------------------------------------------------------------------------------------------- */
+
+/* -------------------------------------------------------------------------------------------- */
+/* 							PARCHES temporada 24-25 								        */
+/* -------------------------------------------------------------------------------------------- */
+
+
+.customization-options .parche-champions-2425-balon,
+#player-custo-div .balon {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-champions-2425-balon.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-champions-2425-balon-5,
+#player-custo-div .balon-5 {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-champions-2425-balon-5.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-champions-2425-balon-6,
+#player-custo-div .balon-6 {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-champions-2425-balon-6.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-champions-2425-balon-7,
+#player-custo-div .balon-7 {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-champions-2425-balon-7.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-champions-2425-copa-15,
+#player-custo-div .copa-15 {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-champions-2425-copa-15.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-hp-azul-metalizado,
+#player-custo-div .parche-hp-azul-metalizado {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-hp-azul-metalizado.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-laliga-2024,
+#player-custo-div .parche-laliga-2024 {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-laliga-2024.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-laliga-campeon-23-24,
+#player-custo-div .parche-laliga-campeon-23-24 {
+    width: 105px;
+    height: 40px;
+    background: url(../images/customization/parche-laliga-campeon-23-24.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-hp-negro,
+#player-custo-div .parche-hp-negro {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-hp-negro.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .copa-15-foundation,
+#player-custo-div .copa-15-foundation {
+    width: 105px;
+    height: 40px;
+    background: url(../images/customization/copa-15-foundation.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .uefa-european-champions-2024,
+#player-custo-div .uefa-european-champions-2024 {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/uefa-european-champions-2024.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .nations-league,
+#player-custo-div .nations-league {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/nations-league.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .ganador-eurocopa-foundation,
+#player-custo-div .ganador-eurocopa-foundation {
+    width: 105px;
+    height: 40px;
+    background: url(../images/customization/ganador-eurocopa-foundation.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-hp-crema,
+#player-custo-div .parche-hp-crema {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-hp-crema.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-2425-bola-foundation,
+#player-custo-div .parche-2425-bola-foundation {
+    width: 105px;
+    height: 40px;
+    background: url(../images/customization/parche-2425-bola-foundation.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+
+.customization-options .parche-2425-bola5-foundation,
+#player-custo-div .parche-2425-bola5-foundation {
+    width: 105px;
+    height: 40px;
+    background: url(../images/customization/parche-2425-bola5-foundation.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+
+.customization-options .parche-2425-bola6-foundation,
+#player-custo-div .parche-2425-bola6-foundation {
+    width: 105px;
+    height: 40px;
+    background: url(../images/customization/parche-2425-bola6-foundation.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+
+.customization-options .parche-2425-bola7-foundation,
+#player-custo-div .parche-2425-bola7-foundation {
+    width: 105px;
+    height: 40px;
+    background: url(../images/customization/parche-2425-bola7-foundation.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .packsponsors2fcb-2425,
+#player-custo-div .packsponsors2fcb-2425 {
+    width: 100px;
+    height: 40px;
+    background: url(../images/customization/sponsors-packfcb2425.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .campeonasLigaF2324,
+#player-custo-div .campeonasLigaF2324 {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/campeonasLigaF2324.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .packsponsors1fcb,
+#player-custo-div .packsponsors1fcb {
+    width: 100px;
+    height: 40px;
+    background: url(../images/customization/packsponsors1fcb.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .packsponsors3fcb-2425,
+#player-custo-div .packsponsors3fcb-2425 {
+    width: 100px;
+    height: 40px;
+    background: url(../images/customization/packsponsors3fcb.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-noroomforracism,
+#player-custo-div .parche-noroomforracism {
+    width: 65px;
+    height: 40px;
+    background: url(../images/customization/parche-noroomforracism.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-seriea,
+#player-custo-div .parche-seriea{
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-seriea.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-scudetto-seriea,
+#player-custo-div .parche-scudetto-seriea
+{
+    width: 60px;
+    height: 40px;
+    background: url(../images/customization/parche-scudetto-seriea-25.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-coccardajuve-seriea,
+#player-custo-div .parche-coccardajuve-seriea{
+    width: 60px;
+    height: 40px;
+    background: url(../images/customization/parche-coccardajuve-seriea.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .parche-scudetto-25,
+#player-custo-div .parche-scudetto-25 {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-scudetto-25.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-coccardajuve,
+#player-custo-div .parche-coccardajuve {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-coccardajuve.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+/* -------------------------------------------------------------------------------------------- */
+/* 						FIN PARCHES temporada 24-25 								        */
+/* -------------------------------------------------------------------------------------------- */
+
+/* -------------------------------------------------------------------------------------------- */
+/* 						FIN PARCHES temporada 25-26 								        */
+/* -------------------------------------------------------------------------------------------- */
+
+
+.customization-options .parche-bola-foundation10,
+#player-custo-div .parche-bola-foundation10 {
+    width: 105px;
+    height: 40px;
+    background: url(../images/customization/parche-bola-foundation10.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-usa-intercontinental,
+#player-custo-div .parche-usa-intercontinental {
+    width: 72px;
+    height: 40px;
+    background: url(../images/customization/parche-usa-intercontinental.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .parche-bola15-foundation10-intercontinental,
+#player-custo-div .parche-bola15-foundation10-intercontinental {
+    width: 134px;
+    height: 40px;
+    background: url(../images/customization/parche-bola15-foundation10-intercontinental.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .parche-laliga-intercontinental,
+#player-custo-div .parche-laliga-intercontinental {
+    width: 67px;
+    height: 40px;
+    background: url(../images/customization/parche-laliga-intercontinental.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .parche-worldcup25usa,
+#player-custo-div .parche-worldcup25usa {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-worldcup25usa.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .parche-bola6-foundation10,
+#player-custo-div .parche-bola6-foundation10 {
+    width: 105px;
+    height: 40px;
+    background: url(../images/customization/parche-bola6-foundation10.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-UCLposeedortitulo-Foundation10,
+#player-custo-div .parche-UCLposeedortitulo-Foundation10 {
+    width: 105px;
+    height: 40px;
+    background: url(../images/customization/parche-UCLposeedortitulo-Foundation10.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .parche-bola15-foundation10,
+#player-custo-div .parche-bola15-foundation10 {
+    width: 104px;
+    height: 40px;
+    background: url(../images/customization/parche-bola15-foundation10.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-LaLiga-CampeonLiga2425,
+#player-custo-div .parche-LaLiga-CampeonLiga2425 {
+    width: 105px;
+    height: 40px;
+    background: url(../images/customization/parche-LaLiga-CampeonLiga2425.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parches-WUCL-foundation10,
+#player-custo-div .parches-WUCL-foundation10 {
+    width: 105px;
+    height: 40px;
+    background: url(../images/customization/parches-WUCL-foundation10.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-bola5-foundation10,
+#player-custo-div .parche-bola5-foundation10 {
+    width: 105px;
+    height: 40px;
+    background: url(../images/customization/parche-bola5-foundation10.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-UWCL-foundation10,
+#player-custo-div .parche-UWCL-foundation10 {
+    width: 98px;
+    height: 40px;
+    background: url(../images/customization/parche-UWCL-foundation10.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-world-champions-fifa-25,
+#player-custo-div .parche-world-champions-fifa-25 {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/parche-world-champions-fifa-25.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .parches-europaleaguewinners25-foundation10,
+#player-custo-div .parches-europaleaguewinners25-foundation10 {
+    width: 105px;
+    height: 40px;
+    background: url(../images/customization/parches-europaleaguewinners25-foundation10.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .parche-star-copachampions-foundation10,
+#player-custo-div .parche-star-copachampions-foundation10 {
+    width: 138px;
+    height: 40px;
+    background: url(../images/customization/parche-star-copachampions-foundation10.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-NationsLeagueCompetition-Foundation10,
+#player-custo-div .parche-NationsLeagueCompetition-Foundation10 {
+    width: 104px;
+    height: 40px;
+    background: url(../images/customization/parche-NationsLeagueCompetition-Foundation10.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+.customization-options .parche-UEFANationsLeagueWinner2025-Foundation10,
+#player-custo-div .parche-UEFANationsLeagueWinner2025-Foundation10 {
+    width: 104px;
+    height: 40px;
+    background: url(../images/customization/parche-UEFANationsLeagueWinner2025-Foundation10.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+
+
+.customization-options .parche-UEFANationsLeagueWinner2025-NationsLeagueCompetition-Foundation10,
+#player-custo-div .parche-UEFANationsLeagueWinner2025-NationsLeagueCompetition-Foundation10 {
+    width: 139px;
+    height: 40px;
+    background: url(../images/customization/parche-UEFANationsLeagueWinner2025-NationsLeagueCompetition-Foundation10.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-uefa-european-champions-24,
+#player-custo-div .parche-uefa-european-champions-24 {
+	width: 40px;
+	height: 40px;
+	background: url(../images/customization/parche-uefa-european-champions-24.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-intercontinental-champions-25,
+#player-custo-div .parche-intercontinental-champions-25 {
+    width: 40px;
+    height: 40px;
+    background: url(../images/customization/internacional-champions-2025.svg) 50% no-repeat transparent;
+	margin-right: 5px;
+}
+
+.customization-options .parche-champions-foundation10-star,
+
+#player-custo-div .parche-champions-foundation10-star {
+
+width: 131px;
+
+height: 40px;
+
+background: url(../images/customization/parche-Champions-Foundation-star.svg) 50% no-repeat transparent;
+
+margin-right: 5px;
+
+}
+
+
+/* -------------------------------------------------------------------------------------------- */
+/* 						FIN PARCHES temporada 25-26 								        */
+/* -------------------------------------------------------------------------------------------- */
+
+
+/* -------------------------------------------------------------------------------------------- */
+/* 						PARCHES temporada 26-27  								        */
+/* -------------------------------------------------------------------------------------------- */
+
+
+.customization-options .Parche-RealMadrid-Champions-26-27,
+#player-custo-div .Parche-RealMadrid-Champions-26-27 {
+
+width: 104px;
+
+height: 40px;
+
+background: url(../images/customization/Parche-RealMadrid-Champions-26-27.svg) 50% no-repeat transparent;
+
+margin-right: 5px;
+
+}
+
+/* -------------------------------------------------------------------------------------------- */
+/* 						FIN PARCHES temporada 26-27 								        */
+/* -------------------------------------------------------------------------------------------- */
+
+
+/** Imatges agafades per les personalitzacions**/
+
+.customized-images .parche-fifa1617-madrid-adulto{
+    width: 60px;
+    height: 78px;
+    background: url(../images/customization/sprite-parches.png) -2px -2px no-repeat transparent;
+    margin-bottom: 50px;
+}
+
+.customized-images .parche-fifa1617-madrid-bebe{
+    width: 58px;
+    height: 78px;
+    background: url(../images/customization/sprite-parches.png) -66px -2px no-repeat transparent;
+    margin-bottom: 50px;
+}
+
+.customized-images .parche-fifa1617-madrid-infantil{
+    width: 50px;
+    height: 78px;
+    background: url(../images/customization/sprite-parches.png) -128px -2px no-repeat transparent;
+    margin-bottom: 50px;
+	-webkit-transform: scale(1.5);
+	-ms-transform: scale(1.5);
+	-moz-transform: scale(1.5);
+    transform: scale(1.5);
+}
+
+.customizable-shirt #dorsal-shirt-name { cursor: pointer; float: left; width: 49%; margin-right: 2%; margin-bottom: 2%; text-align: center; border: 1px solid #dadada; border-radius: 3px; box-shadow: 0 1px 2px 0 rgb(190 190 190 / 50%); background-color: #fff; color: #000; height: 40px; line-height: 40px; font-size: 14px; font-weight: 700;}
+.customizable-shirt #dorsal-shirt-name:hover { background-color: #c6c5c5;}
+.customizable-shirt #dorsal-shirt-name:active { box-shadow: none; background-color: #fff;}
+
+.customizable-shirt #dorsal-shirt-name .content-arrow { padding: 11px 5px; display: inline-block;}
+.customizable-shirt #dorsal-shirt-name .content-arrow .down-arrow { position: absolute; display: inline-block; width: 15px; height: 15px; background: url(../images/icono-flecha-personalizacion.svg) no-repeat; /* border-style: solid; */ border-width: 8px 4px 0; border-color: #505050 transparent transparent transparent;}
+
+.customizable-shirt #dorsal-shirt-player { cursor: pointer; float: left; width: 49%; margin-bottom: 2%; text-align: center; border: 1px solid #dadada; border-radius: 2px; background-color: #fff; box-shadow: 0 1px 2px 0 rgb(190 190 190 / 50%); color: #000; height: 40px; line-height: 40px; font-size: 14px; font-weight: 700;}
+.customizable-shirt #dorsal-shirt-player:hover { background-color: #c6c5c5;}
+.customizable-shirt #dorsal-shirt-player:active { box-shadow: none; background-color: #fff;}
+.customizable-shirt #dorsal-shirt-player .content-arrow { padding: 11px 5px; display: inline-block;}
+.customizable-shirt #dorsal-shirt-player .content-arrow .down-arrow { position: absolute; display: inline-block; width: 15px; height: 15px; background: url(../images/icono-flecha-personalizacion.svg) no-repeat; /* border-style: solid; */ border-width: 8px 4px 0; border-color: #505050 transparent transparent transparent;}
+
+.customizable-shirt #dorsal-shirt-name.selected, 
+.customizable-shirt #dorsal-shirt-player.selected { background-color: #666; color: #fff; border: none; box-shadow: 0px 0px 8px -2px rgb(0 0 0 / 50%);}
+
+.customizable-shirt #dorsal-shirt-name.selected:hover, 
+.customizable-shirt #dorsal-shirt-player.selected:hover { background-color: #666;}
+
+.customizable-shirt #dorsal-shirt-name.selected .content-arrow { display: none;}
+
+.customizable-shirt #dorsal-shirt-name.selected:after,
+.customizable-shirt #dorsal-shirt-player.selected:after {
+    content: '';
+    display: block;
+    position: relative;
+    left: calc(50% - 12px);
+    top: -1px;
+    width: 0;
+    height: 0;
+    border-left: 12px solid transparent;
+    border-right: 12px solid transparent;
+    border-top: 8px solid #666;
+}
+
+.customization-block .customization-options-container .customizable-boot div.inputText { width:37%;position:relative;float:left; }
+.customization-block .customization-options-container .customizable-boot div.inputText div.img-colour { position:absolute;top:10px;right:5px; display:none;  width: 20px; height: 20px; }
+
+/*.customization-block .customization-options-container .customizable-boot #boot_right_show_view,
+.customization-block .customization-options-container .customizable-boot #boot_left_show_view { display: none; }*/
+
+@media (max-width:977px){ 
+	.customization-block .customization-prices .customization-price-label span,
+	.customization-block .customization-prices .customization-price-customization  span,
+	.customization-block .customization-prices .customization-price-customization,
+	#extra-information .tabs-extra-info li.row-for-buy .buy-links a, 
+	#extra-information .tabs-extra-info li.row-for-buy .buy-links a:hover, 
+	#extra-information .tabs-extra-info li.row-for-buy .buy-links a:focus	{ font-size: 13px !important; }
+}
+
+@media (max-width:767px){
+	/*.customization-block .customization-options-container .customizable-boot .flag-select .flag-title span { padding-right: 35% !important; }*/
+	.customization-block .customization-icon-container { height: 40px; }
+	.customization-block.customization-button .customization-title #player-customize-div .div-left { width: 57%;}
+	.customization-block.customization-button .customization-title #player-customize-div .div-right { width: 35%; float: right; padding-right: 5%; padding-top: 4px;}
+	.customization-block .customization-options-container .customizable-boot .colour-select { margin: 0 1% 2% 0; }
+	.customization-block .customization-options-container .customizable-boot .flag-select { margin: 0 0% 5px 1% }
+	.customization-block .customization-options-container .customizable-boot .button-block { margin: 0 0 0 1%; }
+	.customization-block .customization-options-container .customizable-boot div.inputText { width: 40%; }
+	.customization-block .customization-options-container .customizable-boot #derecha1, 
+	.customization-block .customization-options-container .customizable-boot #izquierda1 { width:100%; }
+}
+
+@media (max-width: 375px){
+	.customization-block.customization-button .customization-title #player-customize-div .div-left { width: 50%;}
+	.customization-block.customization-button .customization-title #player-customize-div .div-right #player-pvp-div span { font-size: 12px;}
+	.customization-block.customization-button .customization-title #player-customize-div .div-right #player-pvmember-div span { font-size: 11px; font-weight: 400;}
+}
+
+@media (max-width:360px){ 
+	.customization-block .customization-options-container .customization-title-container #text-customization-span .mobile_custo_price_der, 
+	.customization-block .customization-options-container .customization-title-container #text-customization-span .mobile_custo_price_izq {
+		padding-right: 2%;
+	}
+}
+
+@media (max-width:320px){ 
+	.customization-block .customization-options-container .customizable-boot div.inputText div.img-colour { right: 5px; } 
+	.customization-block .customization-options-container .customization-title-container #text-customization-span .mobile_custo_price_der { font-size: 13px; }
+	/*.customization-block .customization-options-container .customizable-boot .colour-select .colour-title .down-arrow,
+	.customization-block .customization-options-container .customizable-boot .flag-select .flag-title .down-arrow { display: none; } */
+	.customization-block .customization-options-container .customizable-boot .colour-select { width: 15%; }
+	.customization-block .customization-options-container .customizable-boot div.inputText { width: 50% }
+}

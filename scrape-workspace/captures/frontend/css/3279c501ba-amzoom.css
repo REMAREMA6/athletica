@@ -1,0 +1,196 @@
+/* source: https://www.futbolmania.com/skin/frontend/rwd/futbolmania/js/amasty/amzoom/css/amzoom.css */
+.product-image img#amasty_zoom:nth-child(2){
+    display: none;
+} 
+
+#amasty_gallery img{
+    display: inline;
+    /*padding: 5px;*/
+}
+
+#amasty_gallery img.customized-img {
+    display: none !important;
+}
+
+.amasty-main-spinner{
+    top: 0;
+}
+
+#amasty_zoom{
+    position: relative;
+    max-width: 100%;
+}
+
+.is-zoomed #amasty_zoom {
+    position: absolute;
+    max-width: none;
+    /*margin: auto;*/
+    /*top: 0;*/
+    /*bottom: 0;*/
+    /*left: 0;*/
+    /*right: 0;*/
+}
+
+.zoomContainer {
+    z-index: 4;
+    cursor: zoom-in !important;
+}
+
+.zoomContainer .zoomLens {
+    background-color: #ddd;
+    cursor: zoom-in !important;
+}
+
+.zoomWindow {
+    z-index: 70000 !important;
+	border: none !important;
+	box-shadow: rgba(0, 0, 0, 0.14) 0px 4px 5px 0px, rgba(0, 0, 0, 0.12) 0px 1px 10px 0px, rgba(0, 0, 0, 0.2) 0px 2px 4px -1px	
+}
+
+.zoomWrapper {
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.product-image {
+    overflow: visible;
+    text-align: center;
+    position: relative;
+}
+
+
+.MagicScrollArrows {
+    cursor: pointer;
+    position: relative;
+    display: block;
+}
+
+.MagicScrollArrowPrev {
+    width: 35px;
+    height: 35px;
+    background: transparent;
+    left:0;
+}
+
+.MagicScrollArrowNext {
+    width: 35px;
+    height: 35px;
+    background: transparent;
+    right:0;
+}
+
+#nextGallery.disabled, #prevGallery.disabled {
+    opacity: 0.1;
+    filter: alpha(opacity = 40);
+    cursor: default;
+}
+
+#amasty_gallery {
+    display: table;
+}
+
+#amasty_gallery a{
+    display: inline-block;
+    text-decoration: none;
+    outline-offset: -1px;
+    margin: 5px 5px 0 5px;
+}
+
+#amasty_gallery a.active { outline: 1px solid #000000; }
+
+#ampagination {
+    text-align: center;
+}
+#ampagination a {
+    background: url(../images/miscellaneous_sprite.png) 0 -300px no-repeat transparent;
+    width: 15px;
+    height: 15px;
+    margin: 0 5px 0 0;
+    display: inline-block;
+}
+#ampagination a.selected {
+    background-position: -25px -300px;
+    cursor: default;
+}
+#ampagination a span {
+    display: none;
+}
+
+/*
+vertical thumbnail start
+*/
+@media screen and (max-width: 760px) {
+    .more-views.amvertical{
+        margin-top: 80px;
+    }
+}
+
+.more-views.amvertical h2{
+    display: none;
+}
+
+.product-img-box{
+    position: relative;
+}
+
+.more-views.amvertical #amasty_gallery a{
+    display: block;
+    height: 40px;
+}
+
+.MagicScrollArrows {
+    margin: 0 auto;
+    height: 28px;
+    width: calc(100% - 10px);
+    overflow: hidden;
+    text-align: center;
+    /*border: 1px solid #D9D9D9;*/
+    /*background: url(../../../../images/icon-up-down.svg) 50% -2px transparent no-repeat;*/
+}
+.MagicScrollArrows:hover {
+    opacity: 0.7;
+}
+.MagicScrollArrows .media-arrow {
+    background: url(../../../../images/sprite.svg) -212px -250px no-repeat transparent;
+    background-size: 283px 497px;
+    width: 18px;
+    height: 10px;
+    display: inline-block;
+    margin: 0 auto;
+}
+
+.MagicScrollArrows.MagicScrollArrowNext {
+    transform: rotate(180deg);
+}
+
+body.is-responsive .MagicScrollArrows { position: absolute; /*float: left;*/ top: 0; width: 28px; height: 100%; background: url(../../../../images/icon-left-right.svg) -2px 50% transparent no-repeat; }
+body.is-responsive .MagicScrollArrows .media-arrow { display: none; }
+
+#amasty_gallery img.videoIcoSheet { width: 40px; }
+body.is-responsive #amasty_gallery a#iframe-video { visibility: hidden; } 
+@media (max-width:1024px) {
+    body.is-responsive #amasty_gallery img { display: none !important; }
+    body.is-responsive #amasty_gallery a { width: 10px; height: 10px; display: inline-block; border: 2px solid #D9D9D9; border-radius: 50%; outline: none; }
+    body.is-responsive #amasty_gallery a.active { background: #D9D9D9; }
+    body.is-responsive #amasty_gallery a#iframe-video{
+        border: none;
+        width: 22px;
+        height: 22px;
+        background: none;
+        margin: 0 6px 0 0;
+    }
+    body.is-responsive #amasty_gallery a#iframe-video:active{
+        background-color: #ccc;
+        border-radius: 0px;
+    }
+    body.is-responsive #amasty_gallery a#iframe-video img{
+        display: block !important;
+        width: 100% !important;
+        height: 100% !important;
+    }
+    #amasty_gallery {
+        display: flex;
+        align-items: center;
+    }
+}

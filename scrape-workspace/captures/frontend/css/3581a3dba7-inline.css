@@ -1,0 +1,171 @@
+/* source: inline <style> */
+
+	/* general */
+	.guia-de-tallas{ 
+		font-family: 'Open Sans', sans-serif;    
+		font-size: 14px;
+		background-color: #fff;
+	}
+
+	/* tabla */
+	.guia-de-tallas table { 
+		/*overflow: hidden;*/
+		width:100%;
+	}
+
+	.guia-de-tallas table td, .guia-de-tallas table th 
+	{
+	  padding: 10px;
+	  position: relative;
+	  outline: 0;
+	  text-align: center;
+	}
+	
+	.guia-de-tallas table th 
+	{
+	  font-weight: bold;
+	  background-color: #ECECEB;
+	}
+		
+	.guia-de-tallas:not(.nohover) tbody tr:hover .col-talla {
+		background-color: #FFF;
+		color: #000;
+	}
+	.guia-de-tallas:not(.nohover) tbody tr:hover td{
+		background-color: #ECECEB;
+		color: #000;
+	} 
+
+	.guia-de-tallas table td:hover::before {
+			content: "";
+			position: absolute;
+			left: 0;
+			right: 0;
+			top: -9999px;
+			bottom: -9999px;
+			background-color: #f00 !important;
+			z-index: -1;	
+	}
+	
+	.guia-de-tallas table td:hover::after,
+	{ 
+		background-color: #ECECEB;
+		content: '';  
+		height: 10000px;
+		left: 0;
+		position: absolute;  
+		top: -5000px;
+		width: 100%;
+		z-index: -1;
+	}
+
+	.guia-de-tallas table td:hover::after,
+	.guia-de-tallas table th:hover::after 
+	{
+	  background-color: #9e9e9e;
+	}
+
+	.guia-de-tallas table td:focus::after,
+	.guia-de-tallas table th:focus::after 
+	{
+	  background-color: lightblue;
+	}
+
+	/* Focus stuff for mobile */
+	.guia-de-tallas table td:focus::before,
+	.guia-de-tallas table tbody th:focus::before 
+	{
+	  background-color: lightblue;
+	  content: '';  
+	  height: 100%;
+	  top: 0;
+	  left: -5000px;
+	  position: absolute;  
+	  width: 10000px;
+	  z-index: -1;
+	}
+
+	/* text description */
+	.guia-de-tallas .mainCircle 
+	{  
+		padding:5px;
+	}	
+	.guia-de-tallas .circle 
+	{  
+		height:35px;
+		width:35px;
+		float: left;
+		margin-right: 12px;
+		text-align: center;
+		font-size: 22px;
+		font-weight:700;
+		background:#9e9e9e;
+		border-radius: 100px;
+		-moz-border-radius: 100px;
+		-webkit-border-radius: 100px;
+	}
+
+
+	.guia-de-tallas .text-description {
+	  padding: 5px;
+	}
+	
+
+	.guia-de-tallas .GuiadeTallasEnlaces {
+		text-align: center;
+		margin: 14px 14px 6px 14px;
+	}
+
+	.guia-de-tallas .GuiadeTallasEnlaces a {
+		padding: 5px 10px;
+		margin-right: 5px;
+		border: 1px solid #000;
+		text-decoration: none;
+		color: #fff !important;
+		background-color: #bbb;
+	}
+
+	.guia-de-tallas .GuiadeTallasEnlaces a:hover {
+		background-color: #fff;
+		color: #000 !important;
+	}	
+
+	.guia-de-tallas .linkSizeGuide{
+		text-align: left;
+		margin-top: 10px;
+	}
+
+	.guia-de-tallas .linkSizeGuide a{
+		border: 1px solid #000;
+		background-color: #4F81BD;
+		color: #fff !important;
+		text-decoration: none;
+		padding: 5px 10px;
+	}	
+	
+	.guia-de-tallas:not(.nohover) tbody tr:hover th.col-talla{
+		background-color: #ECECEB;
+	}
+	
+	.col-talla {
+		background-color: #ECECEB;
+		font-weight: 400;
+	}
+	
+	.guia-de-tallas div.label_content{
+		display: inline-block;
+	}
+	
+	.guia-de-tallas div.label_content div {
+		float:left;
+	}
+	
+	.guia-de-tallas div.label_content div.label_circulo{
+		background: #bebebe;
+		width: 18px;
+		height: 18px;
+		border-radius: 100px;
+		-moz-border-radius: 100px;
+		-webkit-border-radius: 100px;
+	}	
+	

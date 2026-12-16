@@ -6,7 +6,7 @@ on:
         description: "How many products (use 10 first, then 12000)"
         default: "10"
       model:
-        default: "z-ai/glm-5.3:free"
+        default: "recursive/flint-v1.1:free"
 permissions:
   contents: write
 concurrency:

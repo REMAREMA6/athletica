@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/F/JF2592_pantalon-largo-color-azul-adidas-real-madrid-ubp_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/F/JF2592_pantalon-largo-color-azul-adidas-real-madrid-ubp_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1b646883dcea46b3279d78b89fccedb1a74d40b2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1b646883dcea46b3279d78b89fccedb1a74d40b2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/F/JF2592_pantalon-chandal-azul-marino-adidas-real-madrid-ubp_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/F/JF2592_pantalon-chandal-adidas-real-madrid-ubp-color-azul_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/F/JF2592_pantalon-largo-adidas-real-madrid-ubp-azul-marino_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b00e79ab47bbead04757f2f2c658ad0cc352d85a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4b5a67f000a31ab4173402737cfaa213d6045252-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/54ddadd8b80b55611e072b790ef70b3a7464e017-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/F/JF2592_pantalon-largo-color-azul-adidas-real-madrid-ubp_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/F/JF2592_pantalon-chandal-azul-marino-adidas-real-madrid-ubp_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/F/JF2592_pantalon-chandal-adidas-real-madrid-ubp-color-azul_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/F/JF2592_pantalon-largo-adidas-real-madrid-ubp-azul-marino_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b646883dcea46b3279d78b89fccedb1a74d40b2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b00e79ab47bbead04757f2f2c658ad0cc352d85a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4b5a67f000a31ab4173402737cfaa213d6045252-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/54ddadd8b80b55611e072b790ef70b3a7464e017-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

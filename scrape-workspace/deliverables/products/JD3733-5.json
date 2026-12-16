@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD3733-5_balon-de-futbol-color-blanco-adidas-olimpique-lyon-club_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD3733-5_balon-de-futbol-color-blanco-adidas-olimpique-lyon-club_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f158197b2e26f99d2a41ce2142385a2cc8142410-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f158197b2e26f99d2a41ce2142385a2cc8142410-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD3733-5_pelota-futbol-11-blanca-adidas-olimpique-lyon-club_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD3733-5_balon-de-futbol-11-adidas-olimpique-lyon-club-blanca_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD3733-5_pelota-futbol-adidas-olimpique-lyon-club-color-blanco_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/75acfbb9c370f704e8c234cca1d1be23e760077a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d9715e2efac0e209205acf1d9a177316708462d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66cac4274c946020b5ee1de47e3400d88233cce2-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD3733-5_balon-de-futbol-color-blanco-adidas-olimpique-lyon-club_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD3733-5_pelota-futbol-11-blanca-adidas-olimpique-lyon-club_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD3733-5_balon-de-futbol-11-adidas-olimpique-lyon-club-blanca_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD3733-5_pelota-futbol-adidas-olimpique-lyon-club-color-blanco_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f158197b2e26f99d2a41ce2142385a2cc8142410-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/75acfbb9c370f704e8c234cca1d1be23e760077a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d9715e2efac0e209205acf1d9a177316708462d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66cac4274c946020b5ee1de47e3400d88233cce2-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

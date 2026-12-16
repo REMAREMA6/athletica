@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV7520-100-5_balon-de-futbol-color-blanco-y-negro-nike-heritage-premier-t-5_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV7520-100-5_balon-de-futbol-color-blanco-y-negro-nike-heritage-premier-t-5_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b8d36cc68a88f29426f65df1f4ead91bdb9cbd56-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b8d36cc68a88f29426f65df1f4ead91bdb9cbd56-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV7520-100-5_pelota-futbol-11-blanco--negro-nike-heritage-premier-t-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV7520-100-5_pelota-futbol-nike-heritage-premier-t-5-color-blanco-y-negro_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d837321991f4c9c92de836499fc47498683f0e4b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0f6364f126a4b5eb75466ffbdc486543cf050fe-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV7520-100-5_balon-de-futbol-color-blanco-y-negro-nike-heritage-premier-t-5_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV7520-100-5_pelota-futbol-11-blanco--negro-nike-heritage-premier-t-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV7520-100-5_pelota-futbol-nike-heritage-premier-t-5-color-blanco-y-negro_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b8d36cc68a88f29426f65df1f4ead91bdb9cbd56-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d837321991f4c9c92de836499fc47498683f0e4b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0f6364f126a4b5eb75466ffbdc486543cf050fe-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

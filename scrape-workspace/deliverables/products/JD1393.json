@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD1393_camiseta-color-azul-adidas-2a-olympique-lyon-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD1393_camiseta-color-azul-adidas-2a-olympique-lyon-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5308f05ee54d841cdfdb079326d0360b7afdb68b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5308f05ee54d841cdfdb079326d0360b7afdb68b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD1393_camiseta-azul-marino-adidas-2a-olympique-lyon-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD1393_camiseta-adidas-2a-olympique-lyon-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD1393_camiseta-adidas-2a-olympique-lyon-25-26-azul-marino_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73334a3d0e78fe13d9b1a92a1726f72757f65253-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/69f945fe440d321e706a43847620309535ec3055-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/542c1718df686843f8b373491c5813d25fb263c1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD1393_camiseta-color-azul-adidas-2a-olympique-lyon-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD1393_camiseta-azul-marino-adidas-2a-olympique-lyon-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD1393_camiseta-adidas-2a-olympique-lyon-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD1393_camiseta-adidas-2a-olympique-lyon-25-26-azul-marino_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5308f05ee54d841cdfdb079326d0360b7afdb68b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73334a3d0e78fe13d9b1a92a1726f72757f65253-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/69f945fe440d321e706a43847620309535ec3055-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/542c1718df686843f8b373491c5813d25fb263c1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

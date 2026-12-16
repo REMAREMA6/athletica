@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3823-FUTS_balon-futbol-sala-color-blanco-adidas-tiro-club-sala_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3823-FUTS_balon-futbol-sala-color-blanco-adidas-tiro-club-sala_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9cd8ae5514a712ef33ead1ffb913210daf061843-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9cd8ae5514a712ef33ead1ffb913210daf061843-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3823-FUTS_balon-futbol-sala-color-blanco-adidas-tiro-club-sala-futs_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3823-FUTS_balon-futsal-adidas-tiro-club-sala-futs-color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3823-FUTS_pelota-futbol-sala-blanco-adidas-tiro-club-sala-futs_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9cd8ae5514a712ef33ead1ffb913210daf061843-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1af38d0eff66b3a43fbefa144e178f5899e8d7d7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9a25a5352d2d38f64e5b9efdb7075845073a4c0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3823-FUTS_balon-futbol-sala-color-blanco-adidas-tiro-club-sala_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3823-FUTS_balon-futbol-sala-color-blanco-adidas-tiro-club-sala-futs_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3823-FUTS_balon-futsal-adidas-tiro-club-sala-futs-color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3823-FUTS_pelota-futbol-sala-blanco-adidas-tiro-club-sala-futs_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9cd8ae5514a712ef33ead1ffb913210daf061843-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9cd8ae5514a712ef33ead1ffb913210daf061843-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1af38d0eff66b3a43fbefa144e178f5899e8d7d7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9a25a5352d2d38f64e5b9efdb7075845073a4c0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

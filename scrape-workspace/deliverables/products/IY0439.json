@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Y/IY0439_mochila-color-rojo-adidas-manchester-united-_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Y/IY0439_mochila-color-rojo-adidas-manchester-united-_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/615dab6e9ce95f99838cc6440bf7606f513084cf-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/615dab6e9ce95f99838cc6440bf7606f513084cf-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Y/IY0439_mochila-roja-adidas-manchester-united-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Y/IY0439_mochila-adidas-manchester-united--color-rojo_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Y/IY0439_mochila-adidas-manchester-united--roja_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Y/IY0439_mochila-color-rojo-adidas-manchester-united-_5_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/24f4c9f970454ca8edc9c385182ebaa7b9bfcbf3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6ff665c9c0418638ede64e6e0a306af4c28f181d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d05d5547caa5bc768f7c2859dd29e8fc45756e5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7afc9e2849b660b59c939ef97001aeec8fc74022-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Y/IY0439_mochila-color-rojo-adidas-manchester-united-_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Y/IY0439_mochila-roja-adidas-manchester-united-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Y/IY0439_mochila-adidas-manchester-united--color-rojo_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Y/IY0439_mochila-adidas-manchester-united--roja_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Y/IY0439_mochila-color-rojo-adidas-manchester-united-_5_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/615dab6e9ce95f99838cc6440bf7606f513084cf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/24f4c9f970454ca8edc9c385182ebaa7b9bfcbf3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6ff665c9c0418638ede64e6e0a306af4c28f181d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d05d5547caa5bc768f7c2859dd29e8fc45756e5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7afc9e2849b660b59c939ef97001aeec8fc74022-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,20 +34,20 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3871_guantes-de-portero-color-naranja-adidas-predator-training_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3871_guantes-de-portero-color-naranja-adidas-predator-training_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/bc08215dbcf403a5b399965ca69c36065c356a2a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/bc08215dbcf403a5b399965ca69c36065c356a2a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3871_guantes-portero-salmon-adidas-predator-training_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3871_guantes-de-arquero-adidas-predator-training-color-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3871_guantes-de-futbol-adidas-predator-training-salmon_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3871_guantes-guardameta-color-naranja-adidas-predator-training_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fe22ec54534415f1334743bdb57a5fd886bdff0e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7f2540f8789671bc5dcb2482fbae8a1478df7d09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a590d1bb615e6c63053a48329fe4d9e775a9c180-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/51f71919c6741ea0b25d0ee2ba358a9a87f0f08b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3871_guantes-de-portero-color-naranja-adidas-predator-training_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3871_guantes-portero-salmon-adidas-predator-training_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3871_guantes-de-arquero-adidas-predator-training-color-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3871_guantes-de-futbol-adidas-predator-training-salmon_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3871_guantes-guardameta-color-naranja-adidas-predator-training_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bc08215dbcf403a5b399965ca69c36065c356a2a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fe22ec54534415f1334743bdb57a5fd886bdff0e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7f2540f8789671bc5dcb2482fbae8a1478df7d09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a590d1bb615e6c63053a48329fe4d9e775a9c180-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/51f71919c6741ea0b25d0ee2ba358a9a87f0f08b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

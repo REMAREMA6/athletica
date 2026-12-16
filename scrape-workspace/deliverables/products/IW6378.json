@@ -34,20 +34,20 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/W/IW6378_guantes-de-portero-color-blanco-adidas-copa-pro_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/W/IW6378_guantes-de-portero-color-blanco-adidas-copa-pro_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/985e21e4b523f1e3ea85f711451ed19b97bcebfb-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/985e21e4b523f1e3ea85f711451ed19b97bcebfb-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/W/IW6378_guantes-portero-blancos-adidas-copa-pro_2_detalle-agarre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/W/IW6378_guantes-de-arquero-adidas-copa-pro-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/W/IW6378_guantes-de-futbol-adidas-copa-pro-blancos_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/W/IW6378_guantes-guardameta-color-blanco-adidas-copa-pro_5_completa-dorso-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/79aab38f375d31a9b846d7dff028308f4904c686-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/664b977979af1aac3d4730e6fd7f6076b165f58f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a645a1b8573378256912ebcf771f8ceeacd9735a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/31837302d8778143fcb748891e1dd7a765743e7c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/W/IW6378_guantes-de-portero-color-blanco-adidas-copa-pro_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/W/IW6378_guantes-portero-blancos-adidas-copa-pro_2_detalle-agarre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/W/IW6378_guantes-de-arquero-adidas-copa-pro-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/W/IW6378_guantes-de-futbol-adidas-copa-pro-blancos_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/W/IW6378_guantes-guardameta-color-blanco-adidas-copa-pro_5_completa-dorso-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/985e21e4b523f1e3ea85f711451ed19b97bcebfb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/79aab38f375d31a9b846d7dff028308f4904c686-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/664b977979af1aac3d4730e6fd7f6076b165f58f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a645a1b8573378256912ebcf771f8ceeacd9735a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/31837302d8778143fcb748891e1dd7a765743e7c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV6198-621_camiseta-tirantes-color-rojo-nike-barcelona-entrenamiento-dfadv-strike-elite_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV6198-621_camiseta-tirantes-color-rojo-nike-barcelona-entrenamiento-dfadv-strike-elite_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3c3c1594d40b33b7e18fbc7fa21e405ff5e8519b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3c3c1594d40b33b7e18fbc7fa21e405ff5e8519b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV6198-621_camiseta-tirantes-granate-nike-barcelona-entrenamiento-dfadv-strike-elite_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV6198-621_camiseta-tirantes-nike-barcelona-entrenamiento-dfadv-strike-elite-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV6198-621_camiseta-tirantes-nike-barcelona-entrenamiento-dfadv-strike-elite-granate_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV6198-621_camiseta-tirantes-color-rojo-nike-barcelona-entrenamiento-dfadv-strike-elite_5_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV6198-621_camiseta-tirantes-granate-nike-barcelona-entrenamiento-dfadv-strike-elite_6_detalle-utilizacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32c57da4450d8542189e61ad1a2fea43d7daea6b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf31376c067b984880096c91ff3a70c1026599a4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc3874dc91d12d50f464332ba4698b228f05348b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b1f1a55780df976ae99472a36e70e500e64b7676-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/393d297288abe0e22c32263099c9d2a369359e9d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV6198-621_camiseta-tirantes-color-rojo-nike-barcelona-entrenamiento-dfadv-strike-elite_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV6198-621_camiseta-tirantes-granate-nike-barcelona-entrenamiento-dfadv-strike-elite_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV6198-621_camiseta-tirantes-nike-barcelona-entrenamiento-dfadv-strike-elite-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV6198-621_camiseta-tirantes-nike-barcelona-entrenamiento-dfadv-strike-elite-granate_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV6198-621_camiseta-tirantes-color-rojo-nike-barcelona-entrenamiento-dfadv-strike-elite_5_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV6198-621_camiseta-tirantes-granate-nike-barcelona-entrenamiento-dfadv-strike-elite_6_detalle-utilizacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c3c1594d40b33b7e18fbc7fa21e405ff5e8519b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32c57da4450d8542189e61ad1a2fea43d7daea6b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf31376c067b984880096c91ff3a70c1026599a4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc3874dc91d12d50f464332ba4698b228f05348b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b1f1a55780df976ae99472a36e70e500e64b7676-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/393d297288abe0e22c32263099c9d2a369359e9d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

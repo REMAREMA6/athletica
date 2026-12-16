@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/W/IW2515-647_mochila-de-cuerdas-color-rojo-nike-barcelona-academy_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/W/IW2515-647_mochila-de-cuerdas-color-rojo-nike-barcelona-academy_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/95d40357a9070732a2c661f2dc6d6e68a29ffd9f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/95d40357a9070732a2c661f2dc6d6e68a29ffd9f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/W/IW2515-647_bolsa-de-cuerdas-granate-nike-barcelona-academy_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/W/IW2515-647_saco-de-cuerdas-nike-barcelona-academy-color-rojo_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/W/IW2515-647_mochila-de-cordones-nike-barcelona-academy-granate_4_detalle-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/40a218dafd6987d55dd822914a6259ac4162bc18-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a23184cc25936c040e228e2dc8c50898eb149dff-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e6160da8ae5d7cdaee6413d2c525694617538fbb-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/W/IW2515-647_mochila-de-cuerdas-color-rojo-nike-barcelona-academy_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/W/IW2515-647_bolsa-de-cuerdas-granate-nike-barcelona-academy_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/W/IW2515-647_saco-de-cuerdas-nike-barcelona-academy-color-rojo_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/W/IW2515-647_mochila-de-cordones-nike-barcelona-academy-granate_4_detalle-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/95d40357a9070732a2c661f2dc6d6e68a29ffd9f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/40a218dafd6987d55dd822914a6259ac4162bc18-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a23184cc25936c040e228e2dc8c50898eb149dff-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e6160da8ae5d7cdaee6413d2c525694617538fbb-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

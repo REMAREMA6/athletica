@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV0406-451_guantes-termicos-color-azul-nike-barcelona-academy-therma-fit_1_completa-frontal-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV0406-451_guantes-termicos-color-azul-nike-barcelona-academy-therma-fit_1_completa-frontal-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9d9e054b57768021f494261e428f66b564602a48-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9d9e054b57768021f494261e428f66b564602a48-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV0406-451_guantes-frio-azul-marino-nike-barcelona-academy-therma-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV0406-451_guantes-nike-barcelona-academy-therma-fit-color-azul_3_completa-frontal-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV0406-451_guantes-invierno-nike-barcelona-academy-therma-fit-azul-marino_4_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f91d051cf4b06b47cb0e848b1190d5ca0c6c5ef-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/87617a8b80b13171a2120fe36039cfbf7a55a705-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f42d6b5bcddfb60b6b31e579bb0a5066536923f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV0406-451_guantes-termicos-color-azul-nike-barcelona-academy-therma-fit_1_completa-frontal-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV0406-451_guantes-frio-azul-marino-nike-barcelona-academy-therma-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV0406-451_guantes-nike-barcelona-academy-therma-fit-color-azul_3_completa-frontal-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/V/IV0406-451_guantes-invierno-nike-barcelona-academy-therma-fit-azul-marino_4_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d9e054b57768021f494261e428f66b564602a48-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f91d051cf4b06b47cb0e848b1190d5ca0c6c5ef-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/87617a8b80b13171a2120fe36039cfbf7a55a705-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f42d6b5bcddfb60b6b31e579bb0a5066536923f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

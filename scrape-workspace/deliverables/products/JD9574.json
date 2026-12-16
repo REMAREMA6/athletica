@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD9574_calcetines-tobilleros-color-blanco-adidas-performance-acolchados-3-pares_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD9574_calcetines-tobilleros-color-blanco-adidas-performance-acolchados-3-pares_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c945fdd591dd352a5ade6cd15475942576f96594-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c945fdd591dd352a5ade6cd15475942576f96594-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD9574_calcetines-cortos-blancos-adidas-performance-acolchados-3-pares_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD9574_calcetines-tobilleros-adidas-performance-acolchados-3-pares-color-blanco_3_detalle-talon.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD9574_calcetines-cortos-adidas-performance-acolchados-3-pares-blancos_4_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/530232df6e55dc95f13939a14b58ec4033189d2c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c80511309c2240fa7f882f9eb2171659aa48c999-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7cfe16f8f19b156b307c6eed83fe180a614bde8d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD9574_calcetines-tobilleros-color-blanco-adidas-performance-acolchados-3-pares_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD9574_calcetines-cortos-blancos-adidas-performance-acolchados-3-pares_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD9574_calcetines-tobilleros-adidas-performance-acolchados-3-pares-color-blanco_3_detalle-talon.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD9574_calcetines-cortos-adidas-performance-acolchados-3-pares-blancos_4_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c945fdd591dd352a5ade6cd15475942576f96594-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/530232df6e55dc95f13939a14b58ec4033189d2c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c80511309c2240fa7f882f9eb2171659aa48c999-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7cfe16f8f19b156b307c6eed83fe180a614bde8d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

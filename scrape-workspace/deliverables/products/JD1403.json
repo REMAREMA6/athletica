@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD1403_camiseta-color-rojo-adidas-benfica-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD1403_camiseta-color-rojo-adidas-benfica-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/bf246307e5cdca0e4d4b3e5c8ef8c3572578de2c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/bf246307e5cdca0e4d4b3e5c8ef8c3572578de2c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD1403_camiseta-roja-adidas-benfica-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD1403_camiseta-adidas-benfica-25-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD1403_camiseta-adidas-benfica-25-26-roja_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f8cf123358cec1dca07905ed3d6f2811a1d5a6d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/17b7ecf5a42b0c4f288cc72b8542a9872f71163c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ad743b0977bf939d2ff149ea6690fb014e09765-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD1403_camiseta-color-rojo-adidas-benfica-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD1403_camiseta-roja-adidas-benfica-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD1403_camiseta-adidas-benfica-25-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD1403_camiseta-adidas-benfica-25-26-roja_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf246307e5cdca0e4d4b3e5c8ef8c3572578de2c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f8cf123358cec1dca07905ed3d6f2811a1d5a6d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/17b7ecf5a42b0c4f288cc72b8542a9872f71163c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ad743b0977bf939d2ff149ea6690fb014e09765-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

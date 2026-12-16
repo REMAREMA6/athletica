@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Y/IY0449_zapatillero-color-blanco-adidas-real-madrid_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Y/IY0449_zapatillero-color-blanco-adidas-real-madrid_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/050fc0ef8ed1a68e37324891ca95e491cb6cc7f3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/050fc0ef8ed1a68e37324891ca95e491cb6cc7f3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Y/IY0449_porta-botas-blanca-adidas-real-madrid_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Y/IY0449_bolsa-calzado-adidas-real-madrid-color-blanco_3_vista-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Y/IY0449_botero-adidas-real-madrid-blanca_4_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Y/IY0449_portabotas-color-blanco-adidas-real-madrid_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4156faee834f361d6f7aa0ed1b107d4eec691228-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1cc3e1f8a733e52214329d93ba9c4bfa9310caa4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1db747a8d2b7cfb2ed131ce47ac8fdb438794408-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c88551b632ca810ab8f8170b6c6ba26dffd705bd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Y/IY0449_zapatillero-color-blanco-adidas-real-madrid_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Y/IY0449_porta-botas-blanca-adidas-real-madrid_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Y/IY0449_bolsa-calzado-adidas-real-madrid-color-blanco_3_vista-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Y/IY0449_botero-adidas-real-madrid-blanca_4_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/Y/IY0449_portabotas-color-blanco-adidas-real-madrid_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/050fc0ef8ed1a68e37324891ca95e491cb6cc7f3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4156faee834f361d6f7aa0ed1b107d4eec691228-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1cc3e1f8a733e52214329d93ba9c4bfa9310caa4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1db747a8d2b7cfb2ed131ce47ac8fdb438794408-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c88551b632ca810ab8f8170b6c6ba26dffd705bd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

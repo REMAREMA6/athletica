@@ -34,20 +34,20 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3868_guantes-de-portero-color-naranja-adidas-predator-pro-pc_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3868_guantes-de-portero-color-naranja-adidas-predator-pro-pc_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c537ce98f1cd059b41426fb9661c11996838cff2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c537ce98f1cd059b41426fb9661c11996838cff2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3868_guantes-portero-salmon-adidas-predator-pro-pc_2_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3868_guantes-de-arquero-adidas-predator-pro-pc-color-naranja_3_detalle-agarre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3868_guantes-de-futbol-adidas-predator-pro-pc-salmon_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3868_guantes-guardameta-color-naranja-adidas-predator-pro-pc_5_detalle-uso.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5fd7fa06107a4362a8428daf62480975d9c24f58-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/461f71cbb5b6288a75a810a67ce484ec5bbe2b44-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/25a88e1e3697e3ada5f299298ba8ec15e1c3a235-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb8354882dff89d2aaa7ed24d5cb953e1a9408d9-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3868_guantes-de-portero-color-naranja-adidas-predator-pro-pc_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3868_guantes-portero-salmon-adidas-predator-pro-pc_2_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3868_guantes-de-arquero-adidas-predator-pro-pc-color-naranja_3_detalle-agarre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3868_guantes-de-futbol-adidas-predator-pro-pc-salmon_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3868_guantes-guardameta-color-naranja-adidas-predator-pro-pc_5_detalle-uso.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c537ce98f1cd059b41426fb9661c11996838cff2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5fd7fa06107a4362a8428daf62480975d9c24f58-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/461f71cbb5b6288a75a810a67ce484ec5bbe2b44-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/25a88e1e3697e3ada5f299298ba8ec15e1c3a235-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb8354882dff89d2aaa7ed24d5cb953e1a9408d9-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

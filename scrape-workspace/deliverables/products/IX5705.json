@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX5705_botellin-agua-color-rojo-bayern_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX5705_botellin-agua-color-rojo-bayern_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/50e263aef23eae57920bddca156fcd75bf691899-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/50e263aef23eae57920bddca156fcd75bf691899-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX5705_botellin-agua-bayern-color-rojo_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX5705_botellin-agua-rojo-bayern_2_detalle-boquilla.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/04f86b1be2f74d289b331e56a2d92155b4eff400-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/05186a827bd30fce7e0cbd05f7057a43e2f08215-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX5705_botellin-agua-color-rojo-bayern_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX5705_botellin-agua-bayern-color-rojo_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX5705_botellin-agua-rojo-bayern_2_detalle-boquilla.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/50e263aef23eae57920bddca156fcd75bf691899-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/04f86b1be2f74d289b331e56a2d92155b4eff400-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/05186a827bd30fce7e0cbd05f7057a43e2f08215-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

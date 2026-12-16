@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/C/JC6411_calcetines-media-cana-color-negro-adidas-performance-acolchados-3-pares_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/C/JC6411_calcetines-media-cana-color-negro-adidas-performance-acolchados-3-pares_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e6877c1164678e14159a78911c29b730edc4e752-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e6877c1164678e14159a78911c29b730edc4e752-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/C/JC6411_calcetines-largos-negros-adidas-performance-acolchados-3-pares_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/C/JC6411_calcetines-cana-alta-adidas-performance-acolchados-3-pares-color-negro_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/C/JC6411_calcetines-largos-adidas-performance-acolchados-3-pares-negros_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/00d8361627848162e825656ee06786c78876ab64-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b860ad09fb67f4cdf2498b0ba2cb2598c58fdc56-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb761f91f527096d1091c8f3e273c85ac63ac6f5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/C/JC6411_calcetines-media-cana-color-negro-adidas-performance-acolchados-3-pares_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/C/JC6411_calcetines-largos-negros-adidas-performance-acolchados-3-pares_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/C/JC6411_calcetines-cana-alta-adidas-performance-acolchados-3-pares-color-negro_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/C/JC6411_calcetines-largos-adidas-performance-acolchados-3-pares-negros_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e6877c1164678e14159a78911c29b730edc4e752-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/00d8361627848162e825656ee06786c78876ab64-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b860ad09fb67f4cdf2498b0ba2cb2598c58fdc56-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb761f91f527096d1091c8f3e273c85ac63ac6f5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD7411_camiseta-color-blanco-adidas-sevilla-nino-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD7411_camiseta-color-blanco-adidas-sevilla-nino-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/dfa20e948fc79fd6d2a1b9a301e9bf422f55ceb8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/dfa20e948fc79fd6d2a1b9a301e9bf422f55ceb8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD7411_camiseta-blanca-adidas-sevilla-nino-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ee154f76cef5199996dce4337d28f71bc503224-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD7411_camiseta-color-blanco-adidas-sevilla-nino-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD7411_camiseta-blanca-adidas-sevilla-nino-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dfa20e948fc79fd6d2a1b9a301e9bf422f55ceb8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ee154f76cef5199996dce4337d28f71bc503224-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD8046-5_balon-de-futbol-color-plata-adidas-wc-2026-training-foil-talla-5-trionda_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD8046-5_balon-de-futbol-color-plata-adidas-wc-2026-training-foil-talla-5-trionda_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4e22e2b15b577138f1d5d6b7326652bca2879752-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4e22e2b15b577138f1d5d6b7326652bca2879752-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD8046-5_pelota-futbol-11-plateado-adidas-wc-2026-training-foil-talla-5-trionda_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD8046-5_balon-de-futbol-11-adidas-wc-2026-training-foil-talla-5-trionda-plateado_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD8046-5_pelota-futbol-adidas-wc-2026-training-foil-talla-5-trionda-color-plata_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df0cde01cc185a00f71bb38829c17dd25695a913-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a295f3cf8b0daae5a61e571a4f27a08a186dc3d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c994883b8936551f2bf36900efd47d96f135a403-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD8046-5_balon-de-futbol-color-plata-adidas-wc-2026-training-foil-talla-5-trionda_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD8046-5_pelota-futbol-11-plateado-adidas-wc-2026-training-foil-talla-5-trionda_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD8046-5_balon-de-futbol-11-adidas-wc-2026-training-foil-talla-5-trionda-plateado_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/D/JD8046-5_pelota-futbol-adidas-wc-2026-training-foil-talla-5-trionda-color-plata_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4e22e2b15b577138f1d5d6b7326652bca2879752-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df0cde01cc185a00f71bb38829c17dd25695a913-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a295f3cf8b0daae5a61e571a4f27a08a186dc3d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c994883b8936551f2bf36900efd47d96f135a403-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

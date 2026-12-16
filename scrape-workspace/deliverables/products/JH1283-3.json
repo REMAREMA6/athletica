@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH1283-3_balon-de-futbol-color-blanco-y-negro-adidas-champions-league-2024-2025-club-talla-3_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH1283-3_balon-de-futbol-color-blanco-y-negro-adidas-champions-league-2024-2025-club-talla-3_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3d6eec2a9a0bf7351e17f32a20ca8b75ae00d26d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3d6eec2a9a0bf7351e17f32a20ca8b75ae00d26d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH1283-3_pelota-de-futbol-blanca--negra-adidas-champions-league-2024-2025-club-talla-3_2_detalle-campeonato.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH1283-3_balon-futbol-adidas-champions-league-2024-2025-club-talla-3-color-blanco-y-negro_3_detalle-copa.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f3e80c4fa9cbdcdf5b4b34d52b51c2615988fbc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8fd35c9ffadca32f7583c941c9002e1583679baa-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH1283-3_balon-de-futbol-color-blanco-y-negro-adidas-champions-league-2024-2025-club-talla-3_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH1283-3_pelota-de-futbol-blanca--negra-adidas-champions-league-2024-2025-club-talla-3_2_detalle-campeonato.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/H/JH1283-3_balon-futbol-adidas-champions-league-2024-2025-club-talla-3-color-blanco-y-negro_3_detalle-copa.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d6eec2a9a0bf7351e17f32a20ca8b75ae00d26d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f3e80c4fa9cbdcdf5b4b34d52b51c2615988fbc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8fd35c9ffadca32f7583c941c9002e1583679baa-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

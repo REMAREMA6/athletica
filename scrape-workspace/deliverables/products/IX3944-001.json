@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3944-001_chanclas-color-negro-nike-victori-one-barcelona_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3944-001_chanclas-color-negro-nike-victori-one-barcelona_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8acf857fb075d43464c526cc8d69b23740ae6301-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8acf857fb075d43464c526cc8d69b23740ae6301-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3944-001_sandalias-ducha-negras-nike-victori-one-barcelona_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3944-001_chancletas-nike-victori-one-barcelona-color-negro_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3944-001_chanclas-nike-victori-one-barcelona-negras_4_ssuperior-ambos-pies.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3944-001_sandalias-ducha-color-negro-nike-victori-one-barcelona_5_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61416c4bf9b0cbdae2856d2b5a77619c24a0d680-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b031af6007ecac1be7ecf318e3ca99774bc38343-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/735c8ae555b1a013bf938001859020e96cafe453-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e32e09f78b2209353d77faed005d6199dcd8906-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3944-001_chanclas-color-negro-nike-victori-one-barcelona_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3944-001_sandalias-ducha-negras-nike-victori-one-barcelona_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3944-001_chancletas-nike-victori-one-barcelona-color-negro_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3944-001_chanclas-nike-victori-one-barcelona-negras_4_ssuperior-ambos-pies.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/X/IX3944-001_sandalias-ducha-color-negro-nike-victori-one-barcelona_5_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8acf857fb075d43464c526cc8d69b23740ae6301-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61416c4bf9b0cbdae2856d2b5a77619c24a0d680-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b031af6007ecac1be7ecf318e3ca99774bc38343-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/735c8ae555b1a013bf938001859020e96cafe453-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e32e09f78b2209353d77faed005d6199dcd8906-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -9,9 +9,15 @@ from urllib.parse import urlparse, urljoin
 ROOT = os.environ.get("ROOT", ".")
 OUT = f"{ROOT}/scrape-workspace/captures/frontend"
 SITE = "https://www.futbolmania.com"
+SELECTED = [v for v in os.environ.get("VIEWPORT_LIST", "desktop,tablet,mobile").split(",")]
 WHICH = os.environ.get("PAGES", "home")
 VIEWPORTS = {"desktop": (1440, 900), "tablet": (820, 1180), "mobile": (390, 844)}
 BLOCKED = set()
+HEADED = os.environ.get("HEADED") == "1"          # a real, visible Chrome (Codespace desktop)
+WAIT_HUMAN = os.environ.get("WAIT_HUMAN") == "1"  # if the site shows its human check, wait for a person to tick it
+PROFILE = os.path.expanduser("~/capture-profile")
+STATUS_FILE = "/tmp/capture-status.txt"
+CHALLENGE = r"just a moment|un momento|access denied|attention required|captcha|verificaci"
 PAGES = [  # slug, url, kind
     ("home", "/es/", "home"), ("kids-home", "/es/kids", "home"),
     ("boots-category", "/es/botas-de-futbol", "listing"), ("boots-brand-nike", "/es/botas-futbol-Nike", "listing"),
@@ -258,13 +264,16 @@ async def interact(page, kind, vp, sdir):
 async def capture_page(ctxs, slug, url, kind, css_store, index):
     from playwright.async_api import Error as PWError
     entry = {"slug": slug, "url": url, "kind": kind, "viewports": {}}
-    for vp, (w, h) in VIEWPORTS.items():
+    for vp in [v for v in VIEWPORTS if v in SELECTED]:
+        w, h = VIEWPORTS[vp]
         if vp in BLOCKED:
             entry["viewports"][vp] = {"error": "skipped: this width was stopped by the site's human check earlier (not bypassed)"}
             continue
         d = f"{OUT}/{slug}/{vp}"
         os.makedirs(d, exist_ok=True)
         page = await ctxs[vp].new_page()
+        if HEADED:
+            await page.set_viewport_size({"width": w, "height": h})
         net = []
 
         async def on_resp(resp, net=net):
@@ -294,7 +303,25 @@ async def capture_page(ctxs, slug, url, kind, css_store, index):
             await settle(page)
             await page.screenshot(path=f"{d}/first-view.jpg", type="jpeg", quality=70)
             title = await page.title()
-            if info["status"] != 200 or re.search(r"just a moment|un momento|access denied|attention required|captcha|verificaci", title, re.I):
+            if (info["status"] != 200 or re.search(CHALLENGE, title, re.I)) and HEADED and WAIT_HUMAN:
+                print("WAITING_FOR_HUMAN_CHECK: a person must tick the box in the desktop window", flush=True)
+                open(STATUS_FILE, "w").write("WAITING_FOR_HUMAN_CHECK")
+                t0 = time.time()
+                while time.time() - t0 < 1800:
+                    await page.wait_for_timeout(5000)
+                    try:
+                        title = await page.title()
+                    except Exception:
+                        continue
+                    if not re.search(CHALLENGE, title, re.I):
+                        break
+                open(STATUS_FILE, "w").write("RUNNING")
+                if not re.search(CHALLENGE, title, re.I):
+                    info["status"] = 200
+                    info["human_check"] = "ticked by a person"
+                    await settle(page)
+                    await page.screenshot(path=f"{d}/first-view.jpg", type="jpeg", quality=70)
+            if info["status"] != 200 or re.search(CHALLENGE, title, re.I):
                 info["error"] = f"BLOCKED by the site's human check (not bypassed): status={info['status']} title={title[:40]!r}"
                 BLOCKED.add(vp)
                 entry["viewports"][vp] = info
@@ -343,6 +370,23 @@ async def capture_page(ctxs, slug, url, kind, css_store, index):
     return entry
 
 
+def load_existing():
+    """Keep what earlier runs saved (e.g. the mobile run), so a second run adds to it instead of replacing it."""
+    index, css_store = {}, {}
+    try:
+        for e in json.load(open(f"{OUT}/index.json")):
+            index[e["slug"]] = e
+    except Exception:
+        pass
+    css_dir = f"{OUT}/css"
+    if os.path.isdir(css_dir):
+        for fn in os.listdir(css_dir):
+            raw = open(f"{css_dir}/{fn}", encoding="utf-8").read()
+            m = re.match(r"/\* source: (.*?) \*/\n", raw)
+            css_store[fn] = {"url": m.group(1) if m else "", "body": raw[m.end():] if m else raw}
+    return index, css_store
+
+
 def finish(index, css_store):
     css_dir = f"{OUT}/css"
     os.makedirs(css_dir, exist_ok=True)
@@ -372,7 +416,10 @@ def finish(index, css_store):
     for e in index:
         cells = []
         for vp in VIEWPORTS:
-            i = e["viewports"].get(vp) or {}
+            i = e["viewports"].get(vp)
+            if not i:
+                cells.append("-")
+                continue
             cells.append(f"ERROR: {i['error'][:60]}" if i.get("error") else f"ok, {i.get('distinct_looks','?')} looks, {len(i.get('states',{}).get('applied',[]))} states")
         lines.append(f"| {e['slug']} | " + " | ".join(cells) + " |")
     lines += ["", "## Not captured (by design or by limit)", "",
@@ -391,11 +438,19 @@ async def main():
     pages = PAGES if WHICH == "all" else [p for p in PAGES if p[0] in WHICH.split(",")]
     if not pages:
         sys.exit("no pages selected: " + WHICH)
-    index, css_store = [], {}
+    old_index, css_store = load_existing()
+    index = list(old_index.values())
+    by_slug = {e["slug"]: e for e in index}
     async with async_playwright() as pw:
-        browser = await pw.chromium.launch(args=["--disable-blink-features=AutomationControlled"])
         ctxs = {}
-        for vp, (w, h) in VIEWPORTS.items():
+        if HEADED:
+            ctx = await pw.chromium.launch_persistent_context(
+                PROFILE, headless=False, viewport={"width": 1440, "height": 900}, locale="es-ES", timezone_id="Europe/Madrid")
+            browser = ctx
+            ctxs = {vp: ctx for vp in VIEWPORTS}
+        else:
+            browser = await pw.chromium.launch(args=["--disable-blink-features=AutomationControlled"])
+        for vp, (w, h) in ([] if HEADED else VIEWPORTS.items()):
             ctxs[vp] = await browser.new_context(
                 viewport={"width": w, "height": h}, locale="es-ES", timezone_id="Europe/Madrid", device_scale_factor=1,
                 is_mobile=(vp == "mobile"), has_touch=(vp != "desktop"),
@@ -406,7 +461,13 @@ async def main():
         while queue:
             slug, url, kind = queue.pop(0)
             print(f"== {slug} {url}", flush=True)
-            entry = await capture_page(ctxs, slug, url, kind, css_store, index)
+            fresh = []
+            entry = await capture_page(ctxs, slug, url, kind, css_store, fresh)
+            if slug in by_slug:
+                by_slug[slug]["viewports"].update(entry["viewports"])
+                nav_keep = entry
+            else:
+                index.append(entry); by_slug[slug] = entry
             nav = entry.pop("_nav_links", None)
             if nav and WHICH == "all" and not extra_done:
                 extra_done = True

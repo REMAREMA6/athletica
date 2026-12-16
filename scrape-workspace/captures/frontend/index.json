@@ -346,5 +346,46 @@
     "css_files": 64
    }
   }
+ },
+ {
+  "slug": "product-gloves",
+  "url": "/es/041844-07",
+  "kind": "product",
+  "viewports": {
+   "desktop": {
+    "error": "skipped: this width was stopped by the site's human check earlier (not bypassed)"
+   },
+   "tablet": {
+    "error": "skipped: this width was stopped by the site's human check earlier (not bypassed)"
+   },
+   "mobile": {
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [
+      "mobile-menu-open"
+     ],
+     "failed": [
+      {
+       "name": "gallery-thumb-click",
+       "error": "nothing visible for [class*=\"thumb\" i] img | [class*=\"gallery\" i] img | [class*=\"slick\" i] img"
+      },
+      {
+       "name": "size-option-click",
+       "error": "nothing visible for [class*=\"talla\" i] button | [class*=\"size\" i] button | [class*=\"talla\" i] label | [class*=\"size\" i] "
+      },
+      {
+       "name": "tab-click",
+       "error": "Locator.click: Timeout 5000ms exceeded."
+      }
+     ]
+    },
+    "elements": 9620,
+    "distinct_looks": 1351,
+    "doc_height": 10698,
+    "requests": 765,
+    "css_files": 64
+   }
+  }
  }
 ]

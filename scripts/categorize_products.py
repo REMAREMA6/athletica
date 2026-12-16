@@ -43,7 +43,10 @@ def ask(item):
     req = urllib.request.Request(URL, body, {"Authorization": f"Bearer {KEY}", "Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=180) as r:
         reply = json.load(r)
-    text = reply["choices"][0]["message"]["content"].strip()
+    content = reply["choices"][0]["message"].get("content")
+    if not isinstance(content, str) or not content.strip():
+        raise ValueError("empty reply")
+    text = content.strip()
     text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
     out = json.loads(text)
     if not isinstance(out, dict) or out.get("category") not in CATS:
@@ -62,7 +65,7 @@ def classify(item):
             print('    busy: HTTP', e.code, flush=True); busy += 1; time.sleep(min(300, 15 * 2 ** busy))
         except (urllib.error.URLError, TimeoutError, OSError) as e:
             print('    busy:', str(e)[:80], flush=True); busy += 1; time.sleep(min(300, 15 * 2 ** busy))
-        except (ValueError, KeyError, IndexError, TypeError) as e:
+        except (ValueError, KeyError, IndexError, TypeError, AttributeError) as e:
             bad += 1; print('    bad reply:', str(e)[:100], flush=True)
     return None
 

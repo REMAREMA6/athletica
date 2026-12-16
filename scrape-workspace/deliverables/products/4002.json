@@ -4,8 +4,8 @@
   "name": "Zastor Play Futsal Coaching Board 34 x 23 cm",
   "model": "",
   "brand": "Zastor",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Yellow",
@@ -63,7 +63,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/4002"
   },
   "classification": {
-    "category": "indoor-shoes",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'sala'",
     "root_model": "Pizarra",

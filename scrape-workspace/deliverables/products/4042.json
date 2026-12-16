@@ -4,8 +4,8 @@
   "name": "Zastor Futsal Coach Folder 37 x 25 cm",
   "model": "",
   "brand": "Zastor",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -63,7 +63,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/4042"
   },
   "classification": {
-    "category": "indoor-shoes",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'sala'",
     "root_model": "Carpeta",

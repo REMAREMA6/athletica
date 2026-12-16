@@ -4,8 +4,8 @@
   "name": "Munich Gresca Futsal Shoes",
   "model": "",
   "brand": "Munich",
-  "category": "",
-  "category_slug": "",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/3000318"
   },
   "classification": {
-    "category": "accessories",
+    "category": "indoor-shoes",
     "confidence": "medium",
     "rule": "source fallback 'ofertas'",
     "root_model": "Gresca",

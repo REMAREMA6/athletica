@@ -4,8 +4,8 @@
   "name": "Rucanor Cylindrical Aluminium-Tipped Replacement Studs",
   "model": "",
   "brand": "Rucanor",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/2733101"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'taco'",
     "root_model": "Tacos",

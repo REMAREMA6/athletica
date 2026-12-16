@@ -4,8 +4,8 @@
   "name": "Rucanor 5-Ball Carrying Net",
   "model": "",
   "brand": "Rucanor",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/2737012"
   },
   "classification": {
-    "category": "balls",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'balon'",
     "root_model": "Red",

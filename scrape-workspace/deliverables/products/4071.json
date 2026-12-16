@@ -4,8 +4,8 @@
   "name": "Zastor Mister Football Coach Kit",
   "model": "",
   "brand": "Zastor",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -65,7 +65,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/4071"
   },
   "classification": {
-    "category": "kits",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'set'",
     "root_model": "Set",

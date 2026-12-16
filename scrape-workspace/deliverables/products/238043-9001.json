@@ -4,8 +4,8 @@
   "name": "Hummel Real Betis 2026–2027 Core 2.0 Short Sleeve Training Jersey",
   "model": "",
   "brand": "Hummel",
-  "category": "",
-  "category_slug": "",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/238043-9001"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Betis",

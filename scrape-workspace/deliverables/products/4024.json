@@ -4,8 +4,8 @@
   "name": "Zastor Team Magnetic Futsal Coaching Board, 30 x 45 cm",
   "model": "",
   "brand": "Zastor",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -63,7 +63,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/4024"
   },
   "classification": {
-    "category": "indoor-shoes",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'sala'",
     "root_model": "Pizarra",

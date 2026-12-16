@@ -11,6 +11,7 @@ OUT = f"{ROOT}/scrape-workspace/captures/frontend"
 SITE = "https://www.futbolmania.com"
 WHICH = os.environ.get("PAGES", "home")
 VIEWPORTS = {"desktop": (1440, 900), "tablet": (820, 1180), "mobile": (390, 844)}
+BLOCKED = set()
 PAGES = [  # slug, url, kind
     ("home", "/es/", "home"), ("kids-home", "/es/kids", "home"),
     ("boots-category", "/es/botas-de-futbol", "listing"), ("boots-brand-nike", "/es/botas-futbol-Nike", "listing"),
@@ -34,7 +35,7 @@ text-overflow white-space word-break vertical-align list-style-type object-fit a
 outline-color outline-width""".split()
 SKIP_TAGS = "script style link meta noscript head title br path g defs use circle rect line polyline polygon stop lineargradient clippath mask".split()
 
-JS_COMPUTED = """(props, skip) => {
+JS_COMPUTED = """([props, skip]) => {
   const seen = new Map();
   for (const el of document.querySelectorAll('body, body *')) {
     const tag = el.tagName.toLowerCase();
@@ -169,27 +170,34 @@ async def interact(page, kind, vp, sdir):
     rec = {"applied": [], "failed": []}
     os.makedirs(sdir, exist_ok=True)
     W = VIEWPORTS[vp][0]
+    if vp == "tablet":
+        return rec
     if vp == "mobile":
         async def burger():
             b = await first_visible(page, ['button[aria-label*="enú" i]', 'button[aria-label*="menu" i]', '[class*="burger" i]',
                                            '[class*="menu-toggle" i]', '[class*="hamburger" i]', 'button:has-text("Menú")', 'header button'])
             await b.click(timeout=5000)
         await act(page, rec, sdir, "mobile-menu-open", burger)
-        return rec
-    if vp == "tablet":
-        return rec
-    if kind == "home":
         try:
-            items = await page.evaluate(JS_NAV_ITEMS)
+            gz_write(f"{sdir}/dom-menu-open.html.gz", await page.content())
         except Exception:
-            items = []
-        if not items:
-            rec["failed"].append({"name": "nav-hover", "error": "could not find the top menu items"})
-        for i, it in enumerate(items):
-            async def hov(it=it):
-                await page.mouse.move(it["x"], it["y"])
-            await act(page, rec, sdir, f"nav-hover-{i:02d}", hov, clip={"x": 0, "y": 0, "width": W, "height": 760})
-        await page.mouse.move(5, 500)
+            pass
+        await page.keyboard.press("Escape")
+        await page.reload(wait_until="domcontentloaded")
+        await page.wait_for_timeout(2500)
+    if kind == "home":
+        if vp == "desktop":
+            try:
+                items = await page.evaluate(JS_NAV_ITEMS)
+            except Exception:
+                items = []
+            if not items:
+                rec["failed"].append({"name": "nav-hover", "error": "could not find the top menu items"})
+            for i, it in enumerate(items):
+                async def hov(it=it):
+                    await page.mouse.move(it["x"], it["y"])
+                await act(page, rec, sdir, f"nav-hover-{i:02d}", hov, clip={"x": 0, "y": 0, "width": W, "height": 760})
+            await page.mouse.move(5, 500)
 
         async def search():
             s = await first_visible(page, ['input[type="search"]', 'input[name*="q" i]', 'input[placeholder*="uscar" i]',
@@ -211,15 +219,17 @@ async def interact(page, kind, vp, sdir):
             await page.wait_for_timeout(600)
         await act(page, rec, sdir, "cart-hover", cart)
     if kind == "listing":
-        async def card_hover():
-            c = await first_visible(page, ['[class*="product" i] img', 'article img', 'li img'])
-            await c.scroll_into_view_if_needed(timeout=5000)
-            await c.hover(timeout=5000)
-        await act(page, rec, sdir, "card-hover", card_hover)
+        if vp == "desktop":
+            async def card_hover():
+                c = await first_visible(page, ['[class*="product" i] img', 'article img', 'li img'])
+                await c.scroll_into_view_if_needed(timeout=5000)
+                await c.hover(timeout=5000)
+            await act(page, rec, sdir, "card-hover", card_hover)
 
         async def filter_open():
             f = await first_visible(page, ['aside [class*="title" i]', '[class*="filter" i] h3', '[class*="filter" i] summary',
-                                           '[class*="filter" i] button', '[class*="filtro" i] h3', 'aside h3'])
+                                           '[class*="filter" i] button', '[class*="filtro" i] h3', 'aside h3',
+                                           'button:has-text("Filtr")', '[class*="filter" i]'])
             await f.click(timeout=5000)
         await act(page, rec, sdir, "filter-group-open", filter_open)
     if kind == "product":
@@ -246,6 +256,9 @@ async def capture_page(ctxs, slug, url, kind, css_store, index):
     from playwright.async_api import Error as PWError
     entry = {"slug": slug, "url": url, "kind": kind, "viewports": {}}
     for vp, (w, h) in VIEWPORTS.items():
+        if vp in BLOCKED:
+            entry["viewports"][vp] = {"error": "skipped: this width was stopped by the site's human check earlier (not bypassed)"}
+            continue
         d = f"{OUT}/{slug}/{vp}"
         os.makedirs(d, exist_ok=True)
         page = await ctxs[vp].new_page()
@@ -278,8 +291,9 @@ async def capture_page(ctxs, slug, url, kind, css_store, index):
             await settle(page)
             await page.screenshot(path=f"{d}/first-view.jpg", type="jpeg", quality=70)
             title = await page.title()
-            if info["status"] != 200 or re.search(r"just a moment|access denied|attention required|captcha", title, re.I):
-                info["error"] = f"blocked or not a normal page: status={info['status']} title={title[:60]!r}"
+            if info["status"] != 200 or re.search(r"just a moment|un momento|access denied|attention required|captcha|verificaci", title, re.I):
+                info["error"] = f"BLOCKED by the site's human check (not bypassed): status={info['status']} title={title[:40]!r}"
+                BLOCKED.add(vp)
                 entry["viewports"][vp] = info
                 await page.close()
                 continue

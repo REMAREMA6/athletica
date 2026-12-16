@@ -38,26 +38,26 @@
   "traction": "FG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Q/JQ0863_botas-de-futbol-color-blanco-adidas-copa-pure-4-league-ll-fg_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Q/JQ0863_botas-de-futbol-color-blanco-adidas-copa-pure-4-league-ll-fg_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5578bd2355814650d9c641b92316e2bddca2a37d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5578bd2355814650d9c641b92316e2bddca2a37d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Q/JQ0863_botas-de-futbol-con-tacos-blancas-adidas-copa-pure-4-league-ll-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Q/JQ0863_botas-futbol-adidas-copa-pure-4-league-ll-fg-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Q/JQ0863_botas-de-futbol-tacos-adidas-copa-pure-4-league-ll-fg-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Q/JQ0863_zapatillas-futbol-color-blanco-adidas-copa-pure-4-league-ll-fg_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Q/JQ0863_botas-de-futbol-blancas-adidas-copa-pure-4-league-ll-fg_6_detalle-lateral-y-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Q/JQ0863_botas-de-futbol-con-tacos-adidas-copa-pure-4-league-ll-fg-color-blanco_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Q/JQ0863_botas-futbol-adidas-copa-pure-4-league-ll-fg-blancas_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3db341bc40ecdea331d1bb85128af89672ad21eb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d2a14ffdaeef89da3f4b5dcba5ed5092d9a651a8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aca2e80b0c4f61228c2d54ff63e8b6434afb0c8f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/306b12518026d3096986c5195b1ff3a3519535dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0df281540692263f3185fca3d1a2d60acd345ed9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3a54d991817957336d9521a6b4b2a283e3ece2ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c9dc88b68082238ff1118f51d4ffb8d7d2c9e0a1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Q/JQ0863_botas-de-futbol-color-blanco-adidas-copa-pure-4-league-ll-fg_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Q/JQ0863_botas-de-futbol-con-tacos-blancas-adidas-copa-pure-4-league-ll-fg_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Q/JQ0863_botas-futbol-adidas-copa-pure-4-league-ll-fg-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Q/JQ0863_botas-de-futbol-tacos-adidas-copa-pure-4-league-ll-fg-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Q/JQ0863_zapatillas-futbol-color-blanco-adidas-copa-pure-4-league-ll-fg_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Q/JQ0863_botas-de-futbol-blancas-adidas-copa-pure-4-league-ll-fg_6_detalle-lateral-y-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Q/JQ0863_botas-de-futbol-con-tacos-adidas-copa-pure-4-league-ll-fg-color-blanco_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/Q/JQ0863_botas-futbol-adidas-copa-pure-4-league-ll-fg-blancas_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5578bd2355814650d9c641b92316e2bddca2a37d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3db341bc40ecdea331d1bb85128af89672ad21eb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d2a14ffdaeef89da3f4b5dcba5ed5092d9a651a8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aca2e80b0c4f61228c2d54ff63e8b6434afb0c8f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/306b12518026d3096986c5195b1ff3a3519535dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0df281540692263f3185fca3d1a2d60acd345ed9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3a54d991817957336d9521a6b4b2a283e3ece2ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c9dc88b68082238ff1118f51d4ffb8d7d2c9e0a1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

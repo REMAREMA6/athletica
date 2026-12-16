@@ -39,26 +39,26 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP6990_zapatillas-futbol-sala-color-blanco-adidas-super-sala-3-j_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP6990_zapatillas-futbol-sala-color-blanco-adidas-super-sala-3-j_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f4820119cb1f398b7a48eb4d2b0963180eb1b98c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f4820119cb1f398b7a48eb4d2b0963180eb1b98c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP6990_zapatillas-de-futbol-sala-blancas-adidas-super-sala-3-j_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP6990_botas-futbol-sala-adidas-super-sala-3-j-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP6990_bambas-futbol-sala-adidas-super-sala-3-j-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP6990_tenis-futbol-sala-color-blanco-adidas-super-sala-3-j_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP6990_zapatillas-futbol-sala-blancas-adidas-super-sala-3-j_6_detalle-lateral-y-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP6990_zapatillas-de-futbol-sala-adidas-super-sala-3-j-color-blanco_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP6990_botas-futbol-sala-adidas-super-sala-3-j-blancas_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4df3137461c60c9d912966b523b30e1a241eb5db-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/43df66ab8de13a0a3c275e9eff843d7461493093-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f44add7ad91b71e9166dd1e626ca64a8fa068da2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/31e7a55c32c90672cfd1ec7dea370cbc28a62453-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5cba5eb3e3494f30806684cbf469bd7b3a415ff9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c1455f41e3b65581bdd52a2f99a670efbe138eb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec039af9a9f66ec77530063cea7016a3fb3406b0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP6990_zapatillas-futbol-sala-color-blanco-adidas-super-sala-3-j_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP6990_zapatillas-de-futbol-sala-blancas-adidas-super-sala-3-j_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP6990_botas-futbol-sala-adidas-super-sala-3-j-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP6990_bambas-futbol-sala-adidas-super-sala-3-j-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP6990_tenis-futbol-sala-color-blanco-adidas-super-sala-3-j_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP6990_zapatillas-futbol-sala-blancas-adidas-super-sala-3-j_6_detalle-lateral-y-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP6990_zapatillas-de-futbol-sala-adidas-super-sala-3-j-color-blanco_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/P/JP6990_botas-futbol-sala-adidas-super-sala-3-j-blancas_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f4820119cb1f398b7a48eb4d2b0963180eb1b98c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4df3137461c60c9d912966b523b30e1a241eb5db-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/43df66ab8de13a0a3c275e9eff843d7461493093-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f44add7ad91b71e9166dd1e626ca64a8fa068da2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/31e7a55c32c90672cfd1ec7dea370cbc28a62453-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5cba5eb3e3494f30806684cbf469bd7b3a415ff9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c1455f41e3b65581bdd52a2f99a670efbe138eb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec039af9a9f66ec77530063cea7016a3fb3406b0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

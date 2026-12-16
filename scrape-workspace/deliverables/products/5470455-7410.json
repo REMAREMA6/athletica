@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470455-7410_guantes-de-portero-color-negro-reusch-attrakt-aqua-evolution_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470455-7410_guantes-de-portero-color-negro-reusch-attrakt-aqua-evolution_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/32ad154c5870edd096c00f900347185029891f60-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/32ad154c5870edd096c00f900347185029891f60-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470455-7410_guantes-portero-negros-reusch-attrakt-aqua-evolution_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470455-7410_guantes-de-arquero-reusch-attrakt-aqua-evolution-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470455-7410_guantes-de-futbol-reusch-attrakt-aqua-evolution-negros_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470455-7410_guantes-guardameta-color-negro-reusch-attrakt-aqua-evolution_5_completa-dorso-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4a1148f230b1278982953aea3e8599e931eb8b5a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3fb3a9ea95fb0afa3280a5cd3822ec4da04da85e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c592a0aebef72929fdc63043dca63558156e0702-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b293bfefcdb706f54017ef542fd8a7953e16ea1f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470455-7410_guantes-de-portero-color-negro-reusch-attrakt-aqua-evolution_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470455-7410_guantes-portero-negros-reusch-attrakt-aqua-evolution_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470455-7410_guantes-de-arquero-reusch-attrakt-aqua-evolution-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470455-7410_guantes-de-futbol-reusch-attrakt-aqua-evolution-negros_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470455-7410_guantes-guardameta-color-negro-reusch-attrakt-aqua-evolution_5_completa-dorso-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32ad154c5870edd096c00f900347185029891f60-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4a1148f230b1278982953aea3e8599e931eb8b5a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3fb3a9ea95fb0afa3280a5cd3822ec4da04da85e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c592a0aebef72929fdc63043dca63558156e0702-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b293bfefcdb706f54017ef542fd8a7953e16ea1f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -38,20 +38,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/1/5113700-7700_camiseta-manga-larga-color-negro-reusch-compression-padded_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/1/5113700-7700_camiseta-manga-larga-color-negro-reusch-compression-padded_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c64b61c83b6fc656b9fea7a6b67cb82f0fd63406-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c64b61c83b6fc656b9fea7a6b67cb82f0fd63406-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/1/5113700-7700_camiseta-manga-larga-negra-reusch-compression-padded_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/1/5113700-7700_camiseta-manga-larga-reusch-compression-padded-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/1/5113700-7700_camiseta-manga-larga-reusch-compression-padded-negra_4_detalle-acabado-manga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/1/5113700-7700_camiseta-manga-larga-color-negro-reusch-compression-padded_5_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/492f20c5968e90d6a81ca923beca82fceb96aabc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aba5fc435cd6225028d39d321cf4ae227b3a52ad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/896ec5de6a4979fbfc702d0dae8e5f8b9b30d144-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6009148dee928ab97b716cab3c0dff8758f6a09-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/1/5113700-7700_camiseta-manga-larga-color-negro-reusch-compression-padded_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/1/5113700-7700_camiseta-manga-larga-negra-reusch-compression-padded_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/1/5113700-7700_camiseta-manga-larga-reusch-compression-padded-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/1/5113700-7700_camiseta-manga-larga-reusch-compression-padded-negra_4_detalle-acabado-manga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/1/5113700-7700_camiseta-manga-larga-color-negro-reusch-compression-padded_5_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c64b61c83b6fc656b9fea7a6b67cb82f0fd63406-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/492f20c5968e90d6a81ca923beca82fceb96aabc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aba5fc435cd6225028d39d321cf4ae227b3a52ad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/896ec5de6a4979fbfc702d0dae8e5f8b9b30d144-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6009148dee928ab97b716cab3c0dff8758f6a09-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570998-7784_guantes-de-portero-color-negro-y-naranja-reusch-attrakt-fusion-carbon-3d_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570998-7784_guantes-de-portero-color-negro-y-naranja-reusch-attrakt-fusion-carbon-3d_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b3e9f6618b136ca9ac84976732c6d2f92bd6ab8a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b3e9f6618b136ca9ac84976732c6d2f92bd6ab8a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570998-7784_guantes-portero-negros--naranjas-reusch-attrakt-fusion-carbon-3d_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570998-7784_guantes-de-arquero-reusch-attrakt-fusion-carbon-3d-color-negro-y-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570998-7784_guantes-de-futbol-reusch-attrakt-fusion-carbon-3d-negros--naranjas_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/342136ca137cb553a194f6ba5a0f1a6e2f011424-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81fc9ebeeba0ac73b1e90fd48ed29b7d97dfa360-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b065024ae23afea349ab908c076198f3c7c6abae-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570998-7784_guantes-de-portero-color-negro-y-naranja-reusch-attrakt-fusion-carbon-3d_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570998-7784_guantes-portero-negros--naranjas-reusch-attrakt-fusion-carbon-3d_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570998-7784_guantes-de-arquero-reusch-attrakt-fusion-carbon-3d-color-negro-y-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570998-7784_guantes-de-futbol-reusch-attrakt-fusion-carbon-3d-negros--naranjas_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b3e9f6618b136ca9ac84976732c6d2f92bd6ab8a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/342136ca137cb553a194f6ba5a0f1a6e2f011424-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81fc9ebeeba0ac73b1e90fd48ed29b7d97dfa360-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b065024ae23afea349ab908c076198f3c7c6abae-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

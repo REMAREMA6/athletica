@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5572215-2025_guantes-de-portero-color-amarillo-reusch-attrakt-silver-junior_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5572215-2025_guantes-de-portero-color-amarillo-reusch-attrakt-silver-junior_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/45f8f410d06cc00b5354e56187847924ab2310a8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/45f8f410d06cc00b5354e56187847924ab2310a8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5572215-2025_guantes-portero-amarillos-reusch-attrakt-silver-junior_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5572215-2025_guantes-de-arquero-reusch-attrakt-silver-junior-color-amarillo_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5572215-2025_guantes-de-futbol-reusch-attrakt-silver-junior-amarillos_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5572215-2025_guantes-guardameta-color-amarillo-reusch-attrakt-silver-junior_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/21e1a6c374173b44784d87b7c84e0a6c017c53f0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f786b37448a2fe975d6ae44eff630d4840612a9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c1f555c12a18cf204af33c7f9a042ffedbcc9d69-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66e9348a149c860d527cf2dda4c4f8ab788acdf4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5572215-2025_guantes-de-portero-color-amarillo-reusch-attrakt-silver-junior_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5572215-2025_guantes-portero-amarillos-reusch-attrakt-silver-junior_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5572215-2025_guantes-de-arquero-reusch-attrakt-silver-junior-color-amarillo_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5572215-2025_guantes-de-futbol-reusch-attrakt-silver-junior-amarillos_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5572215-2025_guantes-guardameta-color-amarillo-reusch-attrakt-silver-junior_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/45f8f410d06cc00b5354e56187847924ab2310a8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/21e1a6c374173b44784d87b7c84e0a6c017c53f0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f786b37448a2fe975d6ae44eff630d4840612a9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c1f555c12a18cf204af33c7f9a042ffedbcc9d69-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66e9348a149c860d527cf2dda4c4f8ab788acdf4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

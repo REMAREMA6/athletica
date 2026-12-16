@@ -34,22 +34,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55211-006_zapatillas-futbol-sala-color-blanco-kelme-precision_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55211-006_zapatillas-futbol-sala-color-blanco-kelme-precision_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b00a68de5ad635ff190d3c81c2d319e141adb75a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b00a68de5ad635ff190d3c81c2d319e141adb75a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55211-006_zapatillas-de-futbol-sala-blancas-kelme-precision_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55211-006_botas-futbol-sala-kelme-precision-color-blanco_3_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55211-006_bambas-futbol-sala-kelme-precision-blancas_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55211-006_tenis-futbol-sala-color-blanco-kelme-precision_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55211-006_zapatillas-futbol-sala-blancas-kelme-precision_6_detalle-suela.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/05b4b686660e42623fe5557e1e5842c162f772c5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63882d5e196d917fe2cec73982604af8644a836e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/de717d7c7243ec414cd10404d4eb750e14c551eb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/23ed6e8aabfb85ae6542b62cc0c6d423657188a1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b3e5d8cdf24a073dfd7e83bc6778b33c5544b394-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55211-006_zapatillas-futbol-sala-color-blanco-kelme-precision_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55211-006_zapatillas-de-futbol-sala-blancas-kelme-precision_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55211-006_botas-futbol-sala-kelme-precision-color-blanco_3_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55211-006_bambas-futbol-sala-kelme-precision-blancas_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55211-006_tenis-futbol-sala-color-blanco-kelme-precision_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55211-006_zapatillas-futbol-sala-blancas-kelme-precision_6_detalle-suela.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b00a68de5ad635ff190d3c81c2d319e141adb75a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/05b4b686660e42623fe5557e1e5842c162f772c5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63882d5e196d917fe2cec73982604af8644a836e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/de717d7c7243ec414cd10404d4eb750e14c551eb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/23ed6e8aabfb85ae6542b62cc0c6d423657188a1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b3e5d8cdf24a073dfd7e83bc6778b33c5544b394-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

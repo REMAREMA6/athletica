@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5560200-1100_guantes-de-portero-color-blanco-reusch-attrakt-fastgrip-silver_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5560200-1100_guantes-de-portero-color-blanco-reusch-attrakt-fastgrip-silver_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e96b2286f43ad6fdf32757142be8a8e1ff17dbdf-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e96b2286f43ad6fdf32757142be8a8e1ff17dbdf-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5560200-1100_guantes-portero-blancos-reusch-attrakt-fastgrip-silver_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5560200-1100_guantes-de-arquero-reusch-attrakt-fastgrip-silver-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5560200-1100_guantes-de-futbol-reusch-attrakt-fastgrip-silver-blancos_4_detalle-cierre-en-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5560200-1100_guantes-guardameta-color-blanco-reusch-attrakt-fastgrip-silver_5_completa-dorso-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b3a34b86f2fe51cf910304b93327438cbb3b14cd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9c79f8fa4e9d7bc0ea2731e0d69f57f0ed0cb9c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e23190a5a3d4f8b62bca8d9e93290e25078e6748-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7cb84c816c781143c409d04f97ddf26042968064-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5560200-1100_guantes-de-portero-color-blanco-reusch-attrakt-fastgrip-silver_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5560200-1100_guantes-portero-blancos-reusch-attrakt-fastgrip-silver_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5560200-1100_guantes-de-arquero-reusch-attrakt-fastgrip-silver-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5560200-1100_guantes-de-futbol-reusch-attrakt-fastgrip-silver-blancos_4_detalle-cierre-en-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5560200-1100_guantes-guardameta-color-blanco-reusch-attrakt-fastgrip-silver_5_completa-dorso-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e96b2286f43ad6fdf32757142be8a8e1ff17dbdf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b3a34b86f2fe51cf910304b93327438cbb3b14cd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9c79f8fa4e9d7bc0ea2731e0d69f57f0ed0cb9c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e23190a5a3d4f8b62bca8d9e93290e25078e6748-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7cb84c816c781143c409d04f97ddf26042968064-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

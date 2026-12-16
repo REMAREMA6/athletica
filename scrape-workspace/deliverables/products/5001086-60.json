@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001086-60_balon-futbol-sala-color-blanco-munich-precision-indoor-talla-60-cm_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001086-60_balon-futbol-sala-color-blanco-munich-precision-indoor-talla-60-cm_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7b808f56a12d60d29de3e9afcfb54cb3489771b9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7b808f56a12d60d29de3e9afcfb54cb3489771b9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001086-60_pelota-futbol-sala-blanco-munich-precision-indoor-talla-60-cm_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001086-60_balon-futsal-munich-precision-indoor-talla-60-cm-color-blanco_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a165fd20cbb078f889457068152f344775fc2d12-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af6f0331d4bd2af7fe26acce35f912c8d25ad175-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001086-60_balon-futbol-sala-color-blanco-munich-precision-indoor-talla-60-cm_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001086-60_pelota-futbol-sala-blanco-munich-precision-indoor-talla-60-cm_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001086-60_balon-futsal-munich-precision-indoor-talla-60-cm-color-blanco_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b808f56a12d60d29de3e9afcfb54cb3489771b9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a165fd20cbb078f889457068152f344775fc2d12-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af6f0331d4bd2af7fe26acce35f912c8d25ad175-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

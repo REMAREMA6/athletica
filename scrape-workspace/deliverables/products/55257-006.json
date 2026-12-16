@@ -34,22 +34,22 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55257-006_zapatillas-futbol-sala-color-blanco-kelme-indoor-copa_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55257-006_zapatillas-futbol-sala-color-blanco-kelme-indoor-copa_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ffcc7b9588e8472eab866d7f063d2487fb7a01a5-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ffcc7b9588e8472eab866d7f063d2487fb7a01a5-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55257-006_zapatillas-de-futbol-sala-blancas-kelme-indoor-copa_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55257-006_botas-futbol-sala-kelme-indoor-copa-color-blanco_3_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55257-006_bambas-futbol-sala-kelme-indoor-copa-blancas_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55257-006_tenis-futbol-sala-color-blanco-kelme-indoor-copa_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55257-006_zapatillas-futbol-sala-blancas-kelme-indoor-copa_6_detalle-suela.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2d3530c92665e5021d8885fab9034164a70b13ca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c32e9d290ef66597ec476e49dab105c99b5c28d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3221a156d7670630965dfe28dc03b6e7d8fc4a32-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/08d82e1c8bdd238d951e05bb28f377f3dabf5b9c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f00585f3aff6b9722c62f273abeee051a264641f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55257-006_zapatillas-futbol-sala-color-blanco-kelme-indoor-copa_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55257-006_zapatillas-de-futbol-sala-blancas-kelme-indoor-copa_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55257-006_botas-futbol-sala-kelme-indoor-copa-color-blanco_3_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55257-006_bambas-futbol-sala-kelme-indoor-copa-blancas_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55257-006_tenis-futbol-sala-color-blanco-kelme-indoor-copa_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55257-006_zapatillas-futbol-sala-blancas-kelme-indoor-copa_6_detalle-suela.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ffcc7b9588e8472eab866d7f063d2487fb7a01a5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2d3530c92665e5021d8885fab9034164a70b13ca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c32e9d290ef66597ec476e49dab105c99b5c28d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3221a156d7670630965dfe28dc03b6e7d8fc4a32-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/08d82e1c8bdd238d951e05bb28f377f3dabf5b9c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f00585f3aff6b9722c62f273abeee051a264641f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

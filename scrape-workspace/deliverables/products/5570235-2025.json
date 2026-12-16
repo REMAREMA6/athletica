@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570235-2025_guantes-de-portero-color-amarillo-reusch-attrakt-freegel-silver_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570235-2025_guantes-de-portero-color-amarillo-reusch-attrakt-freegel-silver_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9544a5ad1ba541b7faa472346248bb038a904538-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9544a5ad1ba541b7faa472346248bb038a904538-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570235-2025_guantes-portero-amarillos-reusch-attrakt-freegel-silver_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570235-2025_guantes-de-arquero-reusch-attrakt-freegel-silver-color-amarillo_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570235-2025_guantes-de-futbol-reusch-attrakt-freegel-silver-amarillos_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570235-2025_guantes-guardameta-color-amarillo-reusch-attrakt-freegel-silver_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1678f903ccd92efc6a52b3a751706aca2ba7b500-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f82caf96dd4a779be261930fcdb91ca0e04e23de-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/46243ff9b3bd3b8e2a03d5daa2f2e20eabb6c1fb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aad5585a573813d36b0efcfa57dda83744cfd5cc-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570235-2025_guantes-de-portero-color-amarillo-reusch-attrakt-freegel-silver_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570235-2025_guantes-portero-amarillos-reusch-attrakt-freegel-silver_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570235-2025_guantes-de-arquero-reusch-attrakt-freegel-silver-color-amarillo_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570235-2025_guantes-de-futbol-reusch-attrakt-freegel-silver-amarillos_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570235-2025_guantes-guardameta-color-amarillo-reusch-attrakt-freegel-silver_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9544a5ad1ba541b7faa472346248bb038a904538-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1678f903ccd92efc6a52b3a751706aca2ba7b500-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f82caf96dd4a779be261930fcdb91ca0e04e23de-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/46243ff9b3bd3b8e2a03d5daa2f2e20eabb6c1fb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aad5585a573813d36b0efcfa57dda83744cfd5cc-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

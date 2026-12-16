@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470555-7737_guantes-de-portero-color-negro-reusch-attrakt-re-grip_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470555-7737_guantes-de-portero-color-negro-reusch-attrakt-re-grip_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/48bb3bedd2a32d884134b6f2d39ecd1d36223de9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/48bb3bedd2a32d884134b6f2d39ecd1d36223de9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470555-7737_guantes-de-arquero-reusch-attrakt-re-grip-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470555-7737_guantes-de-futbol-reusch-attrakt-re-grip-negros--azules_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470555-7737_guantes-guardameta-color-negro-reusch-attrakt-re-grip_5_completa-dorso-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470555-7737_guantes-portero-negros--azules-reusch-attrakt-re-grip_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6694337f3ac4cb451d70e429ecb4fbe3d094c08e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a2e41bafcfdfddb43e5f59414fdfd7671508a3cc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f166eae697b30d37ed64026d6c00dab64088643c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/758adde129fb930e2bb3b3f44d170200c5f42d44-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470555-7737_guantes-de-portero-color-negro-reusch-attrakt-re-grip_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470555-7737_guantes-de-arquero-reusch-attrakt-re-grip-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470555-7737_guantes-de-futbol-reusch-attrakt-re-grip-negros--azules_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470555-7737_guantes-guardameta-color-negro-reusch-attrakt-re-grip_5_completa-dorso-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470555-7737_guantes-portero-negros--azules-reusch-attrakt-re-grip_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48bb3bedd2a32d884134b6f2d39ecd1d36223de9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6694337f3ac4cb451d70e429ecb4fbe3d094c08e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a2e41bafcfdfddb43e5f59414fdfd7671508a3cc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f166eae697b30d37ed64026d6c00dab64088643c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/758adde129fb930e2bb3b3f44d170200c5f42d44-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570055-2025_guantes-de-portero-color-amarillo-reusch-attrakt-duo-evolution_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570055-2025_guantes-de-portero-color-amarillo-reusch-attrakt-duo-evolution_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/618d3991a0ade8580980f3873974d4629b9f4f84-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/618d3991a0ade8580980f3873974d4629b9f4f84-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570055-2025_guantes-portero-amarillos-reusch-attrakt-duo-evolution_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570055-2025_guantes-de-arquero-reusch-attrakt-duo-evolution-color-amarillo_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570055-2025_guantes-de-futbol-reusch-attrakt-duo-evolution-amarillos_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570055-2025_guantes-guardameta-color-amarillo-reusch-attrakt-duo-evolution_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5adeb20bc0caab90199c2d708a318bd09f50b6d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f81c08ea3f6bcc02cb65d62980eb1c4c2f13990e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d2373aa4d4a8e6e0f30c8cb865eabcdee213e37e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e8eeb3fa4cc84130fa8aae935c02cd6921a74b0d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570055-2025_guantes-de-portero-color-amarillo-reusch-attrakt-duo-evolution_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570055-2025_guantes-portero-amarillos-reusch-attrakt-duo-evolution_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570055-2025_guantes-de-arquero-reusch-attrakt-duo-evolution-color-amarillo_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570055-2025_guantes-de-futbol-reusch-attrakt-duo-evolution-amarillos_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570055-2025_guantes-guardameta-color-amarillo-reusch-attrakt-duo-evolution_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/618d3991a0ade8580980f3873974d4629b9f4f84-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5adeb20bc0caab90199c2d708a318bd09f50b6d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f81c08ea3f6bcc02cb65d62980eb1c4c2f13990e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d2373aa4d4a8e6e0f30c8cb865eabcdee213e37e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e8eeb3fa4cc84130fa8aae935c02cd6921a74b0d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

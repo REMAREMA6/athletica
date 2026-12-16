@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4111_brazalete-capitan-color-naranja-zastor-elastico_1_general.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4111_brazalete-capitan-color-naranja-zastor-elastico_1_general.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8fbd4f0c6be158281ebd9adccd586f6818be8e04-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8fbd4f0c6be158281ebd9adccd586f6818be8e04-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4111_cinta-capitan-naranja-fluor-zastor-elastico_2_detalle-colocacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4111_banda-capitan-zastor-elastico-color-naranja_3_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4111_banda-capitan-zastor-elastico-color-naranja_4_detalle-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4111_banda-capitan-zastor-elastico-color-naranja_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a76dfd122ecbf4887c2b628eb253c000535095c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/805de05a69aa6d899d387eba326a4e4418f3af30-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/abae0f4226369de6bdca00496e4cf68c78129cdf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/645401edbe44ca45206199573c8ccc136ab16c32-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4111_brazalete-capitan-color-naranja-zastor-elastico_1_general.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4111_cinta-capitan-naranja-fluor-zastor-elastico_2_detalle-colocacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4111_banda-capitan-zastor-elastico-color-naranja_3_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4111_banda-capitan-zastor-elastico-color-naranja_4_detalle-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4111_banda-capitan-zastor-elastico-color-naranja_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8fbd4f0c6be158281ebd9adccd586f6818be8e04-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a76dfd122ecbf4887c2b628eb253c000535095c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/805de05a69aa6d899d387eba326a4e4418f3af30-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/abae0f4226369de6bdca00496e4cf68c78129cdf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/645401edbe44ca45206199573c8ccc136ab16c32-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

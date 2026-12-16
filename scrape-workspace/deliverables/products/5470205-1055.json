@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470205-1055_guantes-de-portero-color-blanco-reusch-legacy-pro-am-silver_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470205-1055_guantes-de-portero-color-blanco-reusch-legacy-pro-am-silver_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/85c7116831d205b4a154d0f4ce0aa671e2fcfd12-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/85c7116831d205b4a154d0f4ce0aa671e2fcfd12-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470205-1055_guantes-portero-blancos-reusch-legacy-pro-am-silver_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470205-1055_guantes-de-arquero-reusch-legacy-pro-am-silver-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470205-1055_guantes-de-futbol-reusch-legacy-pro-am-silver-blancos_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470205-1055_guantes-guardameta-color-blanco-reusch-legacy-pro-am-silver_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/07385d905ecee8bd1cd97c3441d97c62776e92e1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6cfc282ae3e73db03807865ce1516d92b288d9e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1e426c0bb143af589b5eef83b3e14cf69855205f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af9ada2ae1aa75a19402f3e699ef35583b58048c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470205-1055_guantes-de-portero-color-blanco-reusch-legacy-pro-am-silver_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470205-1055_guantes-portero-blancos-reusch-legacy-pro-am-silver_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470205-1055_guantes-de-arquero-reusch-legacy-pro-am-silver-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470205-1055_guantes-de-futbol-reusch-legacy-pro-am-silver-blancos_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470205-1055_guantes-guardameta-color-blanco-reusch-legacy-pro-am-silver_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/85c7116831d205b4a154d0f4ce0aa671e2fcfd12-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/07385d905ecee8bd1cd97c3441d97c62776e92e1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6cfc282ae3e73db03807865ce1516d92b288d9e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1e426c0bb143af589b5eef83b3e14cf69855205f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af9ada2ae1aa75a19402f3e699ef35583b58048c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

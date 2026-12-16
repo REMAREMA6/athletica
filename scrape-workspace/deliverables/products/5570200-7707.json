@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570200-7707_guantes-de-portero-color-negro-reusch-fastgrip-silver_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570200-7707_guantes-de-portero-color-negro-reusch-fastgrip-silver_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8c8d9e36b9955ae4a11a3b4aa45179d06ce91704-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8c8d9e36b9955ae4a11a3b4aa45179d06ce91704-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570200-7707_guantes-de-arquero-reusch-fastgrip-silver-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570200-7707_guantes-de-futbol-reusch-fastgrip-silver-negros_4_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570200-7707_guantes-portero-negros-reusch-fastgrip-silver_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c2feefbd07deeb54b5e6af21023d117432c70a1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d8dfbd2ab47212b1e72542caeef2b603989cf29-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48328e79e9726a482c439ff192a58b4f820ecd68-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570200-7707_guantes-de-portero-color-negro-reusch-fastgrip-silver_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570200-7707_guantes-de-arquero-reusch-fastgrip-silver-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570200-7707_guantes-de-futbol-reusch-fastgrip-silver-negros_4_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570200-7707_guantes-portero-negros-reusch-fastgrip-silver_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c8d9e36b9955ae4a11a3b4aa45179d06ce91704-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c2feefbd07deeb54b5e6af21023d117432c70a1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d8dfbd2ab47212b1e72542caeef2b603989cf29-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48328e79e9726a482c439ff192a58b4f820ecd68-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

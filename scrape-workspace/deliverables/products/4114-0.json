@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-0_brazalete-capitan-color-blanco-zastor-ajustable_1_general.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-0_brazalete-capitan-color-blanco-zastor-ajustable_1_general.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4dccd4eecf650bbb499b5280fd8d61e273b83406-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4dccd4eecf650bbb499b5280fd8d61e273b83406-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-0_cinta-capitan-blanco-zastor-ajustable_2_detalle-colocacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-0_banda-capitan-zastor-ajustable-color-blanco_3_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-0_banda-capitan-zastor-ajustable-color-blanco_4_detalle-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-0_banda-capitan-zastor-ajustable-color-blanco_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f8f70b5c42c648387ba5296ade1970854315324-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c12aaf12a88f87b00b8eb89830caf8e7e823b6a4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/275a627bb85f56058ae0e1c101f6583d8e39f775-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d2212fb66ff8d026dcfff7ca916d13cd0172531-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-0_brazalete-capitan-color-blanco-zastor-ajustable_1_general.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-0_cinta-capitan-blanco-zastor-ajustable_2_detalle-colocacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-0_banda-capitan-zastor-ajustable-color-blanco_3_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-0_banda-capitan-zastor-ajustable-color-blanco_4_detalle-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-0_banda-capitan-zastor-ajustable-color-blanco_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4dccd4eecf650bbb499b5280fd8d61e273b83406-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f8f70b5c42c648387ba5296ade1970854315324-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c12aaf12a88f87b00b8eb89830caf8e7e823b6a4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/275a627bb85f56058ae0e1c101f6583d8e39f775-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d2212fb66ff8d026dcfff7ca916d13cd0172531-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

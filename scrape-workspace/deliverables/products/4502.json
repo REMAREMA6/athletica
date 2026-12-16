@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/5/4502_porta-tarjetas-arbitro-zastor-bit-negro_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/5/4502_porta-tarjetas-arbitro-zastor-bit-negro_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6e69d57c95fe671159e0e2e56a647c26172b6d8a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6e69d57c95fe671159e0e2e56a647c26172b6d8a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/5/4502_porta-tarjetas-arbitro-zastor-bit-negro_2_exterior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/5/4502_porta-tarjetas-arbitro-zastor-bit-negro_3_interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/5/4502_porta-tarjetas-arbitro-zastor-bit-negro_4_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5121d0a43bb79362a5aa584d76ca381a0e96f946-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/760805f98696a40cbe9a3377af57d6dae8f2717b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/937c632892057cc62ffcac3054370af26d64f4a8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/5/4502_porta-tarjetas-arbitro-zastor-bit-negro_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/5/4502_porta-tarjetas-arbitro-zastor-bit-negro_2_exterior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/5/4502_porta-tarjetas-arbitro-zastor-bit-negro_3_interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/5/4502_porta-tarjetas-arbitro-zastor-bit-negro_4_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e69d57c95fe671159e0e2e56a647c26172b6d8a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5121d0a43bb79362a5aa584d76ca381a0e96f946-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/760805f98696a40cbe9a3377af57d6dae8f2717b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/937c632892057cc62ffcac3054370af26d64f4a8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

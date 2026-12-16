@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570515-7075_guantes-de-portero-color-negro-y-rojo-reusch-attrakt-solid_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570515-7075_guantes-de-portero-color-negro-y-rojo-reusch-attrakt-solid_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7725a6d46ff3ba36fea0943bf38e5ee17a4285ba-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7725a6d46ff3ba36fea0943bf38e5ee17a4285ba-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570515-7075_guantes-portero-negros--rojos-reusch-attrakt-solid_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570515-7075_guantes-de-arquero-reusch-attrakt-solid-color-negro-y-rojo_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570515-7075_guantes-de-futbol-reusch-attrakt-solid-negros--rojos_4_detalle-cierre-en-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570515-7075_guantes-guardameta-color-negro-y-rojo-reusch-attrakt-solid_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570515-7075_guantes-de-portero-negros--rojos-reusch-attrakt-solid_6_detalle-costura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f63f46c247cfba63ef765dc595a04b8e28bab31b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/130ccd80bbe8fe4fe1f082f7f438a194b6ff80f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd8817695f43bbb33e42f6d7d7e32a89646e5a2a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7c5269a391a5482d3e08d93af1e862cbbff3bbf7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d12a66b518453b576beadb8214f94899bd8af03-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570515-7075_guantes-de-portero-color-negro-y-rojo-reusch-attrakt-solid_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570515-7075_guantes-portero-negros--rojos-reusch-attrakt-solid_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570515-7075_guantes-de-arquero-reusch-attrakt-solid-color-negro-y-rojo_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570515-7075_guantes-de-futbol-reusch-attrakt-solid-negros--rojos_4_detalle-cierre-en-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570515-7075_guantes-guardameta-color-negro-y-rojo-reusch-attrakt-solid_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570515-7075_guantes-de-portero-negros--rojos-reusch-attrakt-solid_6_detalle-costura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7725a6d46ff3ba36fea0943bf38e5ee17a4285ba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f63f46c247cfba63ef765dc595a04b8e28bab31b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/130ccd80bbe8fe4fe1f082f7f438a194b6ff80f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd8817695f43bbb33e42f6d7d7e32a89646e5a2a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7c5269a391a5482d3e08d93af1e862cbbff3bbf7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d12a66b518453b576beadb8214f94899bd8af03-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

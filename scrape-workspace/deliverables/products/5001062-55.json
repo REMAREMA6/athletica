@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001062-55_balon-futbol-sala-color-blanco-munich-hera-indoor-talla-55-cm_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001062-55_balon-futbol-sala-color-blanco-munich-hera-indoor-talla-55-cm_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a565821bcb44a4010b13c21bba6412c7d4df9f07-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a565821bcb44a4010b13c21bba6412c7d4df9f07-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001062-55_balon-futsal-munich-hera-indoor-talla-55-cm-color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001062-55_pelota-futbol-sala-blanco-munich-hera-indoor-talla-55-cm_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d8abef21b19ad9d72e0a35951c9d85ea30ac1a1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cff2f544e9187d223bd2515f9f5968096aeb8a16-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001062-55_balon-futbol-sala-color-blanco-munich-hera-indoor-talla-55-cm_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001062-55_balon-futsal-munich-hera-indoor-talla-55-cm-color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001062-55_pelota-futbol-sala-blanco-munich-hera-indoor-talla-55-cm_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a565821bcb44a4010b13c21bba6412c7d4df9f07-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d8abef21b19ad9d72e0a35951c9d85ea30ac1a1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cff2f544e9187d223bd2515f9f5968096aeb8a16-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001109-58_balon-futbol-sala-color-blanco-munich-fcf-norok-indoor-93-58-cm_1_completa-frontal_1.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001109-58_balon-futbol-sala-color-blanco-munich-fcf-norok-indoor-93-58-cm_1_completa-frontal_1.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/dc8d0f485be329ee11c4599facec4b0534724096-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/dc8d0f485be329ee11c4599facec4b0534724096-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001109-58_balon-futbol-sala-color-blanco-munich-fcf-norok-indoor-93-58-cm_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001109-58_balon-futsal-munich-fcf-norok-indoor-93-58-cm-color-blanco_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001109-58_pelota-futbol-sala-blanco-munich-fcf-norok-indoor-93-58-cm_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7c85281cc633a7ce38305a45df4619e44945f817-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6ec72564366c28424ac4772c6661e604ceab759e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc00d4fa9bba22b5b0d181805f732f3d05e646a4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001109-58_balon-futbol-sala-color-blanco-munich-fcf-norok-indoor-93-58-cm_1_completa-frontal_1.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001109-58_balon-futbol-sala-color-blanco-munich-fcf-norok-indoor-93-58-cm_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001109-58_balon-futsal-munich-fcf-norok-indoor-93-58-cm-color-blanco_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001109-58_pelota-futbol-sala-blanco-munich-fcf-norok-indoor-93-58-cm_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc8d0f485be329ee11c4599facec4b0534724096-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7c85281cc633a7ce38305a45df4619e44945f817-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6ec72564366c28424ac4772c6661e604ceab759e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc00d4fa9bba22b5b0d181805f732f3d05e646a4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

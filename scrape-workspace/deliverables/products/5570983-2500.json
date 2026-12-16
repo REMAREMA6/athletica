@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570983-2500_guantes-de-portero-color-naranja-y-azul-reusch-attrakt-fusion_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570983-2500_guantes-de-portero-color-naranja-y-azul-reusch-attrakt-fusion_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1545b52f6250aaec6dbc14def51d2de066872445-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1545b52f6250aaec6dbc14def51d2de066872445-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570983-2500_guantes-portero-naranja--azul-reusch-attrakt-fusion_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570983-2500_guantes-de-arquero-reusch-attrakt-fusion-color-naranja-y-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570983-2500_guantes-de-futbol-reusch-attrakt-fusion-naranja--azul_4_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48aa82e37a5ca86938b8976190f863b93ba74f2e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ef125bb3e36afa0ed4d01e0e42307fd5b5057b96-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/87e633e9e0ee3f0239acb4593f03472bdbc44c0f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570983-2500_guantes-de-portero-color-naranja-y-azul-reusch-attrakt-fusion_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570983-2500_guantes-portero-naranja--azul-reusch-attrakt-fusion_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570983-2500_guantes-de-arquero-reusch-attrakt-fusion-color-naranja-y-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570983-2500_guantes-de-futbol-reusch-attrakt-fusion-naranja--azul_4_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1545b52f6250aaec6dbc14def51d2de066872445-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48aa82e37a5ca86938b8976190f863b93ba74f2e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ef125bb3e36afa0ed4d01e0e42307fd5b5057b96-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/87e633e9e0ee3f0239acb4593f03472bdbc44c0f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,26 +34,26 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55872-048_zapatillas-futbol-sala-color-z-azul-claro-kelme-precision-lite_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55872-048_zapatillas-futbol-sala-color-z-azul-claro-kelme-precision-lite_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/743d9880692d64092fbe6fa09f3bd63b9637b75b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/743d9880692d64092fbe6fa09f3bd63b9637b75b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55872-048_zapatillas-de-futbol-sala-azul-celeste-kelme-precision-lite_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55872-048_botas-futbol-sala-kelme-precision-lite-color-z-azul-claro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55872-048_bambas-futbol-sala-kelme-precision-lite-azul-celeste_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55872-048_tenis-futbol-sala-color-z-azul-claro-kelme-precision-lite_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55872-048_zapatillas-futbol-sala-azul-celeste-kelme-precision-lite_6_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55872-048_zapatillas-de-futbol-sala-kelme-precision-lite-color-z-azul-claro_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55872-048_botas-futbol-sala-kelme-precision-lite-azul-celeste_8_detalle-talon.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cdd452449fe9188265036844cfd78674860aeeec-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f3c53d549581a740428780d81c89aaab0ba66673-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b35d6a0a106a1dea3bf54ae6a04608c703fb4771-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b2dfc0da647c124f3046cab8f8fd98f6287e7e17-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/64c541d6c6b438611f8a46fbab4ff0441ad392de-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9b7810393b9f2b53944812b36e4a64ad540b93ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d50696113f595d06f68a3dd5b32495de20760f2c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55872-048_zapatillas-futbol-sala-color-z-azul-claro-kelme-precision-lite_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55872-048_zapatillas-de-futbol-sala-azul-celeste-kelme-precision-lite_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55872-048_botas-futbol-sala-kelme-precision-lite-color-z-azul-claro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55872-048_bambas-futbol-sala-kelme-precision-lite-azul-celeste_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55872-048_tenis-futbol-sala-color-z-azul-claro-kelme-precision-lite_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55872-048_zapatillas-futbol-sala-azul-celeste-kelme-precision-lite_6_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55872-048_zapatillas-de-futbol-sala-kelme-precision-lite-color-z-azul-claro_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55872-048_botas-futbol-sala-kelme-precision-lite-azul-celeste_8_detalle-talon.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/743d9880692d64092fbe6fa09f3bd63b9637b75b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cdd452449fe9188265036844cfd78674860aeeec-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f3c53d549581a740428780d81c89aaab0ba66673-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b35d6a0a106a1dea3bf54ae6a04608c703fb4771-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b2dfc0da647c124f3046cab8f8fd98f6287e7e17-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/64c541d6c6b438611f8a46fbab4ff0441ad392de-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9b7810393b9f2b53944812b36e4a64ad540b93ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d50696113f595d06f68a3dd5b32495de20760f2c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

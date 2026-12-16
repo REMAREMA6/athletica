@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570955-2025_guantes-portero-futbol-con-proteccion-en-los-dedos-color-amarillo-reusch-attrakt-gold-x-nc_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570955-2025_guantes-portero-futbol-con-proteccion-en-los-dedos-color-amarillo-reusch-attrakt-gold-x-nc_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/033efc63ff581c642371e45fd340e1f33f8edeca-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/033efc63ff581c642371e45fd340e1f33f8edeca-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570955-2025_guantes-portero-amarillos-reusch-attrakt-gold-x-nc_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570955-2025_guantes-de-arquero-reusch-attrakt-gold-x-nc-color-amarillo_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570955-2025_guantes-de-futbol-reusch-attrakt-gold-x-nc-amarillos_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570955-2025_guantes-con-varilla-color-amarillo-reusch-attrakt-gold-x-nc_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e34bc9aa0fb8d62433f9938fe578ca42abae8efb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c444293ac1c3d18f1f491f7b5672d7888560e36a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/74475e368fd85d15dd5abe0d20a6a7ac6bfda3e9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3e5fc3014a3ec6a74e68ba1087b3928950b924de-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570955-2025_guantes-portero-futbol-con-proteccion-en-los-dedos-color-amarillo-reusch-attrakt-gold-x-nc_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570955-2025_guantes-portero-amarillos-reusch-attrakt-gold-x-nc_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570955-2025_guantes-de-arquero-reusch-attrakt-gold-x-nc-color-amarillo_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570955-2025_guantes-de-futbol-reusch-attrakt-gold-x-nc-amarillos_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570955-2025_guantes-con-varilla-color-amarillo-reusch-attrakt-gold-x-nc_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/033efc63ff581c642371e45fd340e1f33f8edeca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e34bc9aa0fb8d62433f9938fe578ca42abae8efb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c444293ac1c3d18f1f491f7b5672d7888560e36a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/74475e368fd85d15dd5abe0d20a6a7ac6bfda3e9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3e5fc3014a3ec6a74e68ba1087b3928950b924de-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

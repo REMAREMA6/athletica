@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4109-3_brazalete-capitan-color-azul-zastor-liso-senior_1_general.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4109-3_brazalete-capitan-color-azul-zastor-liso-senior_1_general.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f6c31e6b4038fda9f19b300cb5bf736a61e24b02-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f6c31e6b4038fda9f19b300cb5bf736a61e24b02-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4109-3_cinta-capitan-azul-zastor-liso-senior_2_aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4109-3_brazalete-de-capitan-zastor-liso-senior-azul_3_completo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1921f6db3ab6d3ac61925628f28ca2f54f3bdd70-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f706c4b311d6ad2d1cb66273c8c8892d6055b798-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4109-3_brazalete-capitan-color-azul-zastor-liso-senior_1_general.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4109-3_cinta-capitan-azul-zastor-liso-senior_2_aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4109-3_brazalete-de-capitan-zastor-liso-senior-azul_3_completo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f6c31e6b4038fda9f19b300cb5bf736a61e24b02-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1921f6db3ab6d3ac61925628f28ca2f54f3bdd70-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f706c4b311d6ad2d1cb66273c8c8892d6055b798-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

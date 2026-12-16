@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472235-2210_guantes-de-portero-color-naranja-reusch-attrakt-freegel-silver-junior_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472235-2210_guantes-de-portero-color-naranja-reusch-attrakt-freegel-silver-junior_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6e7ae9031dff0954910b182b124cb8b2f8ecc8cc-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6e7ae9031dff0954910b182b124cb8b2f8ecc8cc-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472235-2210_guantes-de-arquero-reusch-attrakt-freegel-silver-junior-color-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472235-2210_guantes-de-futbol-reusch-attrakt-freegel-silver-junior-naranja-fluor_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472235-2210_guantes-guardameta-color-naranja-reusch-attrakt-freegel-silver-junior_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472235-2210_guantes-portero-naranja-fluor-reusch-attrakt-freegel-silver-junior_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff53e813902001ea90ba62c6f733d79b19035f33-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09f7c36dce3cf18f154715ff0039034ca61432df-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09652eebfd50f65b55ec8a1c6694494cf5bfffef-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/465fdde7621e1d5ce92d5557913786dbd4dabb51-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472235-2210_guantes-de-portero-color-naranja-reusch-attrakt-freegel-silver-junior_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472235-2210_guantes-de-arquero-reusch-attrakt-freegel-silver-junior-color-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472235-2210_guantes-de-futbol-reusch-attrakt-freegel-silver-junior-naranja-fluor_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472235-2210_guantes-guardameta-color-naranja-reusch-attrakt-freegel-silver-junior_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472235-2210_guantes-portero-naranja-fluor-reusch-attrakt-freegel-silver-junior_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e7ae9031dff0954910b182b124cb8b2f8ecc8cc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff53e813902001ea90ba62c6f733d79b19035f33-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09f7c36dce3cf18f154715ff0039034ca61432df-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09652eebfd50f65b55ec8a1c6694494cf5bfffef-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/465fdde7621e1d5ce92d5557913786dbd4dabb51-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-1_brazalete-capitan-color-amarillo-zastor-ajustable_1_general.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-1_brazalete-capitan-color-amarillo-zastor-ajustable_1_general.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/45655f57edd4e6495df90601b15aeca76ebc99d2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/45655f57edd4e6495df90601b15aeca76ebc99d2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-1_cinta-capitan-amarillo-zastor-ajustable_2_detalle-colocacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-1_banda-capitan-zastor-ajustable-color-amarillo_3_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-1_banda-capitan-zastor-ajustable-color-amarillo_4_detalle-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-1_banda-capitan-zastor-ajustable-color-amarillo_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1dfff4950a379a76759ec7a34c29d38f394f545e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b21164f44a22beaad1d50000eb13a1b4037be925-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6862cb37309163f92b3f80b2fb0f461a0d4ffb5e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/529bf2ca4ee9c75a7eed2e1ec1fa3462dc2526b6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-1_brazalete-capitan-color-amarillo-zastor-ajustable_1_general.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-1_cinta-capitan-amarillo-zastor-ajustable_2_detalle-colocacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-1_banda-capitan-zastor-ajustable-color-amarillo_3_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-1_banda-capitan-zastor-ajustable-color-amarillo_4_detalle-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-1_banda-capitan-zastor-ajustable-color-amarillo_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/45655f57edd4e6495df90601b15aeca76ebc99d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1dfff4950a379a76759ec7a34c29d38f394f545e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b21164f44a22beaad1d50000eb13a1b4037be925-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6862cb37309163f92b3f80b2fb0f461a0d4ffb5e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/529bf2ca4ee9c75a7eed2e1ec1fa3462dc2526b6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

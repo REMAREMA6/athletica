@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472130-7752_guantes-portero-futbol-con-proteccion-en-los-dedos-color-negro-reusch-attrakt-freegel-gold-finger-support-junior_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472130-7752_guantes-portero-futbol-con-proteccion-en-los-dedos-color-negro-reusch-attrakt-freegel-gold-finger-support-junior_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f5ca679bc5fdc017807753067128767618578012-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f5ca679bc5fdc017807753067128767618578012-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472130-7752_guantes-portero-con-proteccion-negros-reusch-attrakt-freegel-gold-finger-support-junior_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472130-7752_guantes-con-ferulas-reusch-attrakt-freegel-gold-finger-support-junior-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472130-7752_guantes-de-arquero-con-ferula-reusch-attrakt-freegel-gold-finger-support-junior-negros_4_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/36bae702cb88bad82afbf7de167ffdbc8a70abbe-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/203a92a45063ebc539eef19bb9e22cc34b9799da-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/93ec82cac8a71e06142947a3ba9365cf535db7a8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472130-7752_guantes-portero-futbol-con-proteccion-en-los-dedos-color-negro-reusch-attrakt-freegel-gold-finger-support-junior_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472130-7752_guantes-portero-con-proteccion-negros-reusch-attrakt-freegel-gold-finger-support-junior_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472130-7752_guantes-con-ferulas-reusch-attrakt-freegel-gold-finger-support-junior-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472130-7752_guantes-de-arquero-con-ferula-reusch-attrakt-freegel-gold-finger-support-junior-negros_4_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f5ca679bc5fdc017807753067128767618578012-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/36bae702cb88bad82afbf7de167ffdbc8a70abbe-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/203a92a45063ebc539eef19bb9e22cc34b9799da-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/93ec82cac8a71e06142947a3ba9365cf535db7a8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

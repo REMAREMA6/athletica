@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470514-2210_guantes-de-portero-color-naranja-reusch-attrakt-starter-solid_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470514-2210_guantes-de-portero-color-naranja-reusch-attrakt-starter-solid_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d1e1255123d50a5d1018ab3a37c52a742b049c8f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d1e1255123d50a5d1018ab3a37c52a742b049c8f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470514-2210_guantes-portero-naranjas-reusch-attrakt-starter-solid_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470514-2210_guantes-de-arquero-reusch-attrakt-starter-solid-color-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470514-2210_guantes-de-futbol-reusch-attrakt-starter-solid-naranjas_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470514-2210_guantes-guardameta-color-naranja-reusch-attrakt-starter-solid_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f9d6b153896a9221f1b7fd4d655847d1e5dae51-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0518c59365d41bcd33eed204b017e4a0ef96c67-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81586d5d6ad001f8bbf92870c4ef2e4857033736-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1dd31b16ca25997680f47cbf38e82de00853a239-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470514-2210_guantes-de-portero-color-naranja-reusch-attrakt-starter-solid_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470514-2210_guantes-portero-naranjas-reusch-attrakt-starter-solid_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470514-2210_guantes-de-arquero-reusch-attrakt-starter-solid-color-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470514-2210_guantes-de-futbol-reusch-attrakt-starter-solid-naranjas_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470514-2210_guantes-guardameta-color-naranja-reusch-attrakt-starter-solid_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1e1255123d50a5d1018ab3a37c52a742b049c8f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f9d6b153896a9221f1b7fd4d655847d1e5dae51-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0518c59365d41bcd33eed204b017e4a0ef96c67-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81586d5d6ad001f8bbf92870c4ef2e4857033736-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1dd31b16ca25997680f47cbf38e82de00853a239-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

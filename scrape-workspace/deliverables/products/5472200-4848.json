@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472200-4848_guantes-de-portero-color-azul-y-blanco-reusch-pure-contact-silver-junior_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472200-4848_guantes-de-portero-color-azul-y-blanco-reusch-pure-contact-silver-junior_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/400d724d1ca8f8584f7ff2c1c7719481102b0f3c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/400d724d1ca8f8584f7ff2c1c7719481102b0f3c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472200-4848_guantes-de-arquero-reusch-pure-contact-silver-junior-color-azul-y-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472200-4848_guantes-de-futbol-reusch-pure-contact-silver-junior-azul-marino--blanco_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472200-4848_guantes-guardameta-color-azul-y-blanco-reusch-pure-contact-silver-junior_5_completa-dorso-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472200-4848_guantes-portero-azul-marino--blanco-reusch-pure-contact-silver-junior_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8803153b263ee84277a97330eb0304387809b71-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3349e055747c4809b02fe3bb21b9195cb765682-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/96998c4c1bd8577e43a7419009b88c8ce3fc2fa7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/51b3829ae54d83f276799cb7ff0d9f7d5ff95acf-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472200-4848_guantes-de-portero-color-azul-y-blanco-reusch-pure-contact-silver-junior_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472200-4848_guantes-de-arquero-reusch-pure-contact-silver-junior-color-azul-y-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472200-4848_guantes-de-futbol-reusch-pure-contact-silver-junior-azul-marino--blanco_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472200-4848_guantes-guardameta-color-azul-y-blanco-reusch-pure-contact-silver-junior_5_completa-dorso-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472200-4848_guantes-portero-azul-marino--blanco-reusch-pure-contact-silver-junior_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/400d724d1ca8f8584f7ff2c1c7719481102b0f3c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8803153b263ee84277a97330eb0304387809b71-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3349e055747c4809b02fe3bb21b9195cb765682-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/96998c4c1bd8577e43a7419009b88c8ce3fc2fa7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/51b3829ae54d83f276799cb7ff0d9f7d5ff95acf-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

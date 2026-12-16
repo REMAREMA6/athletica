@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470900-4848_guantes-de-portero-color-azul-y-blanco-reusch-pure-contact-fusion_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470900-4848_guantes-de-portero-color-azul-y-blanco-reusch-pure-contact-fusion_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0c15fcc894131fe12f658b8a89e0f7cbc7e0f253-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0c15fcc894131fe12f658b8a89e0f7cbc7e0f253-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470900-4848_guantes-de-arquero-reusch-pure-contact-fusion-color-azul-y-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470900-4848_guantes-de-futbol-reusch-pure-contact-fusion-azul-marino--blanco_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470900-4848_guantes-guardameta-color-azul-y-blanco-reusch-pure-contact-fusion_5_completa-dorso-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470900-4848_guantes-portero-azul-marino--blanco-reusch-pure-contact-fusion_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7dccc5f90f663c22bff4de26f76ae16dae7c84db-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f12fa0597880b59bcc3c77154f5c776c291822cb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/afb4912c40a10f5afbef4f6c23fea628d35a2a24-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d51de807eab62c23dddf6191c0fdecb175388993-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470900-4848_guantes-de-portero-color-azul-y-blanco-reusch-pure-contact-fusion_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470900-4848_guantes-de-arquero-reusch-pure-contact-fusion-color-azul-y-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470900-4848_guantes-de-futbol-reusch-pure-contact-fusion-azul-marino--blanco_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470900-4848_guantes-guardameta-color-azul-y-blanco-reusch-pure-contact-fusion_5_completa-dorso-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5470900-4848_guantes-portero-azul-marino--blanco-reusch-pure-contact-fusion_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c15fcc894131fe12f658b8a89e0f7cbc7e0f253-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7dccc5f90f663c22bff4de26f76ae16dae7c84db-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f12fa0597880b59bcc3c77154f5c776c291822cb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/afb4912c40a10f5afbef4f6c23fea628d35a2a24-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d51de807eab62c23dddf6191c0fdecb175388993-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

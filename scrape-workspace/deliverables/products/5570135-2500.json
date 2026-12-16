@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570135-2500_guantes-de-portero-color-naranja-y-azul-reusch-attrakt-freegel-gold-nc_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570135-2500_guantes-de-portero-color-naranja-y-azul-reusch-attrakt-freegel-gold-nc_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6bc2fbd60f2f598fbb93ff03e8b801012de78a47-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6bc2fbd60f2f598fbb93ff03e8b801012de78a47-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570135-2500_guantes-portero-naranja--azul-reusch-attrakt-freegel-gold-nc_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570135-2500_guantes-de-arquero-reusch-attrakt-freegel-gold-nc-color-naranja-y-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570135-2500_guantes-de-futbol-reusch-attrakt-freegel-gold-nc-naranja--azul_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d1e5fa33b86ee3b7adbdd4a346ee36d19c22565-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c2d8f98688afeafe1575f7fdbc93ff81ea3939b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0500553e27ae103918b36ef3188abc617a5e7c86-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570135-2500_guantes-de-portero-color-naranja-y-azul-reusch-attrakt-freegel-gold-nc_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570135-2500_guantes-portero-naranja--azul-reusch-attrakt-freegel-gold-nc_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570135-2500_guantes-de-arquero-reusch-attrakt-freegel-gold-nc-color-naranja-y-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570135-2500_guantes-de-futbol-reusch-attrakt-freegel-gold-nc-naranja--azul_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6bc2fbd60f2f598fbb93ff03e8b801012de78a47-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d1e5fa33b86ee3b7adbdd4a346ee36d19c22565-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c2d8f98688afeafe1575f7fdbc93ff81ea3939b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0500553e27ae103918b36ef3188abc617a5e7c86-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

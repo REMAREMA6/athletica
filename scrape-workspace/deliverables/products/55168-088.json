@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55168-088_botas-multitaco-color-negro-kelme-goleiro-elastic-tf-jr_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55168-088_botas-multitaco-color-negro-kelme-goleiro-elastic-tf-jr_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ace98b5b5c2b53e2250dfade59a91fa11bb1d825-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ace98b5b5c2b53e2250dfade59a91fa11bb1d825-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55168-088_multitaco-negras-kelme-goleiro-elastic-tf-jr_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55168-088_zapatillas-multitaco-kelme-goleiro-elastic-tf-jr-color-negro_3_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55168-088_botas-turf-kelme-goleiro-elastic-tf-jr-negras_4_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55168-088_botas-taco-turf-color-negro-kelme-goleiro-elastic-tf-jr_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aa00501a954073796caf02f183832d03da329619-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/297bbef3f1fc587843bf601dea0b425af0e06bc6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eab36a1263c70d1ca8e4f697d00dfb44f97b01e9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/41b9793eee9ceeb4a14d3de7205aa5ff48cd2dd8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55168-088_botas-multitaco-color-negro-kelme-goleiro-elastic-tf-jr_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55168-088_multitaco-negras-kelme-goleiro-elastic-tf-jr_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55168-088_zapatillas-multitaco-kelme-goleiro-elastic-tf-jr-color-negro_3_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55168-088_botas-turf-kelme-goleiro-elastic-tf-jr-negras_4_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55168-088_botas-taco-turf-color-negro-kelme-goleiro-elastic-tf-jr_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ace98b5b5c2b53e2250dfade59a91fa11bb1d825-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aa00501a954073796caf02f183832d03da329619-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/297bbef3f1fc587843bf601dea0b425af0e06bc6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eab36a1263c70d1ca8e4f697d00dfb44f97b01e9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/41b9793eee9ceeb4a14d3de7205aa5ff48cd2dd8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

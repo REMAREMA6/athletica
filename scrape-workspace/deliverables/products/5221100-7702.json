@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/2/5221100-7702_camiseta-manga-larga-color-negro-reusch-goalkeeping-padded-junior_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/2/5221100-7702_camiseta-manga-larga-color-negro-reusch-goalkeeping-padded-junior_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/93f9bf8f8eede7bb5e333913ab420a35f2abd432-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/93f9bf8f8eede7bb5e333913ab420a35f2abd432-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/2/5221100-7702_camiseta-manga-larga-negra-reusch-goalkeeping-padded-junior_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/2/5221100-7702_camiseta-manga-larga-reusch-goalkeeping-padded-junior-color-negro_3_detalle-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea0dd9ae003f0215682d92bbcea4ec8de3bab008-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ae8f542872d2beb648729b1eebdb9f05547876c0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/2/5221100-7702_camiseta-manga-larga-color-negro-reusch-goalkeeping-padded-junior_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/2/5221100-7702_camiseta-manga-larga-negra-reusch-goalkeeping-padded-junior_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/2/5221100-7702_camiseta-manga-larga-reusch-goalkeeping-padded-junior-color-negro_3_detalle-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/93f9bf8f8eede7bb5e333913ab420a35f2abd432-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea0dd9ae003f0215682d92bbcea4ec8de3bab008-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ae8f542872d2beb648729b1eebdb9f05547876c0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

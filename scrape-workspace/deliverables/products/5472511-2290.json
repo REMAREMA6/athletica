@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472511-2290_guantes-portero-futbol-con-proteccion-en-los-dedos-color-naranja-y-azul-reusch-attrakt-starter-solid-finger-support-junior_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472511-2290_guantes-portero-futbol-con-proteccion-en-los-dedos-color-naranja-y-azul-reusch-attrakt-starter-solid-finger-support-junior_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3f0625852ddaa3073196bdbd6c9c8deb5d5e4914-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3f0625852ddaa3073196bdbd6c9c8deb5d5e4914-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472511-2290_guantes-portero-con-proteccion-naranja--azul-reusch-attrakt-starter-solid-finger-support-junior_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472511-2290_guantes-con-ferulas-reusch-attrakt-starter-solid-finger-support-junior-color-naranja-y-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472511-2290_guantes-de-arquero-con-ferula-reusch-attrakt-starter-solid-finger-support-junior-naranja--azul_4_detalle-cierre-en-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472511-2290_guantes-con-varilla-color-naranja-y-azul-reusch-attrakt-starter-solid-finger-support-junior_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9271840860b5f139671825db5414793734d44b95-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/279e0b0273262c7a7e51729584706ac7b899e2cf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c3e8fade1c69d323f617da38d3b4004c89688d38-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8e4c908f5ff3289b55c92da46c2c1d6c4595d90f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472511-2290_guantes-portero-futbol-con-proteccion-en-los-dedos-color-naranja-y-azul-reusch-attrakt-starter-solid-finger-support-junior_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472511-2290_guantes-portero-con-proteccion-naranja--azul-reusch-attrakt-starter-solid-finger-support-junior_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472511-2290_guantes-con-ferulas-reusch-attrakt-starter-solid-finger-support-junior-color-naranja-y-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472511-2290_guantes-de-arquero-con-ferula-reusch-attrakt-starter-solid-finger-support-junior-naranja--azul_4_detalle-cierre-en-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472511-2290_guantes-con-varilla-color-naranja-y-azul-reusch-attrakt-starter-solid-finger-support-junior_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f0625852ddaa3073196bdbd6c9c8deb5d5e4914-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9271840860b5f139671825db5414793734d44b95-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/279e0b0273262c7a7e51729584706ac7b899e2cf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c3e8fade1c69d323f617da38d3b4004c89688d38-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8e4c908f5ff3289b55c92da46c2c1d6c4595d90f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

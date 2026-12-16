@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001081-58_imagen-del-Balon-de-futbol-sala-munich-prisma-ball-indoor-58-2019-blanco_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001081-58_imagen-del-Balon-de-futbol-sala-munich-prisma-ball-indoor-58-2019-blanco_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0b1a2584413f8c4ee2abf178fc91f80b30f48bb0-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0b1a2584413f8c4ee2abf178fc91f80b30f48bb0-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001081-58_balon-futbol-sala-color-blanco-munich-prisma-indoor-talla-58-cm_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001081-58_pelota-futbol-sala-blanco--amarillo-munich-prisma-indoor-talla-58-cm_2_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b1a2584413f8c4ee2abf178fc91f80b30f48bb0-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a8bc3d19299f5b61f5cd841d8309e6ff8260c89-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001081-58_imagen-del-Balon-de-futbol-sala-munich-prisma-ball-indoor-58-2019-blanco_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001081-58_balon-futbol-sala-color-blanco-munich-prisma-indoor-talla-58-cm_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5001081-58_pelota-futbol-sala-blanco--amarillo-munich-prisma-indoor-talla-58-cm_2_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b1a2584413f8c4ee2abf178fc91f80b30f48bb0-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b1a2584413f8c4ee2abf178fc91f80b30f48bb0-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a8bc3d19299f5b61f5cd841d8309e6ff8260c89-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

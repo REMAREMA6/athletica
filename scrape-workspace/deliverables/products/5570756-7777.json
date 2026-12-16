@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570756-7777_guantes-de-portero-color-negro-reusch-venomous-infinity_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570756-7777_guantes-de-portero-color-negro-reusch-venomous-infinity_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fea30186b079c05d24c438b95464702349178921-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fea30186b079c05d24c438b95464702349178921-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570756-7777_guantes-portero-negros-reusch-venomous-infinity_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570756-7777_guantes-de-arquero-reusch-venomous-infinity-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570756-7777_guantes-de-futbol-reusch-venomous-infinity-negros_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8522b14408d4ae666b6732353efcb76c93774adc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13c0826db436d703fbdc4201b6a91cf9a68e6434-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/134e3e8ad4ec41a0f0af697ca69b8fc85ce91fda-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570756-7777_guantes-de-portero-color-negro-reusch-venomous-infinity_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570756-7777_guantes-portero-negros-reusch-venomous-infinity_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570756-7777_guantes-de-arquero-reusch-venomous-infinity-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570756-7777_guantes-de-futbol-reusch-venomous-infinity-negros_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fea30186b079c05d24c438b95464702349178921-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8522b14408d4ae666b6732353efcb76c93774adc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13c0826db436d703fbdc4201b6a91cf9a68e6434-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/134e3e8ad4ec41a0f0af697ca69b8fc85ce91fda-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

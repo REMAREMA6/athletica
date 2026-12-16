@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4113-9_brazalete-capitan-color-negro-zastor-ajustable-nino_1_general.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4113-9_brazalete-capitan-color-negro-zastor-ajustable-nino_1_general.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9d275f61422397d58769cf4ebd6afd3ff2e84a57-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9d275f61422397d58769cf4ebd6afd3ff2e84a57-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4113-9_cinta-capitan-tizon-zastor-ajustable-nino_2_general-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4113-9_banda-capitan-zastor-ajustable-nino-color-negro_3_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4113-9_brazalete-de-capitan-zastor-ajustable-nino-tizon_4_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4113-9_banda-de-capitan-color-negro-zastor-ajustable-nino_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f827894c5766d50c015cd3e7e789b58bddaa9acc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7ed446e1d56c5db3bd2b9cc4017a47810380f6cc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cad41da021b8087627da193345fa12c285b287ae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b1dbf23065dfea0d84b370a794f0dc321b52aa73-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4113-9_brazalete-capitan-color-negro-zastor-ajustable-nino_1_general.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4113-9_cinta-capitan-tizon-zastor-ajustable-nino_2_general-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4113-9_banda-capitan-zastor-ajustable-nino-color-negro_3_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4113-9_brazalete-de-capitan-zastor-ajustable-nino-tizon_4_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4113-9_banda-de-capitan-color-negro-zastor-ajustable-nino_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d275f61422397d58769cf4ebd6afd3ff2e84a57-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f827894c5766d50c015cd3e7e789b58bddaa9acc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7ed446e1d56c5db3bd2b9cc4017a47810380f6cc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cad41da021b8087627da193345fa12c285b287ae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b1dbf23065dfea0d84b370a794f0dc321b52aa73-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

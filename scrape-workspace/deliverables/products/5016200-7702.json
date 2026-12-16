@@ -34,14 +34,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5016200-7702_pantalon-largo-color-negro-reusch-starter-2_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5016200-7702_pantalon-largo-color-negro-reusch-starter-2_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/246b2891dc63cca11e2be461f3c06d0976e9cf5d-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/246b2891dc63cca11e2be461f3c06d0976e9cf5d-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5016200-7702_pantalon-chandal-negro-reusch-starter-2_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc9397110c7ffc4c5d8d9b3b5e42ab94a47883e1-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5016200-7702_pantalon-largo-color-negro-reusch-starter-2_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/0/5016200-7702_pantalon-chandal-negro-reusch-starter-2_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/246b2891dc63cca11e2be461f3c06d0976e9cf5d-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc9397110c7ffc4c5d8d9b3b5e42ab94a47883e1-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

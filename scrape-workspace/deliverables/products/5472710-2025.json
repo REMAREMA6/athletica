@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472710-2025_guantes-portero-futbol-con-proteccion-en-los-dedos-color-amarillo-reusch-attrakt-infinity-finger-support-junior_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472710-2025_guantes-portero-futbol-con-proteccion-en-los-dedos-color-amarillo-reusch-attrakt-infinity-finger-support-junior_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9ca7efb5f542b9de8a5585dfbc48026d7039325e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9ca7efb5f542b9de8a5585dfbc48026d7039325e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472710-2025_guantes-portero-con-proteccion-amarillos-reusch-attrakt-infinity-finger-support-junior_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472710-2025_guantes-con-ferulas-reusch-attrakt-infinity-finger-support-junior-color-amarillo_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472710-2025_guantes-de-arquero-con-ferula-reusch-attrakt-infinity-finger-support-junior-amarillos_4_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86bf5b4938ba4f1ff8c18d04fe30429dbc673082-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/347ced9ee53e0f7682469162df9e948698d3ae18-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a617c6bbbe3920ba23f98b804cc0f4d2c74e9f6b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472710-2025_guantes-portero-futbol-con-proteccion-en-los-dedos-color-amarillo-reusch-attrakt-infinity-finger-support-junior_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472710-2025_guantes-portero-con-proteccion-amarillos-reusch-attrakt-infinity-finger-support-junior_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472710-2025_guantes-con-ferulas-reusch-attrakt-infinity-finger-support-junior-color-amarillo_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/4/5472710-2025_guantes-de-arquero-con-ferula-reusch-attrakt-infinity-finger-support-junior-amarillos_4_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ca7efb5f542b9de8a5585dfbc48026d7039325e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86bf5b4938ba4f1ff8c18d04fe30429dbc673082-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/347ced9ee53e0f7682469162df9e948698d3ae18-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a617c6bbbe3920ba23f98b804cc0f4d2c74e9f6b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

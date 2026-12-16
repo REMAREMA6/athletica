@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55904-1600_zapatillas-futbol-sala-color-blanco-kelme-elite-in_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55904-1600_zapatillas-futbol-sala-color-blanco-kelme-elite-in_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/56a3cfa2d32f31f8bd49851000549c259a675e0a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/56a3cfa2d32f31f8bd49851000549c259a675e0a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55904-1600_zapatillas-de-futbol-sala-blancas-kelme-elite-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55904-1600_botas-futbol-sala-kelme-elite-in-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55904-1600_bambas-futbol-sala-kelme-elite-in-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55904-1600_tenis-futbol-sala-color-blanco-kelme-elite-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f3052156f66c8efeb9b9ba5c6bf24d7cf9ee5081-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/36089d24b7c289b82d21a3fd782c055af78b5f33-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f5b58ac1baeb2ab0580c0bff809d2344b4800691-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1d6d3e1176b04d971359179cdd161fe277b82f44-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55904-1600_zapatillas-futbol-sala-color-blanco-kelme-elite-in_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55904-1600_zapatillas-de-futbol-sala-blancas-kelme-elite-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55904-1600_botas-futbol-sala-kelme-elite-in-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55904-1600_bambas-futbol-sala-kelme-elite-in-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55904-1600_tenis-futbol-sala-color-blanco-kelme-elite-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/56a3cfa2d32f31f8bd49851000549c259a675e0a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f3052156f66c8efeb9b9ba5c6bf24d7cf9ee5081-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/36089d24b7c289b82d21a3fd782c055af78b5f33-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f5b58ac1baeb2ab0580c0bff809d2344b4800691-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1d6d3e1176b04d971359179cdd161fe277b82f44-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/1/5118500-7700_mallas-cortas-color-negro-reusch-compression-soft-padded_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/1/5118500-7700_mallas-cortas-color-negro-reusch-compression-soft-padded_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2570d2b778e2fe13986f3d2c3f2afbded79a6ad1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2570d2b778e2fe13986f3d2c3f2afbded79a6ad1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/1/5118500-7700_licras-cortas-negras-reusch-compression-soft-padded_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/1/5118500-7700_calentadores-reusch-compression-soft-padded-color-negro_3_vista-completa.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c979da3f07fac3c5b8013e8dc59b0a7d22e7c928-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a1b384360647f2af522a683d612e89ca2b9e0f2-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/1/5118500-7700_mallas-cortas-color-negro-reusch-compression-soft-padded_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/1/5118500-7700_licras-cortas-negras-reusch-compression-soft-padded_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/1/5118500-7700_calentadores-reusch-compression-soft-padded-color-negro_3_vista-completa.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2570d2b778e2fe13986f3d2c3f2afbded79a6ad1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c979da3f07fac3c5b8013e8dc59b0a7d22e7c928-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a1b384360647f2af522a683d612e89ca2b9e0f2-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

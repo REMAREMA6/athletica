@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55167-402_zapatillas-futbol-sala-color-amarillo-kelme-goleiro-elastic-in-jr_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55167-402_zapatillas-futbol-sala-color-amarillo-kelme-goleiro-elastic-in-jr_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c2392ec0220af3b68081915988a22d3fa9b83731-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c2392ec0220af3b68081915988a22d3fa9b83731-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55167-402_zapatillas-de-futbol-sala-amarillo-fluor-kelme-goleiro-elastic-in-jr_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55167-402_botas-futbol-sala-kelme-goleiro-elastic-in-jr-color-amarillo_3_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55167-402_bambas-futbol-sala-kelme-goleiro-elastic-in-jr-amarillo-fluor_4_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0366ba6d50e30e1ec67cd98a351c019b0fe54edd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8496abef55f5461885cec09add09b890974defe-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/804024b3f71a86a40562213919b9b6e00b8852d8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55167-402_zapatillas-futbol-sala-color-amarillo-kelme-goleiro-elastic-in-jr_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55167-402_zapatillas-de-futbol-sala-amarillo-fluor-kelme-goleiro-elastic-in-jr_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55167-402_botas-futbol-sala-kelme-goleiro-elastic-in-jr-color-amarillo_3_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/55167-402_bambas-futbol-sala-kelme-goleiro-elastic-in-jr-amarillo-fluor_4_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2392ec0220af3b68081915988a22d3fa9b83731-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0366ba6d50e30e1ec67cd98a351c019b0fe54edd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8496abef55f5461885cec09add09b890974defe-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/804024b3f71a86a40562213919b9b6e00b8852d8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

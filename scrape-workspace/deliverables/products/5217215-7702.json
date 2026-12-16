@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/2/5217215-7702_pantalon-corto-color-negro-reusch-3-4-contest-advance_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/2/5217215-7702_pantalon-corto-color-negro-reusch-3-4-contest-advance_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ee0de9da51af67e62f2ad1f9d33159991d29b158-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ee0de9da51af67e62f2ad1f9d33159991d29b158-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/2/5217215-7702_short-negro-reusch-3-4-contest-advance_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/2/5217215-7702_pantalon-corto-reusch-3-4-contest-advance-color-negro_3_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b5e1ef36960eeb0acfa6ca1d0390cfe21902555f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea17e2623f0fa7fd2cf3939f3d9e8ff832727e0a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/2/5217215-7702_pantalon-corto-color-negro-reusch-3-4-contest-advance_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/2/5217215-7702_short-negro-reusch-3-4-contest-advance_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/2/5217215-7702_pantalon-corto-reusch-3-4-contest-advance-color-negro_3_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee0de9da51af67e62f2ad1f9d33159991d29b158-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b5e1ef36960eeb0acfa6ca1d0390cfe21902555f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea17e2623f0fa7fd2cf3939f3d9e8ff832727e0a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

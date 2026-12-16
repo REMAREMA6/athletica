@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-6_brazalete-capitan-color-z-fucsia-zastor-ajustable_1_general.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-6_brazalete-capitan-color-z-fucsia-zastor-ajustable_1_general.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2ecaaaafd75c7f8b5695bef9a046cbd092765d2a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2ecaaaafd75c7f8b5695bef9a046cbd092765d2a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-6_cinta-capitan-rosa-zastor-ajustable_2_detalle-colocacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-6_banda-capitan-zastor-ajustable-color-z-fucsia_3_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-6_banda-capitan-zastor-ajustable-color-z-fucsia_4_detalle-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-6_banda-capitan-zastor-ajustable-color-z-fucsia_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d7b95b470cc7a9346a5dd07200d50449f8c262a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ff626d4fc65da66072d8885303ec09dc706ff52-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dec666535962935fa3d25fc02ed1f14d7228ce0c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91aa9406dc760f2249ef1b89d467fbf3032dfac7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-6_brazalete-capitan-color-z-fucsia-zastor-ajustable_1_general.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-6_cinta-capitan-rosa-zastor-ajustable_2_detalle-colocacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-6_banda-capitan-zastor-ajustable-color-z-fucsia_3_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-6_banda-capitan-zastor-ajustable-color-z-fucsia_4_detalle-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4114-6_banda-capitan-zastor-ajustable-color-z-fucsia_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ecaaaafd75c7f8b5695bef9a046cbd092765d2a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d7b95b470cc7a9346a5dd07200d50449f8c262a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ff626d4fc65da66072d8885303ec09dc706ff52-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dec666535962935fa3d25fc02ed1f14d7228ce0c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91aa9406dc760f2249ef1b89d467fbf3032dfac7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

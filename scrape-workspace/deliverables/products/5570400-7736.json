@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570400-7736_guantes-de-portero-color-negro-y-azul-reusch-fastgrip-aqua_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570400-7736_guantes-de-portero-color-negro-y-azul-reusch-fastgrip-aqua_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b4b2c2d47973ab452e6b66cd2d53b1b6286479c2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b4b2c2d47973ab452e6b66cd2d53b1b6286479c2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570400-7736_guantes-de-arquero-reusch-fastgrip-aqua-color-negro-y-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570400-7736_guantes-de-futbol-reusch-fastgrip-aqua-negros--turquesa_4_detalle-cierre-en-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570400-7736_guantes-guardameta-color-negro-y-azul-reusch-fastgrip-aqua_5_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570400-7736_guantes-portero-negros--turquesa-reusch-fastgrip-aqua_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5e529d18f820dc72c89917300d5e10b4b3a1fd21-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13f3bbb11d5a41be6da6321d0cde50cd62726c15-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9acd5ea7fe575725497348b6b81db9e71f387580-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e89d65408376a5745e3c309cfeb47564eaf46c7d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570400-7736_guantes-de-portero-color-negro-y-azul-reusch-fastgrip-aqua_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570400-7736_guantes-de-arquero-reusch-fastgrip-aqua-color-negro-y-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570400-7736_guantes-de-futbol-reusch-fastgrip-aqua-negros--turquesa_4_detalle-cierre-en-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570400-7736_guantes-guardameta-color-negro-y-azul-reusch-fastgrip-aqua_5_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5570400-7736_guantes-portero-negros--turquesa-reusch-fastgrip-aqua_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b4b2c2d47973ab452e6b66cd2d53b1b6286479c2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5e529d18f820dc72c89917300d5e10b4b3a1fd21-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13f3bbb11d5a41be6da6321d0cde50cd62726c15-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9acd5ea7fe575725497348b6b81db9e71f387580-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e89d65408376a5745e3c309cfeb47564eaf46c7d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

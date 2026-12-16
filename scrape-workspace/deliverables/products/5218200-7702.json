@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/2/5218200-7702_pantalon-corto-color-negro-reusch-gk-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/2/5218200-7702_pantalon-corto-color-negro-reusch-gk-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f1744ff19c9b0442c39dd20bf2a3e384422d9bf7-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f1744ff19c9b0442c39dd20bf2a3e384422d9bf7-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/2/5218200-7702_short-negro-reusch-gk-entrenamiento_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f07376cb5a81b08ee7c3128c9e73c399c3bb4e8e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/2/5218200-7702_pantalon-corto-color-negro-reusch-gk-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/2/5218200-7702_short-negro-reusch-gk-entrenamiento_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1744ff19c9b0442c39dd20bf2a3e384422d9bf7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f07376cb5a81b08ee7c3128c9e73c399c3bb4e8e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

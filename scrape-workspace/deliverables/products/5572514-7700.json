@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5572514-7700_guantes-de-portero-color-negro-reusch-attrakt-starter-solid-junior_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5572514-7700_guantes-de-portero-color-negro-reusch-attrakt-starter-solid-junior_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9168cac92e38fadb231960c59ad3a119cce2fc06-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9168cac92e38fadb231960c59ad3a119cce2fc06-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5572514-7700_guantes-de-arquero-reusch-attrakt-starter-solid-junior-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5572514-7700_guantes-de-futbol-reusch-attrakt-starter-solid-junior-negros_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5572514-7700_guantes-guardameta-color-negro-reusch-attrakt-starter-solid-junior_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5572514-7700_guantes-portero-negros-reusch-attrakt-starter-solid-junior_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1f63a5ddb94d28f9516491e5131259c2f9c7e85b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/98250d50d895243563fd56b5bbddb66def39882a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/104e4c88a31a8c5fa37138e55437e2c637990ee9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/be0189645d204c992f626d106c91fac45bf94575-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5572514-7700_guantes-de-portero-color-negro-reusch-attrakt-starter-solid-junior_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5572514-7700_guantes-de-arquero-reusch-attrakt-starter-solid-junior-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5572514-7700_guantes-de-futbol-reusch-attrakt-starter-solid-junior-negros_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5572514-7700_guantes-guardameta-color-negro-reusch-attrakt-starter-solid-junior_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/5/5572514-7700_guantes-portero-negros-reusch-attrakt-starter-solid-junior_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9168cac92e38fadb231960c59ad3a119cce2fc06-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1f63a5ddb94d28f9516491e5131259c2f9c7e85b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/98250d50d895243563fd56b5bbddb66def39882a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/104e4c88a31a8c5fa37138e55437e2c637990ee9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/be0189645d204c992f626d106c91fac45bf94575-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

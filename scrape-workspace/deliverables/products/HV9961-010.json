@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV9961-010_sudadera-con-capucha-color-negro-nike-inter-tech-fleece-windrunner_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV9961-010_sudadera-con-capucha-color-negro-nike-inter-tech-fleece-windrunner_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/98aaf96690f2785953151f76647f4eb60a5c2bf4-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/98aaf96690f2785953151f76647f4eb60a5c2bf4-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV9961-010_sudadera-con-capucha-negro-nike-inter-tech-fleece-windrunner_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV9961-010_sudadera-con-capucha-nike-inter-tech-fleece-windrunner-color-negro_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3024402e714d17d5327da2c77e1277a2d9a9728b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/00f6a14e16bcff08a47cfd21bff98be0d927e740-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV9961-010_sudadera-con-capucha-color-negro-nike-inter-tech-fleece-windrunner_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV9961-010_sudadera-con-capucha-negro-nike-inter-tech-fleece-windrunner_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV9961-010_sudadera-con-capucha-nike-inter-tech-fleece-windrunner-color-negro_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/98aaf96690f2785953151f76647f4eb60a5c2bf4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3024402e714d17d5327da2c77e1277a2d9a9728b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/00f6a14e16bcff08a47cfd21bff98be0d927e740-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

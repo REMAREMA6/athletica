@@ -38,20 +38,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4076-063_camiseta-color-gris-nike-barcelona-swoosh_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4076-063_camiseta-color-gris-nike-barcelona-swoosh_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/db719c634336883e412ffe6a96fb0e24e1bd8907-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/db719c634336883e412ffe6a96fb0e24e1bd8907-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4076-063_camiseta-gris-nike-barcelona-swoosh_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4076-063_camiseta-nike-barcelona-swoosh-color-gris_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4076-063_camiseta-nike-barcelona-swoosh-gris_4_detalle-hombro-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4076-063_camiseta-color-gris-nike-barcelona-swoosh_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8f9cd9b32ac9b181931220b511b82a0134b9f6f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3bb855e3e3cbfcd66f8ddab65d312fb959b16329-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a9ff83a964cbfaa3cb51ea58a04d6c8d5a8fa56e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/186ebb6c97734e6ca0aa685010f7133c7ebd69d3-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4076-063_camiseta-color-gris-nike-barcelona-swoosh_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4076-063_camiseta-gris-nike-barcelona-swoosh_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4076-063_camiseta-nike-barcelona-swoosh-color-gris_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4076-063_camiseta-nike-barcelona-swoosh-gris_4_detalle-hombro-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4076-063_camiseta-color-gris-nike-barcelona-swoosh_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db719c634336883e412ffe6a96fb0e24e1bd8907-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8f9cd9b32ac9b181931220b511b82a0134b9f6f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3bb855e3e3cbfcd66f8ddab65d312fb959b16329-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a9ff83a964cbfaa3cb51ea58a04d6c8d5a8fa56e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/186ebb6c97734e6ca0aa685010f7133c7ebd69d3-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

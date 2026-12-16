@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4137-010_camiseta-color-negro-nike-barcelona-mujer_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4137-010_camiseta-color-negro-nike-barcelona-mujer_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/34707a8bcd814f095acd590ebaf1ddcfb9310f8c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/34707a8bcd814f095acd590ebaf1ddcfb9310f8c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4137-010_camiseta-negra-nike-barcelona-mujer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4137-010_camiseta-nike-barcelona-mujer-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4137-010_camiseta-nike-barcelona-mujer-negra_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e229bcf7f74e6f36d390283da88d1181e29c4b2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/941cd3ff096bbe8aef5c911285bc614531ff4207-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4c15bd5c5db75c03aae585a285c61518a516f11c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4137-010_camiseta-color-negro-nike-barcelona-mujer_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4137-010_camiseta-negra-nike-barcelona-mujer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4137-010_camiseta-nike-barcelona-mujer-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4137-010_camiseta-nike-barcelona-mujer-negra_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34707a8bcd814f095acd590ebaf1ddcfb9310f8c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e229bcf7f74e6f36d390283da88d1181e29c4b2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/941cd3ff096bbe8aef5c911285bc614531ff4207-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4c15bd5c5db75c03aae585a285c61518a516f11c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

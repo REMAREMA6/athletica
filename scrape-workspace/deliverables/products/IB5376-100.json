@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5376-100_camiseta-color-blanco-nike-2a-nigeria-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5376-100_camiseta-color-blanco-nike-2a-nigeria-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b86593d94b789edbb00ce85dd5da48e68e3e0edf-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b86593d94b789edbb00ce85dd5da48e68e3e0edf-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5376-100_camiseta-blanca-nike-2a-nigeria-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5376-100_camiseta-nike-2a-nigeria-26-dri-fit-stadium-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5376-100_camiseta-nike-2a-nigeria-26-dri-fit-stadium-blanca_4_detalle-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5376-100_camiseta-color-blanco-nike-2a-nigeria-26-dri-fit-stadium_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ad9b1c59b5e85b64971d21fd32377bbbd7a91cb0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c8aa67c8681c657c9637212c563268dcf70c8895-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c5eb535e24ea3ee0c80019efdb8446251cff2dfa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee4225f897e8ac79c4165c29960b50663905b096-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5376-100_camiseta-color-blanco-nike-2a-nigeria-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5376-100_camiseta-blanca-nike-2a-nigeria-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5376-100_camiseta-nike-2a-nigeria-26-dri-fit-stadium-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5376-100_camiseta-nike-2a-nigeria-26-dri-fit-stadium-blanca_4_detalle-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5376-100_camiseta-color-blanco-nike-2a-nigeria-26-dri-fit-stadium_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b86593d94b789edbb00ce85dd5da48e68e3e0edf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ad9b1c59b5e85b64971d21fd32377bbbd7a91cb0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c8aa67c8681c657c9637212c563268dcf70c8895-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c5eb535e24ea3ee0c80019efdb8446251cff2dfa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee4225f897e8ac79c4165c29960b50663905b096-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

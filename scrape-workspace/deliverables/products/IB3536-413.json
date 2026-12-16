@@ -38,20 +38,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3536-413_camiseta-color-negro-y-azul-nike-4a-inter-nino-25-26-dri-fit-stadium-se_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3536-413_camiseta-color-negro-y-azul-nike-4a-inter-nino-25-26-dri-fit-stadium-se_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a80f0d0293f0060e4ac236b63ee6d189cf515635-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a80f0d0293f0060e4ac236b63ee6d189cf515635-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3536-413_camiseta-negra--azul-nike-4a-inter-nino-25-26-dri-fit-stadium-se_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3536-413_camiseta-nike-4a-inter-nino-25-26-dri-fit-stadium-se-color-negro-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3536-413_camiseta-nike-4a-inter-nino-25-26-dri-fit-stadium-se-negra--azul_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3536-413_camiseta-color-negro-y-azul-nike-4a-inter-nino-25-26-dri-fit-stadium-se_5_detalle-utilizacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a842c7d0f46e0cec3c2dc4fe4797e1fdc4aa0792-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86133e7385d27d22da671184896ba86ba6c9e610-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/79a4867ec6d406d0f28fd108de9fc3d34e97b9f7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3fb510e3b319f95ca7b521bfb801979992b19767-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3536-413_camiseta-color-negro-y-azul-nike-4a-inter-nino-25-26-dri-fit-stadium-se_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3536-413_camiseta-negra--azul-nike-4a-inter-nino-25-26-dri-fit-stadium-se_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3536-413_camiseta-nike-4a-inter-nino-25-26-dri-fit-stadium-se-color-negro-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3536-413_camiseta-nike-4a-inter-nino-25-26-dri-fit-stadium-se-negra--azul_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3536-413_camiseta-color-negro-y-azul-nike-4a-inter-nino-25-26-dri-fit-stadium-se_5_detalle-utilizacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a80f0d0293f0060e4ac236b63ee6d189cf515635-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a842c7d0f46e0cec3c2dc4fe4797e1fdc4aa0792-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86133e7385d27d22da671184896ba86ba6c9e610-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/79a4867ec6d406d0f28fd108de9fc3d34e97b9f7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3fb510e3b319f95ca7b521bfb801979992b19767-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

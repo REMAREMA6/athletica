@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3524-413_camiseta-color-negro-y-azul-nike-4a-inter-mujer-25-26-dri-fit-stadium-se_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3524-413_camiseta-color-negro-y-azul-nike-4a-inter-mujer-25-26-dri-fit-stadium-se_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ee320510a6fbc9d48e7faa8895e937152fc5e4a1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ee320510a6fbc9d48e7faa8895e937152fc5e4a1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3524-413_camiseta-negra--azul-nike-4a-inter-mujer-25-26-dri-fit-stadium-se_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3524-413_camiseta-nike-4a-inter-mujer-25-26-dri-fit-stadium-se-color-negro-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3524-413_camiseta-nike-4a-inter-mujer-25-26-dri-fit-stadium-se-negra--azul_4_detalle-lateral-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3524-413_camiseta-color-negro-y-azul-nike-4a-inter-mujer-25-26-dri-fit-stadium-se_5_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce24a75904fc35e87eb807ec24a9ada220aa65bd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/10bf4ed92a328d0f3180b01fcf598ebf4ebd5c86-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b32d5229481e077ece69b647bc63da7ca3f34935-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/18ef3c2e8fdebe7827b26dcb8825c7eabffa96cd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3524-413_camiseta-color-negro-y-azul-nike-4a-inter-mujer-25-26-dri-fit-stadium-se_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3524-413_camiseta-negra--azul-nike-4a-inter-mujer-25-26-dri-fit-stadium-se_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3524-413_camiseta-nike-4a-inter-mujer-25-26-dri-fit-stadium-se-color-negro-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3524-413_camiseta-nike-4a-inter-mujer-25-26-dri-fit-stadium-se-negra--azul_4_detalle-lateral-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3524-413_camiseta-color-negro-y-azul-nike-4a-inter-mujer-25-26-dri-fit-stadium-se_5_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee320510a6fbc9d48e7faa8895e937152fc5e4a1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce24a75904fc35e87eb807ec24a9ada220aa65bd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/10bf4ed92a328d0f3180b01fcf598ebf4ebd5c86-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b32d5229481e077ece69b647bc63da7ca3f34935-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/18ef3c2e8fdebe7827b26dcb8825c7eabffa96cd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

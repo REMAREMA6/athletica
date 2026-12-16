@@ -38,20 +38,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3953-084_camiseta-color-gris-nike-atletico-mujer-wordmark_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3953-084_camiseta-color-gris-nike-atletico-mujer-wordmark_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/25874b2dffb9cac35c4df40360fc750845cb35d8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/25874b2dffb9cac35c4df40360fc750845cb35d8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3953-084_camiseta-gris-nike-atletico-mujer-wordmark_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3953-084_camiseta-nike-atletico-mujer-wordmark-color-gris_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3953-084_camiseta-nike-atletico-mujer-wordmark-gris_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3953-084_camiseta-color-gris-nike-atletico-mujer-wordmark_5_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a00177414aca506e7ecc50701b71a17b96075f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/641fee760e580ba9102c5b8ade008189f4271c09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff86093293e4c0a122d292d1cc4818fc478ec711-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63f5ad63e45f48ad3d78b954e9bf92c8cb42327e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3953-084_camiseta-color-gris-nike-atletico-mujer-wordmark_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3953-084_camiseta-gris-nike-atletico-mujer-wordmark_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3953-084_camiseta-nike-atletico-mujer-wordmark-color-gris_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3953-084_camiseta-nike-atletico-mujer-wordmark-gris_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3953-084_camiseta-color-gris-nike-atletico-mujer-wordmark_5_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/25874b2dffb9cac35c4df40360fc750845cb35d8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a00177414aca506e7ecc50701b71a17b96075f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/641fee760e580ba9102c5b8ade008189f4271c09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff86093293e4c0a122d292d1cc4818fc478ec711-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63f5ad63e45f48ad3d78b954e9bf92c8cb42327e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

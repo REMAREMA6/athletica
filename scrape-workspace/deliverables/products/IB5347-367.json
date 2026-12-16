@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5347-367_camiseta-color-azul-nike-2a-australia-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5347-367_camiseta-color-azul-nike-2a-australia-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c7b8b717f6350043f462ac6d1c3b5778d2c3fa19-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c7b8b717f6350043f462ac6d1c3b5778d2c3fa19-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5347-367_camiseta-trullo-nike-2a-australia-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5347-367_camiseta-nike-2a-australia-26-dri-fit-stadium-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5347-367_camiseta-nike-2a-australia-26-dri-fit-stadium-trullo_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5347-367_camiseta-color-azul-nike-2a-australia-26-dri-fit-stadium_5_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb4210018b6b3d34055e2c5e53472743d0e888af-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5263257c79f008a3ad4eaa4ca173784816051266-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/99987653441f73f8dda6046e2ef418aabc41da0e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd6e8e7b6a5468958aa03f6be53c13e197122fdb-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5347-367_camiseta-color-azul-nike-2a-australia-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5347-367_camiseta-trullo-nike-2a-australia-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5347-367_camiseta-nike-2a-australia-26-dri-fit-stadium-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5347-367_camiseta-nike-2a-australia-26-dri-fit-stadium-trullo_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5347-367_camiseta-color-azul-nike-2a-australia-26-dri-fit-stadium_5_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c7b8b717f6350043f462ac6d1c3b5778d2c3fa19-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb4210018b6b3d34055e2c5e53472743d0e888af-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5263257c79f008a3ad4eaa4ca173784816051266-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/99987653441f73f8dda6046e2ef418aabc41da0e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd6e8e7b6a5468958aa03f6be53c13e197122fdb-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

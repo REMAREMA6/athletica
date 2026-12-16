@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3152-010_pantalon-corto-color-negro-nike-5a-psg-25-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3152-010_pantalon-corto-color-negro-nike-5a-psg-25-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fa04d46e91c1c1baaac873eae0c8eb1816a355d0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fa04d46e91c1c1baaac873eae0c8eb1816a355d0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3152-010_short-negro-nike-5a-psg-25-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3152-010_pantalon-corto-nike-5a-psg-25-26-dri-fit-stadium-color-negro_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3152-010_short-nike-5a-psg-25-26-dri-fit-stadium-negro_4_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3152-010_pantalon-corto-color-negro-nike-5a-psg-25-26-dri-fit-stadium_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a2cb765b54ce7ab56cb42c482a91d46ca3e7a646-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/510b98a5aa0268779c12d69db647473b8d78600c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d6591b4e72036499fe73dd6e1d83931f78b1c67c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/21bae6424d3a76d87faf01c2bd3f7ad24e64b46d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3152-010_pantalon-corto-color-negro-nike-5a-psg-25-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3152-010_short-negro-nike-5a-psg-25-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3152-010_pantalon-corto-nike-5a-psg-25-26-dri-fit-stadium-color-negro_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3152-010_short-nike-5a-psg-25-26-dri-fit-stadium-negro_4_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3152-010_pantalon-corto-color-negro-nike-5a-psg-25-26-dri-fit-stadium_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fa04d46e91c1c1baaac873eae0c8eb1816a355d0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a2cb765b54ce7ab56cb42c482a91d46ca3e7a646-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/510b98a5aa0268779c12d69db647473b8d78600c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d6591b4e72036499fe73dd6e1d83931f78b1c67c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/21bae6424d3a76d87faf01c2bd3f7ad24e64b46d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

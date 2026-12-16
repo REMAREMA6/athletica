@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5367-394_camiseta-color-verde-nike-2a-francia-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5367-394_camiseta-color-verde-nike-2a-francia-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1b8f3e00421007c6cba6f40f9fefcf9289534f68-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1b8f3e00421007c6cba6f40f9fefcf9289534f68-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5367-394_camiseta-nike-2a-francia-26-dri-fit-stadium-color-verde_3_detalle-cuello-pecho-escudo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5367-394_camiseta-nike-2a-francia-26-dri-fit-stadium-verde-claro_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5367-394_camiseta-verde-claro-nike-2a-francia-26-dri-fit-stadium_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c9c4c2c0ca58dfbfb02c65ef3622d8c006b0f6fa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db1929f9f36a184e7f6f8ad49d27e146667c191c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2e9d320ad9900e274a48c27db878d84e7378c70-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5367-394_camiseta-color-verde-nike-2a-francia-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5367-394_camiseta-nike-2a-francia-26-dri-fit-stadium-color-verde_3_detalle-cuello-pecho-escudo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5367-394_camiseta-nike-2a-francia-26-dri-fit-stadium-verde-claro_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5367-394_camiseta-verde-claro-nike-2a-francia-26-dri-fit-stadium_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b8f3e00421007c6cba6f40f9fefcf9289534f68-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c9c4c2c0ca58dfbfb02c65ef3622d8c006b0f6fa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db1929f9f36a184e7f6f8ad49d27e146667c191c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2e9d320ad9900e274a48c27db878d84e7378c70-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3921-010_camiseta-color-negro-nike-atletico-nino-wordmark_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3921-010_camiseta-color-negro-nike-atletico-nino-wordmark_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8ead187e324b1905517e23d7867d2ef7788ffb5f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8ead187e324b1905517e23d7867d2ef7788ffb5f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3921-010_camiseta-negra-nike-atletico-nino-wordmark_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3921-010_camiseta-nike-atletico-nino-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3921-010_camiseta-nike-atletico-nino-negra_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3e9eef27560bea1d4dfc526bb55405f004706f85-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cacd22bfa8c783f1af5afad1f9b277a81a571d2f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bc069f9d12e46aa0bfc6f08a0153d44157d1f9a1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3921-010_camiseta-color-negro-nike-atletico-nino-wordmark_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3921-010_camiseta-negra-nike-atletico-nino-wordmark_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3921-010_camiseta-nike-atletico-nino-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3921-010_camiseta-nike-atletico-nino-negra_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ead187e324b1905517e23d7867d2ef7788ffb5f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3e9eef27560bea1d4dfc526bb55405f004706f85-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cacd22bfa8c783f1af5afad1f9b277a81a571d2f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bc069f9d12e46aa0bfc6f08a0153d44157d1f9a1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5361-624-18G_camiseta-color-rojo-nike-2a-inglaterra-gordon-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5361-624-18G_camiseta-color-rojo-nike-2a-inglaterra-gordon-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d025da9e76d2459e6a040a08159fc3ee0efef029-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d025da9e76d2459e6a040a08159fc3ee0efef029-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5361-624-18G_camiseta-roja-nike-2a-inglaterra-gordon-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5361-624-18G_camiseta-nike-2a-inglaterra-gordon-26-dri-fit-stadium-color-rojo_3_detalle-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5361-624-18G_camiseta-nike-2a-inglaterra-gordon-26-dri-fit-stadium-roja_4_detalle-cuello-pecho-con-escudo-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e383bab0e04ce72d0a73a0a4ae765a98893a8ce8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f903ae0c7c9b65a900ac9b8ee294b7e558c2685-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34b4ea87dddce3e3d3e8aebb90f2d993ad6c0dcd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5361-624-18G_camiseta-color-rojo-nike-2a-inglaterra-gordon-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5361-624-18G_camiseta-roja-nike-2a-inglaterra-gordon-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5361-624-18G_camiseta-nike-2a-inglaterra-gordon-26-dri-fit-stadium-color-rojo_3_detalle-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5361-624-18G_camiseta-nike-2a-inglaterra-gordon-26-dri-fit-stadium-roja_4_detalle-cuello-pecho-con-escudo-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d025da9e76d2459e6a040a08159fc3ee0efef029-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e383bab0e04ce72d0a73a0a4ae765a98893a8ce8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f903ae0c7c9b65a900ac9b8ee294b7e558c2685-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34b4ea87dddce3e3d3e8aebb90f2d993ad6c0dcd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

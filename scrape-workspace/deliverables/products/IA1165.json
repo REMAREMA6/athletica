@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/A/IA1165_camiseta-color-negro-adidas-techfit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/A/IA1165_camiseta-color-negro-adidas-techfit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/10f3292fce0dc1838a582fe3b9c3595791d0f2aa-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/10f3292fce0dc1838a582fe3b9c3595791d0f2aa-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/A/IA1165_camiseta-adidas-techfit-color-negro_3_detalle-cuello.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/A/IA1165_camiseta-adidas-techfit-negra_4_detalle-manga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/A/IA1165_camiseta-negra-adidas-techfit_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db607f1956a9e7dcab9fc3be6f49b4ed9397ac36-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1a99777cb3dbae2ab92847d44c04578c70f9abd3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc952f217aee9b981e81e769ba6442c0654ba282-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/A/IA1165_camiseta-color-negro-adidas-techfit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/A/IA1165_camiseta-adidas-techfit-color-negro_3_detalle-cuello.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/A/IA1165_camiseta-adidas-techfit-negra_4_detalle-manga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/A/IA1165_camiseta-negra-adidas-techfit_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/10f3292fce0dc1838a582fe3b9c3595791d0f2aa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db607f1956a9e7dcab9fc3be6f49b4ed9397ac36-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1a99777cb3dbae2ab92847d44c04578c70f9abd3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc952f217aee9b981e81e769ba6442c0654ba282-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

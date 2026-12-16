@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5287-010_pantalon-corto-color-negro-nike-holanda-nino-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5287-010_pantalon-corto-color-negro-nike-holanda-nino-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0b327f94b0eeca51ad18a8e058a51a13c0128f92-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0b327f94b0eeca51ad18a8e058a51a13c0128f92-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5287-010_short-negro-nike-holanda-nino-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5287-010_pantalon-corto-nike-holanda-nino-26-dri-fit-stadium-color-negro_3_detalle-cintura-y-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5287-010_short-nike-holanda-nino-26-dri-fit-stadium-negro_4_detalle-utilizacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0eb44395d6e00c728e4235fb0f2650c31c4133d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/93969b5772de765ac36dd659a9e7c9d5fb72d6dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09f107e1dc7ede37b682e078f83afd2ff6f4a987-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5287-010_pantalon-corto-color-negro-nike-holanda-nino-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5287-010_short-negro-nike-holanda-nino-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5287-010_pantalon-corto-nike-holanda-nino-26-dri-fit-stadium-color-negro_3_detalle-cintura-y-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5287-010_short-nike-holanda-nino-26-dri-fit-stadium-negro_4_detalle-utilizacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b327f94b0eeca51ad18a8e058a51a13c0128f92-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0eb44395d6e00c728e4235fb0f2650c31c4133d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/93969b5772de765ac36dd659a9e7c9d5fb72d6dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09f107e1dc7ede37b682e078f83afd2ff6f4a987-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

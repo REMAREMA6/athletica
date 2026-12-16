@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5220-100_camiseta-color-blanco-nike-2a-holanda-match-26-dri-fit-advance_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5220-100_camiseta-color-blanco-nike-2a-holanda-match-26-dri-fit-advance_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/45caebf27f25c0d35b63a911de36bcedf13f9779-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/45caebf27f25c0d35b63a911de36bcedf13f9779-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5220-100_camiseta-blanca-nike-2a-holanda-match-26-dri-fit-advance_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5220-100_camiseta-nike-2a-holanda-match-26-dri-fit-advance-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5220-100_camiseta-nike-2a-holanda-match-26-dri-fit-advance-blanca_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6ae41f985c80ce235c05fee1bdf44443770f00a5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d84128e6ba57e2a8861ca6856af5367dfc91e69-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81cb077defd553a0949c641768699307e71f53d0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5220-100_camiseta-color-blanco-nike-2a-holanda-match-26-dri-fit-advance_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5220-100_camiseta-blanca-nike-2a-holanda-match-26-dri-fit-advance_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5220-100_camiseta-nike-2a-holanda-match-26-dri-fit-advance-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5220-100_camiseta-nike-2a-holanda-match-26-dri-fit-advance-blanca_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/45caebf27f25c0d35b63a911de36bcedf13f9779-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6ae41f985c80ce235c05fee1bdf44443770f00a5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d84128e6ba57e2a8861ca6856af5367dfc91e69-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81cb077defd553a0949c641768699307e71f53d0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

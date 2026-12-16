@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV9960-092_pantalon-corto-color-gris-nike-inter-tech-fleece_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV9960-092_pantalon-corto-color-gris-nike-inter-tech-fleece_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1b2c78c2e0259725f76b0a450805af670160dcd7-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1b2c78c2e0259725f76b0a450805af670160dcd7-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV9960-092_short-gris-nike-inter-tech-fleece_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV9960-092_pantalon-corto-nike-inter-tech-fleece-color-gris_3_detalle-cintura-y-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV9960-092_short-nike-inter-tech-fleece-gris_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/937492180f38423b88572bdd6bf8379f6a0f44a5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb8504d21077bf39a9b5b08766ca2c01b837fdb8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba72622d290da9b52c086f2fda065548772bddaf-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV9960-092_pantalon-corto-color-gris-nike-inter-tech-fleece_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV9960-092_short-gris-nike-inter-tech-fleece_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV9960-092_pantalon-corto-nike-inter-tech-fleece-color-gris_3_detalle-cintura-y-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV9960-092_short-nike-inter-tech-fleece-gris_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b2c78c2e0259725f76b0a450805af670160dcd7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/937492180f38423b88572bdd6bf8379f6a0f44a5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb8504d21077bf39a9b5b08766ca2c01b837fdb8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba72622d290da9b52c086f2fda065548772bddaf-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

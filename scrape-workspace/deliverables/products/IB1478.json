@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB1478_camiseta-color-blanco-adidas-bayern-mujer-2023-2024_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB1478_camiseta-color-blanco-adidas-bayern-mujer-2023-2024_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a91b29cdff7fcb79556a1c88ccf2359a6b637bb1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a91b29cdff7fcb79556a1c88ccf2359a6b637bb1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB1478_camiseta-blanca--roja-adidas-bayern-mujer-2023-2024_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB1478_camiseta-adidas-bayern-mujer-2023-2024-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB1478_camiseta-adidas-bayern-mujer-2023-2024-blanca--roja_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0127d25567cac0dcc9972dc3f31607f0a9e5cb8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6ff18cc183c8bd5a63b36b439cdfe43cb9e2c611-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ffdf06ca86f2723fbb1a91be8d5e7d940c165d3f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB1478_camiseta-color-blanco-adidas-bayern-mujer-2023-2024_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB1478_camiseta-blanca--roja-adidas-bayern-mujer-2023-2024_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB1478_camiseta-adidas-bayern-mujer-2023-2024-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB1478_camiseta-adidas-bayern-mujer-2023-2024-blanca--roja_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a91b29cdff7fcb79556a1c88ccf2359a6b637bb1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0127d25567cac0dcc9972dc3f31607f0a9e5cb8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6ff18cc183c8bd5a63b36b439cdfe43cb9e2c611-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ffdf06ca86f2723fbb1a91be8d5e7d940c165d3f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

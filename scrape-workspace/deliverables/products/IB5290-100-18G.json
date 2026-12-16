@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5290-100-18G_camiseta-color-blanco-nike-inglaterra-gordon-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5290-100-18G_camiseta-color-blanco-nike-inglaterra-gordon-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ba00a27870f96b7f209eb6eceabb8db8cddfb062-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ba00a27870f96b7f209eb6eceabb8db8cddfb062-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5290-100-18G_camiseta-blanca-nike-inglaterra-gordon-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5290-100-18G_camiseta-nike-inglaterra-gordon-26-dri-fit-stadium-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c686bcf74db4c14e7305b8b17c17b1146be66983-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a870cc799b23830b119163fef89c84e97e63143e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5290-100-18G_camiseta-color-blanco-nike-inglaterra-gordon-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5290-100-18G_camiseta-blanca-nike-inglaterra-gordon-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5290-100-18G_camiseta-nike-inglaterra-gordon-26-dri-fit-stadium-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba00a27870f96b7f209eb6eceabb8db8cddfb062-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c686bcf74db4c14e7305b8b17c17b1146be66983-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a870cc799b23830b119163fef89c84e97e63143e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

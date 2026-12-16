@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5256-704_camiseta-color-naranja-nike-australia-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5256-704_camiseta-color-naranja-nike-australia-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1d6c2a1b7771c52cabd162b479c4b56052fdbfe1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1d6c2a1b7771c52cabd162b479c4b56052fdbfe1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5256-704_camiseta-amarilla-nike-australia-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5256-704_camiseta-color-amarillo-nike-australia-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5256-704_camiseta-nike-australia-26-dri-fit-stadium-amarilla_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5256-704_camiseta-nike-australia-26-dri-fit-stadium-color-amarillo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e19b2017a77c91a386bcb895f2c6babd275edae3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1d6c2a1b7771c52cabd162b479c4b56052fdbfe1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0da1b2ec4741c30daf3c75a91ae1881319dabf04-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/07e86a0ae9194b97f9fe75bdf2918956a50a5660-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5256-704_camiseta-color-naranja-nike-australia-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5256-704_camiseta-amarilla-nike-australia-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5256-704_camiseta-color-amarillo-nike-australia-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5256-704_camiseta-nike-australia-26-dri-fit-stadium-amarilla_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5256-704_camiseta-nike-australia-26-dri-fit-stadium-color-amarillo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1d6c2a1b7771c52cabd162b479c4b56052fdbfe1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e19b2017a77c91a386bcb895f2c6babd275edae3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1d6c2a1b7771c52cabd162b479c4b56052fdbfe1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0da1b2ec4741c30daf3c75a91ae1881319dabf04-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/07e86a0ae9194b97f9fe75bdf2918956a50a5660-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

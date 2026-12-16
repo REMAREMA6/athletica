@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3942-084_camiseta-color-gris-nike-barcelona-mujer-wordmark_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3942-084_camiseta-color-gris-nike-barcelona-mujer-wordmark_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/43ce52218fea91752ae71a726c2ac73ce48e7005-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/43ce52218fea91752ae71a726c2ac73ce48e7005-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3942-084_camiseta-gris-nike-barcelona-mujer-wordmark_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3942-084_camiseta-nike-barcelona-mujer-wordmark-color-gris_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3942-084_camiseta-nike-barcelona-mujer-wordmark-gris_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3942-084_camiseta-color-gris-nike-barcelona-mujer-wordmark_5_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d574174b7542abf01c3c665d4fb1f406b4ebddc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a154e2f962babf61d507b992376115fad2fd632e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d7762c4e87a44f7c86b658b5c84984274c1908c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9d7d7c8da7263ff74931514049622bbcf35b469-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3942-084_camiseta-color-gris-nike-barcelona-mujer-wordmark_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3942-084_camiseta-gris-nike-barcelona-mujer-wordmark_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3942-084_camiseta-nike-barcelona-mujer-wordmark-color-gris_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3942-084_camiseta-nike-barcelona-mujer-wordmark-gris_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3942-084_camiseta-color-gris-nike-barcelona-mujer-wordmark_5_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/43ce52218fea91752ae71a726c2ac73ce48e7005-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d574174b7542abf01c3c665d4fb1f406b4ebddc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a154e2f962babf61d507b992376115fad2fd632e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d7762c4e87a44f7c86b658b5c84984274c1908c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9d7d7c8da7263ff74931514049622bbcf35b469-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

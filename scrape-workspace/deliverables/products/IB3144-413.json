@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3144-413_camiseta-manga-larga-color-negro-y-azul-nike-4a-inter-25-26-dri-fit-stadium-se_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3144-413_camiseta-manga-larga-color-negro-y-azul-nike-4a-inter-25-26-dri-fit-stadium-se_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7f9131d27b9e7f8f49200e3c20b7a273062190dc-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7f9131d27b9e7f8f49200e3c20b7a273062190dc-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3144-413_camiseta-manga-larga-negra--azul-nike-4a-inter-25-26-dri-fit-stadium-se_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3144-413_camiseta-manga-larga-nike-4a-inter-25-26-dri-fit-stadium-se-color-negro-y-azul_3_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3144-413_camiseta-manga-larga-nike-4a-inter-25-26-dri-fit-stadium-se-negra--azul_4_dorsal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a4cf56c66f420a55eb1c12a5d037edff3ff9278d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5da8815b3fd4366224fbfe7501afec591cfa8bdc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66e29a6a67d1450cfb9ba8944015db47fa094748-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3144-413_camiseta-manga-larga-color-negro-y-azul-nike-4a-inter-25-26-dri-fit-stadium-se_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3144-413_camiseta-manga-larga-negra--azul-nike-4a-inter-25-26-dri-fit-stadium-se_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3144-413_camiseta-manga-larga-nike-4a-inter-25-26-dri-fit-stadium-se-color-negro-y-azul_3_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3144-413_camiseta-manga-larga-nike-4a-inter-25-26-dri-fit-stadium-se-negra--azul_4_dorsal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7f9131d27b9e7f8f49200e3c20b7a273062190dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a4cf56c66f420a55eb1c12a5d037edff3ff9278d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5da8815b3fd4366224fbfe7501afec591cfa8bdc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66e29a6a67d1450cfb9ba8944015db47fa094748-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

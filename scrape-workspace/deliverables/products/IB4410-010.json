@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4410-010_zapatillero-color-negro-nike-brasilia_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4410-010_zapatillero-color-negro-nike-brasilia_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3ada590da40cb3b6ecfdff7053177c7ac64d694c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3ada590da40cb3b6ecfdff7053177c7ac64d694c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4410-010_porta-botas-negro-nike-brasilia_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4410-010_bolsa-calzado-nike-brasilia-color-negro_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4410-010_botero-nike-brasilia-negro_4_detalle-cierre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4410-010_portabotas-color-negro-nike-brasilia_5_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b89304d39965ea5efd08bd4605f0d6b7ad853603-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4d7c5e35498e47c69a5f47a356fe5397c68d1f4e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2143df620975ad5bc22f07b0d85572772923105b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec6c530ee7c37cdae6eeb22199e9d1a3dadfcf09-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4410-010_zapatillero-color-negro-nike-brasilia_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4410-010_porta-botas-negro-nike-brasilia_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4410-010_bolsa-calzado-nike-brasilia-color-negro_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4410-010_botero-nike-brasilia-negro_4_detalle-cierre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4410-010_portabotas-color-negro-nike-brasilia_5_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ada590da40cb3b6ecfdff7053177c7ac64d694c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b89304d39965ea5efd08bd4605f0d6b7ad853603-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4d7c5e35498e47c69a5f47a356fe5397c68d1f4e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2143df620975ad5bc22f07b0d85572772923105b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec6c530ee7c37cdae6eeb22199e9d1a3dadfcf09-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

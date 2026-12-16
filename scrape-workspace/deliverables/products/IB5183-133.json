@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5183-133_camiseta-color-blanco-nike-usa-match-26-dfadv_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5183-133_camiseta-color-blanco-nike-usa-match-26-dfadv_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4499a067e1227e50430782ba06e5c72b90ba8ccc-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4499a067e1227e50430782ba06e5c72b90ba8ccc-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5183-133_camiseta-blanca-nike-usa-match-26-dfadv_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5183-133_camiseta-nike-usa-match-26-dfadv-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5183-133_camiseta-nike-usa-match-26-dfadv-blanca_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5512b96073e2dbc29e0400b0d2a28b7f9f8ba674-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9b09ca202242ac2c3aa88b54e9a04055d4eedf1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6adc0468b161c124c174f2d5fae6d42974715033-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5183-133_camiseta-color-blanco-nike-usa-match-26-dfadv_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5183-133_camiseta-blanca-nike-usa-match-26-dfadv_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5183-133_camiseta-nike-usa-match-26-dfadv-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5183-133_camiseta-nike-usa-match-26-dfadv-blanca_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4499a067e1227e50430782ba06e5c72b90ba8ccc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5512b96073e2dbc29e0400b0d2a28b7f9f8ba674-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9b09ca202242ac2c3aa88b54e9a04055d4eedf1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6adc0468b161c124c174f2d5fae6d42974715033-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

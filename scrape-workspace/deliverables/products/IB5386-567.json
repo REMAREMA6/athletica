@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5386-567_camiseta-color-purpura-nike-2a-corea-del-sur-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5386-567_camiseta-color-purpura-nike-2a-corea-del-sur-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4a463726112b14aab0f8f152b477edfe840afb7a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4a463726112b14aab0f8f152b477edfe840afb7a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5386-567_camiseta-lila-nike-2a-corea-del-sur-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5386-567_camiseta-nike-2a-corea-del-sur-26-dri-fit-stadium-color-purpura_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5386-567_camiseta-nike-2a-corea-del-sur-26-dri-fit-stadium-lila_4_detalle-hombro-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5386-567_camiseta-color-purpura-nike-2a-corea-del-sur-26-dri-fit-stadium_5_detalle-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e12b41b68f211ee717fde3719eb7db47983e148-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6321116271456a64f9e731c9494fdd4076d57cb1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e01d3955ff9e99d63e6f727868a075687020be2a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c20b27e2e608646760ef2339ac4620245589d34e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5386-567_camiseta-color-purpura-nike-2a-corea-del-sur-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5386-567_camiseta-lila-nike-2a-corea-del-sur-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5386-567_camiseta-nike-2a-corea-del-sur-26-dri-fit-stadium-color-purpura_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5386-567_camiseta-nike-2a-corea-del-sur-26-dri-fit-stadium-lila_4_detalle-hombro-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5386-567_camiseta-color-purpura-nike-2a-corea-del-sur-26-dri-fit-stadium_5_detalle-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4a463726112b14aab0f8f152b477edfe840afb7a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e12b41b68f211ee717fde3719eb7db47983e148-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6321116271456a64f9e731c9494fdd4076d57cb1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e01d3955ff9e99d63e6f727868a075687020be2a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c20b27e2e608646760ef2339ac4620245589d34e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

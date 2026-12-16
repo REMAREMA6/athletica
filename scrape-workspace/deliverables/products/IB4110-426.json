@@ -38,20 +38,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4110-426_camiseta-color-azul-nike-chelsea-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4110-426_camiseta-color-azul-nike-chelsea-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f4137c3375d4d7d857e6108fe7a730e6057f5ed9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f4137c3375d4d7d857e6108fe7a730e6057f5ed9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4110-426_camiseta-azul-marino-nike-chelsea-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4110-426_camiseta-nike-chelsea-nino-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4110-426_camiseta-nike-chelsea-nino-azul-marino_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4110-426_camiseta-color-azul-nike-chelsea-nino_5_detalle-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea4d70447eb7a5be653707f25658dff0832a39d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0513e2f93519cdba442a60a17338f44597b13dbd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1bce6894675b78080dc40a17ed83a8a6569f41a6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf04e19038fd422c2e4eab776b5359fc30267993-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4110-426_camiseta-color-azul-nike-chelsea-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4110-426_camiseta-azul-marino-nike-chelsea-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4110-426_camiseta-nike-chelsea-nino-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4110-426_camiseta-nike-chelsea-nino-azul-marino_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4110-426_camiseta-color-azul-nike-chelsea-nino_5_detalle-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f4137c3375d4d7d857e6108fe7a730e6057f5ed9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea4d70447eb7a5be653707f25658dff0832a39d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0513e2f93519cdba442a60a17338f44597b13dbd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1bce6894675b78080dc40a17ed83a8a6569f41a6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf04e19038fd422c2e4eab776b5359fc30267993-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

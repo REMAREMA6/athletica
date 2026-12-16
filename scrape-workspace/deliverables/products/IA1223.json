@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/A/IA1223_camiseta-manga-larga-color-azul-adidas-techfit-cold-rdy_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/A/IA1223_camiseta-manga-larga-color-azul-adidas-techfit-cold-rdy_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e4667ac7061756dfb508aef42082807ccffd3467-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e4667ac7061756dfb508aef42082807ccffd3467-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/A/IA1223_camiseta-manga-larga-azul-marino-adidas-techfit-cold-rdy_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/A/IA1223_camiseta-manga-larga-adidas-techfit-cold-rdy-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/A/IA1223_camiseta-manga-larga-adidas-techfit-cold-rdy-azul-marino_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/20cec94f90a376e0b1297cf9dc0759be7d7575cd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b77f09b409320f3a98082c2eee543273e7f0e387-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca35f0b890ac184aeff209de4942ee6a2d900fca-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/A/IA1223_camiseta-manga-larga-color-azul-adidas-techfit-cold-rdy_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/A/IA1223_camiseta-manga-larga-azul-marino-adidas-techfit-cold-rdy_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/A/IA1223_camiseta-manga-larga-adidas-techfit-cold-rdy-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/A/IA1223_camiseta-manga-larga-adidas-techfit-cold-rdy-azul-marino_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e4667ac7061756dfb508aef42082807ccffd3467-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/20cec94f90a376e0b1297cf9dc0759be7d7575cd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b77f09b409320f3a98082c2eee543273e7f0e387-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca35f0b890ac184aeff209de4942ee6a2d900fca-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

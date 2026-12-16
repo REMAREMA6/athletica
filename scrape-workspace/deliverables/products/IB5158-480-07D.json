@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5158-480-07D_camiseta-color-azul-nike-francia-match-26-aero-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5158-480-07D_camiseta-color-azul-nike-francia-match-26-aero-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c46c319be0a6cb8f80bd742bf270f9a52dc98f1e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c46c319be0a6cb8f80bd742bf270f9a52dc98f1e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5158-480-07D_camiseta-azul-nike-francia-match-26-aero-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5158-480-07D_camiseta-nike-francia-match-26-aero-fit-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/15a86b5d10150d338048e979cd0917b497412050-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/87a4845d80112c697c62b32e57a79a88532fda9f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5158-480-07D_camiseta-color-azul-nike-francia-match-26-aero-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5158-480-07D_camiseta-azul-nike-francia-match-26-aero-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5158-480-07D_camiseta-nike-francia-match-26-aero-fit-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c46c319be0a6cb8f80bd742bf270f9a52dc98f1e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/15a86b5d10150d338048e979cd0917b497412050-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/87a4845d80112c697c62b32e57a79a88532fda9f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

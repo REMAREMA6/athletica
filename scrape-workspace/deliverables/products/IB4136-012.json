@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4136-012_camiseta-color-gris-nike-chelsea-mujer_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4136-012_camiseta-color-gris-nike-chelsea-mujer_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/240e85d6b156c397cffc3324bc060bdacd7d0b9f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/240e85d6b156c397cffc3324bc060bdacd7d0b9f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4136-012_camiseta-gris-nike-chelsea-mujer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4136-012_camiseta-nike-chelsea-mujer-color-gris_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4136-012_camiseta-nike-chelsea-mujer-gris_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d50c4d847e87ae8c92ea993cdb0652cf6ea6dcd4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b0b448564e766016374c2d47127d1f9096ab0539-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb5ad191208bfd069684e7c45463c23fccd67315-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4136-012_camiseta-color-gris-nike-chelsea-mujer_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4136-012_camiseta-gris-nike-chelsea-mujer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4136-012_camiseta-nike-chelsea-mujer-color-gris_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4136-012_camiseta-nike-chelsea-mujer-gris_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/240e85d6b156c397cffc3324bc060bdacd7d0b9f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d50c4d847e87ae8c92ea993cdb0652cf6ea6dcd4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b0b448564e766016374c2d47127d1f9096ab0539-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb5ad191208bfd069684e7c45463c23fccd67315-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

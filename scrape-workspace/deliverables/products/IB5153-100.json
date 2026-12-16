@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5153-100_camiseta-color-blanco-nike-inglaterra-match-26-dri-fit-advance_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5153-100_camiseta-color-blanco-nike-inglaterra-match-26-dri-fit-advance_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2214263fe92f98a7ffcade511b2e2e3c629d85c1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2214263fe92f98a7ffcade511b2e2e3c629d85c1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5153-100_camiseta-blanca-nike-inglaterra-match-26-dri-fit-advance_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5153-100_camiseta-nike-inglaterra-match-26-dri-fit-advance-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5153-100_camiseta-nike-inglaterra-match-26-dri-fit-advance-blanca_4_detalle-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5153-100_camiseta-color-blanco-nike-inglaterra-match-26-dri-fit-advance_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5932ef5a7dd009d49a6cea445c3a5a1de7d9c424-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ccaa0920a131b34178c66ac08fba4275d126eda4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/74f9871434c90ef5d1bb40446da37e7883db6563-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/522c8f25e6a925b5cc5b12de648ee081ec9a5bdd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5153-100_camiseta-color-blanco-nike-inglaterra-match-26-dri-fit-advance_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5153-100_camiseta-blanca-nike-inglaterra-match-26-dri-fit-advance_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5153-100_camiseta-nike-inglaterra-match-26-dri-fit-advance-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5153-100_camiseta-nike-inglaterra-match-26-dri-fit-advance-blanca_4_detalle-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5153-100_camiseta-color-blanco-nike-inglaterra-match-26-dri-fit-advance_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2214263fe92f98a7ffcade511b2e2e3c629d85c1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5932ef5a7dd009d49a6cea445c3a5a1de7d9c424-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ccaa0920a131b34178c66ac08fba4275d126eda4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/74f9871434c90ef5d1bb40446da37e7883db6563-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/522c8f25e6a925b5cc5b12de648ee081ec9a5bdd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,14 +40,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5150-673_camiseta-color-rojo-nike-noruega-nino-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5150-673_camiseta-color-rojo-nike-noruega-nino-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/67731d4588e9af0e8d9b6a8c1e513b6cba57b3c4-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/67731d4588e9af0e8d9b6a8c1e513b6cba57b3c4-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5150-673_camiseta-roja-nike-noruega-nino-26-dri-fit-stadium_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a441f87822a10bc69cf7d263935cc42c3bd16851-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5150-673_camiseta-color-rojo-nike-noruega-nino-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5150-673_camiseta-roja-nike-noruega-nino-26-dri-fit-stadium_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67731d4588e9af0e8d9b6a8c1e513b6cba57b3c4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a441f87822a10bc69cf7d263935cc42c3bd16851-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4208-687_camiseta-color-rojo-nike-t90-energy-1-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4208-687_camiseta-color-rojo-nike-t90-energy-1-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/841168ca8dafbbf9944032474a8bc052802fcf67-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/841168ca8dafbbf9944032474a8bc052802fcf67-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4208-687_camiseta-roja-nike-t90-energy-1-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4208-687_camiseta-nike-t90-energy-1-dri-fit-color-rojo_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d23dcf6b999e7aaef35abf4961157f810dcd4013-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d5fd0705702fe41de3e7131ea10da6ade8f29532-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4208-687_camiseta-color-rojo-nike-t90-energy-1-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4208-687_camiseta-roja-nike-t90-energy-1-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB4208-687_camiseta-nike-t90-energy-1-dri-fit-color-rojo_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/841168ca8dafbbf9944032474a8bc052802fcf67-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d23dcf6b999e7aaef35abf4961157f810dcd4013-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d5fd0705702fe41de3e7131ea10da6ade8f29532-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

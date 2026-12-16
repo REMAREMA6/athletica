@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5316-673_camiseta-color-rojo-nike-noruega-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5316-673_camiseta-color-rojo-nike-noruega-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/03288b736e646210693a981b130782464f1225af-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/03288b736e646210693a981b130782464f1225af-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5316-673_camiseta-roja-nike-noruega-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5316-673_camiseta-nike-noruega-26-dri-fit-stadium-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5316-673_camiseta-nike-noruega-26-dri-fit-stadium-roja_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5316-673_camiseta-color-rojo-nike-noruega-26-dri-fit-stadium_5_detalle-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3a4a0ab3f790806d2dc05cd0c9c29ffe1907ab6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a9572b544ff6ccb8c77fca1d9ac36414304d0074-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/165087a58bf3a56647f0ce18effaf05ac86dcfe4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/51feee934c3a34ef2c49773f88765679ce0d66b1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5316-673_camiseta-color-rojo-nike-noruega-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5316-673_camiseta-roja-nike-noruega-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5316-673_camiseta-nike-noruega-26-dri-fit-stadium-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5316-673_camiseta-nike-noruega-26-dri-fit-stadium-roja_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5316-673_camiseta-color-rojo-nike-noruega-26-dri-fit-stadium_5_detalle-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/03288b736e646210693a981b130782464f1225af-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3a4a0ab3f790806d2dc05cd0c9c29ffe1907ab6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a9572b544ff6ccb8c77fca1d9ac36414304d0074-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/165087a58bf3a56647f0ce18effaf05ac86dcfe4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/51feee934c3a34ef2c49773f88765679ce0d66b1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

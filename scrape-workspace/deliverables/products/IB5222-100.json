@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5222-100_camiseta-color-blanco-nike-2a-holanda-nino-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5222-100_camiseta-color-blanco-nike-2a-holanda-nino-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/61273a1ca35d9a6a946f16583d64844db9131389-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/61273a1ca35d9a6a946f16583d64844db9131389-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5222-100_camiseta-blanca-nike-2a-holanda-nino-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5222-100_camiseta-nike-2a-holanda-nino-26-dri-fit-stadium-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5222-100_camiseta-nike-2a-holanda-nino-26-dri-fit-stadium-blanca_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b4f92311fbd6e3de6fcd61646f2130bf2cb7fd6d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c18bc56c9eff65c58613cfad0ebde01a2190867f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca7a7220c72f6b5b4a0b2f56b702e39d63225b5d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5222-100_camiseta-color-blanco-nike-2a-holanda-nino-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5222-100_camiseta-blanca-nike-2a-holanda-nino-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5222-100_camiseta-nike-2a-holanda-nino-26-dri-fit-stadium-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB5222-100_camiseta-nike-2a-holanda-nino-26-dri-fit-stadium-blanca_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61273a1ca35d9a6a946f16583d64844db9131389-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b4f92311fbd6e3de6fcd61646f2130bf2cb7fd6d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c18bc56c9eff65c58613cfad0ebde01a2190867f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca7a7220c72f6b5b4a0b2f56b702e39d63225b5d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

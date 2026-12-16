@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3141-413_camiseta-color-negro-y-azul-nike-4a-inter-match-25-26-dfadv-se_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3141-413_camiseta-color-negro-y-azul-nike-4a-inter-match-25-26-dfadv-se_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5ddf5d757f887b231ca4c8acadac45d5cbe7f91f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5ddf5d757f887b231ca4c8acadac45d5cbe7f91f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3141-413_camiseta-negra--azul-nike-4a-inter-match-25-26-dfadv-se_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3141-413_camiseta-nike-4a-inter-match-25-26-dfadv-se-color-negro-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3141-413_camiseta-nike-4a-inter-match-25-26-dfadv-se-negra--azul_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/919e7169d53046453aa0cbf8513dcf559ed8ce33-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd403729797665058f9d6a32aa40a689f5979c45-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6153906a843b80a5be55288eb97d9d6d01a25098-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3141-413_camiseta-color-negro-y-azul-nike-4a-inter-match-25-26-dfadv-se_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3141-413_camiseta-negra--azul-nike-4a-inter-match-25-26-dfadv-se_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3141-413_camiseta-nike-4a-inter-match-25-26-dfadv-se-color-negro-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/B/IB3141-413_camiseta-nike-4a-inter-match-25-26-dfadv-se-negra--azul_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ddf5d757f887b231ca4c8acadac45d5cbe7f91f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/919e7169d53046453aa0cbf8513dcf559ed8ce33-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd403729797665058f9d6a32aa40a689f5979c45-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6153906a843b80a5be55288eb97d9d6d01a25098-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

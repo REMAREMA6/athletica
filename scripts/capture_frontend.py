@@ -174,9 +174,12 @@ async def interact(page, kind, vp, sdir):
         return rec
     if vp == "mobile":
         async def burger():
-            b = await first_visible(page, ['button[aria-label*="enú" i]', 'button[aria-label*="menu" i]', '[class*="burger" i]',
-                                           '[class*="menu-toggle" i]', '[class*="hamburger" i]', 'button:has-text("Menú")', 'header button'])
-            await b.click(timeout=5000)
+            try:
+                b = await first_visible(page, ['button[aria-label*="enú" i]', 'button[aria-label*="menu" i]', '[class*="burger" i]',
+                                               '[class*="menu-toggle" i]', '[class*="hamburger" i]', 'button:has-text("Menú")'])
+                await b.click(timeout=3000)
+            except Exception:
+                await page.mouse.click(22, 22)   # the menu icon is drawn in CSS (no element of its own): tap where it is
         await act(page, rec, sdir, "mobile-menu-open", burger)
         try:
             gz_write(f"{sdir}/dom-menu-open.html.gz", await page.content())

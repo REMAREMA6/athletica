@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1448-010_pantalon-corto-color-negro-nike-dri-fit-academy-25-br_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1448-010_pantalon-corto-color-negro-nike-dri-fit-academy-25-br_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4fa02bde44ca6781ab16b782701413bf584bd241-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4fa02bde44ca6781ab16b782701413bf584bd241-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1448-010_short-negro-nike-dri-fit-academy-25-br_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1448-010_pantalon-corto-nike-dri-fit-academy-25-br-color-negro_3_detalle-cintura-y-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1448-010_short-nike-dri-fit-academy-25-br-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/31ceb78b9260a642415481e09adfcc0b9f788d79-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/463b629b6a50ac29eee87cd95161aef7aaff915d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ac11e4722979a608cc32211532093e567f12374-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1448-010_pantalon-corto-color-negro-nike-dri-fit-academy-25-br_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1448-010_short-negro-nike-dri-fit-academy-25-br_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1448-010_pantalon-corto-nike-dri-fit-academy-25-br-color-negro_3_detalle-cintura-y-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1448-010_short-nike-dri-fit-academy-25-br-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4fa02bde44ca6781ab16b782701413bf584bd241-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/31ceb78b9260a642415481e09adfcc0b9f788d79-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/463b629b6a50ac29eee87cd95161aef7aaff915d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ac11e4722979a608cc32211532093e567f12374-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

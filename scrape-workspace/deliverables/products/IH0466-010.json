@@ -38,16 +38,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0466-010_camiseta-color-negro-nike-mujer-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0466-010_camiseta-color-negro-nike-mujer-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2a29d71ae9a81b4089f32baab1118869fc0670b9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2a29d71ae9a81b4089f32baab1118869fc0670b9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0466-010_camiseta-negra-nike-mujer-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0466-010_camiseta-nike-mujer-dri-fit-strike-color-negro_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1abce776b14091bb4447279409e281ce19b6efa7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2675fa5c0b5d10ee5ecb129c1d280e6ac06abac-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0466-010_camiseta-color-negro-nike-mujer-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0466-010_camiseta-negra-nike-mujer-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0466-010_camiseta-nike-mujer-dri-fit-strike-color-negro_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a29d71ae9a81b4089f32baab1118869fc0670b9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1abce776b14091bb4447279409e281ce19b6efa7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2675fa5c0b5d10ee5ecb129c1d280e6ac06abac-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF2772-461_camiseta-color-azul-nike-nino-dri-fit-academy-25-mbappe_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF2772-461_camiseta-color-azul-nike-nino-dri-fit-academy-25-mbappe_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e12e7da19f626615c53ef2bdec4aedf19fe003dc-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e12e7da19f626615c53ef2bdec4aedf19fe003dc-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF2772-461_camiseta-azul-marino-nike-nino-dri-fit-academy-25-mbappe_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF2772-461_camiseta-nike-nino-dri-fit-academy-25-mbappe-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF2772-461_camiseta-nike-nino-dri-fit-academy-25-mbappe-azul-marino_4_detalle-hombro-izquierdo-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5fb2297847b74eedf8b03874dcff47c1205ec51b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4e393bfd07145eb2fe93f417ea26f5d38fb2936b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/295171ac78724ed353b5b761cda1c925fa162752-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF2772-461_camiseta-color-azul-nike-nino-dri-fit-academy-25-mbappe_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF2772-461_camiseta-azul-marino-nike-nino-dri-fit-academy-25-mbappe_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF2772-461_camiseta-nike-nino-dri-fit-academy-25-mbappe-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF2772-461_camiseta-nike-nino-dri-fit-academy-25-mbappe-azul-marino_4_detalle-hombro-izquierdo-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e12e7da19f626615c53ef2bdec4aedf19fe003dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5fb2297847b74eedf8b03874dcff47c1205ec51b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4e393bfd07145eb2fe93f417ea26f5d38fb2936b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/295171ac78724ed353b5b761cda1c925fa162752-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

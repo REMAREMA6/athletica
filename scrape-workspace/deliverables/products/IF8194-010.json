@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF8194-010_guantes-de-portero-color-negro-nike-gk-dynamic-fit_1_completa-dorso-mano-izquierda.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF8194-010_guantes-de-portero-color-negro-nike-gk-dynamic-fit_1_completa-dorso-mano-izquierda.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/dc71a931ee6aaa5ce5d53c40c03c9b3506baf239-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/dc71a931ee6aaa5ce5d53c40c03c9b3506baf239-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF8194-010_guantes-portero-negros-nike-gk-dynamic-fit_2_completa-palma-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF8194-010_guantes-de-arquero-nike-gk-dynamic-fit-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF8194-010_guantes-de-futbol-nike-gk-dynamic-fit-negros_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/247f9ae797018bf5eca4cd1f26c8c3650da12d1e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14130acb81b027a21b00f2405b68e7d2488fb553-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c72f200f8d003f1fd66b563125f774128154f5b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF8194-010_guantes-de-portero-color-negro-nike-gk-dynamic-fit_1_completa-dorso-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF8194-010_guantes-portero-negros-nike-gk-dynamic-fit_2_completa-palma-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF8194-010_guantes-de-arquero-nike-gk-dynamic-fit-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF8194-010_guantes-de-futbol-nike-gk-dynamic-fit-negros_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc71a931ee6aaa5ce5d53c40c03c9b3506baf239-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/247f9ae797018bf5eca4cd1f26c8c3650da12d1e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14130acb81b027a21b00f2405b68e7d2488fb553-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c72f200f8d003f1fd66b563125f774128154f5b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

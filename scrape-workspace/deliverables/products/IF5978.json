@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF5978_chanclas-color-azul-adidas-adilette-nino_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF5978_chanclas-color-azul-adidas-adilette-nino_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/712027976709272f5611f2987919cfa5cef27a71-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/712027976709272f5611f2987919cfa5cef27a71-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF5978_sandalias-ducha-azul-marino-adidas-adilette-nino_2_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF5978_chancletas-adidas-adilette-nino-color-azul_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF5978_chanclas-adidas-adilette-nino-azul-marino_4_suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF5978_sandalias-ducha-color-azul-adidas-adilette-nino_5_detalle-suela.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/37ac427ac6e1c36d66620439aeca38015a812720-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8bc949e4805b9dddb3e5f6bb6bf46f80c31e713c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/808a4ff4352dc7f0152939fb35d39fef9eb35ad7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2415fe11a7d4d52460a7091f1f5385dd90d4f017-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF5978_chanclas-color-azul-adidas-adilette-nino_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF5978_sandalias-ducha-azul-marino-adidas-adilette-nino_2_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF5978_chancletas-adidas-adilette-nino-color-azul_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF5978_chanclas-adidas-adilette-nino-azul-marino_4_suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF5978_sandalias-ducha-color-azul-adidas-adilette-nino_5_detalle-suela.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/712027976709272f5611f2987919cfa5cef27a71-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/37ac427ac6e1c36d66620439aeca38015a812720-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8bc949e4805b9dddb3e5f6bb6bf46f80c31e713c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/808a4ff4352dc7f0152939fb35d39fef9eb35ad7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2415fe11a7d4d52460a7091f1f5385dd90d4f017-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

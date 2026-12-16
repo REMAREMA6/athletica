@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0463-010_pantalon-corto-color-negro-nike-mujer-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0463-010_pantalon-corto-color-negro-nike-mujer-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8d6e56727db93b1e65e6d62c5bcd964cd06a9c69-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8d6e56727db93b1e65e6d62c5bcd964cd06a9c69-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0463-010_short-negro-nike-mujer-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0463-010_pantalon-corto-nike-mujer-dri-fit-strike-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0463-010_short-nike-mujer-dri-fit-strike-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4996b226923bc2a9b3fca8272339d5d789fa1336-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34d1e9a0c150050429f4490daabd723869df7114-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f8c84fc474fea5a629a23d219823c787f06165ff-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0463-010_pantalon-corto-color-negro-nike-mujer-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0463-010_short-negro-nike-mujer-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0463-010_pantalon-corto-nike-mujer-dri-fit-strike-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0463-010_short-nike-mujer-dri-fit-strike-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8d6e56727db93b1e65e6d62c5bcd964cd06a9c69-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4996b226923bc2a9b3fca8272339d5d789fa1336-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34d1e9a0c150050429f4490daabd723869df7114-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f8c84fc474fea5a629a23d219823c787f06165ff-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,26 +34,26 @@
   "traction": "FG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0930_botas-de-futbol-color-azul-adidas-f50-pro-fg-j-messi_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0930_botas-de-futbol-color-azul-adidas-f50-pro-fg-j-messi_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/69f55b0e4e91c3b190200bdc582138672e542b27-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/69f55b0e4e91c3b190200bdc582138672e542b27-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0930_botas-de-futbol-con-tacos-azul-claro-adidas-f50-pro-fg-j-messi_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0930_botas-futbol-adidas-f50-pro-fg-j-messi-color-azul_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0930_botas-de-futbol-tacos-adidas-f50-pro-fg-j-messi-azul-claro_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0930_zapatillas-futbol-color-azul-adidas-f50-pro-fg-j-messi_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0930_botas-de-futbol-azul-claro-adidas-f50-pro-fg-j-messi_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0930_botas-de-futbol-con-tacos-adidas-f50-pro-fg-j-messi-color-azul_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0930_botas-futbol-adidas-f50-pro-fg-j-messi-azul-claro_8_detalle-lateral-y-suela.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/92717ea407e7e824892feb849d2caa4ac8be13dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4757ede1b3d9c37577d4cb94d372193b8afdb045-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5adf2d260461fda9755a5ca574e647bc0dd951dd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c4331b0d321e2c7f6e23a363444433816ba0ada5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c3b96ca0aaa0c1c6760596a605e1128adadf797-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c83770a8fd26eab05059388199059e6aebe5a5f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/58e906dbea4a610563e0eb875af9732bfdc3c9b4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0930_botas-de-futbol-color-azul-adidas-f50-pro-fg-j-messi_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0930_botas-de-futbol-con-tacos-azul-claro-adidas-f50-pro-fg-j-messi_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0930_botas-futbol-adidas-f50-pro-fg-j-messi-color-azul_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0930_botas-de-futbol-tacos-adidas-f50-pro-fg-j-messi-azul-claro_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0930_zapatillas-futbol-color-azul-adidas-f50-pro-fg-j-messi_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0930_botas-de-futbol-azul-claro-adidas-f50-pro-fg-j-messi_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0930_botas-de-futbol-con-tacos-adidas-f50-pro-fg-j-messi-color-azul_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH0930_botas-futbol-adidas-f50-pro-fg-j-messi-azul-claro_8_detalle-lateral-y-suela.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/69f55b0e4e91c3b190200bdc582138672e542b27-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/92717ea407e7e824892feb849d2caa4ac8be13dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4757ede1b3d9c37577d4cb94d372193b8afdb045-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5adf2d260461fda9755a5ca574e647bc0dd951dd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c4331b0d321e2c7f6e23a363444433816ba0ada5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c3b96ca0aaa0c1c6760596a605e1128adadf797-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c83770a8fd26eab05059388199059e6aebe5a5f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/58e906dbea4a610563e0eb875af9732bfdc3c9b4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

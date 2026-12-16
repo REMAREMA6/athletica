@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH1670-052_camiseta-color-gris-nike-inglaterra-pre-match-dri-fit-academy-pro_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH1670-052_camiseta-color-gris-nike-inglaterra-pre-match-dri-fit-academy-pro_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9f2e94243bb5b35daa1f589b665673c221792d78-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9f2e94243bb5b35daa1f589b665673c221792d78-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH1670-052_camiseta-gris-nike-inglaterra-pre-match-dri-fit-academy-pro_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH1670-052_camiseta-nike-inglaterra-pre-match-dri-fit-academy-pro-color-gris_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9c2e5078b8f4dd5385f8b04206e4768419352285-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df89bbcd9cb9e1066e9b2a69f802568a5a0b0efb-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH1670-052_camiseta-color-gris-nike-inglaterra-pre-match-dri-fit-academy-pro_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH1670-052_camiseta-gris-nike-inglaterra-pre-match-dri-fit-academy-pro_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/H/IH1670-052_camiseta-nike-inglaterra-pre-match-dri-fit-academy-pro-color-gris_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f2e94243bb5b35daa1f589b665673c221792d78-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9c2e5078b8f4dd5385f8b04206e4768419352285-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df89bbcd9cb9e1066e9b2a69f802568a5a0b0efb-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

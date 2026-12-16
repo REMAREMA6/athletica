@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1463-011_pantalon-corto-color-negro-nike-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1463-011_pantalon-corto-color-negro-nike-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/af1db9030816611139fdddad5393bd6715c12733-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/af1db9030816611139fdddad5393bd6715c12733-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1463-011_short-negro-nike-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1463-011_pantalon-corto-nike-dri-fit-strike-color-negro_3_detalle-cintura-y-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1463-011_short-nike-dri-fit-strike-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1eb99ea98db691963688c10c028ee22d972d198c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d222c3e355ad75ffecab4e44549e1153c4ad192d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/58bfb418f2f3a376061043ca0458d948474a9b61-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1463-011_pantalon-corto-color-negro-nike-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1463-011_short-negro-nike-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1463-011_pantalon-corto-nike-dri-fit-strike-color-negro_3_detalle-cintura-y-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/I/F/IF1463-011_short-nike-dri-fit-strike-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af1db9030816611139fdddad5393bd6715c12733-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1eb99ea98db691963688c10c028ee22d972d198c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d222c3e355ad75ffecab4e44549e1153c4ad192d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/58bfb418f2f3a376061043ca0458d948474a9b61-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

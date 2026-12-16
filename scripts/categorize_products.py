@@ -78,35 +78,48 @@ failed = set(json.load(open(FAILED))) if os.path.exists(FAILED) else set()
 files = [f for f in sorted(glob.glob(f"{PRODUCTS}/*.json")) if os.path.basename(f) not in done]
 print(f"{len(files)} products left; doing up to {COUNT}", flush=True)
 n = changed = in_row = 0
-for f in files[:COUNT]:
-    if time.time() - started > DEADLINE:
-        print("time limit reached; run again to continue", flush=True); break
-    name = os.path.basename(f)
+from concurrent.futures import ThreadPoolExecutor
+WORKERS = int(os.environ.get("WORKERS", "4"))
+
+
+def make_item(f):
     p = json.load(open(f, encoding="utf-8"))
     src = p.get("source") or {}
     item = {"brand": p.get("brand"), "name": p.get("name"), "slug": p.get("slug"),
             "spanish_shop_section": src.get("category"), "menu": sorted({m.get("root") for m in src.get("menu") or [] if m.get("root")}),
             "old_category": p.get("category") or None, "audience": p.get("audience")}
-    t0 = time.time()
-    cat = classify(item)
-    print(f"  {name}: {item['name'][:45]!r} old={item['old_category']} -> {cat} ({time.time()-t0:.0f}s)", flush=True)
-    if cat is None:
-        failed.add(name); in_row += 1; print("  SKIPPED", name, flush=True)
-        if in_row >= 5:
-            print("5 failed in a row; stopping", flush=True); break
-        continue
-    in_row = 0
-    old = p.get("category")
-    if old != cat:
-        changed += 1
-    p["category"] = cat; p["category_slug"] = slugify(cat)
-    p.setdefault("classification", {})["category"] = slugify(cat)
-    open(f, "w", encoding="utf-8").write(json.dumps(p, ensure_ascii=False, indent=2))
-    done.add(name); failed.discard(name); n += 1
-    if n % 25 == 0:
-        json.dump(sorted(done), open(DONE, "w")); json.dump(sorted(failed), open(FAILED, "w"))
-    if n % 200 == 0:
-        push(); print(f"  checkpoint: {n} done, {changed} changed category", flush=True)
+    return p, item
+
+
+stop = False
+todo = files[:COUNT]
+with ThreadPoolExecutor(WORKERS) as pool:
+    for i in range(0, len(todo), WORKERS * 5):
+        if stop or time.time() - started > DEADLINE:
+            print("time limit reached; run again to continue", flush=True); break
+        batch = todo[i:i + WORKERS * 5]
+        loaded = [make_item(f) for f in batch]
+        t0 = time.time()
+        cats = list(pool.map(lambda pi: classify(pi[1]), loaded))
+        for f, (p, item), cat in zip(batch, loaded, cats):
+            name = os.path.basename(f)
+            print(f"  {name}: {item['name'][:45]!r} old={item['old_category']} -> {cat}", flush=True)
+            if cat is None:
+                failed.add(name); in_row += 1; print("  SKIPPED", name, flush=True)
+                if in_row >= 8:
+                    print("8 failed in a row; stopping", flush=True); stop = True; break
+                continue
+            in_row = 0
+            if p.get("category") != cat:
+                changed += 1
+            p["category"] = cat; p["category_slug"] = slugify(cat)
+            p.setdefault("classification", {})["category"] = slugify(cat)
+            open(f, "w", encoding="utf-8").write(json.dumps(p, ensure_ascii=False, indent=2))
+            done.add(name); failed.discard(name); n += 1
+            if n % 25 == 0:
+                json.dump(sorted(done), open(DONE, "w")); json.dump(sorted(failed), open(FAILED, "w"))
+            if n % 200 == 0:
+                push(); print(f"  checkpoint: {n} done, {changed} changed category", flush=True)
 json.dump(sorted(done), open(DONE, "w")); json.dump(sorted(failed), open(FAILED, "w"))
 print(f"done {n} | category changed on {changed} | skipped {len(failed)}")
 push()

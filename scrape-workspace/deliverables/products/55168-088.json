@@ -4,8 +4,8 @@
   "name": "Kelme Goleiro Elastic TF Junior Turf Football Boots",
   "model": "",
   "brand": "Kelme",
-  "category": "",
-  "category_slug": "",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/55168-088"
   },
   "classification": {
-    "category": "accessories",
+    "category": "multi-stud-boots",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Goleiro",

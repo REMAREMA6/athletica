@@ -4,8 +4,8 @@
   "name": "Puma 4Keeps Medium-Support Sports Bra",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/520304-02"
   },
   "classification": {
-    "category": "clothing",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "Sujetador",

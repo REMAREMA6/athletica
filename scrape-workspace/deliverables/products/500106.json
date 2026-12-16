@@ -4,8 +4,8 @@
   "name": "GloveGlu Keep'em Clean Cleaning Sponge",
   "model": "",
   "brand": "Rinat",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Green",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/500106"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'glove'",
     "root_model": "Esponja",

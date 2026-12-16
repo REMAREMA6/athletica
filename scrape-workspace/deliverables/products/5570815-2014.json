@@ -4,8 +4,8 @@
   "name": "Reusch Attrakt Grip",
   "model": "",
   "brand": "Reusch",
-  "category": "",
-  "category_slug": "",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Yellow",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/5570815-2014"
   },
   "classification": {
-    "category": "accessories",
+    "category": "goalkeeper-gloves",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Attrakt",

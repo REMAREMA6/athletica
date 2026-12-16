@@ -4,8 +4,8 @@
   "name": "Kelme Goleiro Elastic IN Junior Indoor Football Shoes",
   "model": "",
   "brand": "Kelme",
-  "category": "",
-  "category_slug": "",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "kids",
   "gender": "Kids",
   "color": "Yellow",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/55167-402"
   },
   "classification": {
-    "category": "accessories",
+    "category": "indoor-shoes",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Goleiro",

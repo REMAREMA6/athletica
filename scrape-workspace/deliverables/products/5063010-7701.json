@@ -4,8 +4,8 @@
   "name": "Reusch Goalkeeper Glove Bag",
   "model": "",
   "brand": "Reusch",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -68,7 +68,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/5063010-7701"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'guante'",
     "root_model": "Portaguantes",

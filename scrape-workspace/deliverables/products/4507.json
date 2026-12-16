@@ -4,8 +4,8 @@
   "name": "Zastor Webb Referee Set",
   "model": "",
   "brand": "Zastor",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -63,7 +63,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/4507"
   },
   "classification": {
-    "category": "kits",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'set'",
     "root_model": "Set",

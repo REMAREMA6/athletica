@@ -4,8 +4,8 @@
   "name": "Zastor Sock Tape, 2-Pack",
   "model": "",
   "brand": "Zastor",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -65,7 +65,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/4518"
   },
   "classification": {
-    "category": "socks",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'media'",
     "root_model": "Cintas",

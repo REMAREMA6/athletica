@@ -1,6 +1,6 @@
 # futbolmania front-end capture
 
-Captured: 2026-12-16 22:36 UTC
+Captured: 2026-12-16 22:37 UTC
 
 | page | desktop | tablet | mobile |
 |---|---|---|---|
@@ -14,7 +14,7 @@ Captured: 2026-12-16 22:36 UTC
 | teams | ok, 727 looks, 2 states | ok, 647 looks, 0 states | ok, 705 looks, 2 states |
 | offers | ok, 698 looks, 2 states | ok, 615 looks, 0 states | ok, 683 looks, 2 states |
 | product-boots | ok, 1452 looks, 1 states | ok, 1350 looks, 0 states | ok, 1406 looks, 1 states |
-| product-jersey | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 925 looks, 1 states |
+| product-jersey | ok, 987 looks, 1 states | ok, 886 looks, 0 states | ok, 925 looks, 1 states |
 | product-gloves | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 1351 looks, 1 states |
 | product-ball | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 844 looks, 1 states |
 | product-socks | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 881 looks, 1 states |

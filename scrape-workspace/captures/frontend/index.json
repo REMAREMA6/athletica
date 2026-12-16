@@ -559,10 +559,41 @@
   "kind": "product",
   "viewports": {
    "desktop": {
-    "error": "skipped: this width was stopped by the site's human check earlier (not bypassed)"
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [
+      "tab-click"
+     ],
+     "failed": [
+      {
+       "name": "gallery-thumb-click",
+       "error": "nothing visible for [class*=\"thumb\" i] img | [class*=\"gallery\" i] img | [class*=\"slick\" i] img"
+      },
+      {
+       "name": "size-option-click",
+       "error": "nothing visible for [class*=\"talla\" i] button | [class*=\"size\" i] button | [class*=\"talla\" i] label | [class*=\"size\" i] "
+      }
+     ]
+    },
+    "elements": 6395,
+    "distinct_looks": 987,
+    "doc_height": 7721,
+    "requests": 287,
+    "css_files": 32
    },
    "tablet": {
-    "error": "skipped: this width was stopped by the site's human check earlier (not bypassed)"
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [],
+     "failed": []
+    },
+    "elements": 6106,
+    "distinct_looks": 886,
+    "doc_height": 7691,
+    "requests": 289,
+    "css_files": 32
    },
    "mobile": {
     "status": 200,

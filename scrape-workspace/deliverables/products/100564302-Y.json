@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100564302-Y_mallas-largas-color-negro-uhlsport-nino-bionikframe-larga_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100564302-Y_mallas-largas-color-negro-uhlsport-nino-bionikframe-larga_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f0e88bbeae566eb74344cc896b48490d2e8050bd-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f0e88bbeae566eb74344cc896b48490d2e8050bd-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100564302-Y_licras-negro-uhlsport-nino-bionikframe-larga_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100564302-Y_leggins-uhlsport-nino-bionikframe-larga-color-negro_3_vista-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c896e0b66ecf03b46c38df1f8fcbf7e2b69e72b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/64969f780337f01cb7c56622d4e5a041fe9f7fe1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100564302-Y_mallas-largas-color-negro-uhlsport-nino-bionikframe-larga_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100564302-Y_licras-negro-uhlsport-nino-bionikframe-larga_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100564302-Y_leggins-uhlsport-nino-bionikframe-larga-color-negro_3_vista-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0e88bbeae566eb74344cc896b48490d2e8050bd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c896e0b66ecf03b46c38df1f8fcbf7e2b69e72b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/64969f780337f01cb7c56622d4e5a041fe9f7fe1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

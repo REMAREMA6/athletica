@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100563802-Y_mallas-cortas-color-negro-uhlsport-nino-bionik-frame-padded_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100563802-Y_mallas-cortas-color-negro-uhlsport-nino-bionik-frame-padded_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b8feb9740be5878316342c1c34b5c9ae3bb6d259-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b8feb9740be5878316342c1c34b5c9ae3bb6d259-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100563802-Y_licras-cortas-negro-uhlsport-nino-bionik-frame-padded_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100563802-Y_calentadores-uhlsport-nino-bionik-frame-padded-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100563802-Y_mallas-cortas-uhlsport-nino-bionik-frame-padded-negro_4_detalle-protecciones.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac3b11358bc74c9057ba03952decd2b6aa63fb8e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/540ab2ccf6a874eb083102527ad4e9f23359d63e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a56402c52d243974bd6a275504a787be51ade7e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100563802-Y_mallas-cortas-color-negro-uhlsport-nino-bionik-frame-padded_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100563802-Y_licras-cortas-negro-uhlsport-nino-bionik-frame-padded_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100563802-Y_calentadores-uhlsport-nino-bionik-frame-padded-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100563802-Y_mallas-cortas-uhlsport-nino-bionik-frame-padded-negro_4_detalle-protecciones.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b8feb9740be5878316342c1c34b5c9ae3bb6d259-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac3b11358bc74c9057ba03952decd2b6aa63fb8e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/540ab2ccf6a874eb083102527ad4e9f23359d63e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a56402c52d243974bd6a275504a787be51ade7e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

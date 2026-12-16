@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100520401-Y_conjunto-color-blanco-uhlsport-offense-23-portero-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100520401-Y_conjunto-color-blanco-uhlsport-offense-23-portero-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ee7c66da4fd34cb77f941da6bea23c7f90f926ca-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ee7c66da4fd34cb77f941da6bea23c7f90f926ca-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100520401-Y_equipacion-blanca-uhlsport-offense-23-portero-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100520401-Y_uniforme-uhlsport-offense-23-portero-nino-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100520401-Y_kit-uhlsport-offense-23-portero-nino-blanca_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4f5d7e8c83ab591d34e32f8a97409166fa1282f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/41489b719d9eeaa448222449c7f4f0a5797f49f1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/391ae09c994ed5dffbc02c811e3bde3e1532f00e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100520401-Y_conjunto-color-blanco-uhlsport-offense-23-portero-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100520401-Y_equipacion-blanca-uhlsport-offense-23-portero-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100520401-Y_uniforme-uhlsport-offense-23-portero-nino-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100520401-Y_kit-uhlsport-offense-23-portero-nino-blanca_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee7c66da4fd34cb77f941da6bea23c7f90f926ca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4f5d7e8c83ab591d34e32f8a97409166fa1282f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/41489b719d9eeaa448222449c7f4f0a5797f49f1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/391ae09c994ed5dffbc02c811e3bde3e1532f00e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

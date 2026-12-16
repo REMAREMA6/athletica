@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100520403-Y_conjunto-uhlsport-offense-23-portero-nino-color-rojo_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100520403-Y_conjunto-uhlsport-offense-23-portero-nino-color-rojo_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6d29f5295b5c0f9ae8090f2bbe9f514285e384fc-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6d29f5295b5c0f9ae8090f2bbe9f514285e384fc-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100520403-Y_uniforme-color-rojo-uhlsport-offense-23-portero-nino_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100520403-Y_kit-roja-uhlsport-offense-23-portero-nino_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100520403-Y_equipacion-uhlsport-offense-23-portero-nino-roja_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c9cb938ff2a0f47ae00eee8a9df040c39c014294-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9078ce5ffa1276f92174feb64e39ef5eeab3a32-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2645434b2108eb32d550f13f32d080473edf057f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100520403-Y_conjunto-uhlsport-offense-23-portero-nino-color-rojo_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100520403-Y_uniforme-color-rojo-uhlsport-offense-23-portero-nino_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100520403-Y_kit-roja-uhlsport-offense-23-portero-nino_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100520403-Y_equipacion-uhlsport-offense-23-portero-nino-roja_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6d29f5295b5c0f9ae8090f2bbe9f514285e384fc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c9cb938ff2a0f47ae00eee8a9df040c39c014294-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9078ce5ffa1276f92174feb64e39ef5eeab3a32-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2645434b2108eb32d550f13f32d080473edf057f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

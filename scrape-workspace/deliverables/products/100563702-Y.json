@@ -34,14 +34,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100563702-Y_mallas-largas-color-negro-uhlsport--nino-bionik-frame_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100563702-Y_mallas-largas-color-negro-uhlsport--nino-bionik-frame_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d1316209dc70502541627cf560b5c12840f9b04d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d1316209dc70502541627cf560b5c12840f9b04d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100563702-Y_licras-negras-uhlsport--nino-bionik-frame_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/18c34675a7639d21b032cf67d230c7090cddb3dc-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100563702-Y_mallas-largas-color-negro-uhlsport--nino-bionik-frame_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100563702-Y_licras-negras-uhlsport--nino-bionik-frame_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1316209dc70502541627cf560b5c12840f9b04d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/18c34675a7639d21b032cf67d230c7090cddb3dc-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100561701-Y_pantalon-largo-portero-uhl-sport-negro_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100561701-Y_pantalon-largo-portero-uhl-sport-negro_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2b9d963a3600705c917db9465b826c7312a52524-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2b9d963a3600705c917db9465b826c7312a52524-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100561701-Y_pantalon-largo-portero-uhl-sport-negro_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100561701_pantalon-largo-portero-uhl-sport-negro_3_detalle-cintura_1.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/55a06661353d40aae0abd8968276f6cffe5ccdfa-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/01a17e660e9f2b4349d8e6d0d5913857a1b89c7d-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100561701-Y_pantalon-largo-portero-uhl-sport-negro_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100561701-Y_pantalon-largo-portero-uhl-sport-negro_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/1/0/100561701_pantalon-largo-portero-uhl-sport-negro_3_detalle-cintura_1.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2b9d963a3600705c917db9465b826c7312a52524-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/55a06661353d40aae0abd8968276f6cffe5ccdfa-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/01a17e660e9f2b4349d8e6d0d5913857a1b89c7d-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

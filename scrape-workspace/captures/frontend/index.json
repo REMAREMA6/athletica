@@ -61,5 +61,34 @@
     "css_files": 52
    }
   }
+ },
+ {
+  "slug": "boots-category",
+  "url": "/es/botas-de-futbol",
+  "kind": "listing",
+  "viewports": {
+   "desktop": {
+    "error": "skipped: this width was stopped by the site's human check earlier (not bypassed)"
+   },
+   "tablet": {
+    "error": "skipped: this width was stopped by the site's human check earlier (not bypassed)"
+   },
+   "mobile": {
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [
+      "mobile-menu-open",
+      "filter-group-open"
+     ],
+     "failed": []
+    },
+    "elements": 6451,
+    "distinct_looks": 745,
+    "doc_height": 12495,
+    "requests": 833,
+    "css_files": 56
+   }
+  }
  }
 ]

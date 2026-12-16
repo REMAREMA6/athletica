@@ -4,8 +4,8 @@
   "name": "Hummel Celta de Vigo 2025–2026 Kids Short-Sleeve Training Jersey",
   "model": "",
   "brand": "Hummel",
-  "category": "",
-  "category_slug": "",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Olive Green",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/232044-6441"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Celta",

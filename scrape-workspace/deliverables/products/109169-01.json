@@ -4,8 +4,8 @@
   "name": "Puma Ultra 7 Play TT Jr - White / Red",
   "model": "Ultra 7 Play TT Jr",
   "brand": "Puma",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "kids",
   "gender": "Kids",
   "color": "White / Red",
@@ -99,7 +99,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/109169-01"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Ultra",

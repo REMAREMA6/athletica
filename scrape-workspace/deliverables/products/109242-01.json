@@ -4,8 +4,8 @@
   "name": "Puma Ultra Nitro 7 Match Advanced Level TT Turf Football Boots",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Yellow",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/109242-01"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Ultra",

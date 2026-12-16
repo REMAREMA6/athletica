@@ -4,8 +4,8 @@
   "name": "Shock Doctor AirCore Hard Protective Cup",
   "model": "",
   "brand": "Shock Doctor",
-  "category": "",
-  "category_slug": "",
+  "category": "Shin Guards",
+  "category_slug": "shin-guards",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black / White",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/207-bk"
   },
   "classification": {
-    "category": "accessories",
+    "category": "shin-guards",
     "confidence": "medium",
     "rule": "source fallback 'ofertas'",
     "root_model": "Coquilla",

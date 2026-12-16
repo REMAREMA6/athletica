@@ -4,8 +4,8 @@
   "name": "Puma Future 9 Play TT Velcro Infant Football Boots",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "kids",
   "gender": "Kids",
   "color": "Brown",
@@ -99,7 +99,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/109203-01"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Future",

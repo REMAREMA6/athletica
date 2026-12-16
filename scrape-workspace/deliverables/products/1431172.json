@@ -4,8 +4,8 @@
   "name": "Munich One Kid Velcro Indoor Football Shoes for Kids",
   "model": "",
   "brand": "Munich",
-  "category": "",
-  "category_slug": "",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "kids",
   "gender": "Kids",
   "color": "Yellow",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/1431172"
   },
   "classification": {
-    "category": "accessories",
+    "category": "indoor-shoes",
     "confidence": "medium",
     "rule": "source fallback 'ofertas'",
     "root_model": "One",

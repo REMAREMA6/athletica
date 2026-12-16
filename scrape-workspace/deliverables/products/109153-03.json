@@ -4,8 +4,8 @@
   "name": "Puma Ultra 7 Play IT - Blue",
   "model": "Ultra 7 Play IT",
   "brand": "Puma",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/109153-03"
   },
   "classification": {
-    "category": "boots",
+    "category": "indoor-shoes",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Ultra",

@@ -4,8 +4,8 @@
   "name": "Hummel Real Betis Pro25 Training Top",
   "model": "",
   "brand": "Hummel",
-  "category": "",
-  "category_slug": "",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Green",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/227815-6595"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Real Betis",

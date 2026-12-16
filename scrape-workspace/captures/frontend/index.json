@@ -906,5 +906,38 @@
     "css_files": 28
    }
   }
+ },
+ {
+  "slug": "site-es-adulto-complementos-accesorios-a",
+  "url": "/es/adulto/complementos/accesorios/agujas",
+  "kind": "other",
+  "viewports": {
+   "desktop": {
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [],
+     "failed": []
+    },
+    "elements": 3586,
+    "distinct_looks": 626,
+    "doc_height": 2248,
+    "requests": 187,
+    "css_files": 28
+   },
+   "tablet": {
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [],
+     "failed": []
+    },
+    "elements": 3509,
+    "distinct_looks": 581,
+    "doc_height": 2259,
+    "requests": 187,
+    "css_files": 28
+   }
+  }
  }
 ]

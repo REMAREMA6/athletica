@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00606-01_medias-compresion-color-negro-knap-man-compression-_1_general.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00606-01_medias-compresion-color-negro-knap-man-compression-_1_general.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1cef5ea76c8b4ac35e533cad9212623795e3b6b0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1cef5ea76c8b4ac35e533cad9212623795e3b6b0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00606-01_medias-compresion-negros-knap-man-compression-_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00606-01_medias-compresion-knap-man-compression--negros_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00606-01_medias-compresion-knap-man-compression--color-negro_3_detalle-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00606-01_medias-compresion-color-negro-knap-man-compression-_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/02eac2e37853b13e46a17a81c2c8b4d62b9610bc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0753156075d42ed01e4df9b0a71f07b32b76ba07-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b495e0d35d11c2d46b321d7afbc043c41c9c45d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81398221ba2c867522c575632970a4ec410f0a87-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00606-01_medias-compresion-color-negro-knap-man-compression-_1_general.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00606-01_medias-compresion-negros-knap-man-compression-_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00606-01_medias-compresion-knap-man-compression--negros_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00606-01_medias-compresion-knap-man-compression--color-negro_3_detalle-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00606-01_medias-compresion-color-negro-knap-man-compression-_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1cef5ea76c8b4ac35e533cad9212623795e3b6b0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/02eac2e37853b13e46a17a81c2c8b4d62b9610bc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0753156075d42ed01e4df9b0a71f07b32b76ba07-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b495e0d35d11c2d46b321d7afbc043c41c9c45d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81398221ba2c867522c575632970a4ec410f0a87-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

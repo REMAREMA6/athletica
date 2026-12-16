@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00604-01_calcetines-compresion-color-negro-knap-man-compression-_1_general.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00604-01_calcetines-compresion-color-negro-knap-man-compression-_1_general.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9480237455e6c6627ba10dd7e6500cdc3c7de620-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9480237455e6c6627ba10dd7e6500cdc3c7de620-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00604-01_calcetines-compresion-negros-knap-man-compression-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00604-01_calcetines-compresion-knap-man-compression--color-negro_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00604-01_calcetines-compresion-knap-man-compression--negros_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/59aa7d84455724f6fd3780e96b48325dccede583-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7417eb138962032ddce69350fae0c7f4cf7c752e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/64d1d49798d39d201d1414e0cdd1b9e6701eb7e8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00604-01_calcetines-compresion-color-negro-knap-man-compression-_1_general.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00604-01_calcetines-compresion-negros-knap-man-compression-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00604-01_calcetines-compresion-knap-man-compression--color-negro_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00604-01_calcetines-compresion-knap-man-compression--negros_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9480237455e6c6627ba10dd7e6500cdc3c7de620-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/59aa7d84455724f6fd3780e96b48325dccede583-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7417eb138962032ddce69350fae0c7f4cf7c752e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/64d1d49798d39d201d1414e0cdd1b9e6701eb7e8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX7684_pantalon-largo-color-azul-adidas-boca-juniors-aniversario_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX7684_pantalon-largo-color-azul-adidas-boca-juniors-aniversario_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e64d2464dbb0067683308d33d51e22ab3a7809e3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e64d2464dbb0067683308d33d51e22ab3a7809e3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX7684_pantalon-chandal-azul-adidas-boca-juniors-aniversario_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX7684_pantalon-chandal-adidas-boca-juniors-aniversario-color-azul_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX7684_pantalon-largo-adidas-boca-juniors-aniversario-azul_4_detalle-bajos.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX7684_pantalon-chandal-color-azul-adidas-boca-juniors-aniversario_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab5f81aa5db617eed448a0e9b7c655e0e38912e6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af60328514a3decf2cdd4d7631bd1fbdf04d03e1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9dc7d4e56bf0673e16e639e531035a7a909907fe-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a7cc482cd58923199ab03a53c72afd072fefe54-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX7684_pantalon-largo-color-azul-adidas-boca-juniors-aniversario_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX7684_pantalon-chandal-azul-adidas-boca-juniors-aniversario_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX7684_pantalon-chandal-adidas-boca-juniors-aniversario-color-azul_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX7684_pantalon-largo-adidas-boca-juniors-aniversario-azul_4_detalle-bajos.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX7684_pantalon-chandal-color-azul-adidas-boca-juniors-aniversario_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e64d2464dbb0067683308d33d51e22ab3a7809e3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab5f81aa5db617eed448a0e9b7c655e0e38912e6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af60328514a3decf2cdd4d7631bd1fbdf04d03e1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9dc7d4e56bf0673e16e639e531035a7a909907fe-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a7cc482cd58923199ab03a53c72afd072fefe54-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

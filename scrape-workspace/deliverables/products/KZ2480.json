@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/Z/KZ2480_polo-color-marron-adidas-real-madrid_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/Z/KZ2480_polo-color-marron-adidas-real-madrid_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7b6183fe6fcff2be304f8493d1d59022f0cbe1d9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7b6183fe6fcff2be304f8493d1d59022f0cbe1d9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/Z/KZ2480_niqui-beige-adidas-real-madrid_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/Z/KZ2480_polo-adidas-real-madrid-color-marron_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/Z/KZ2480_niqui-adidas-real-madrid-beige_4_detalle-espalda-y-hombro-derecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f7712f5fbe91426c3d03fbacbfe9be4091e83ec3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f36a88265dd9de2987cd39d16e5b84adc0909d5f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d154fc980765a922d903b105b6b173d61e52edb0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/Z/KZ2480_polo-color-marron-adidas-real-madrid_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/Z/KZ2480_niqui-beige-adidas-real-madrid_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/Z/KZ2480_polo-adidas-real-madrid-color-marron_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/Z/KZ2480_niqui-adidas-real-madrid-beige_4_detalle-espalda-y-hombro-derecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b6183fe6fcff2be304f8493d1d59022f0cbe1d9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f7712f5fbe91426c3d03fbacbfe9be4091e83ec3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f36a88265dd9de2987cd39d16e5b84adc0909d5f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d154fc980765a922d903b105b6b173d61e52edb0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

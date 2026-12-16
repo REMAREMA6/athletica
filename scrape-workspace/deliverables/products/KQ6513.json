@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/Q/KQ6513_camiseta-color-rojo-adidas-bayern-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/Q/KQ6513_camiseta-color-rojo-adidas-bayern-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c6b9eed07f2583384ee0576e0d16fd75be943797-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c6b9eed07f2583384ee0576e0d16fd75be943797-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/Q/KQ6513_camiseta-roja-adidas-bayern-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/Q/KQ6513_camiseta-adidas-bayern-26-27-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/Q/KQ6513_camiseta-adidas-bayern-26-27-roja_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/Q/KQ6513_camiseta-color-rojo-adidas-bayern-26-27_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/64cfb1ab5cd4727a5f16efc644511c30009450bc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9e75dcbd5a320dd70324920c67239e8ce033198-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d556767bb8a71f8a4568d32d8a8704a8a145f708-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2538727dab0c2e74a349db574aab0f10fc2d141-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/Q/KQ6513_camiseta-color-rojo-adidas-bayern-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/Q/KQ6513_camiseta-roja-adidas-bayern-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/Q/KQ6513_camiseta-adidas-bayern-26-27-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/Q/KQ6513_camiseta-adidas-bayern-26-27-roja_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/Q/KQ6513_camiseta-color-rojo-adidas-bayern-26-27_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c6b9eed07f2583384ee0576e0d16fd75be943797-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/64cfb1ab5cd4727a5f16efc644511c30009450bc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9e75dcbd5a320dd70324920c67239e8ce033198-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d556767bb8a71f8a4568d32d8a8704a8a145f708-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2538727dab0c2e74a349db574aab0f10fc2d141-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR4598_botellin-agua-color-negro-adidas-juventus_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR4598_botellin-agua-color-negro-adidas-juventus_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/497983d77f55a341105998b61ffb82541e8de42c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/497983d77f55a341105998b61ffb82541e8de42c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR4598_botellin-agua-negro-adidas-juventus_2_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR4598_botellin-agua-adidas-juventus-color-negro_3_detalle-boquilla.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/74ae2339727a8ae1d90186aa1c1cd3cc0ce5190c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/83a4d0d116637cc1ae50e9be27cb74e5e0c7abc6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR4598_botellin-agua-color-negro-adidas-juventus_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR4598_botellin-agua-negro-adidas-juventus_2_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR4598_botellin-agua-adidas-juventus-color-negro_3_detalle-boquilla.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/497983d77f55a341105998b61ffb82541e8de42c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/74ae2339727a8ae1d90186aa1c1cd3cc0ce5190c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/83a4d0d116637cc1ae50e9be27cb74e5e0c7abc6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

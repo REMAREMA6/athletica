@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX4250-5_balon-de-futbol-color-blanco-adidas-real-madrid-club-t-5_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX4250-5_balon-de-futbol-color-blanco-adidas-real-madrid-club-t-5_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4697fa2c0a9eb307acdd9fece11699751ea189d9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4697fa2c0a9eb307acdd9fece11699751ea189d9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX4250-5_pelota-futbol-11-blanco-adidas-real-madrid-club-t-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX4250-5_pelota-futbol-adidas-real-madrid-club-t-5-color-blanco_3_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/18f834b5246ccda1eb4fb640ee5607d2bf728d1c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b30fd2e7845b6231ed2b4ba58274452b42b64a64-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX4250-5_balon-de-futbol-color-blanco-adidas-real-madrid-club-t-5_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX4250-5_pelota-futbol-11-blanco-adidas-real-madrid-club-t-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX4250-5_pelota-futbol-adidas-real-madrid-club-t-5-color-blanco_3_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4697fa2c0a9eb307acdd9fece11699751ea189d9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/18f834b5246ccda1eb4fb640ee5607d2bf728d1c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b30fd2e7845b6231ed2b4ba58274452b42b64a64-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

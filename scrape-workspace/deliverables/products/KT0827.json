@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KT0827_camiseta-manga-larga-color-azul-adidas-japon-1993_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KT0827_camiseta-manga-larga-color-azul-adidas-japon-1993_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9117732950d2252015015efaa32d4b9739988ae3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9117732950d2252015015efaa32d4b9739988ae3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KT0827_camiseta-manga-larga-azul-adidas-japon-1993_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KT0827_camiseta-manga-larga-adidas-japon-1993-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KT0827_camiseta-manga-larga-adidas-japon-1993-azul_4_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/143f6c4752a00c0c086de7f9935755a1a6e969f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/85aec7229e28818c3427590a55361c9c0a10f799-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/750b34291b2242b0bf0fdcd879e5cdaa8c8b9b56-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KT0827_camiseta-manga-larga-color-azul-adidas-japon-1993_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KT0827_camiseta-manga-larga-azul-adidas-japon-1993_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KT0827_camiseta-manga-larga-adidas-japon-1993-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KT0827_camiseta-manga-larga-adidas-japon-1993-azul_4_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9117732950d2252015015efaa32d4b9739988ae3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/143f6c4752a00c0c086de7f9935755a1a6e969f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/85aec7229e28818c3427590a55361c9c0a10f799-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/750b34291b2242b0bf0fdcd879e5cdaa8c8b9b56-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

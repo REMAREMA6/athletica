@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM1666_camiseta-color-gris-adidas-2a-union-berlin-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM1666_camiseta-color-gris-adidas-2a-union-berlin-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c730f36a310db89779fb21dd2f46246f61e4302f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c730f36a310db89779fb21dd2f46246f61e4302f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM1666_camiseta-gris-adidas-2a-union-berlin-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM1666_camiseta-adidas-2a-union-berlin-26-27-color-gris_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM1666_camiseta-adidas-2a-union-berlin-26-27-gris_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a1ca4581f12c547b49751d895108ac6d4f8db79d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f422c1cc95e02ac63314f52c02b364ef0cb62919-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2080c060731a2bfb7e06d448cbefecca15045291-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM1666_camiseta-color-gris-adidas-2a-union-berlin-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM1666_camiseta-gris-adidas-2a-union-berlin-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM1666_camiseta-adidas-2a-union-berlin-26-27-color-gris_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM1666_camiseta-adidas-2a-union-berlin-26-27-gris_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c730f36a310db89779fb21dd2f46246f61e4302f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a1ca4581f12c547b49751d895108ac6d4f8db79d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f422c1cc95e02ac63314f52c02b364ef0cb62919-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2080c060731a2bfb7e06d448cbefecca15045291-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

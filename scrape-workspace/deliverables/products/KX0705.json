@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX0705_camiseta-color-blanco-adidas-olympique-lyon-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX0705_camiseta-color-blanco-adidas-olympique-lyon-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/221153cf3cca2615a26ab578f575b1bf795c63db-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/221153cf3cca2615a26ab578f575b1bf795c63db-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX0705_camiseta-blanca-adidas-olympique-lyon-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX0705_camiseta-adidas-olympique-lyon-26-27-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX0705_camiseta-adidas-olympique-lyon-26-27-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d862abf19ed5a2406068788b1e13e8028df68cba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4e195cff7c9da6b7ee2599bf6c731d6aee283108-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d2678483a1af489715800147244ee0576f9175a5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX0705_camiseta-color-blanco-adidas-olympique-lyon-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX0705_camiseta-blanca-adidas-olympique-lyon-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX0705_camiseta-adidas-olympique-lyon-26-27-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/X/KX0705_camiseta-adidas-olympique-lyon-26-27-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/221153cf3cca2615a26ab578f575b1bf795c63db-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d862abf19ed5a2406068788b1e13e8028df68cba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4e195cff7c9da6b7ee2599bf6c731d6aee283108-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d2678483a1af489715800147244ee0576f9175a5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

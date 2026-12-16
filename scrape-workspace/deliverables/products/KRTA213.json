@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTA213_guantes-de-portero-color-plata-y-amarillo-rinat-kratos-sgr_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTA213_guantes-de-portero-color-plata-y-amarillo-rinat-kratos-sgr_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4d4c67eca6454ec349deeb6ed5a3e4c19ba6737f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4d4c67eca6454ec349deeb6ed5a3e4c19ba6737f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTA213_guantes-portero-plateados--amarillos-rinat-kratos-sgr_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTA213_guantes-de-arquero-rinat-kratos-sgr-color-plata-y-amarillo_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTA213_guantes-de-futbol-rinat-kratos-sgr-plateados--amarillos_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTA213_guantes-guardameta-color-plata-y-amarillo-rinat-kratos-sgr_5_detalle-cierre-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTA213_guantes-de-portero-plateados--amarillos-rinat-kratos-sgr_6_detalle-cierre-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df03090bc769d3a834be34513729cb50e30f5202-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dfb28a131c998bb5c9c96ef3416e7a875cbb0ba0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dcc9d9ab0e9769a40e8ef1285df18c5cc3a8ffb2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/baa13e96ee604ac620ec4afe6a5a1c1212883cf3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/562b5ab4ea15a4794c9102f7020aaa2fc5e393d0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTA213_guantes-de-portero-color-plata-y-amarillo-rinat-kratos-sgr_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTA213_guantes-portero-plateados--amarillos-rinat-kratos-sgr_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTA213_guantes-de-arquero-rinat-kratos-sgr-color-plata-y-amarillo_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTA213_guantes-de-futbol-rinat-kratos-sgr-plateados--amarillos_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTA213_guantes-guardameta-color-plata-y-amarillo-rinat-kratos-sgr_5_detalle-cierre-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTA213_guantes-de-portero-plateados--amarillos-rinat-kratos-sgr_6_detalle-cierre-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4d4c67eca6454ec349deeb6ed5a3e4c19ba6737f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df03090bc769d3a834be34513729cb50e30f5202-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dfb28a131c998bb5c9c96ef3416e7a875cbb0ba0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dcc9d9ab0e9769a40e8ef1285df18c5cc3a8ffb2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/baa13e96ee604ac620ec4afe6a5a1c1212883cf3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/562b5ab4ea15a4794c9102f7020aaa2fc5e393d0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

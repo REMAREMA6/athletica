@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/V/KV3218_mangas-para-espinilleras-color-negro-adidas_1_completa.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/V/KV3218_mangas-para-espinilleras-color-negro-adidas_1_completa.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fe6b9750637c2ef118c8018ca46e637d55a5aea8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fe6b9750637c2ef118c8018ca46e637d55a5aea8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/V/KV3218_fundas-espinilleras-negras-adidas_2_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/V/KV3218_mallas-para-espinilleras-adidas-color-negro_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3b7e5957168d9f4d61f1d28231d65a6e991726ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9dc38bc219467f77dfeafba46ea1c17504f20dcd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/V/KV3218_mangas-para-espinilleras-color-negro-adidas_1_completa.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/V/KV3218_fundas-espinilleras-negras-adidas_2_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/V/KV3218_mallas-para-espinilleras-adidas-color-negro_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fe6b9750637c2ef118c8018ca46e637d55a5aea8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3b7e5957168d9f4d61f1d28231d65a6e991726ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9dc38bc219467f77dfeafba46ea1c17504f20dcd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

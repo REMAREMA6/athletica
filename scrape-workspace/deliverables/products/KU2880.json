@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/U/KU2880_camiseta-color-blanco-adidas-colonia-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/U/KU2880_camiseta-color-blanco-adidas-colonia-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/88649e89fb5d42349a36fd4a771e6d913be0a659-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/88649e89fb5d42349a36fd4a771e6d913be0a659-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/U/KU2880_camiseta-blanca-adidas-colonia-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/U/KU2880_camiseta-adidas-colonia-26-27-color-blanco_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/U/KU2880_camiseta-adidas-colonia-26-27-blanca_4_detalle-cuello-espalda-y-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6fec15fbeb095b36abecda6d5d8b90a40c3354c7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c49488002087d67b5fc655a7c22d6e8c6fb73e3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8dd0d1dd9dbe51f4da96b133ba231f64ba0bd481-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/U/KU2880_camiseta-color-blanco-adidas-colonia-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/U/KU2880_camiseta-blanca-adidas-colonia-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/U/KU2880_camiseta-adidas-colonia-26-27-color-blanco_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/U/KU2880_camiseta-adidas-colonia-26-27-blanca_4_detalle-cuello-espalda-y-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/88649e89fb5d42349a36fd4a771e6d913be0a659-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6fec15fbeb095b36abecda6d5d8b90a40c3354c7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c49488002087d67b5fc655a7c22d6e8c6fb73e3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8dd0d1dd9dbe51f4da96b133ba231f64ba0bd481-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

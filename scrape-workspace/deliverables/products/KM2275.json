@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM2275_camiseta-color-blanco-adidas-2a-benfica-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM2275_camiseta-color-blanco-adidas-2a-benfica-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/09faca63ddfd7b9e8527e98b993d3d9ded59c0a6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/09faca63ddfd7b9e8527e98b993d3d9ded59c0a6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM2275_camiseta-blanca-adidas-2a-benfica-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM2275_camiseta-adidas-2a-benfica-26-27-color-blanco_3_detalle-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM2275_camiseta-adidas-2a-benfica-26-27-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b32f72625175d54142ab2e48b72c9be8bfd865e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba1f39be8ef1a003129b255e9fd6278f3acd432f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3cbe3e122ea1b628b8b5f9d6b02ff6a5807fcc3a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM2275_camiseta-color-blanco-adidas-2a-benfica-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM2275_camiseta-blanca-adidas-2a-benfica-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM2275_camiseta-adidas-2a-benfica-26-27-color-blanco_3_detalle-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM2275_camiseta-adidas-2a-benfica-26-27-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09faca63ddfd7b9e8527e98b993d3d9ded59c0a6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b32f72625175d54142ab2e48b72c9be8bfd865e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba1f39be8ef1a003129b255e9fd6278f3acd432f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3cbe3e122ea1b628b8b5f9d6b02ff6a5807fcc3a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTI123_guantes-de-portero-color-azul-rinat-kratos-sgr-jr_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTI123_guantes-de-portero-color-azul-rinat-kratos-sgr-jr_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b7a821fe97461ecffc23a04404f459aad57a4dfc-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b7a821fe97461ecffc23a04404f459aad57a4dfc-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTI123_guantes-portero-azul-claro-rinat-kratos-sgr-jr_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTI123_guantes-de-arquero-rinat-kratos-sgr-jr-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTI123_guantes-de-futbol-rinat-kratos-sgr-jr-azul-claro_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTI123_guantes-guardameta-color-azul-rinat-kratos-sgr-jr_5_detalle-cierre-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTI123_guantes-de-portero-azul-claro-rinat-kratos-sgr-jr_6_detalle-cierre-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b2a834e4be9cde31732729529a17dc55df34ef8e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3e04c83ddf02ac59bd4a2b4f250832fc5fec0af2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e918da741c77cbf7559d5ac9bdfce48fa1616db4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f47a03aa13e14c01ea3ffe2476a588c7a43ab5c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9504dc483fbec2517d2fe559c3a22d5cae81c41-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTI123_guantes-de-portero-color-azul-rinat-kratos-sgr-jr_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTI123_guantes-portero-azul-claro-rinat-kratos-sgr-jr_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTI123_guantes-de-arquero-rinat-kratos-sgr-jr-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTI123_guantes-de-futbol-rinat-kratos-sgr-jr-azul-claro_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTI123_guantes-guardameta-color-azul-rinat-kratos-sgr-jr_5_detalle-cierre-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KRTI123_guantes-de-portero-azul-claro-rinat-kratos-sgr-jr_6_detalle-cierre-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b7a821fe97461ecffc23a04404f459aad57a4dfc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b2a834e4be9cde31732729529a17dc55df34ef8e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3e04c83ddf02ac59bd4a2b4f250832fc5fec0af2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e918da741c77cbf7559d5ac9bdfce48fa1616db4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f47a03aa13e14c01ea3ffe2476a588c7a43ab5c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9504dc483fbec2517d2fe559c3a22d5cae81c41-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

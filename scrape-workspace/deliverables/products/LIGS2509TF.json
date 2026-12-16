@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/L/I/LIGS2509TF_botas-multitaco-color-amarillo-joma-liga-5-tf_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/L/I/LIGS2509TF_botas-multitaco-color-amarillo-joma-liga-5-tf_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ce64f0ceca9d9a069360d5804eed00cb0efa611d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ce64f0ceca9d9a069360d5804eed00cb0efa611d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/L/I/LIGS2509TF_multitaco-amarillas-joma-liga-5-tf_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/L/I/LIGS2509TF_zapatillas-multitaco-joma-liga-5-tf-color-amarillo_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/L/I/LIGS2509TF_botas-turf-joma-liga-5-tf-amarillas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/L/I/LIGS2509TF_botas-taco-turf-color-amarillo-joma-liga-5-tf_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7bc238f33e48a4cab84bc3f00f6ece99e32b2227-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/82a90c33da38d10ce435a46eb4e1488dd5477d23-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7954cfef05bb680f70d2b27b71034554dba9160d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f07c663d8ecdc372800025dbb65af518f41213a9-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/L/I/LIGS2509TF_botas-multitaco-color-amarillo-joma-liga-5-tf_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/L/I/LIGS2509TF_multitaco-amarillas-joma-liga-5-tf_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/L/I/LIGS2509TF_zapatillas-multitaco-joma-liga-5-tf-color-amarillo_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/L/I/LIGS2509TF_botas-turf-joma-liga-5-tf-amarillas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/L/I/LIGS2509TF_botas-taco-turf-color-amarillo-joma-liga-5-tf_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce64f0ceca9d9a069360d5804eed00cb0efa611d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7bc238f33e48a4cab84bc3f00f6ece99e32b2227-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/82a90c33da38d10ce435a46eb4e1488dd5477d23-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7954cfef05bb680f70d2b27b71034554dba9160d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f07c663d8ecdc372800025dbb65af518f41213a9-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

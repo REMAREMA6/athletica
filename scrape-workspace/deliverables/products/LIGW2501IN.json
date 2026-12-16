@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/L/I/LIGW2501IN_zapatillas-futbol-sala-color-negro-joma-liga-5-in_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/L/I/LIGW2501IN_zapatillas-futbol-sala-color-negro-joma-liga-5-in_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7f4cea9c430fa734c6a73780eebbb761adc8e411-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7f4cea9c430fa734c6a73780eebbb761adc8e411-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/L/I/LIGW2501IN_zapatillas-de-futbol-sala-negras-joma-liga-5-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/L/I/LIGW2501IN_botas-futbol-sala-joma-liga-5-in-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/L/I/LIGW2501IN_bambas-futbol-sala-joma-liga-5-in-negras_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/L/I/LIGW2501IN_tenis-futbol-sala-color-negro-joma-liga-5-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4abfca58867efd3337a0b259832b2bfb9e2df40c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/baacbc26f228e13949f9255ebf62d0bdb9cde646-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2657bb75c99368b531af230f3ee9989045bd904f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/49cda36e75eb7f47e9873c2bc322cd3f8db60cc5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/L/I/LIGW2501IN_zapatillas-futbol-sala-color-negro-joma-liga-5-in_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/L/I/LIGW2501IN_zapatillas-de-futbol-sala-negras-joma-liga-5-in_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/L/I/LIGW2501IN_botas-futbol-sala-joma-liga-5-in-color-negro_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/L/I/LIGW2501IN_bambas-futbol-sala-joma-liga-5-in-negras_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/L/I/LIGW2501IN_tenis-futbol-sala-color-negro-joma-liga-5-in_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7f4cea9c430fa734c6a73780eebbb761adc8e411-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4abfca58867efd3337a0b259832b2bfb9e2df40c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/baacbc26f228e13949f9255ebf62d0bdb9cde646-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2657bb75c99368b531af230f3ee9989045bd904f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/49cda36e75eb7f47e9873c2bc322cd3f8db60cc5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

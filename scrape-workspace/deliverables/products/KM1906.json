@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM1906_camiseta-color-blanco-adidas-olympique-lyon-nino-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM1906_camiseta-color-blanco-adidas-olympique-lyon-nino-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f7bb0d2e44962055ccefb49616fe7cfe11a559e6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f7bb0d2e44962055ccefb49616fe7cfe11a559e6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM1906_camiseta-blanca-adidas-olympique-lyon-nino-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM1906_camiseta-adidas-olympique-lyon-nino-26-27-color-blanco_3_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM1906_camiseta-adidas-olympique-lyon-nino-26-27-blanca_4_dorsal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/be65305ff879aac372ca64c0fc05712259652397-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/012c43828cafcb680332e6263202f8047e2ee18f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2827bd82102f786286e39865d01d0aea9d42bf38-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM1906_camiseta-color-blanco-adidas-olympique-lyon-nino-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM1906_camiseta-blanca-adidas-olympique-lyon-nino-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM1906_camiseta-adidas-olympique-lyon-nino-26-27-color-blanco_3_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM1906_camiseta-adidas-olympique-lyon-nino-26-27-blanca_4_dorsal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f7bb0d2e44962055ccefb49616fe7cfe11a559e6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/be65305ff879aac372ca64c0fc05712259652397-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/012c43828cafcb680332e6263202f8047e2ee18f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2827bd82102f786286e39865d01d0aea9d42bf38-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

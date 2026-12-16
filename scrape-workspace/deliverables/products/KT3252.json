@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KT3252_botellin-agua-color-rojo-adidas-manchester-united_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KT3252_botellin-agua-color-rojo-adidas-manchester-united_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f4343c27a2ed14c3aff29ec9f235e5874c648be6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f4343c27a2ed14c3aff29ec9f235e5874c648be6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KT3252_botellin-agua-roja-adidas-manchester-united_2_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KT3252_botellin-agua-adidas-manchester-united-color-rojo_3_detalle-boquilla.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b73a3e97e847f5e0ee8b1ee84e8c921866f8e598-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5277629904929545c08dcd5aa542601b159d3668-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KT3252_botellin-agua-color-rojo-adidas-manchester-united_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KT3252_botellin-agua-roja-adidas-manchester-united_2_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KT3252_botellin-agua-adidas-manchester-united-color-rojo_3_detalle-boquilla.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f4343c27a2ed14c3aff29ec9f235e5874c648be6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b73a3e97e847f5e0ee8b1ee84e8c921866f8e598-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5277629904929545c08dcd5aa542601b159d3668-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

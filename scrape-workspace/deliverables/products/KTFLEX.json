@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KTFLEX_tiras-fisio-futbolista-color-azul-kt-tape-flex_1_general.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KTFLEX_tiras-fisio-futbolista-color-azul-kt-tape-flex_1_general.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8698c073cffd9ab2b784f0b4cbe6fd30709a3d26-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8698c073cffd9ab2b784f0b4cbe6fd30709a3d26-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KTFLEX_tiras-musculares-azul-kt-tape-flex_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KTFLEX_tiras-kinesiologicas-kt-tape-flex-color-azul_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KTFLEX_cintas-musuclares-kt-tape-flex-azul_4_instrucciones.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KTFLEX_bandas-kinesicas-color-azul-kt-tape-flex_5_packaging.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/afdb27f88580fc74006fce7da5a2778fe0a694d1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a83cf14e5a8e393407d4f097248ad99ec67cd44-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/005bad86e2ba45d5f9a8240c7f82d777b2bbf4da-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a88f35e93e98c65152992f04d086fca8879230bf-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KTFLEX_tiras-fisio-futbolista-color-azul-kt-tape-flex_1_general.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KTFLEX_tiras-musculares-azul-kt-tape-flex_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KTFLEX_tiras-kinesiologicas-kt-tape-flex-color-azul_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KTFLEX_cintas-musuclares-kt-tape-flex-azul_4_instrucciones.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/T/KTFLEX_bandas-kinesicas-color-azul-kt-tape-flex_5_packaging.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8698c073cffd9ab2b784f0b4cbe6fd30709a3d26-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/afdb27f88580fc74006fce7da5a2778fe0a694d1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a83cf14e5a8e393407d4f097248ad99ec67cd44-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/005bad86e2ba45d5f9a8240c7f82d777b2bbf4da-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a88f35e93e98c65152992f04d086fca8879230bf-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

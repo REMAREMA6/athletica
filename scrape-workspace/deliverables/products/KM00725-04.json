@@ -34,26 +34,26 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00725-04_mallas-cortas-color-azul-knap-man-compression-25-_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00725-04_mallas-cortas-color-azul-knap-man-compression-25-_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f0f0fddb45ddfa9e4e78141a6eeb3aad3bcfb5bd-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f0f0fddb45ddfa9e4e78141a6eeb3aad3bcfb5bd-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00725-04_licras-cortas-azul-marino-knap-man-compression-25-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00725-04_calentadores-knap-man-compression-25--color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00725-04_mallas-cortas-knap-man-compression-25--azul-marino_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00725-04_calentadores-color-azul-knap-man-compression-25-_5_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00725-04_mallas-cortas-azul-marino-knap-man-compression-25-_6_detalle-tecnologia-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00725-04_licras-cortas-knap-man-compression-25--color-azul_7_detalle-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00725-04_calentadores-knap-man-compression-25--azul-marino_8_detalle-tecnologia-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/30ef0b641f40569ba8d45ba244e2c068315252c5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f91c3ea4f413b38d9e0a777e73bb2720cb90240b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff6cec91c9cca5050b80554b8c105c2c32fe8ac1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f3932061a790a92b6e9bbfe26581f01d708d53e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d264c236158f955beb1a88cabde749c91a8e8310-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e87312b049b06e93fbe9224379f388ec99121947-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/839575e7c5fb403cb971233b451005220491c80d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00725-04_mallas-cortas-color-azul-knap-man-compression-25-_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00725-04_licras-cortas-azul-marino-knap-man-compression-25-_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00725-04_calentadores-knap-man-compression-25--color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00725-04_mallas-cortas-knap-man-compression-25--azul-marino_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00725-04_calentadores-color-azul-knap-man-compression-25-_5_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00725-04_mallas-cortas-azul-marino-knap-man-compression-25-_6_detalle-tecnologia-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00725-04_licras-cortas-knap-man-compression-25--color-azul_7_detalle-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/M/KM00725-04_calentadores-knap-man-compression-25--azul-marino_8_detalle-tecnologia-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0f0fddb45ddfa9e4e78141a6eeb3aad3bcfb5bd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/30ef0b641f40569ba8d45ba244e2c068315252c5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f91c3ea4f413b38d9e0a777e73bb2720cb90240b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff6cec91c9cca5050b80554b8c105c2c32fe8ac1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f3932061a790a92b6e9bbfe26581f01d708d53e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d264c236158f955beb1a88cabde749c91a8e8310-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e87312b049b06e93fbe9224379f388ec99121947-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/839575e7c5fb403cb971233b451005220491c80d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

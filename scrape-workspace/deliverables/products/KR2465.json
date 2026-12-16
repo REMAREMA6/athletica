@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR2465_mochila-color-blanco-adidas-real-madrid_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR2465_mochila-color-blanco-adidas-real-madrid_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/80ae1b1210d4a87781e116d4d74d2fcdd7d39ce4-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/80ae1b1210d4a87781e116d4d74d2fcdd7d39ce4-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR2465_mochila-blanca-adidas-real-madrid_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR2465_mochila-adidas-real-madrid-color-blanco_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR2465_mochila-adidas-real-madrid-blanca_4_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR2465_mochila-color-blanco-adidas-real-madrid_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5abc464edfde276bcc304a6bb65af6951cd1986-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09e0a22ad62d17b981b0b45077b98b79fe68c6f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e68379ce68c9ed4c82ced106ca83be677706bf6c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca2fb4bd41eca8aa01314c47da36fa29e490db89-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR2465_mochila-color-blanco-adidas-real-madrid_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR2465_mochila-blanca-adidas-real-madrid_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR2465_mochila-adidas-real-madrid-color-blanco_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR2465_mochila-adidas-real-madrid-blanca_4_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR2465_mochila-color-blanco-adidas-real-madrid_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/80ae1b1210d4a87781e116d4d74d2fcdd7d39ce4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5abc464edfde276bcc304a6bb65af6951cd1986-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09e0a22ad62d17b981b0b45077b98b79fe68c6f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e68379ce68c9ed4c82ced106ca83be677706bf6c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca2fb4bd41eca8aa01314c47da36fa29e490db89-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

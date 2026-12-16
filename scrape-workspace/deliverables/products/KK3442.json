@@ -40,26 +40,26 @@
   "traction": "FG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK3442_botas-de-futbol-con-tacos-color-verde-adidas-f50-sparkfusion-league-fg-ag_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK3442_botas-de-futbol-con-tacos-color-verde-adidas-f50-sparkfusion-league-fg-ag_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/949dd106c9a3e9daa0a7d7930ea38ad66f56f1f9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/949dd106c9a3e9daa0a7d7930ea38ad66f56f1f9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK3442_botas-de-futbol-verde-claro-adidas-f50-sparkfusion-league-fg-ag_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK3442_zapatillas-futbol-adidas-f50-sparkfusion-league-fg-ag-color-verde_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK3442_zapatillas-de-futbol-adidas-f50-sparkfusion-league-fg-ag-verde-claro_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK3442_botas-futbol-color-verde-adidas-f50-sparkfusion-league-fg-ag_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK3442_botas-de-futbol-con-tacos-verde-claro-adidas-f50-sparkfusion-league-fg-ag_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK3442_botas-de-futbol-adidas-f50-sparkfusion-league-fg-ag-color-verde_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK3442_zapatillas-futbol-adidas-f50-sparkfusion-league-fg-ag-verde-claro_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fead53494139ef600d643989de1c1e35a3526035-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81cadf4818f327568c0d7b840ee5777b50437b93-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5895f8a37a11f29ecbb1312867219d221be48dfc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2270fe2ea044b938da956053cc03f8053d8d1c7a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8f0fb3ada46d2a31b03b43259cff2500006ace57-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/01bf406c4114682f0a9f224d887f76f60c7995af-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/03ba4d0b0f072079d8343f208eed666645f80231-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK3442_botas-de-futbol-con-tacos-color-verde-adidas-f50-sparkfusion-league-fg-ag_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK3442_botas-de-futbol-verde-claro-adidas-f50-sparkfusion-league-fg-ag_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK3442_zapatillas-futbol-adidas-f50-sparkfusion-league-fg-ag-color-verde_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK3442_zapatillas-de-futbol-adidas-f50-sparkfusion-league-fg-ag-verde-claro_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK3442_botas-futbol-color-verde-adidas-f50-sparkfusion-league-fg-ag_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK3442_botas-de-futbol-con-tacos-verde-claro-adidas-f50-sparkfusion-league-fg-ag_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK3442_botas-de-futbol-adidas-f50-sparkfusion-league-fg-ag-color-verde_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK3442_zapatillas-futbol-adidas-f50-sparkfusion-league-fg-ag-verde-claro_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/949dd106c9a3e9daa0a7d7930ea38ad66f56f1f9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fead53494139ef600d643989de1c1e35a3526035-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81cadf4818f327568c0d7b840ee5777b50437b93-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5895f8a37a11f29ecbb1312867219d221be48dfc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2270fe2ea044b938da956053cc03f8053d8d1c7a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8f0fb3ada46d2a31b03b43259cff2500006ace57-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/01bf406c4114682f0a9f224d887f76f60c7995af-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/03ba4d0b0f072079d8343f208eed666645f80231-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

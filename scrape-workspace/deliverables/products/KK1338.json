@@ -40,26 +40,26 @@
   "traction": "TF",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK1338_botas-multitaco-color-verde-adidas-f50-hyperfast-club-h-l-tf-j_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK1338_botas-multitaco-color-verde-adidas-f50-hyperfast-club-h-l-tf-j_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/bf728d96ca02518aef1f9174ebc3dc35e6b593b6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/bf728d96ca02518aef1f9174ebc3dc35e6b593b6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK1338_multitaco-verde-claro-adidas-f50-hyperfast-club-h-l-tf-j_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK1338_zapatillas-multitaco-adidas-f50-hyperfast-club-h-l-tf-j-color-verde_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK1338_botas-turf-adidas-f50-hyperfast-club-h-l-tf-j-verde-claro_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK1338_botas-taco-turf-color-verde-adidas-f50-hyperfast-club-h-l-tf-j_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK1338_botas-multitaco-verde-claro-adidas-f50-hyperfast-club-h-l-tf-j_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK1338_multitaco-adidas-f50-hyperfast-club-h-l-tf-j-color-verde_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK1338_zapatillas-multitaco-adidas-f50-hyperfast-club-h-l-tf-j-verde-claro_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/169badb6a86e859b8bbd19e6d858af75d5bc1ab0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e571564979d5f58ff2eddf52519ca5e2d719473-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ab55d64686644a1ec95271fdb5e35219f8d9536-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48694e168d257cb2fcbdd0f4a675abfd66690a81-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c59081dd9a857caf8286e7eea704a9004307625c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/96bf24d36d24443987ed8a9ad4a2943f468d3a5e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/310a90b016695bce09ea83f02ad58340079151cc-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK1338_botas-multitaco-color-verde-adidas-f50-hyperfast-club-h-l-tf-j_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK1338_multitaco-verde-claro-adidas-f50-hyperfast-club-h-l-tf-j_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK1338_zapatillas-multitaco-adidas-f50-hyperfast-club-h-l-tf-j-color-verde_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK1338_botas-turf-adidas-f50-hyperfast-club-h-l-tf-j-verde-claro_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK1338_botas-taco-turf-color-verde-adidas-f50-hyperfast-club-h-l-tf-j_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK1338_botas-multitaco-verde-claro-adidas-f50-hyperfast-club-h-l-tf-j_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK1338_multitaco-adidas-f50-hyperfast-club-h-l-tf-j-color-verde_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/K/KK1338_zapatillas-multitaco-adidas-f50-hyperfast-club-h-l-tf-j-verde-claro_8_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf728d96ca02518aef1f9174ebc3dc35e6b593b6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/169badb6a86e859b8bbd19e6d858af75d5bc1ab0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e571564979d5f58ff2eddf52519ca5e2d719473-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ab55d64686644a1ec95271fdb5e35219f8d9536-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48694e168d257cb2fcbdd0f4a675abfd66690a81-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c59081dd9a857caf8286e7eea704a9004307625c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/96bf24d36d24443987ed8a9ad4a2943f468d3a5e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/310a90b016695bce09ea83f02ad58340079151cc-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

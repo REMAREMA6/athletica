@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR2951_mochila-color-negro-adidas-arsenal_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR2951_mochila-color-negro-adidas-arsenal_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a631c91819378ddc50d68ab54db9a96508611a12-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a631c91819378ddc50d68ab54db9a96508611a12-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR2951_mochila-negra-adidas-arsenal_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR2951_mochila-adidas-arsenal-color-negro_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR2951_mochila-adidas-arsenal-negra_4_detalle-logotipo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR2951_mochila-color-negro-adidas-arsenal_5_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1408a7aae91ad3c2d57df425598b0333248bab55-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2829ca2148f70590be0aa4519066dbc439310c62-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4dba344fe2917edfd825351dc8997ead2e34f5db-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/016adc4e6dbdd824c6bcf362ac13f1da339d38c8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR2951_mochila-color-negro-adidas-arsenal_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR2951_mochila-negra-adidas-arsenal_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR2951_mochila-adidas-arsenal-color-negro_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR2951_mochila-adidas-arsenal-negra_4_detalle-logotipo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/K/R/KR2951_mochila-color-negro-adidas-arsenal_5_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a631c91819378ddc50d68ab54db9a96508611a12-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1408a7aae91ad3c2d57df425598b0333248bab55-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2829ca2148f70590be0aa4519066dbc439310c62-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4dba344fe2917edfd825351dc8997ead2e34f5db-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/016adc4e6dbdd824c6bcf362ac13f1da339d38c8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

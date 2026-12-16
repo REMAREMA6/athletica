@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785285-07_camiseta-color-marron-puma-stade-rennais-125-aniversario_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785285-07_camiseta-color-marron-puma-stade-rennais-125-aniversario_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/97c4f9a7cce8b954ee1bc886b92ddf9647285e77-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/97c4f9a7cce8b954ee1bc886b92ddf9647285e77-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785285-07_camiseta-borgona-puma-stade-rennais-125-aniversario_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785285-07_camiseta-puma-stade-rennais-125-aniversario-color-marron_3_detalle-cuello.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785285-07_camiseta-puma-stade-rennais-125-aniversario-borgona_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e055621a23d4fd7a86361d707f9aeae3b3f02a8f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/22e5f697aa967c1ccb0bebec9561b15bfee5187a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/507f3d7f331fc4bef8c6cc2ab78886449e4cd328-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785285-07_camiseta-color-marron-puma-stade-rennais-125-aniversario_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785285-07_camiseta-borgona-puma-stade-rennais-125-aniversario_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785285-07_camiseta-puma-stade-rennais-125-aniversario-color-marron_3_detalle-cuello.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785285-07_camiseta-puma-stade-rennais-125-aniversario-borgona_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/97c4f9a7cce8b954ee1bc886b92ddf9647285e77-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e055621a23d4fd7a86361d707f9aeae3b3f02a8f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/22e5f697aa967c1ccb0bebec9561b15bfee5187a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/507f3d7f331fc4bef8c6cc2ab78886449e4cd328-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

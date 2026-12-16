@@ -33,18 +33,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783552-01-22M_camiseta-color-rojo-puma-egipto-marmoush-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783552-01-22M_camiseta-color-rojo-puma-egipto-marmoush-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f71b6e44ffc7d8307e802c517ce8bc28668639ae-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f71b6e44ffc7d8307e802c517ce8bc28668639ae-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783552-01-22M_camiseta-roja-puma-egipto-marmoush-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783552-01-22M_camiseta-puma-egipto-marmoush-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783552-01-22M_camiseta-puma-egipto-marmoush-26-roja_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/025af43a842de5cb529287c9bf06b92000e5a6ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dd0d06d8487df872aca40cd1fca3371ea69f0bf5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2584d953dd64a562d6c5c670ed98b42512135354-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783552-01-22M_camiseta-color-rojo-puma-egipto-marmoush-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783552-01-22M_camiseta-roja-puma-egipto-marmoush-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783552-01-22M_camiseta-puma-egipto-marmoush-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783552-01-22M_camiseta-puma-egipto-marmoush-26-roja_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f71b6e44ffc7d8307e802c517ce8bc28668639ae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/025af43a842de5cb529287c9bf06b92000e5a6ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dd0d06d8487df872aca40cd1fca3371ea69f0bf5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2584d953dd64a562d6c5c670ed98b42512135354-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

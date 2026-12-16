@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784536-02_pantalon-corto-color-negro-puma-valencia-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784536-02_pantalon-corto-color-negro-puma-valencia-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a9df5f72f5aae2dd27b6d58464ed46f23c988170-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a9df5f72f5aae2dd27b6d58464ed46f23c988170-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784536-02_short-negro-puma-valencia-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784536-02_pantalon-corto-puma-valencia-26-27-color-negro_3_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784536-02_short-puma-valencia-26-27-negro_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784536-02_pantalon-corto-color-negro-puma-valencia-26-27_5_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c6d534c6f7a957f1e0b9b230bdb103d34ab5705-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1cb8b9f0da358b751043da0063d4535ea0f92135-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a3514ecd68e97509c15f7dd66f40cbfd56b19a7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b6290b21e56c638afe39aff96e25060833b1e26-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784536-02_pantalon-corto-color-negro-puma-valencia-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784536-02_short-negro-puma-valencia-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784536-02_pantalon-corto-puma-valencia-26-27-color-negro_3_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784536-02_short-puma-valencia-26-27-negro_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784536-02_pantalon-corto-color-negro-puma-valencia-26-27_5_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a9df5f72f5aae2dd27b6d58464ed46f23c988170-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c6d534c6f7a957f1e0b9b230bdb103d34ab5705-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1cb8b9f0da358b751043da0063d4535ea0f92135-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a3514ecd68e97509c15f7dd66f40cbfd56b19a7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b6290b21e56c638afe39aff96e25060833b1e26-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

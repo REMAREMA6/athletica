@@ -33,16 +33,16 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783200-01-20L_camiseta-color-rojo-puma-austria-laimer-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783200-01-20L_camiseta-color-rojo-puma-austria-laimer-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/584e26fd1cdb575e1203ce7838586cd97bf6a5ee-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/584e26fd1cdb575e1203ce7838586cd97bf6a5ee-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783200-01-20L_camiseta-roja-puma-austria-laimer-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783200-01-20L_camiseta-puma-austria-laimer-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e8340eec828a939481c7806a55d85fca0c2df9db-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a71e40c1074a7fa936f9ebfd9201f73b15810ca6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783200-01-20L_camiseta-color-rojo-puma-austria-laimer-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783200-01-20L_camiseta-roja-puma-austria-laimer-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783200-01-20L_camiseta-puma-austria-laimer-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/584e26fd1cdb575e1203ce7838586cd97bf6a5ee-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e8340eec828a939481c7806a55d85fca0c2df9db-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a71e40c1074a7fa936f9ebfd9201f73b15810ca6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

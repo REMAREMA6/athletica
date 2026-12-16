@@ -34,18 +34,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782167-11_camiseta-color-negro-puma-manchester-city-pre-match-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782167-11_camiseta-color-negro-puma-manchester-city-pre-match-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/190d611b77925aa55f1a942324a89a0f9c29e219-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/190d611b77925aa55f1a942324a89a0f9c29e219-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782167-11_camiseta-negra-puma-manchester-city-pre-match-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782167-11_camiseta-puma-manchester-city-pre-match-25-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782167-11_camiseta-puma-manchester-city-pre-match-25-26-negra_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a84b13e2daf30c312403375cc18b084387f34609-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c97ef22b33e1e1187eec5fe1915aec33e132c412-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f39d1a0100e0d0ad79152ab18a06f9543bd2bd2d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782167-11_camiseta-color-negro-puma-manchester-city-pre-match-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782167-11_camiseta-negra-puma-manchester-city-pre-match-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782167-11_camiseta-puma-manchester-city-pre-match-25-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782167-11_camiseta-puma-manchester-city-pre-match-25-26-negra_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/190d611b77925aa55f1a942324a89a0f9c29e219-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a84b13e2daf30c312403375cc18b084387f34609-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c97ef22b33e1e1187eec5fe1915aec33e132c412-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f39d1a0100e0d0ad79152ab18a06f9543bd2bd2d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

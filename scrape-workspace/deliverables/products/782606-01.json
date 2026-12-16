@@ -33,18 +33,18 @@
   "traction": "",
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782606-01_camiseta-color-rojo-puma-milan-king-logo_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782606-01_camiseta-color-rojo-puma-milan-king-logo_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/280af47f11307f6151f31f2c6d0db1254915b51b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/280af47f11307f6151f31f2c6d0db1254915b51b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782606-01_camiseta-roja-puma-milan-king-logo_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782606-01_camiseta-puma-milan-king-logo-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782606-01_camiseta-puma-milan-king-logo-roja_4_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4cf6b3f5cae66fb003de7591f403d5c1e52824cb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a3a0446d1e5012d36bc78b4fca7dd9225da05dad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ffdc381ed5bff1449debb2ab7fa1bbe0e73ff80-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782606-01_camiseta-color-rojo-puma-milan-king-logo_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782606-01_camiseta-roja-puma-milan-king-logo_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782606-01_camiseta-puma-milan-king-logo-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782606-01_camiseta-puma-milan-king-logo-roja_4_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/280af47f11307f6151f31f2c6d0db1254915b51b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4cf6b3f5cae66fb003de7591f403d5c1e52824cb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a3a0446d1e5012d36bc78b4fca7dd9225da05dad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ffdc381ed5bff1449debb2ab7fa1bbe0e73ff80-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,14 +40,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784568-01_camiseta-color-negro-y-plata-puma-nueva-zelanda-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784568-01_camiseta-color-negro-y-plata-puma-nueva-zelanda-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b5510e6a41a287f3089a6763ca3505f23dbb1970-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b5510e6a41a287f3089a6763ca3505f23dbb1970-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784568-01_camiseta-negra--plateada-puma-nueva-zelanda-pre-match_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/795c8ca1e51234fa0a7a772fadd85470bcdf55fa-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784568-01_camiseta-color-negro-y-plata-puma-nueva-zelanda-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784568-01_camiseta-negra--plateada-puma-nueva-zelanda-pre-match_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b5510e6a41a287f3089a6763ca3505f23dbb1970-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/795c8ca1e51234fa0a7a772fadd85470bcdf55fa-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

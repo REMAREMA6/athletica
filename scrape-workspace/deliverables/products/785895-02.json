@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785895-02_camiseta-color-marron-y-gris-puma-yoh-manchester-city-nino-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785895-02_camiseta-color-marron-y-gris-puma-yoh-manchester-city-nino-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e142bdc4b744ed054921f85980a675452434eae4-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e142bdc4b744ed054921f85980a675452434eae4-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785895-02_camiseta-beige--gris-puma-yoh-manchester-city-nino-25-26_2_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785895-02_camiseta-puma-yoh-manchester-city-nino-25-26-beige--gris_4_dorsal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785895-02_camiseta-puma-yoh-manchester-city-nino-25-26-color-marron-y-gris_3_frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df90d171cced663f85b7febac8438a47380dd687-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ad6feed0720b86f43e78bce6e6762fa75b8077b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0a978c868d08b095f475cf0927e432eebb16622-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785895-02_camiseta-color-marron-y-gris-puma-yoh-manchester-city-nino-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785895-02_camiseta-beige--gris-puma-yoh-manchester-city-nino-25-26_2_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785895-02_camiseta-puma-yoh-manchester-city-nino-25-26-beige--gris_4_dorsal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785895-02_camiseta-puma-yoh-manchester-city-nino-25-26-color-marron-y-gris_3_frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e142bdc4b744ed054921f85980a675452434eae4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df90d171cced663f85b7febac8438a47380dd687-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ad6feed0720b86f43e78bce6e6762fa75b8077b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0a978c868d08b095f475cf0927e432eebb16622-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

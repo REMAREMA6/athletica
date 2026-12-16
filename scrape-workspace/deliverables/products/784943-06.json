@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784943-06_camiseta-color-negro-y-rojo-puma-egipto-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784943-06_camiseta-color-negro-y-rojo-puma-egipto-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cb7860e8b84a41cd5c17438396555cac6b58710f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cb7860e8b84a41cd5c17438396555cac6b58710f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784943-06_camiseta-negra--roja-puma-egipto-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784943-06_camiseta-puma-egipto-pre-match-color-negro-y-rojo_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d5f64bc92829521957c2e85a2f58291898bc649f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5b06f050f1dac9c25b0f834db436545625254f6c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784943-06_camiseta-color-negro-y-rojo-puma-egipto-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784943-06_camiseta-negra--roja-puma-egipto-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784943-06_camiseta-puma-egipto-pre-match-color-negro-y-rojo_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cb7860e8b84a41cd5c17438396555cac6b58710f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d5f64bc92829521957c2e85a2f58291898bc649f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5b06f050f1dac9c25b0f834db436545625254f6c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

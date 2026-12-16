@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784599-01_camiseta-color-azul-puma-al-hilal-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784599-01_camiseta-color-azul-puma-al-hilal-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/17c5fe309a2e1a866f7ddf41d462027ab9ea2d11-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/17c5fe309a2e1a866f7ddf41d462027ab9ea2d11-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784599-01_camiseta-azul-puma-al-hilal-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784599-01_camiseta-puma-al-hilal-26-27-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784599-01_camiseta-puma-al-hilal-26-27-azul_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784599-01_camiseta-color-azul-puma-al-hilal-26-27_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb84c56fdaf3ea4bad3d8f72597f092260870e42-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/17999191734eddce9c3aed1b8ad0bdccab1b4e5d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/80a29c8d11488b499015737f59bb920b454f26d6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1f1a7d630c2b0a73fa236e103e15554591803b6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784599-01_camiseta-color-azul-puma-al-hilal-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784599-01_camiseta-azul-puma-al-hilal-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784599-01_camiseta-puma-al-hilal-26-27-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784599-01_camiseta-puma-al-hilal-26-27-azul_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784599-01_camiseta-color-azul-puma-al-hilal-26-27_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/17c5fe309a2e1a866f7ddf41d462027ab9ea2d11-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb84c56fdaf3ea4bad3d8f72597f092260870e42-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/17999191734eddce9c3aed1b8ad0bdccab1b4e5d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/80a29c8d11488b499015737f59bb920b454f26d6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1f1a7d630c2b0a73fa236e103e15554591803b6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

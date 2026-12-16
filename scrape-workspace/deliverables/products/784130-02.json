@@ -33,20 +33,20 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784130-02_camiseta-color-blanco-puma-2a-milan-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784130-02_camiseta-color-blanco-puma-2a-milan-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7e3a45ba7a7600c532746b1d308920341d643291-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7e3a45ba7a7600c532746b1d308920341d643291-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784130-02_camiseta-blanca-puma-2a-milan-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784130-02_camiseta-puma-2a-milan-26-27-blanca_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784130-02_camiseta-color-blanco-puma-2a-milan-26-27_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784130-02_camiseta-puma-2a-milan-26-27-color-blanco_3_detalle-cuello-pecho-escudo-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/592efc6d08cb67a524e5fd4581fc0e1dfbc6085b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3923861fcb098b5b59a6b68036583022c031443f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/267106ade17434918cc150fc15a4faedc8b56f81-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35fde8eb8c89c2040e35838d2c69a5b521d97186-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784130-02_camiseta-color-blanco-puma-2a-milan-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784130-02_camiseta-blanca-puma-2a-milan-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784130-02_camiseta-puma-2a-milan-26-27-blanca_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784130-02_camiseta-color-blanco-puma-2a-milan-26-27_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784130-02_camiseta-puma-2a-milan-26-27-color-blanco_3_detalle-cuello-pecho-escudo-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7e3a45ba7a7600c532746b1d308920341d643291-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/592efc6d08cb67a524e5fd4581fc0e1dfbc6085b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3923861fcb098b5b59a6b68036583022c031443f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/267106ade17434918cc150fc15a4faedc8b56f81-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35fde8eb8c89c2040e35838d2c69a5b521d97186-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,18 +34,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781531-21_camiseta-color-azul-puma-olympique-marsella-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781531-21_camiseta-color-azul-puma-olympique-marsella-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/046f344104eee2c190dbf87ce060126111cceb9e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/046f344104eee2c190dbf87ce060126111cceb9e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781531-21_camiseta-turquesa-puma-olympique-marsella-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781531-21_camiseta-puma-olympique-marsella-entrenamiento-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781531-21_camiseta-puma-olympique-marsella-entrenamiento-turquesa_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3f592d3209d9bd36f5171118cb7d1a1df042413-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/79cff73d02911431acbc6568e028a00f0253b200-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cb92366a383758d9a5002ec08c61bc64b6c4ed16-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781531-21_camiseta-color-azul-puma-olympique-marsella-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781531-21_camiseta-turquesa-puma-olympique-marsella-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781531-21_camiseta-puma-olympique-marsella-entrenamiento-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781531-21_camiseta-puma-olympique-marsella-entrenamiento-turquesa_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/046f344104eee2c190dbf87ce060126111cceb9e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3f592d3209d9bd36f5171118cb7d1a1df042413-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/79cff73d02911431acbc6568e028a00f0253b200-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cb92366a383758d9a5002ec08c61bc64b6c4ed16-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

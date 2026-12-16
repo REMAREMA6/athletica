@@ -34,18 +34,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782182-10_camiseta-color-rojo-puma-suiza-2025_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782182-10_camiseta-color-rojo-puma-suiza-2025_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9ff28582ce2da6a22dee3048ca19be4f3e332511-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9ff28582ce2da6a22dee3048ca19be4f3e332511-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782182-10_camiseta-puma-suiza-2025-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782182-10_camiseta-puma-suiza-2025-roja_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782182-10_camiseta-roja-puma-suiza-2025_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0af1db840171e7d40a66f5c99522d8be98ec2272-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3edb8122a78fb81dd6e2d4faaa1fcb319ebee753-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8618d5386bc63d32c9d78f151b5e3410f8e37fa1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782182-10_camiseta-color-rojo-puma-suiza-2025_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782182-10_camiseta-puma-suiza-2025-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782182-10_camiseta-puma-suiza-2025-roja_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782182-10_camiseta-roja-puma-suiza-2025_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ff28582ce2da6a22dee3048ca19be4f3e332511-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0af1db840171e7d40a66f5c99522d8be98ec2272-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3edb8122a78fb81dd6e2d4faaa1fcb319ebee753-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8618d5386bc63d32c9d78f151b5e3410f8e37fa1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

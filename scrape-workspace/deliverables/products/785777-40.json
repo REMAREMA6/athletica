@@ -38,18 +38,18 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785777-40_camiseta-color-blanco-puma-olympique-marsella-king-retro_1_completa-trasera.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785777-40_camiseta-color-blanco-puma-olympique-marsella-king-retro_1_completa-trasera.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/065d7f0d6f04617952bb2359009e6dd8b3e3ead3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/065d7f0d6f04617952bb2359009e6dd8b3e3ead3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785777-40_camiseta-blanca-puma-olympique-marsella-king-retro_2_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785777-40_camiseta-puma-olympique-marsella-king-retro-blanca_4_detalle-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785777-40_camiseta-puma-olympique-marsella-king-retro-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/97f42e911989daa2d6acd6e6b863e317369f4899-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/11fbfdb6154c21f9e27f371a0def39afa860595e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71df195fd7fcb151b9df7abf0fb4544a21007ca8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785777-40_camiseta-color-blanco-puma-olympique-marsella-king-retro_1_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785777-40_camiseta-blanca-puma-olympique-marsella-king-retro_2_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785777-40_camiseta-puma-olympique-marsella-king-retro-blanca_4_detalle-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785777-40_camiseta-puma-olympique-marsella-king-retro-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/065d7f0d6f04617952bb2359009e6dd8b3e3ead3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/97f42e911989daa2d6acd6e6b863e317369f4899-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/11fbfdb6154c21f9e27f371a0def39afa860595e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71df195fd7fcb151b9df7abf0fb4544a21007ca8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

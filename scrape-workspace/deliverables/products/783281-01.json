@@ -33,16 +33,16 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783281-01_camiseta-color-rojo-puma-portugal-nino-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783281-01_camiseta-color-rojo-puma-portugal-nino-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/80129ad5cc133159b0c034d7e56a406e65ed5c44-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/80129ad5cc133159b0c034d7e56a406e65ed5c44-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783281-01_camiseta-roja-puma-portugal-nino-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783281-01_camiseta-puma-portugal-nino-26-color-rojo_3_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eaa4d9c1dcdb4936309fbd50cc545ae5aadd9348-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66ce17fb577cb37883a3ddbd62137d4bccd78648-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783281-01_camiseta-color-rojo-puma-portugal-nino-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783281-01_camiseta-roja-puma-portugal-nino-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783281-01_camiseta-puma-portugal-nino-26-color-rojo_3_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/80129ad5cc133159b0c034d7e56a406e65ed5c44-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eaa4d9c1dcdb4936309fbd50cc545ae5aadd9348-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66ce17fb577cb37883a3ddbd62137d4bccd78648-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

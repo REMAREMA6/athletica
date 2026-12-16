@@ -33,16 +33,16 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784122-01_camiseta-manga-larga-color-negro-y-rojo-puma-milan-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784122-01_camiseta-manga-larga-color-negro-y-rojo-puma-milan-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5fda0773b8a0d91dc91122787b7f62a5d6d380fa-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5fda0773b8a0d91dc91122787b7f62a5d6d380fa-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784122-01_camiseta-manga-larga-negra--roja-puma-milan-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784122-01_camiseta-manga-larga-puma-milan-26-27-color-negro-y-rojo_3_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/943ba3809a330357546189637a97300c89bdf02c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/580a6407bf69e3f26b0d7b0efad99d96897f667f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784122-01_camiseta-manga-larga-color-negro-y-rojo-puma-milan-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784122-01_camiseta-manga-larga-negra--roja-puma-milan-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784122-01_camiseta-manga-larga-puma-milan-26-27-color-negro-y-rojo_3_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5fda0773b8a0d91dc91122787b7f62a5d6d380fa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/943ba3809a330357546189637a97300c89bdf02c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/580a6407bf69e3f26b0d7b0efad99d96897f667f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784788-37_camiseta-color-rojo-y-verde-puma-portugal-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784788-37_camiseta-color-rojo-y-verde-puma-portugal-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/93a54a63d60098689ad042115518a52a4403bf58-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/93a54a63d60098689ad042115518a52a4403bf58-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784788-37_camiseta-roja--verde-puma-portugal-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784788-37_camiseta-puma-portugal-pre-match-color-rojo-y-verde_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/da4a1fa0b4f5c894b86723ee76b09a7492ce907e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5733a2dbe79e7dbd6cac0d26c92d5d68a86ac590-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784788-37_camiseta-color-rojo-y-verde-puma-portugal-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784788-37_camiseta-roja--verde-puma-portugal-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784788-37_camiseta-puma-portugal-pre-match-color-rojo-y-verde_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/93a54a63d60098689ad042115518a52a4403bf58-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/da4a1fa0b4f5c894b86723ee76b09a7492ce907e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5733a2dbe79e7dbd6cac0d26c92d5d68a86ac590-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

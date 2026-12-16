@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785237-01_camiseta-color-verde-puma-sassuolo-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785237-01_camiseta-color-verde-puma-sassuolo-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/367f1147c56279e3ca4f28f7a8b808f3e2e22e4d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/367f1147c56279e3ca4f28f7a8b808f3e2e22e4d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785237-01_camiseta-puma-sassuolo-25-26-color-verde_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785237-01_camiseta-puma-sassuolo-25-26-verde-menta_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785237-01_camiseta-color-verde-puma-sassuolo-25-26_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785237-01_camiseta-verde-menta-puma-sassuolo-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/abd10ceb746dda7e7670dcac6d6ad18064e8a490-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/27914cd49b9130a34be6ce848e76b5bc964c1fa2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f6a1f1b1fb8940453bd0c2ed3f2c2f0b369ff7ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/70d9c8213d656ad58ccb5c264cc109d032a3d658-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785237-01_camiseta-color-verde-puma-sassuolo-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785237-01_camiseta-puma-sassuolo-25-26-color-verde_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785237-01_camiseta-puma-sassuolo-25-26-verde-menta_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785237-01_camiseta-color-verde-puma-sassuolo-25-26_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785237-01_camiseta-verde-menta-puma-sassuolo-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/367f1147c56279e3ca4f28f7a8b808f3e2e22e4d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/abd10ceb746dda7e7670dcac6d6ad18064e8a490-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/27914cd49b9130a34be6ce848e76b5bc964c1fa2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f6a1f1b1fb8940453bd0c2ed3f2c2f0b369ff7ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/70d9c8213d656ad58ccb5c264cc109d032a3d658-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784323-01_camiseta-color-azul-puma-manchester-city-authentic-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784323-01_camiseta-color-azul-puma-manchester-city-authentic-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/876f1edd28e0553018af372e4858f2a8b3ca2d72-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/876f1edd28e0553018af372e4858f2a8b3ca2d72-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784323-01_camiseta-azul-claro-puma-manchester-city-authentic-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784323-01_camiseta-puma-manchester-city-authentic-26-27-color-azul_3_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6506d1cbedc2d8aaecbfb9eb0031fb0738d96ce0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/532b7c061af6e338d699761f3c3ee742f85f77dc-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784323-01_camiseta-color-azul-puma-manchester-city-authentic-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784323-01_camiseta-azul-claro-puma-manchester-city-authentic-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784323-01_camiseta-puma-manchester-city-authentic-26-27-color-azul_3_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/876f1edd28e0553018af372e4858f2a8b3ca2d72-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6506d1cbedc2d8aaecbfb9eb0031fb0738d96ce0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/532b7c061af6e338d699761f3c3ee742f85f77dc-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

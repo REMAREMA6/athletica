@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784329-01-09H_camiseta-color-azul-puma-manchester-city-haaland-nino-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784329-01-09H_camiseta-color-azul-puma-manchester-city-haaland-nino-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3f5d6ac338bd40169ca67215a72d3f64af9bfc66-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3f5d6ac338bd40169ca67215a72d3f64af9bfc66-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784329-01-09H_camiseta-azul-claro-puma-manchester-city-haaland-nino-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784329-01-09H_camiseta-puma-manchester-city-haaland-nino-26-27-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784329-01-09H_camiseta-puma-manchester-city-haaland-nino-26-27-azul-claro_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784329-01-09H_camiseta-color-azul-puma-manchester-city-haaland-nino-26-27_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73a647290fb679bd8d3596137d1e6582f079f082-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ab36e373978244c20c422a7576917d18d6e05fa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf72d7ccc997f8581c0f19728d6586d2cd3ebfb6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91ca43a7226644d2c827d4fe6efc3200651c2d4c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784329-01-09H_camiseta-color-azul-puma-manchester-city-haaland-nino-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784329-01-09H_camiseta-azul-claro-puma-manchester-city-haaland-nino-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784329-01-09H_camiseta-puma-manchester-city-haaland-nino-26-27-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784329-01-09H_camiseta-puma-manchester-city-haaland-nino-26-27-azul-claro_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784329-01-09H_camiseta-color-azul-puma-manchester-city-haaland-nino-26-27_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f5d6ac338bd40169ca67215a72d3f64af9bfc66-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73a647290fb679bd8d3596137d1e6582f079f082-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ab36e373978244c20c422a7576917d18d6e05fa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf72d7ccc997f8581c0f19728d6586d2cd3ebfb6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91ca43a7226644d2c827d4fe6efc3200651c2d4c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -33,14 +33,14 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782358-04_camiseta-color-negro-puma-milan-nino-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782358-04_camiseta-color-negro-puma-milan-nino-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/20d12e31754fdf330e3d3ba0c65413e12f4c0f65-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/20d12e31754fdf330e3d3ba0c65413e12f4c0f65-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782358-04_camiseta-negra-puma-milan-nino-entrenamiento_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/382f8cb29ff93ba5d2f2356f5bdda140eea1eedb-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782358-04_camiseta-color-negro-puma-milan-nino-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782358-04_camiseta-negra-puma-milan-nino-entrenamiento_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/20d12e31754fdf330e3d3ba0c65413e12f4c0f65-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/382f8cb29ff93ba5d2f2356f5bdda140eea1eedb-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

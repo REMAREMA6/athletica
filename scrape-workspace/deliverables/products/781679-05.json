@@ -33,18 +33,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781679-05_pantalon-largo-color-negro-puma-borussia-dortmund-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781679-05_pantalon-largo-color-negro-puma-borussia-dortmund-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/bd4bb006dfedcaaea73a8780df1d4e9f7601dad9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/bd4bb006dfedcaaea73a8780df1d4e9f7601dad9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781679-05_pantalon-chandal-negro-puma-borussia-dortmund-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781679-05_pantalon-chandal-puma-borussia-dortmund-entrenamiento-color-negro_3_detalle-lateral-y-e.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781679-05_pantalon-largo-puma-borussia-dortmund-entrenamiento-negro_4_detalle-b.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f58b8ec555a96e81d2284a02e86566a1058d9773-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7579fb74c672109c20a61b9e142f31fa7fd156da-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/506ab211c3c78057725417c67ff4407701d55e73-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781679-05_pantalon-largo-color-negro-puma-borussia-dortmund-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781679-05_pantalon-chandal-negro-puma-borussia-dortmund-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781679-05_pantalon-chandal-puma-borussia-dortmund-entrenamiento-color-negro_3_detalle-lateral-y-e.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781679-05_pantalon-largo-puma-borussia-dortmund-entrenamiento-negro_4_detalle-b.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd4bb006dfedcaaea73a8780df1d4e9f7601dad9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f58b8ec555a96e81d2284a02e86566a1058d9773-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7579fb74c672109c20a61b9e142f31fa7fd156da-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/506ab211c3c78057725417c67ff4407701d55e73-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

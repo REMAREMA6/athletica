@@ -34,18 +34,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781542-24_pantalon-largo-color-azul-puma-olympique-marsella-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781542-24_pantalon-largo-color-azul-puma-olympique-marsella-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/db2dd0be232efb85c71e48425435824bfb7ad968-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/db2dd0be232efb85c71e48425435824bfb7ad968-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781542-24_pantalon-chandal-turquesa-puma-olympique-marsella-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781542-24_pantalon-chandal-puma-olympique-marsella-entrenamiento-color-azul_3_detalle-bolsillo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781542-24_pantalon-largo-puma-olympique-marsella-entrenamiento-turquesa_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c783574ca881a40fc7076b109436a78fdb97388-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/77f830639d36ea16cf97b10d78a6a2fe3351dbf6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a3e7eeaf1052ff1e5160b12ef06eeb475241c911-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781542-24_pantalon-largo-color-azul-puma-olympique-marsella-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781542-24_pantalon-chandal-turquesa-puma-olympique-marsella-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781542-24_pantalon-chandal-puma-olympique-marsella-entrenamiento-color-azul_3_detalle-bolsillo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781542-24_pantalon-largo-puma-olympique-marsella-entrenamiento-turquesa_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db2dd0be232efb85c71e48425435824bfb7ad968-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0c783574ca881a40fc7076b109436a78fdb97388-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/77f830639d36ea16cf97b10d78a6a2fe3351dbf6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a3e7eeaf1052ff1e5160b12ef06eeb475241c911-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

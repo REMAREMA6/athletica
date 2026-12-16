@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785663-17_camiseta-color-purpura-puma-3a-borussia-dortmund-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785663-17_camiseta-color-purpura-puma-3a-borussia-dortmund-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4fa876aff9bfb6a7705984163774b0d6e3e83a8e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4fa876aff9bfb6a7705984163774b0d6e3e83a8e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785663-17_camiseta-lila-puma-3a-borussia-dortmund-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785663-17_camiseta-puma-3a-borussia-dortmund-26-27-color-purpura_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c08df9b6569fc5d53f0b48b12a24f25e635d3930-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/658cbfdf5a749948ad6fa0a1540755c64a003a4d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785663-17_camiseta-color-purpura-puma-3a-borussia-dortmund-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785663-17_camiseta-lila-puma-3a-borussia-dortmund-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/785663-17_camiseta-puma-3a-borussia-dortmund-26-27-color-purpura_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4fa876aff9bfb6a7705984163774b0d6e3e83a8e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c08df9b6569fc5d53f0b48b12a24f25e635d3930-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/658cbfdf5a749948ad6fa0a1540755c64a003a4d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

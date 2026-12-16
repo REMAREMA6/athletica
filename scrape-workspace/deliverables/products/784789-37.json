@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784789-37_camiseta-color-rojo-y-verde-puma-portugal-nino-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784789-37_camiseta-color-rojo-y-verde-puma-portugal-nino-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9668f01d533026f6ff0edcdaf6fe2089d16af93d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9668f01d533026f6ff0edcdaf6fe2089d16af93d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784789-37_camiseta-puma-portugal-nino-pre-match-color-rojo-y-verde_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784789-37_camiseta-puma-portugal-nino-pre-match-roja--verde_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784789-37_camiseta-roja--verde-puma-portugal-nino-pre-match_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9548634bbae42fc35e4756730f1d808595b675e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a8394ea79bdcc3ba960863cb9445722c20d18fb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1122eca378e61ab85482d057fd1b26aed14e3a6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784789-37_camiseta-color-rojo-y-verde-puma-portugal-nino-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784789-37_camiseta-puma-portugal-nino-pre-match-color-rojo-y-verde_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784789-37_camiseta-puma-portugal-nino-pre-match-roja--verde_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784789-37_camiseta-roja--verde-puma-portugal-nino-pre-match_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9668f01d533026f6ff0edcdaf6fe2089d16af93d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9548634bbae42fc35e4756730f1d808595b675e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a8394ea79bdcc3ba960863cb9445722c20d18fb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1122eca378e61ab85482d057fd1b26aed14e3a6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

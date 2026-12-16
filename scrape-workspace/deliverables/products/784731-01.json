@@ -38,18 +38,18 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784731-01_camiseta-color-negro-y-rojo-puma-milan-king-retro_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784731-01_camiseta-color-negro-y-rojo-puma-milan-king-retro_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8a01ecec8b09e358af61ae38ad6d0ee22b0560af-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8a01ecec8b09e358af61ae38ad6d0ee22b0560af-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784731-01_camiseta-negra--roja-puma-milan-king-retro_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784731-01_camiseta-puma-milan-king-retro-color-negro-y-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784731-01_camiseta-puma-milan-king-retro-negra--roja_4_detalle-lateral-hombro-derecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/05bd8ef07d277bcfa93f0ade5d76f79ec9877c3b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/45e8ea7656b1e8836aa084c205fd24bc736bd8ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f5be6d73d355b35ae456153d0e5844b4fc7679d1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784731-01_camiseta-color-negro-y-rojo-puma-milan-king-retro_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784731-01_camiseta-negra--roja-puma-milan-king-retro_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784731-01_camiseta-puma-milan-king-retro-color-negro-y-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784731-01_camiseta-puma-milan-king-retro-negra--roja_4_detalle-lateral-hombro-derecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a01ecec8b09e358af61ae38ad6d0ee22b0560af-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/05bd8ef07d277bcfa93f0ade5d76f79ec9877c3b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/45e8ea7656b1e8836aa084c205fd24bc736bd8ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f5be6d73d355b35ae456153d0e5844b4fc7679d1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

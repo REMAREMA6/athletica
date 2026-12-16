@@ -34,16 +34,16 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782170-11_camiseta-color-negro-puma-manchester-city-pre-match-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782170-11_camiseta-color-negro-puma-manchester-city-pre-match-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/df459d5bb67c0730ef0e841c934f71fed13a90e8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/df459d5bb67c0730ef0e841c934f71fed13a90e8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782170-11_camiseta-negra-puma-manchester-city-pre-match-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782170-11_camiseta-puma-manchester-city-pre-match-25-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0ed9f0de3e75a7a0ac84d0038b1aee4e29525da4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ae44a60a17da7d4854e0fb51f9c3f96fb74da4d4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782170-11_camiseta-color-negro-puma-manchester-city-pre-match-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782170-11_camiseta-negra-puma-manchester-city-pre-match-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/782170-11_camiseta-puma-manchester-city-pre-match-25-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df459d5bb67c0730ef0e841c934f71fed13a90e8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0ed9f0de3e75a7a0ac84d0038b1aee4e29525da4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ae44a60a17da7d4854e0fb51f9c3f96fb74da4d4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

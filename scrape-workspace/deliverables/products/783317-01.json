@@ -33,18 +33,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783317-01_camiseta-color-rojo-puma-marruecos-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783317-01_camiseta-color-rojo-puma-marruecos-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e91fd5cfb6a249a0ac57e17193dfb1baa163e9af-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e91fd5cfb6a249a0ac57e17193dfb1baa163e9af-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783317-01_camiseta-roja-puma-marruecos-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783317-01_camiseta-puma-marruecos-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783317-01_camiseta-puma-marruecos-26-roja_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7683d54b31288f6299d2b43505bf15843d6f7634-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4c00be9cf1a7b02908b37b61090fd6e94fd1d9fc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0dc7f92318626492b19fbf13fbfec747c777976-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783317-01_camiseta-color-rojo-puma-marruecos-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783317-01_camiseta-roja-puma-marruecos-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783317-01_camiseta-puma-marruecos-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783317-01_camiseta-puma-marruecos-26-roja_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e91fd5cfb6a249a0ac57e17193dfb1baa163e9af-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7683d54b31288f6299d2b43505bf15843d6f7634-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4c00be9cf1a7b02908b37b61090fd6e94fd1d9fc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0dc7f92318626492b19fbf13fbfec747c777976-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

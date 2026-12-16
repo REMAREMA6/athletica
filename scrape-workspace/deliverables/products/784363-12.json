@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784363-12_pantalon-corto-color-azul-puma-manchester-city-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784363-12_pantalon-corto-color-azul-puma-manchester-city-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6b6b06697b5b47c564596e49312712f455f0c31a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6b6b06697b5b47c564596e49312712f455f0c31a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784363-12_pantalon-corto-puma-manchester-city-26-27-color-azul_3_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784363-12_short-azul-claro-puma-manchester-city-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784363-12_short-puma-manchester-city-26-27-azul-claro_4_dorsal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09a85c4587289ddb11d388d17402005554fdfaa8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8032d1bc2d133ebeedfd99067b496302f58e0853-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7324f12274e661e3afbf542c0e18a31777c029ed-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784363-12_pantalon-corto-color-azul-puma-manchester-city-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784363-12_pantalon-corto-puma-manchester-city-26-27-color-azul_3_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784363-12_short-azul-claro-puma-manchester-city-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/784363-12_short-puma-manchester-city-26-27-azul-claro_4_dorsal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b6b06697b5b47c564596e49312712f455f0c31a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09a85c4587289ddb11d388d17402005554fdfaa8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8032d1bc2d133ebeedfd99067b496302f58e0853-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7324f12274e661e3afbf542c0e18a31777c029ed-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

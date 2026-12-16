@@ -32,16 +32,16 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781995-16_camiseta-color-verde-puma-manchester-city-nino-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781995-16_camiseta-color-verde-puma-manchester-city-nino-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a30cd26c30858f3fd606346bb9fc7415f019f8e1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a30cd26c30858f3fd606346bb9fc7415f019f8e1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781995-16_camiseta-verde-claro-puma-manchester-city-nino-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781995-16_camiseta-puma-manchester-city-nino-entrenamiento-color-verde_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e8f625c4c65af323b319a8b8b00ebb3bb13f26bb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f59a00d8bb28132627a5a9b27f10d5a8023436df-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781995-16_camiseta-color-verde-puma-manchester-city-nino-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781995-16_camiseta-verde-claro-puma-manchester-city-nino-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/781995-16_camiseta-puma-manchester-city-nino-entrenamiento-color-verde_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a30cd26c30858f3fd606346bb9fc7415f019f8e1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e8f625c4c65af323b319a8b8b00ebb3bb13f26bb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f59a00d8bb28132627a5a9b27f10d5a8023436df-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

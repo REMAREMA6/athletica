@@ -32,18 +32,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783237-01_camiseta-color-azul-puma-islandia-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783237-01_camiseta-color-azul-puma-islandia-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/824b3d097eeb3f2a280481b3b88d7174dd2af973-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/824b3d097eeb3f2a280481b3b88d7174dd2af973-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783237-01_camiseta-azul-marino-puma-islandia-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783237-01_camiseta-puma-islandia-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783237-01_camiseta-puma-islandia-26-azul-marino_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bc477fa0bc5e6513fdd9d9c73fa2445786140c80-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5dd34d53318947677a65be23167321523eaf005f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/431bbb906df309f39f9033893553a240e63f2b77-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783237-01_camiseta-color-azul-puma-islandia-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783237-01_camiseta-azul-marino-puma-islandia-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783237-01_camiseta-puma-islandia-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783237-01_camiseta-puma-islandia-26-azul-marino_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/824b3d097eeb3f2a280481b3b88d7174dd2af973-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bc477fa0bc5e6513fdd9d9c73fa2445786140c80-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5dd34d53318947677a65be23167321523eaf005f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/431bbb906df309f39f9033893553a240e63f2b77-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

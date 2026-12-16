@@ -32,18 +32,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783300-01_pantalon-corto-color-rojo-puma-portugal-nino-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783300-01_pantalon-corto-color-rojo-puma-portugal-nino-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6b3901cc543f27136dd9efaf55b5139d064d771a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6b3901cc543f27136dd9efaf55b5139d064d771a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783300-01_short-rojo-puma-portugal-nino-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783300-01_pantalon-corto-puma-portugal-nino-26-color-rojo_3_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783300-01_short-puma-portugal-nino-26-rojo_4_detalle-trasero.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72ea8340ac84c9f5fb761271c3bd06c54c046c0e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/231d9538789c46020b1cfa28fb6563b61e17d45f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/376de7151c6480b7a079f3c079b760b306260c6a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783300-01_pantalon-corto-color-rojo-puma-portugal-nino-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783300-01_short-rojo-puma-portugal-nino-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783300-01_pantalon-corto-puma-portugal-nino-26-color-rojo_3_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783300-01_short-puma-portugal-nino-26-rojo_4_detalle-trasero.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b3901cc543f27136dd9efaf55b5139d064d771a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72ea8340ac84c9f5fb761271c3bd06c54c046c0e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/231d9538789c46020b1cfa28fb6563b61e17d45f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/376de7151c6480b7a079f3c079b760b306260c6a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

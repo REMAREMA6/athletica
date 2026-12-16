@@ -33,18 +33,18 @@
   "traction": null,
   "asin": "",
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783165-01_camiseta-color-blanco-puma-senegal-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783165-01_camiseta-color-blanco-puma-senegal-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/80d55b77bf78fb5da678f1ff60dd7148e8a0a082-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/80d55b77bf78fb5da678f1ff60dd7148e8a0a082-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783165-01_camiseta-blanca-puma-senegal-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783165-01_camiseta-puma-senegal-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783165-01_camiseta-puma-senegal-26-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/592d8e5c1701fe77512d6ca81ede35d936704021-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/706b49c537f2ad60462c9e13b344f69ade1759c9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8fb2fe87f7cd676a0aa3ced94794d5903e633afa-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783165-01_camiseta-color-blanco-puma-senegal-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783165-01_camiseta-blanca-puma-senegal-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783165-01_camiseta-puma-senegal-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/783165-01_camiseta-puma-senegal-26-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/80d55b77bf78fb5da678f1ff60dd7148e8a0a082-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/592d8e5c1701fe77512d6ca81ede35d936704021-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/706b49c537f2ad60462c9e13b344f69ade1759c9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8fb2fe87f7cd676a0aa3ced94794d5903e633afa-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

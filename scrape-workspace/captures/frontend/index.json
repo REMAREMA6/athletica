@@ -873,5 +873,38 @@
     "css_files": 23
    }
   }
+ },
+ {
+  "slug": "site-es-adulto-complementos-accesorios",
+  "url": "/es/adulto/complementos/accesorios",
+  "kind": "other",
+  "viewports": {
+   "desktop": {
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [],
+     "failed": []
+    },
+    "elements": 4262,
+    "distinct_looks": 641,
+    "doc_height": 4673,
+    "requests": 253,
+    "css_files": 28
+   },
+   "tablet": {
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [],
+     "failed": []
+    },
+    "elements": 4185,
+    "distinct_looks": 589,
+    "doc_height": 4835,
+    "requests": 253,
+    "css_files": 28
+   }
+  }
  }
 ]

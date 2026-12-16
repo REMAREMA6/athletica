@@ -34,22 +34,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351P33W-S13-A_camiseta-color-blanco-y-rojo-kappa-as-monaco-2024-2025_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351P33W-S13-A_camiseta-color-blanco-y-rojo-kappa-as-monaco-2024-2025_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/73b5a6c0cb5bfc2af9fb933a23473671f898444b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/73b5a6c0cb5bfc2af9fb933a23473671f898444b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351P33W-S13-A_camiseta-blanca--roja-kappa-as-monaco-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351P33W-S13-A_camiseta-kappa-as-monaco-2024-2025-blanca--roja_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351P33W-S13-A_camiseta-color-blanco-y-rojo-kappa-as-monaco-2024-2025_5_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351P33W-S13-A_camiseta-blanca--roja-kappa-as-monaco-2024-2025_6_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351P33W-S13-A_camiseta-kappa-as-monaco-2024-2025-color-blanco-y-rojo_3_detalle-cuello-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4efcb6577c72c8841c66ee207d5d2655634ddfe5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/62a840dd0b91835ac4076b10c62441a7a50e9b44-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/42ead840acc2c804979e96eb8691fc12bb82363c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/97ea5f83029500b4c063a006603481094e5a30af-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3859fd22e35f0d7d90f59d1e8149fc15e27b328a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351P33W-S13-A_camiseta-color-blanco-y-rojo-kappa-as-monaco-2024-2025_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351P33W-S13-A_camiseta-blanca--roja-kappa-as-monaco-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351P33W-S13-A_camiseta-kappa-as-monaco-2024-2025-blanca--roja_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351P33W-S13-A_camiseta-color-blanco-y-rojo-kappa-as-monaco-2024-2025_5_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351P33W-S13-A_camiseta-blanca--roja-kappa-as-monaco-2024-2025_6_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351P33W-S13-A_camiseta-kappa-as-monaco-2024-2025-color-blanco-y-rojo_3_detalle-cuello-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73b5a6c0cb5bfc2af9fb933a23473671f898444b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4efcb6577c72c8841c66ee207d5d2655634ddfe5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/62a840dd0b91835ac4076b10c62441a7a50e9b44-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/42ead840acc2c804979e96eb8691fc12bb82363c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/97ea5f83029500b4c063a006603481094e5a30af-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3859fd22e35f0d7d90f59d1e8149fc15e27b328a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/401557AA063A_mini-balon-color-amarillo-joma-top-5-talla-mini_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/401557AA063A_mini-balon-color-amarillo-joma-top-5-talla-mini_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fab80164e232812f02178c558d65de9f2d505069-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fab80164e232812f02178c558d65de9f2d505069-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/401557AA063A_mini-pelota-amarillo-fluor-joma-top-5-talla-mini_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/401557AA063A_balon-mini-joma-top-5-talla-mini-color-amarillo_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8f594831eda7c553bf40ceb1e868d2b3518122d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0e598ab8df5c920c359992e1e69b75bd5209aac-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/401557AA063A_mini-balon-color-amarillo-joma-top-5-talla-mini_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/401557AA063A_mini-pelota-amarillo-fluor-joma-top-5-talla-mini_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/401557AA063A_balon-mini-joma-top-5-talla-mini-color-amarillo_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fab80164e232812f02178c558d65de9f2d505069-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8f594831eda7c553bf40ceb1e868d2b3518122d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0e598ab8df5c920c359992e1e69b75bd5209aac-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

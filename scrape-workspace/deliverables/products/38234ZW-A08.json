@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/38234ZW-A08_camiseta-color-blanco-kappa-2a-fiorentina-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/38234ZW-A08_camiseta-color-blanco-kappa-2a-fiorentina-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6e5a57102d2a079543712a8c992e74be810260dd-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6e5a57102d2a079543712a8c992e74be810260dd-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/38234ZW-A08_camiseta-blanca-kappa-2a-fiorentina-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/38234ZW-A08_camiseta-kappa-2a-fiorentina-25-26-beige_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/38234ZW-A08_camiseta-color-marron-kappa-2a-fiorentina-25-26_5_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/38234ZW-A08_camiseta-kappa-2a-fiorentina-25-26-color-marron_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/02a7a6eaaa248058c3654581f1aa0e704147c5dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4b0fcdc01f8d77c905c587c3821131fe6c0e93af-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4cc59b243fe90c2f247de439303e4d531c280ec1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb39c193372cacaec1513de781679aa8468aa823-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/38234ZW-A08_camiseta-color-blanco-kappa-2a-fiorentina-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/38234ZW-A08_camiseta-blanca-kappa-2a-fiorentina-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/38234ZW-A08_camiseta-kappa-2a-fiorentina-25-26-beige_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/38234ZW-A08_camiseta-color-marron-kappa-2a-fiorentina-25-26_5_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/38234ZW-A08_camiseta-kappa-2a-fiorentina-25-26-color-marron_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e5a57102d2a079543712a8c992e74be810260dd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/02a7a6eaaa248058c3654581f1aa0e704147c5dc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4b0fcdc01f8d77c905c587c3821131fe6c0e93af-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4cc59b243fe90c2f247de439303e4d531c280ec1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb39c193372cacaec1513de781679aa8468aa823-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

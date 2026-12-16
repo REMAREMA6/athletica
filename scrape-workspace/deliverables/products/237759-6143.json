@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/237759-6143_camiseta-color-verde-y-blanco-hummel-betis-nino-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/237759-6143_camiseta-color-verde-y-blanco-hummel-betis-nino-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ec9d4933bf20bd81bb0ee32928c53a7e7177ff1b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ec9d4933bf20bd81bb0ee32928c53a7e7177ff1b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/237759-6143_camiseta-verde--blanca-hummel-betis-nino-26-27_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf2a2ae33f274cc78bad227ed9c559d4898ce541-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/237759-6143_camiseta-color-verde-y-blanco-hummel-betis-nino-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/237759-6143_camiseta-verde--blanca-hummel-betis-nino-26-27_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ec9d4933bf20bd81bb0ee32928c53a7e7177ff1b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf2a2ae33f274cc78bad227ed9c559d4898ce541-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/384139-04_chanclas-color-z-purpura-oscuro-puma-leadcat-2-0_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/384139-04_chanclas-color-z-purpura-oscuro-puma-leadcat-2-0_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b31521fd02903c6dc9fa27bff35c25ba5f97969e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b31521fd02903c6dc9fa27bff35c25ba5f97969e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/384139-04_sandalias-ducha-azul-marino-puma-leadcat-2-0_2_superior-ambos-pies.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/384139-04_chancletas-puma-leadcat-2-0-color-z-purpura-oscuro_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/384139-04_chanclas-puma-leadcat-2-0-azul-marino_4_suela.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/628bb553ad9765c23ca7d6900b9c961c61bc7017-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/780113abd12c3328eca4380d7ac073820fd8ca8a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8e6db83314d38cf958d1cb9fee45a4f5be0f8d7f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/384139-04_chanclas-color-z-purpura-oscuro-puma-leadcat-2-0_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/384139-04_sandalias-ducha-azul-marino-puma-leadcat-2-0_2_superior-ambos-pies.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/384139-04_chancletas-puma-leadcat-2-0-color-z-purpura-oscuro_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/384139-04_chanclas-puma-leadcat-2-0-azul-marino_4_suela.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b31521fd02903c6dc9fa27bff35c25ba5f97969e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/628bb553ad9765c23ca7d6900b9c961c61bc7017-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/780113abd12c3328eca4380d7ac073820fd8ca8a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8e6db83314d38cf958d1cb9fee45a4f5be0f8d7f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

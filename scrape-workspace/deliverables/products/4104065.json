@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104065_zapatillas-futbol-sala-color-blanco-munich-continental-v2_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104065_zapatillas-futbol-sala-color-blanco-munich-continental-v2_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1b9528ccdbd5044d36eb359e5400326288263de6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1b9528ccdbd5044d36eb359e5400326288263de6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104065_zapatillas-de-futbol-sala-blancas-munich-continental-v2_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104065_botas-futbol-sala-munich-continental-v2-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104065_bambas-futbol-sala-munich-continental-v2-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104065_tenis-futbol-sala-color-blanco-munich-continental-v2_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104065_zapatillas-futbol-sala-blancas-munich-continental-v2_6_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d942a87cb59700e83c7f9218b50823815da9b519-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/093dc68e32b74fa2a271df953b139a6126ea838f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2b35f4fc2d48b09646c23e1fcf1fd9b2425fd52-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c050f603bf57b7c5e6112574885ff23402268884-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/47e659045427960354036ddfe1eaf08106373f1e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104065_zapatillas-futbol-sala-color-blanco-munich-continental-v2_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104065_zapatillas-de-futbol-sala-blancas-munich-continental-v2_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104065_botas-futbol-sala-munich-continental-v2-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104065_bambas-futbol-sala-munich-continental-v2-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104065_tenis-futbol-sala-color-blanco-munich-continental-v2_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104065_zapatillas-futbol-sala-blancas-munich-continental-v2_6_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b9528ccdbd5044d36eb359e5400326288263de6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d942a87cb59700e83c7f9218b50823815da9b519-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/093dc68e32b74fa2a271df953b139a6126ea838f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2b35f4fc2d48b09646c23e1fcf1fd9b2425fd52-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c050f603bf57b7c5e6112574885ff23402268884-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/47e659045427960354036ddfe1eaf08106373f1e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

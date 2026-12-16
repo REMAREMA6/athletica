@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/402820-0001_camiseta-color-azul-y-rojo-hummel-eldense-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/402820-0001_camiseta-color-azul-y-rojo-hummel-eldense-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/112d9c073cc4faaed10a6a30e47cba74c64c218f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/112d9c073cc4faaed10a6a30e47cba74c64c218f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/402820-0001_camiseta-azulgrana-hummel-eldense-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/402820-0001_camiseta-hummel-eldense-25-26-color-azul-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/402820-0001_camiseta-hummel-eldense-25-26-azulgrana_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/402820-0001_camiseta-color-azul-y-rojo-hummel-eldense-25-26_5_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/402820-0001_camiseta-azulgrana-hummel-eldense-25-26_6_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/77311193b6f992441370f0e9c39938cc8c796f97-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ce36279a4d4bc308247c2f1aeacd1a38e737853-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67ca6c3c12dc32b592f94522d6c8f1b1f7d7d533-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2152faeb15eaf04efff043a5dae1db6ec4620736-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/12de711aec72aec64ac2cd73a89d77b6240f183f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/402820-0001_camiseta-color-azul-y-rojo-hummel-eldense-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/402820-0001_camiseta-azulgrana-hummel-eldense-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/402820-0001_camiseta-hummel-eldense-25-26-color-azul-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/402820-0001_camiseta-hummel-eldense-25-26-azulgrana_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/402820-0001_camiseta-color-azul-y-rojo-hummel-eldense-25-26_5_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/402820-0001_camiseta-azulgrana-hummel-eldense-25-26_6_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/112d9c073cc4faaed10a6a30e47cba74c64c218f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/77311193b6f992441370f0e9c39938cc8c796f97-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2ce36279a4d4bc308247c2f1aeacd1a38e737853-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67ca6c3c12dc32b592f94522d6c8f1b1f7d7d533-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2152faeb15eaf04efff043a5dae1db6ec4620736-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/12de711aec72aec64ac2cd73a89d77b6240f183f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

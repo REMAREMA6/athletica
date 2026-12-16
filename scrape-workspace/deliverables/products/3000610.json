@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000610_zapatillas-de-futbol-sala-munich-gresca-fucsia_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000610_zapatillas-de-futbol-sala-munich-gresca-fucsia_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/04818f63b2adb53127311c2773abfd91767bd53d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/04818f63b2adb53127311c2773abfd91767bd53d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000610_zapatillas-de-futbol-sala-munich-gresca-fucsia_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000610_zapatillas-de-futbol-sala-munich-gresca-fucsia_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000610_zapatillas-de-futbol-sala-munich-gresca-fucsia_4_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000610_zapatillas-de-futbol-sala-munich-gresca-fucsia_5_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1213085eb9457c9d51a43ce6029729a9f3cc6d49-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bce55b46f0ad20f668f5918869355c19529bccc3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71430e485dd3a73fcd714b712588db67e0d33200-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/74bfec6d1ad2040502f9a70c50a27b4b6848ca70-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000610_zapatillas-de-futbol-sala-munich-gresca-fucsia_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000610_zapatillas-de-futbol-sala-munich-gresca-fucsia_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000610_zapatillas-de-futbol-sala-munich-gresca-fucsia_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000610_zapatillas-de-futbol-sala-munich-gresca-fucsia_4_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000610_zapatillas-de-futbol-sala-munich-gresca-fucsia_5_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/04818f63b2adb53127311c2773abfd91767bd53d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1213085eb9457c9d51a43ce6029729a9f3cc6d49-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bce55b46f0ad20f668f5918869355c19529bccc3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71430e485dd3a73fcd714b712588db67e0d33200-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/74bfec6d1ad2040502f9a70c50a27b4b6848ca70-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

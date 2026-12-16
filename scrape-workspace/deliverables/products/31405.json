@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31405-brazalete-de-capit_n-arquer-blaugrana-fronta-800.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31405-brazalete-de-capit_n-arquer-blaugrana-fronta-800.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/734c51d3b680752b7b3407ad4cd41cc972ff5746-800x800.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/734c51d3b680752b7b3407ad4cd41cc972ff5746-800x800.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31405_brazalete-de-capitan-arquer---blaugrana-trasera-800.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31405-brazalete-de-capit_n-arquer-blaugrana-frontal-modelo-800.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31405-brazalete-de-capit_n-arquer-blaugrana-frontal-modelo-detalle-800.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5c44eab8250c76d2dcf1b15d628c602535e773cc-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e61b33149d62914cf841aa3199c89148e1d1e56-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81b071d8e4af1e7202ac82364aff65db4b62ccac-800x800.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31405-brazalete-de-capit_n-arquer-blaugrana-fronta-800.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31405_brazalete-de-capitan-arquer---blaugrana-trasera-800.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31405-brazalete-de-capit_n-arquer-blaugrana-frontal-modelo-800.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31405-brazalete-de-capit_n-arquer-blaugrana-frontal-modelo-detalle-800.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/734c51d3b680752b7b3407ad4cd41cc972ff5746-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5c44eab8250c76d2dcf1b15d628c602535e773cc-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e61b33149d62914cf841aa3199c89148e1d1e56-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81b071d8e4af1e7202ac82364aff65db4b62ccac-800x800.jpg"
   ],
   "sanity_assets": [],
   "source": {

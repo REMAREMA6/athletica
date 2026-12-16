@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400125210001_camiseta-color-azul-macron-sampdoria-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400125210001_camiseta-color-azul-macron-sampdoria-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/dd06567044437459ea07ea8d1463644ff3eb800f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/dd06567044437459ea07ea8d1463644ff3eb800f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400125210001_camiseta-azul-macron-sampdoria-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400125210001_camiseta-macron-sampdoria-26-27-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400125210001_camiseta-macron-sampdoria-26-27-azul_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/25a0d2940646e5d012f19c428ddb4edbc02e047f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f99046b15eebaca82cabee1364c0f6c4b553d732-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5af4d14b4978594dd4e1b56fb31e333ee496ecb5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400125210001_camiseta-color-azul-macron-sampdoria-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400125210001_camiseta-azul-macron-sampdoria-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400125210001_camiseta-macron-sampdoria-26-27-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400125210001_camiseta-macron-sampdoria-26-27-azul_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dd06567044437459ea07ea8d1463644ff3eb800f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/25a0d2940646e5d012f19c428ddb4edbc02e047f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f99046b15eebaca82cabee1364c0f6c4b553d732-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5af4d14b4978594dd4e1b56fb31e333ee496ecb5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

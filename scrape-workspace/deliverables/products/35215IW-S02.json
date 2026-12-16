@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/35215IW-S02_camiseta-color-rojo-kappa-metz-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/35215IW-S02_camiseta-color-rojo-kappa-metz-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/20d16fe4f8fd2019822327b1ede96f509916ebdf-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/20d16fe4f8fd2019822327b1ede96f509916ebdf-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/35215IW-S02_camiseta-granate-kappa-metz-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/35215IW-S02_camiseta-kappa-metz-25-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/35215IW-S02_camiseta-color-rojo-kappa-metz-25-26_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/35215IW-S02_camiseta-kappa-metz-25-26-granate_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ebd51c2f117c63ef003c4dafb0e75567b497e046-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0de8519691600e647e58dbf56f3a8967444f9b8b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ceabff23a45ee140145bb5fd7aec846ec28a1ff7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1c025d7034f9a4e315846548b9af9e8ed94def50-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/35215IW-S02_camiseta-color-rojo-kappa-metz-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/35215IW-S02_camiseta-granate-kappa-metz-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/35215IW-S02_camiseta-kappa-metz-25-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/35215IW-S02_camiseta-color-rojo-kappa-metz-25-26_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/35215IW-S02_camiseta-kappa-metz-25-26-granate_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/20d16fe4f8fd2019822327b1ede96f509916ebdf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ebd51c2f117c63ef003c4dafb0e75567b497e046-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0de8519691600e647e58dbf56f3a8967444f9b8b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ceabff23a45ee140145bb5fd7aec846ec28a1ff7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1c025d7034f9a4e315846548b9af9e8ed94def50-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

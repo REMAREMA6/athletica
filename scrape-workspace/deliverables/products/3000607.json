@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000607_zapatilla-de-futbol-sala-munich-gresca-amarillo-azul_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000607_zapatilla-de-futbol-sala-munich-gresca-amarillo-azul_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0d42f23a1d96e1611b007454d15cdef570b2dd44-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0d42f23a1d96e1611b007454d15cdef570b2dd44-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000607_zapatilla-de-futbol-sala-munich-gresca-amarillo-azul_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000607_zapatilla-de-futbol-sala-munich-gresca-amarillo-azul_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000607_zapatilla-de-futbol-sala-munich-gresca-amarillo-azul_4_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000607_zapatilla-de-futbol-sala-munich-gresca-amarillo-azul_5_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/224c89a2721f11efe8ccd5b81bab02b71e82f6a0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/553ae9897dcefaa5954650f5d9a9b5d41da1aab0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ed3793e393a9e594f6f1cc08154f6be838644b21-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/655514d2098cb90f4d8903981699c7f947e94f3c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000607_zapatilla-de-futbol-sala-munich-gresca-amarillo-azul_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000607_zapatilla-de-futbol-sala-munich-gresca-amarillo-azul_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000607_zapatilla-de-futbol-sala-munich-gresca-amarillo-azul_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000607_zapatilla-de-futbol-sala-munich-gresca-amarillo-azul_4_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000607_zapatilla-de-futbol-sala-munich-gresca-amarillo-azul_5_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d42f23a1d96e1611b007454d15cdef570b2dd44-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/224c89a2721f11efe8ccd5b81bab02b71e82f6a0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/553ae9897dcefaa5954650f5d9a9b5d41da1aab0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ed3793e393a9e594f6f1cc08154f6be838644b21-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/655514d2098cb90f4d8903981699c7f947e94f3c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

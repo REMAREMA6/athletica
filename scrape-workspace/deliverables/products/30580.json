@@ -38,14 +38,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/30580_Cincha-para-lesion-de-epicondilitis-del-antebrazo-arquer_3_detalle.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/30580_Cincha-para-lesion-de-epicondilitis-del-antebrazo-arquer_3_detalle.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0db70937cc7aec306742af291046473843e10363-800x800.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0db70937cc7aec306742af291046473843e10363-800x800.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/30580_Cincha-para-lesion-de-epicondilitis-del-antebrazo-arquer_1_frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/359f784f953e8cb389098d5c61a6080052249708-800x800.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/30580_Cincha-para-lesion-de-epicondilitis-del-antebrazo-arquer_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/30580_Cincha-para-lesion-de-epicondilitis-del-antebrazo-arquer_1_frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0db70937cc7aec306742af291046473843e10363-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/359f784f953e8cb389098d5c61a6080052249708-800x800.jpg"
   ],
   "sanity_assets": [],
   "source": {

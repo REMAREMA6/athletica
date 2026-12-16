@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400065600001_camiseta-color-rojo-macron-albania-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400065600001_camiseta-color-rojo-macron-albania-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e23107603dbc1f97e4265a7daaa9bac26019f12c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e23107603dbc1f97e4265a7daaa9bac26019f12c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400065600001_camiseta-macron-albania-25-26-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400065600001_camiseta-macron-albania-25-26-roja_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400065600001_camiseta-roja-macron-albania-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d0dcb9c738da23dc5fec358fc2bd671d3f5f84c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/46c75363df6176519a47eb0b49e03d7686ac8bd0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aba42082437ad7649279e6747fe222c267959d9a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400065600001_camiseta-color-rojo-macron-albania-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400065600001_camiseta-macron-albania-25-26-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400065600001_camiseta-macron-albania-25-26-roja_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400065600001_camiseta-roja-macron-albania-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e23107603dbc1f97e4265a7daaa9bac26019f12c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d0dcb9c738da23dc5fec358fc2bd671d3f5f84c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/46c75363df6176519a47eb0b49e03d7686ac8bd0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aba42082437ad7649279e6747fe222c267959d9a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

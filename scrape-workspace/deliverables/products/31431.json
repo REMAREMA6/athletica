@@ -40,14 +40,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31431-brazalete-arquer-comunidad-madrid-frontal-800.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31431-brazalete-arquer-comunidad-madrid-frontal-800.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cc4c79ebbae5898e2a2c398fadf7f75ac0c126d7-800x800.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cc4c79ebbae5898e2a2c398fadf7f75ac0c126d7-800x800.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31431-brazalete-arquer-comunidad-madrid-trasera-800.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8e4f0330c5c64a8d63fbe28285a7ef0c71013b71-800x800.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31431-brazalete-arquer-comunidad-madrid-frontal-800.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31431-brazalete-arquer-comunidad-madrid-trasera-800.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cc4c79ebbae5898e2a2c398fadf7f75ac0c126d7-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8e4f0330c5c64a8d63fbe28285a7ef0c71013b71-800x800.jpg"
   ],
   "sanity_assets": [],
   "source": {

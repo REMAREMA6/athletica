@@ -38,16 +38,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400176.200-A_coderas-acolchadas-block-blancas-joma_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400176.200-A_coderas-acolchadas-block-blancas-joma_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3a12361cf309296c48a095bcc2ca4cc9529bb19b-800x800.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3a12361cf309296c48a095bcc2ca4cc9529bb19b-800x800.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400176.200-A_coderas-acolchadas-block-blancas-joma_2_interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400176.200-A_coderas-acolchadas-block-blancas-joma_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/499c8a3d49f1cac358568a4faf342142c62f708b-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/171fe944eb990df389e98d730c69cc4e815d1b4a-800x800.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400176.200-A_coderas-acolchadas-block-blancas-joma_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400176.200-A_coderas-acolchadas-block-blancas-joma_2_interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400176.200-A_coderas-acolchadas-block-blancas-joma_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3a12361cf309296c48a095bcc2ca4cc9529bb19b-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/499c8a3d49f1cac358568a4faf342142c62f708b-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/171fe944eb990df389e98d730c69cc4e815d1b4a-800x800.jpg"
   ],
   "sanity_assets": [],
   "source": {

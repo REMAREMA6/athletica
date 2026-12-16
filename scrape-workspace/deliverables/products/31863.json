@@ -40,14 +40,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31863_brazalete-delegado-color-amarillo-arquer-delegado_1_general.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31863_brazalete-delegado-color-amarillo-arquer-delegado_1_general.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cbfc43d480e9c78bd1ca138fd3c6a5116750d55e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cbfc43d480e9c78bd1ca138fd3c6a5116750d55e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31863_cinta-delegado-campo-amarillo-arquer-delegado_2_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb65c3254234b11e20c5d1085d1a69b40193bff8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31863_brazalete-delegado-color-amarillo-arquer-delegado_1_general.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31863_cinta-delegado-campo-amarillo-arquer-delegado_2_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cbfc43d480e9c78bd1ca138fd3c6a5116750d55e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb65c3254234b11e20c5d1085d1a69b40193bff8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

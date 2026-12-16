@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/238728-7431_sudadera-color-azul-hummel-celta-de-vigo-entrenamiento-core-2-0_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/238728-7431_sudadera-color-azul-hummel-celta-de-vigo-entrenamiento-core-2-0_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/bddeaddcfd3434e83d8a2e7ac36d420f2832eb67-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/bddeaddcfd3434e83d8a2e7ac36d420f2832eb67-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/238728-7431_sudadera-azul-claro-hummel-celta-de-vigo-entrenamiento-core-2-0_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/238728-7431_sudadera-hummel-celta-de-vigo-entrenamiento-core-2-0-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/238728-7431_sudadera-hummel-celta-de-vigo-entrenamiento-core-2-0-azul-claro_4_detalle-acabado-manga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/238728-7431_sudadera-color-azul-hummel-celta-de-vigo-entrenamiento-core-2-0_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/962f31e38a658aabee3cdacd132070d6d1275690-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3338b142c50f63bd45b089a1aa65accc2acf4390-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63d3d9714ccb217e9fd7b9d0a65dbec8196c7375-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5cad82bf6726ef69eaf96dd1964ceccc0f25fba0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/238728-7431_sudadera-color-azul-hummel-celta-de-vigo-entrenamiento-core-2-0_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/238728-7431_sudadera-azul-claro-hummel-celta-de-vigo-entrenamiento-core-2-0_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/238728-7431_sudadera-hummel-celta-de-vigo-entrenamiento-core-2-0-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/238728-7431_sudadera-hummel-celta-de-vigo-entrenamiento-core-2-0-azul-claro_4_detalle-acabado-manga.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/238728-7431_sudadera-color-azul-hummel-celta-de-vigo-entrenamiento-core-2-0_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bddeaddcfd3434e83d8a2e7ac36d420f2832eb67-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/962f31e38a658aabee3cdacd132070d6d1275690-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3338b142c50f63bd45b089a1aa65accc2acf4390-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63d3d9714ccb217e9fd7b9d0a65dbec8196c7375-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5cad82bf6726ef69eaf96dd1964ceccc0f25fba0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

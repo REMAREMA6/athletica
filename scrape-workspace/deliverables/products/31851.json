@@ -40,14 +40,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31851_brazalete-de-delegado-arquer-rojo-infantil_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31851_brazalete-de-delegado-arquer-rojo-infantil_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d7ffce5224933af456507a8308b0c16264389222-800x800.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d7ffce5224933af456507a8308b0c16264389222-800x800.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31851_brazalete-de-delegado-arquer-rojo-infantil_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c973b3d91be30a67df7cb842eea2fdff2a547624-800x800.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31851_brazalete-de-delegado-arquer-rojo-infantil_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31851_brazalete-de-delegado-arquer-rojo-infantil_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d7ffce5224933af456507a8308b0c16264389222-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c973b3d91be30a67df7cb842eea2fdff2a547624-800x800.jpg"
   ],
   "sanity_assets": [],
   "source": {

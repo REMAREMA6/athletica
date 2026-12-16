@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4100964_zapatillas-futbol-sala-color-blanco-munich-continental_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4100964_zapatillas-futbol-sala-color-blanco-munich-continental_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ce9ab1a2602833673a6b99105892b389e6988761-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ce9ab1a2602833673a6b99105892b389e6988761-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4100964_zapatillas-de-futbol-sala-blancas-munich-continental_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4100964_botas-futbol-sala-munich-continental-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4100964_bambas-futbol-sala-munich-continental-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4100964_tenis-futbol-sala-color-blanco-munich-continental_5_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8b06a112db0a05f060b67857205a48dc709e49a7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/27b05328171e9fc9fde12b4bcfa2188151a41201-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9039825c2f87336ff0dafad23b889e9133d88910-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7ac26daab00e60e57d4469e88e2cd2ae3f3d8d07-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4100964_zapatillas-futbol-sala-color-blanco-munich-continental_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4100964_zapatillas-de-futbol-sala-blancas-munich-continental_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4100964_botas-futbol-sala-munich-continental-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4100964_bambas-futbol-sala-munich-continental-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4100964_tenis-futbol-sala-color-blanco-munich-continental_5_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce9ab1a2602833673a6b99105892b389e6988761-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8b06a112db0a05f060b67857205a48dc709e49a7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/27b05328171e9fc9fde12b4bcfa2188151a41201-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9039825c2f87336ff0dafad23b889e9133d88910-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7ac26daab00e60e57d4469e88e2cd2ae3f3d8d07-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/3116041_zapatillas-futbol-sala-color-blanco-munich-prisma_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/3116041_zapatillas-futbol-sala-color-blanco-munich-prisma_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c12e3a8291f279c5f3fe0c10e860a1816fd0af8d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c12e3a8291f279c5f3fe0c10e860a1816fd0af8d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/3116041_zapatillas-de-futbol-sala-blancas-munich-prisma_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/3116041_botas-futbol-sala-munich-prisma-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/3116041_bambas-futbol-sala-munich-prisma-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/3116041_tenis-futbol-sala-color-blanco-munich-prisma_5_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/23cef3154b314eac93f51eb5d203384817a13128-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db8d6df3a01f51cc83f08976329561a550cd1992-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9fbe818c11a7655261f25703fb08c39fe56e27e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2cfb70a858bac243c873976d9e95007b6dbd0891-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/3116041_zapatillas-futbol-sala-color-blanco-munich-prisma_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/3116041_zapatillas-de-futbol-sala-blancas-munich-prisma_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/3116041_botas-futbol-sala-munich-prisma-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/3116041_bambas-futbol-sala-munich-prisma-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/3116041_tenis-futbol-sala-color-blanco-munich-prisma_5_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c12e3a8291f279c5f3fe0c10e860a1816fd0af8d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/23cef3154b314eac93f51eb5d203384817a13128-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db8d6df3a01f51cc83f08976329561a550cd1992-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9fbe818c11a7655261f25703fb08c39fe56e27e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2cfb70a858bac243c873976d9e95007b6dbd0891-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

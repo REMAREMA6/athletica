@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3003002_zapatillas-futbol-sala-color-blanco-munich-gresca-2-0_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3003002_zapatillas-futbol-sala-color-blanco-munich-gresca-2-0_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6dcfb961abbc6d29523c03b9ca575ec11095e469-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6dcfb961abbc6d29523c03b9ca575ec11095e469-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3003002_zapatillas-de-futbol-sala-blancas-munich-gresca-2-0_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3003002_botas-futbol-sala-munich-gresca-2-0-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3003002_bambas-futbol-sala-munich-gresca-2-0-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3003002_tenis-futbol-sala-color-blanco-munich-gresca-2-0_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/50f153b76c626926e67fbe60e805a99682030159-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e439b1ef6d711429d8bf072b3df2f27775d89a10-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/77fca79ee48ebaa8a77280680fe6c1c3ffba0897-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3decd97ca1dd3d0c302fd60964b229afce7c9061-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3003002_zapatillas-futbol-sala-color-blanco-munich-gresca-2-0_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3003002_zapatillas-de-futbol-sala-blancas-munich-gresca-2-0_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3003002_botas-futbol-sala-munich-gresca-2-0-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3003002_bambas-futbol-sala-munich-gresca-2-0-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3003002_tenis-futbol-sala-color-blanco-munich-gresca-2-0_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6dcfb961abbc6d29523c03b9ca575ec11095e469-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/50f153b76c626926e67fbe60e805a99682030159-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e439b1ef6d711429d8bf072b3df2f27775d89a10-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/77fca79ee48ebaa8a77280680fe6c1c3ffba0897-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3decd97ca1dd3d0c302fd60964b229afce7c9061-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

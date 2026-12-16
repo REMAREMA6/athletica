@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400125570001_camiseta-color-rojo-y-blanco-macron-stoke-city-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400125570001_camiseta-color-rojo-y-blanco-macron-stoke-city-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f0d74411afced603de8acbc4bb1ba8aaf1b237c2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f0d74411afced603de8acbc4bb1ba8aaf1b237c2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400125570001_camiseta-macron-stoke-city-26-27-color-rojo-y-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400125570001_camiseta-macron-stoke-city-26-27-roja--blanca_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400125570001_camiseta-roja--blanca-macron-stoke-city-26-27_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35c90d452e9994488278bb8bcfc85960c9841abc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/37f9d67b102f3700a2c17a4bce8b7f2d3c79bc54-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1f50301a30d17789c8ef199e572bd055cb35d9e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400125570001_camiseta-color-rojo-y-blanco-macron-stoke-city-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400125570001_camiseta-macron-stoke-city-26-27-color-rojo-y-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400125570001_camiseta-macron-stoke-city-26-27-roja--blanca_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400125570001_camiseta-roja--blanca-macron-stoke-city-26-27_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0d74411afced603de8acbc4bb1ba8aaf1b237c2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35c90d452e9994488278bb8bcfc85960c9841abc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/37f9d67b102f3700a2c17a4bce8b7f2d3c79bc54-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1f50301a30d17789c8ef199e572bd055cb35d9e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

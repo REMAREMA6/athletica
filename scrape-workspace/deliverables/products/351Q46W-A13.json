@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351Q46W-A13_camiseta-color-blanco-y-rojo-kappa-5a-as-monaco-2024-2025_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351Q46W-A13_camiseta-color-blanco-y-rojo-kappa-5a-as-monaco-2024-2025_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1c5e6ca17477d1769cd89b2f49a83bf48fb074a0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1c5e6ca17477d1769cd89b2f49a83bf48fb074a0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351Q46W-A13_camiseta-blanca--roja-kappa-5a-as-monaco-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351Q46W-A13_camiseta-kappa-5a-as-monaco-2024-2025-blanca--roja_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351Q46W-A13_camiseta-color-blanco-y-rojo-kappa-5a-as-monaco-2024-2025_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351Q46W-A13_camiseta-kappa-5a-as-monaco-2024-2025-color-blanco-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/28da1dcad3523b9eca6bee869d055a47c0016990-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bb8bb9d45674112d96262a9e8fa700174556ec85-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a13db4db6906acc3a281cb5910b06a2b4549a559-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e61f041fce879230cd0d33265d3a7b990bea5fad-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351Q46W-A13_camiseta-color-blanco-y-rojo-kappa-5a-as-monaco-2024-2025_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351Q46W-A13_camiseta-blanca--roja-kappa-5a-as-monaco-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351Q46W-A13_camiseta-kappa-5a-as-monaco-2024-2025-blanca--roja_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351Q46W-A13_camiseta-color-blanco-y-rojo-kappa-5a-as-monaco-2024-2025_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/5/351Q46W-A13_camiseta-kappa-5a-as-monaco-2024-2025-color-blanco-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1c5e6ca17477d1769cd89b2f49a83bf48fb074a0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/28da1dcad3523b9eca6bee869d055a47c0016990-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bb8bb9d45674112d96262a9e8fa700174556ec85-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a13db4db6906acc3a281cb5910b06a2b4549a559-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e61f041fce879230cd0d33265d3a7b990bea5fad-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

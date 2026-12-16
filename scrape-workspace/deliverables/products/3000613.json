@@ -34,22 +34,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000613_zapatilla-de-futbol-sala-munich-gresca-marino_5_trasera.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000613_zapatilla-de-futbol-sala-munich-gresca-marino_5_trasera.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/35352555ee3e414ccd4867125addfa8effcc2b4c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/35352555ee3e414ccd4867125addfa8effcc2b4c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000613_zapatilla-de-futbol-sala-munich-gresca-marino_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000613_zapatilla-de-futbol-sala-munich-gresca-marino_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000613_zapatilla-de-futbol-sala-munich-gresca-marino_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000613_zapatilla-futbol-sala-munich-gresca-marino_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000613_zapatillas-de-futbol-sala-munich-gresca-07-color-azul_7_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2324fae39b8d2af6ba21412e25edb0cc64eb433-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5928e16c3fdb41f0e0ce9fb22c6ae7f44f495457-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35352555ee3e414ccd4867125addfa8effcc2b4c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/266db1c675bc7d0d5470df2671720d6ecf120113-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff0684561f240215035428e0eb69b599d1fcd9de-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000613_zapatilla-de-futbol-sala-munich-gresca-marino_5_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000613_zapatilla-de-futbol-sala-munich-gresca-marino_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000613_zapatilla-de-futbol-sala-munich-gresca-marino_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000613_zapatilla-de-futbol-sala-munich-gresca-marino_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000613_zapatilla-futbol-sala-munich-gresca-marino_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000613_zapatillas-de-futbol-sala-munich-gresca-07-color-azul_7_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35352555ee3e414ccd4867125addfa8effcc2b4c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2324fae39b8d2af6ba21412e25edb0cc64eb433-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5928e16c3fdb41f0e0ce9fb22c6ae7f44f495457-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35352555ee3e414ccd4867125addfa8effcc2b4c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/266db1c675bc7d0d5470df2671720d6ecf120113-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff0684561f240215035428e0eb69b599d1fcd9de-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

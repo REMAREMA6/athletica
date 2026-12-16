@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/384139-02_chanclas-color-blanco-puma-leadcat-2-0_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/384139-02_chanclas-color-blanco-puma-leadcat-2-0_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8aac9b53e5e90899add30f34eaa4a51c1bbbf664-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8aac9b53e5e90899add30f34eaa4a51c1bbbf664-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/384139-02_sandalias-ducha-blancas-puma-leadcat-2-0_2_suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/384139-02_chancletas-puma-leadcat-2-0-color-blanco_3_superior.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1f564da4e16628c4a0de3249a90a9b88b5a992aa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a3f96551c502ca6b6777dcf4af922b4ddac9ce9-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/384139-02_chanclas-color-blanco-puma-leadcat-2-0_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/384139-02_sandalias-ducha-blancas-puma-leadcat-2-0_2_suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/8/384139-02_chancletas-puma-leadcat-2-0-color-blanco_3_superior.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8aac9b53e5e90899add30f34eaa4a51c1bbbf664-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1f564da4e16628c4a0de3249a90a9b88b5a992aa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a3f96551c502ca6b6777dcf4af922b4ddac9ce9-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

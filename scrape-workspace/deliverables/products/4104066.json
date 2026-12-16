@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104066_zapatillas-futbol-sala-color-negro-y-azul-munich-continental-v2_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104066_zapatillas-futbol-sala-color-negro-y-azul-munich-continental-v2_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/61c13ebf252283ef91f0bd43fb08023c1c816d17-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/61c13ebf252283ef91f0bd43fb08023c1c816d17-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104066_zapatillas-de-futbol-sala-negras--purpura-munich-continental-v2_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104066_botas-futbol-sala-munich-continental-v2-color-negro-y-azul_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104066_bambas-futbol-sala-munich-continental-v2-negras--purpura_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104066_tenis-futbol-sala-color-negro-y-azul-munich-continental-v2_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104066_zapatillas-futbol-sala-negras--purpura-munich-continental-v2_6_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab043df5daad21dcb0f819d0bf4ea8bc7c4c81c6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dedd22fb6e5088c8305c42d937ac8f76d2623e5f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48d9eda446e9821e316e67c3c12378faacacd0b4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86ede17ecb8f8450a3f854e3c379b5149fde8caf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f3a2a22d36939c6c1f40226aa1d9e2469d0c71be-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104066_zapatillas-futbol-sala-color-negro-y-azul-munich-continental-v2_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104066_zapatillas-de-futbol-sala-negras--purpura-munich-continental-v2_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104066_botas-futbol-sala-munich-continental-v2-color-negro-y-azul_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104066_bambas-futbol-sala-munich-continental-v2-negras--purpura_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104066_tenis-futbol-sala-color-negro-y-azul-munich-continental-v2_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/1/4104066_zapatillas-futbol-sala-negras--purpura-munich-continental-v2_6_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61c13ebf252283ef91f0bd43fb08023c1c816d17-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab043df5daad21dcb0f819d0bf4ea8bc7c4c81c6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dedd22fb6e5088c8305c42d937ac8f76d2623e5f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48d9eda446e9821e316e67c3c12378faacacd0b4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86ede17ecb8f8450a3f854e3c379b5149fde8caf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f3a2a22d36939c6c1f40226aa1d9e2469d0c71be-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

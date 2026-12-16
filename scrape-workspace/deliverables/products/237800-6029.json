@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/237800-6029_camiseta-color-verde-hummel-betis-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/237800-6029_camiseta-color-verde-hummel-betis-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b1026ca5b4ab3493eceeb3ce6daceee76e6dba89-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b1026ca5b4ab3493eceeb3ce6daceee76e6dba89-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/237800-6029_camiseta-verde-hummel-betis-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/237800-6029_camiseta-hummel-betis-pre-match-color-verde_3_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/237800-6029_camiseta-hummel-betis-pre-match-verde_4_dorsal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a16ee3be60f72de1081e1d45e0e358b04990f292-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/990993a726dab32fbd9c10a0b67e8476e4e7c50c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d39fb0d194561b159b883a9a9d7155b64c8c5fe-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/237800-6029_camiseta-color-verde-hummel-betis-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/237800-6029_camiseta-verde-hummel-betis-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/237800-6029_camiseta-hummel-betis-pre-match-color-verde_3_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/237800-6029_camiseta-hummel-betis-pre-match-verde_4_dorsal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b1026ca5b4ab3493eceeb3ce6daceee76e6dba89-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a16ee3be60f72de1081e1d45e0e358b04990f292-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/990993a726dab32fbd9c10a0b67e8476e4e7c50c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d39fb0d194561b159b883a9a9d7155b64c8c5fe-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400103120001_camiseta-color-blanco-y-azul-macron-heerenveen-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400103120001_camiseta-color-blanco-y-azul-macron-heerenveen-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/af12afca0f239cf440b89ef9b39c0a8fa43f7537-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/af12afca0f239cf440b89ef9b39c0a8fa43f7537-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400103120001_camiseta-blanca--azul-macron-heerenveen-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400103120001_camiseta-macron-heerenveen-25-26-blanca--azul_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400103120001_camiseta-color-blanco-y-azul-macron-heerenveen-25-26_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400103120001_camiseta-blanca--azul-macron-heerenveen-25-26_6_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400103120001_camiseta-macron-heerenveen-25-26-color-blanco-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8edaf522f0356b24d3d5c06a131f544110baff21-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f14ab7a48935c91e463ede7e1055cf56dfb40c38-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db136992f100ea2a195dee76a6974bdbd8513174-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3dd977bff5c1d591b1656682b9a472b87997b892-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c1e9406420da8ad7494816ebac8567a83124a71a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400103120001_camiseta-color-blanco-y-azul-macron-heerenveen-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400103120001_camiseta-blanca--azul-macron-heerenveen-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400103120001_camiseta-macron-heerenveen-25-26-blanca--azul_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400103120001_camiseta-color-blanco-y-azul-macron-heerenveen-25-26_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400103120001_camiseta-blanca--azul-macron-heerenveen-25-26_6_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400103120001_camiseta-macron-heerenveen-25-26-color-blanco-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af12afca0f239cf440b89ef9b39c0a8fa43f7537-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8edaf522f0356b24d3d5c06a131f544110baff21-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f14ab7a48935c91e463ede7e1055cf56dfb40c38-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db136992f100ea2a195dee76a6974bdbd8513174-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3dd977bff5c1d591b1656682b9a472b87997b892-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c1e9406420da8ad7494816ebac8567a83124a71a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

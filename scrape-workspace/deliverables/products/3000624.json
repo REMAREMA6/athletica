@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000624_zapatilla-de-futbol-sala-munich-gresca-rojo_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000624_zapatilla-de-futbol-sala-munich-gresca-rojo_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1fa84d5c2b79a016728340ec8513b10d3da413cc-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1fa84d5c2b79a016728340ec8513b10d3da413cc-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000624_zapatilla-de-futbol-sala-munich-gresca-rojo_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000624_zapatilla-de-futbol-sala-munich-gresca-rojo_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000624_zapatilla-de-futbol-sala-munich-gresca-rojo_4_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000624_zapatilla-de-futbol-sala-munich-gresca-rojo_5_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/816b471249ddccfbd0cc4be213455baa97ab19d3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3b120484942ee65b4f5fbab056a711205cfad83f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3e5992665f106cfdb3634e19375113cf78ebc535-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af36324ab9532d006f52d955295d84658a47bbba-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000624_zapatilla-de-futbol-sala-munich-gresca-rojo_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000624_zapatilla-de-futbol-sala-munich-gresca-rojo_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000624_zapatilla-de-futbol-sala-munich-gresca-rojo_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000624_zapatilla-de-futbol-sala-munich-gresca-rojo_4_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3000624_zapatilla-de-futbol-sala-munich-gresca-rojo_5_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1fa84d5c2b79a016728340ec8513b10d3da413cc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/816b471249ddccfbd0cc4be213455baa97ab19d3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3b120484942ee65b4f5fbab056a711205cfad83f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3e5992665f106cfdb3634e19375113cf78ebc535-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af36324ab9532d006f52d955295d84658a47bbba-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

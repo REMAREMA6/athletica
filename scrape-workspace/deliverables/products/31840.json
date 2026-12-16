@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31840_brazalete-delegado-color-azul-arquer_1_detalle-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31840_brazalete-delegado-color-azul-arquer_1_detalle-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f3ed79be4eaa85dcdee50c2df32197c5e1624df5-800x800.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f3ed79be4eaa85dcdee50c2df32197c5e1624df5-800x800.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31840_cinta-delegado-campo-azul-arquer_2_detalle-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31840_banda-delegado-arquer-color-azul_3_detalle-modelo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31840_brazalete-de-delegado-arquer-azul_4_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7accfe2e0f04572700580076c6d70a05a6097fde-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf01c9b537ef5e701409873ec54632776f3b63f4-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a6cfe483c763ac360d30d8e855b9b5730c4617da-800x800.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31840_brazalete-delegado-color-azul-arquer_1_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31840_cinta-delegado-campo-azul-arquer_2_detalle-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31840_banda-delegado-arquer-color-azul_3_detalle-modelo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/31840_brazalete-de-delegado-arquer-azul_4_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f3ed79be4eaa85dcdee50c2df32197c5e1624df5-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7accfe2e0f04572700580076c6d70a05a6097fde-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf01c9b537ef5e701409873ec54632776f3b63f4-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a6cfe483c763ac360d30d8e855b9b5730c4617da-800x800.jpg"
   ],
   "sanity_assets": [],
   "source": {

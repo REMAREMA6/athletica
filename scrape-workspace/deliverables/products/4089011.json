@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4089011_zapatillas-futbol-sala-color-blanco-munich-rondito_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4089011_zapatillas-futbol-sala-color-blanco-munich-rondito_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e15a922eebfa932d39a5972ba8692d38055658b1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e15a922eebfa932d39a5972ba8692d38055658b1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4089011_zapatillas-de-futbol-sala-blancas-munich-rondito_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4089011_botas-futbol-sala-munich-rondito-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4089011_bambas-futbol-sala-munich-rondito-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4089011_tenis-futbol-sala-color-blanco-munich-rondito_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4089011_zapatillas-futbol-sala-blancas-munich-rondito_6_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81f706009ccc09a6428349b64f2c5cae5610f219-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e35654a35c36f23ab40a3df4074eb8b23ae82315-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/42161908086bc3b79a400767f3d4ed42190aecde-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/efb354d80903029e1f3c894fb8c0e94b91d40cd8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e32122e9ee133cf4318425c12c31778612f35e24-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4089011_zapatillas-futbol-sala-color-blanco-munich-rondito_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4089011_zapatillas-de-futbol-sala-blancas-munich-rondito_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4089011_botas-futbol-sala-munich-rondito-color-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4089011_bambas-futbol-sala-munich-rondito-blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4089011_tenis-futbol-sala-color-blanco-munich-rondito_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4089011_zapatillas-futbol-sala-blancas-munich-rondito_6_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e15a922eebfa932d39a5972ba8692d38055658b1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81f706009ccc09a6428349b64f2c5cae5610f219-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e35654a35c36f23ab40a3df4074eb8b23ae82315-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/42161908086bc3b79a400767f3d4ed42190aecde-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/efb354d80903029e1f3c894fb8c0e94b91d40cd8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e32122e9ee133cf4318425c12c31778612f35e24-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

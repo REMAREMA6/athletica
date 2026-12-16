@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4025_pizarra-tactica-color-blanco-zastor-team-45-x-60-cm_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4025_pizarra-tactica-color-blanco-zastor-team-45-x-60-cm_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/93b08f80a331c7ef6f37898eb798e3957ff355fb-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/93b08f80a331c7ef6f37898eb798e3957ff355fb-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4025_pizarra-campo-blanca-zastor-team-45-x-60-cm_2_detalle-ficha-iman.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4025_pizarra-entrenador-zastor-team-45-x-60-cm-color-blanco_3_detalle-gancho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4025_pizarra-tactica-futbol-zastor-team-45-x-60-cm-blanca_4_detalle-herramientas.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4025_pizarra-estrategia-color-blanco-zastor-team-45-x-60-cm_5_escala.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b7e91c5b52fe76feadb49e6893028a5c30158af0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a8cdc4543f63b597e04398d8f684d504c5174684-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/055c71cc22969d01d444875459e7e558e34160c7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/33e15dfe9432ef4901b3d61499ab2b843be2497f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4025_pizarra-tactica-color-blanco-zastor-team-45-x-60-cm_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4025_pizarra-campo-blanca-zastor-team-45-x-60-cm_2_detalle-ficha-iman.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4025_pizarra-entrenador-zastor-team-45-x-60-cm-color-blanco_3_detalle-gancho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4025_pizarra-tactica-futbol-zastor-team-45-x-60-cm-blanca_4_detalle-herramientas.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4025_pizarra-estrategia-color-blanco-zastor-team-45-x-60-cm_5_escala.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/93b08f80a331c7ef6f37898eb798e3957ff355fb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b7e91c5b52fe76feadb49e6893028a5c30158af0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a8cdc4543f63b597e04398d8f684d504c5174684-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/055c71cc22969d01d444875459e7e558e34160c7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/33e15dfe9432ef4901b3d61499ab2b843be2497f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

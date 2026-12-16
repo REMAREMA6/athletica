@@ -38,16 +38,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4074_pizarra-tactica-color-blanco-zastor-a5-memo_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4074_pizarra-tactica-color-blanco-zastor-a5-memo_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8e520302790854cf5afcd40ad136599860b81d04-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8e520302790854cf5afcd40ad136599860b81d04-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4074_pizarra-campo-blanca-zastor-a5-memo_2_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4074_pizarra-entrenador-zastor-a5-memo-color-blanco_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2858ed308a09287f9377943afe8979e35241d9e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1ae83764b71c14ba7612edee78733a6f3d73b693-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4074_pizarra-tactica-color-blanco-zastor-a5-memo_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4074_pizarra-campo-blanca-zastor-a5-memo_2_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4074_pizarra-entrenador-zastor-a5-memo-color-blanco_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8e520302790854cf5afcd40ad136599860b81d04-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2858ed308a09287f9377943afe8979e35241d9e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1ae83764b71c14ba7612edee78733a6f3d73b693-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

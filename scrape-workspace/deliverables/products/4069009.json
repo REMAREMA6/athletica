@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4069009_zapatillas-futbol-sala-color-naranja-munich-rondito-kid-cordones-elasticos_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4069009_zapatillas-futbol-sala-color-naranja-munich-rondito-kid-cordones-elasticos_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/53584cdf05a360dc4165506b5bc5fe3991cdc578-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/53584cdf05a360dc4165506b5bc5fe3991cdc578-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4069009_zapatillas-de-futbol-sala-naranjas-munich-rondito-kid-cordones-elasticos_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4069009_botas-futbol-sala-munich-rondito-kid-cordones-elasticos-color-naranja_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4069009_bambas-futbol-sala-munich-rondito-kid-cordones-elasticos-naranjas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4069009_tenis-futbol-sala-color-naranja-munich-rondito-kid-cordones-elasticos_5_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bc55312d1b2941341676c7992603b659b692c402-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72d85294aa6b1fe18ab3d38984381521d87654c0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/62ac933991da777de5be15c208d1d740291c694a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0bb67d9c0aa653b1fe13d2ad9d0dc856185c7a6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4069009_zapatillas-futbol-sala-color-naranja-munich-rondito-kid-cordones-elasticos_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4069009_zapatillas-de-futbol-sala-naranjas-munich-rondito-kid-cordones-elasticos_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4069009_botas-futbol-sala-munich-rondito-kid-cordones-elasticos-color-naranja_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4069009_bambas-futbol-sala-munich-rondito-kid-cordones-elasticos-naranjas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/4069009_tenis-futbol-sala-color-naranja-munich-rondito-kid-cordones-elasticos_5_conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/53584cdf05a360dc4165506b5bc5fe3991cdc578-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bc55312d1b2941341676c7992603b659b692c402-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72d85294aa6b1fe18ab3d38984381521d87654c0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/62ac933991da777de5be15c208d1d740291c694a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0bb67d9c0aa653b1fe13d2ad9d0dc856185c7a6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

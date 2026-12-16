@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/7/374823-02_chanclas-color-z-purpura-oscuro-puma-divecat-v2-lite_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/7/374823-02_chanclas-color-z-purpura-oscuro-puma-divecat-v2-lite_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/69abbd2ef635106e2bffd9bc38b3f9806dbcf3e8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/69abbd2ef635106e2bffd9bc38b3f9806dbcf3e8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/7/374823-02_sandalias-ducha-azul-marino-puma-divecat-v2-lite_2_superior-ambos-pies.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/7/374823-02_chancletas-puma-divecat-v2-lite-color-z-purpura-oscuro_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/7/374823-02_chanclas-puma-divecat-v2-lite-azul-marino_4_suela.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b3d3b4404180e979c4bafed79f4b64266f0dfbe-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5391cb27bd5a8604a8b0be3d29523c722f1456b2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc17200dcc83a3c79aafcaeb5f3f953391a7608b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/7/374823-02_chanclas-color-z-purpura-oscuro-puma-divecat-v2-lite_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/7/374823-02_sandalias-ducha-azul-marino-puma-divecat-v2-lite_2_superior-ambos-pies.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/7/374823-02_chancletas-puma-divecat-v2-lite-color-z-purpura-oscuro_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/7/374823-02_chanclas-puma-divecat-v2-lite-azul-marino_4_suela.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/69abbd2ef635106e2bffd9bc38b3f9806dbcf3e8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b3d3b4404180e979c4bafed79f4b64266f0dfbe-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5391cb27bd5a8604a8b0be3d29523c722f1456b2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc17200dcc83a3c79aafcaeb5f3f953391a7608b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

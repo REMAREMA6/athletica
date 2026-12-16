@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/7/371U4UW-001_camiseta-color-blanco-kappa-2a-fiorentina-2024-2025_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/7/371U4UW-001_camiseta-color-blanco-kappa-2a-fiorentina-2024-2025_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/88b02737fe4d0fa7e2667c485e47cd3b20e162c4-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/88b02737fe4d0fa7e2667c485e47cd3b20e162c4-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/7/371U4UW-001_camiseta-blanca-kappa-2a-fiorentina-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/7/371U4UW-001_camiseta-kappa-2a-fiorentina-2024-2025-blanca_4_dorsal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/7/371U4UW-001_camiseta-kappa-2a-fiorentina-2024-2025-color-blanco_3_frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e2d90fa56715690cd30c58809eae636966cbaf73-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f81dc6537033fccc06e33de71752ee2a713fb183-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2b4700b84c90979614cfc561332a21a48763520b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/7/371U4UW-001_camiseta-color-blanco-kappa-2a-fiorentina-2024-2025_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/7/371U4UW-001_camiseta-blanca-kappa-2a-fiorentina-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/7/371U4UW-001_camiseta-kappa-2a-fiorentina-2024-2025-blanca_4_dorsal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/7/371U4UW-001_camiseta-kappa-2a-fiorentina-2024-2025-color-blanco_3_frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/88b02737fe4d0fa7e2667c485e47cd3b20e162c4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e2d90fa56715690cd30c58809eae636966cbaf73-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f81dc6537033fccc06e33de71752ee2a713fb183-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2b4700b84c90979614cfc561332a21a48763520b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

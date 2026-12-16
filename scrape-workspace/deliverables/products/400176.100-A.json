@@ -38,16 +38,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400176.100-A_coderas-acolchadas-block-negras-joma_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400176.100-A_coderas-acolchadas-block-negras-joma_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d8bd46a7990e1520ac8730039d07ddeb948e5de0-800x800.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d8bd46a7990e1520ac8730039d07ddeb948e5de0-800x800.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400176.100-A_coderas-acolchadas-block-negras-joma_2_interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400176.100-A_coderas-acolchadas-block-negras-joma_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8da3e9bc1447e8d1bf40a0fb26b3ccf70cf56108-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3fded35390f367e6802fbff9256811375a9870ad-800x800.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400176.100-A_coderas-acolchadas-block-negras-joma_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400176.100-A_coderas-acolchadas-block-negras-joma_2_interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/4/0/400176.100-A_coderas-acolchadas-block-negras-joma_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8bd46a7990e1520ac8730039d07ddeb948e5de0-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8da3e9bc1447e8d1bf40a0fb26b3ccf70cf56108-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3fded35390f367e6802fbff9256811375a9870ad-800x800.jpg"
   ],
   "sanity_assets": [],
   "source": {

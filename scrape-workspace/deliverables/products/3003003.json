@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3003003_zapatillas-futbol-sala-color-amarillo-munich-gresca-2-0_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3003003_zapatillas-futbol-sala-color-amarillo-munich-gresca-2-0_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/41063b14312d66786bb941663d31ad3f2ed4000b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/41063b14312d66786bb941663d31ad3f2ed4000b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3003003_zapatillas-de-futbol-sala-amarillas-munich-gresca-2-0_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3003003_botas-futbol-sala-munich-gresca-2-0-color-amarillo_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3003003_bambas-futbol-sala-munich-gresca-2-0-amarillas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3003003_tenis-futbol-sala-color-amarillo-munich-gresca-2-0_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/39b97ea89e326594f377e9f146a32f56ad5fee93-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1be64429843cdc8b2be06a11f38c7a2a689fdab3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/855e6c291360f4b502aaffba2ebc6e3540f7d953-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bdf31eed678dc23393f97a222e50264c184b1378-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3003003_zapatillas-futbol-sala-color-amarillo-munich-gresca-2-0_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3003003_zapatillas-de-futbol-sala-amarillas-munich-gresca-2-0_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3003003_botas-futbol-sala-munich-gresca-2-0-color-amarillo_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3003003_bambas-futbol-sala-munich-gresca-2-0-amarillas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/0/3003003_tenis-futbol-sala-color-amarillo-munich-gresca-2-0_5_perspectiva.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/41063b14312d66786bb941663d31ad3f2ed4000b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/39b97ea89e326594f377e9f146a32f56ad5fee93-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1be64429843cdc8b2be06a11f38c7a2a689fdab3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/855e6c291360f4b502aaffba2ebc6e3540f7d953-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bdf31eed678dc23393f97a222e50264c184b1378-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

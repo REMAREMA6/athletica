@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/311L5UW-A0K_camiseta-color-rojo-y-azul-kappa-genoa-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/311L5UW-A0K_camiseta-color-rojo-y-azul-kappa-genoa-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d1e577d37c8833d996b2ea173c2fc37b11cc47e7-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d1e577d37c8833d996b2ea173c2fc37b11cc47e7-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/311L5UW-A0K_camiseta-kappa-genoa-25-26-color-rojo-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/311L5UW-A0K_camiseta-kappa-genoa-25-26-roja--azul-marino_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/311L5UW-A0K_camiseta-color-rojo-y-azul-kappa-genoa-25-26_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/311L5UW-A0K_camiseta-roja--azul-marino-kappa-genoa-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/80685155d8bb4ead993fdf919c9f42325ce31574-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0ae7bed2601fb46bedc5b523ea8580d71ae9dd0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c0254c17bbaaca66be99b3d1ef989e8ea30b2e3d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e73ddcfe4b9580ccb431499c9b3512dc8323ca7e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/311L5UW-A0K_camiseta-color-rojo-y-azul-kappa-genoa-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/311L5UW-A0K_camiseta-kappa-genoa-25-26-color-rojo-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/311L5UW-A0K_camiseta-kappa-genoa-25-26-roja--azul-marino_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/311L5UW-A0K_camiseta-color-rojo-y-azul-kappa-genoa-25-26_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/3/1/311L5UW-A0K_camiseta-roja--azul-marino-kappa-genoa-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1e577d37c8833d996b2ea173c2fc37b11cc47e7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/80685155d8bb4ead993fdf919c9f42325ce31574-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0ae7bed2601fb46bedc5b523ea8580d71ae9dd0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c0254c17bbaaca66be99b3d1ef989e8ea30b2e3d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e73ddcfe4b9580ccb431499c9b3512dc8323ca7e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

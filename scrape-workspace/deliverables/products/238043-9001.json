@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/238043-9001_camiseta-color-blanco-hummel-betis-entrenamiento-core-2-0_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/238043-9001_camiseta-color-blanco-hummel-betis-entrenamiento-core-2-0_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/02080366e5f977bf4229f30b01f39aba6384ab6b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/02080366e5f977bf4229f30b01f39aba6384ab6b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/238043-9001_camiseta-blanca-hummel-betis-entrenamiento-core-2-0_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/238043-9001_camiseta-hummel-betis-entrenamiento-core-2-0-color-blanco_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/238043-9001_camiseta-hummel-betis-entrenamiento-core-2-0-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f609ca6f3440cf003829d1dc891e12e20652de3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f35c23714607296e8aac61f71954ef600438dd5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/29dfc70b828ee059d0f1c658f7a642b196565bd4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/238043-9001_camiseta-color-blanco-hummel-betis-entrenamiento-core-2-0_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/238043-9001_camiseta-blanca-hummel-betis-entrenamiento-core-2-0_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/238043-9001_camiseta-hummel-betis-entrenamiento-core-2-0-color-blanco_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/2/3/238043-9001_camiseta-hummel-betis-entrenamiento-core-2-0-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/02080366e5f977bf4229f30b01f39aba6384ab6b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f609ca6f3440cf003829d1dc891e12e20652de3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f35c23714607296e8aac61f71954ef600438dd5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/29dfc70b828ee059d0f1c658f7a642b196565bd4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

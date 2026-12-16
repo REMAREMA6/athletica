@@ -4,8 +4,8 @@
   "name": "Puma teamLIGA Training Mid-Calf Football Socks",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Socks",
+  "category_slug": "socks",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/657270-03"
   },
   "classification": {
-    "category": "apparel",
+    "category": "socks",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "average",

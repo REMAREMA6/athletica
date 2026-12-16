@@ -4,8 +4,8 @@
   "name": "McDavid HEX TUF Leg Protection Sleeves (Pair)",
   "model": "",
   "brand": "Mc David",
-  "category": "",
-  "category_slug": "",
+  "category": "Shin Guards",
+  "category_slug": "shin-guards",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -72,7 +72,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/6446x-bk"
   },
   "classification": {
-    "category": "accessories",
+    "category": "shin-guards",
     "confidence": "medium",
     "rule": "source fallback 'accesorios'",
     "root_model": "Mangas",

@@ -4,8 +4,8 @@
   "name": "McDavid Elite Compression Goalkeeper Arm Sleeve",
   "model": "",
   "brand": "Mc David",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/6500-ry"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "Manguito",

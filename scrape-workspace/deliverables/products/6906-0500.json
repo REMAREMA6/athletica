@@ -4,8 +4,8 @@
   "name": "Fox 40 Referee Whistle Kit - 3 Whistles, Case and Coin",
   "model": "",
   "brand": "Fox 40",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -67,7 +67,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/6906-0500"
   },
   "classification": {
-    "category": "kits",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'kit'",
     "root_model": "Kit",

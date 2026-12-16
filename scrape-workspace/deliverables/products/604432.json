@@ -4,8 +4,8 @@
   "name": "adidas Sock Holders",
   "model": "",
   "brand": "adidas",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "White",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/604432"
   },
   "classification": {
-    "category": "socks",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'media'",
     "root_model": "Sujeta",

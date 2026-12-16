@@ -4,8 +4,8 @@
   "name": "Reusch Legacy '86 Gold X Goalkeeper Gloves",
   "model": "",
   "brand": "Reusch",
-  "category": "",
-  "category_slug": "",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/5670906-1089"
   },
   "classification": {
-    "category": "accessories",
+    "category": "goalkeeper-gloves",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Legacy",

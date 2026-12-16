@@ -4,8 +4,8 @@
   "name": "Macron Real Sociedad 2024/25 Training Shirt",
   "model": "",
   "brand": "Macron",
-  "category": "",
-  "category_slug": "",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Green",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/700007050001"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Real Sociedad",

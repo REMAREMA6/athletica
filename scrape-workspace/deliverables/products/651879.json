@@ -4,8 +4,8 @@
   "name": "adidas Padded Ankle Guards",
   "model": "",
   "brand": "adidas",
-  "category": "",
-  "category_slug": "",
+  "category": "Shin Guards",
+  "category_slug": "shin-guards",
   "audience": "kids",
   "gender": "Kids",
   "color": "White",
@@ -71,7 +71,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/651879"
   },
   "classification": {
-    "category": "accessories",
+    "category": "shin-guards",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Tobilleras",

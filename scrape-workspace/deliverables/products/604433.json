@@ -4,8 +4,8 @@
   "name": "adidas Guard Stay Shin Guard Straps",
   "model": "",
   "brand": "adidas",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "White",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/604433"
   },
   "classification": {
-    "category": "shin-guards",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'espinillera'",
     "root_model": "Cinta",

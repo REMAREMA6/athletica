@@ -40,18 +40,18 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4976-406_camiseta-color-azul-nike-atletico-nino-t90-remix_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4976-406_camiseta-color-azul-nike-atletico-nino-t90-remix_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6219e103713c57d7224884322c81ccd4f0db8cd9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6219e103713c57d7224884322c81ccd4f0db8cd9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4976-406_camiseta-azul--nike-atletico-nino-t90-remix_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4976-406_camiseta-nike-atletico-nino-t90-remix-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4976-406_camiseta-nike-atletico-nino-t90-remix-azul-_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/425df659c02f7bdf90b5e1ea82468c325a25e521-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2b99585781b6d9d2affe6480737b4b9cb40176bd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f5fb41c4d9fa69ed9cde5989e2d13f153db29c1c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4976-406_camiseta-color-azul-nike-atletico-nino-t90-remix_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4976-406_camiseta-azul--nike-atletico-nino-t90-remix_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4976-406_camiseta-nike-atletico-nino-t90-remix-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4976-406_camiseta-nike-atletico-nino-t90-remix-azul-_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6219e103713c57d7224884322c81ccd4f0db8cd9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/425df659c02f7bdf90b5e1ea82468c325a25e521-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2b99585781b6d9d2affe6480737b4b9cb40176bd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f5fb41c4d9fa69ed9cde5989e2d13f153db29c1c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

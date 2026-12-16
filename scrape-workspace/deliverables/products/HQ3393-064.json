@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ3393-064_pantalon-largo-color-gris-nike-repel-t90_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ3393-064_pantalon-largo-color-gris-nike-repel-t90_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/70447437be1c52bc752110046039604c6bba186f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/70447437be1c52bc752110046039604c6bba186f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ3393-064_pantalon-chandal-gris-nike-repel-t90_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ3393-064_pantalon-chandal-nike-repel-t90-color-gris_3_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/392d2347981598f268e3300ddda88f835b87d012-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca2c78f45ef1ddbb4b5028dd64db043ccfbc747d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ3393-064_pantalon-largo-color-gris-nike-repel-t90_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ3393-064_pantalon-chandal-gris-nike-repel-t90_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ3393-064_pantalon-chandal-nike-repel-t90-color-gris_3_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/70447437be1c52bc752110046039604c6bba186f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/392d2347981598f268e3300ddda88f835b87d012-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca2c78f45ef1ddbb4b5028dd64db043ccfbc747d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

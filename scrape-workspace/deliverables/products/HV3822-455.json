@@ -40,14 +40,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/h/v/hv3822-455_1.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/h/v/hv3822-455_1.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/df84d86b3c4654fed2a9eb4e6b78228d30609bd7-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/df84d86b3c4654fed2a9eb4e6b78228d30609bd7-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV3822-455_gorra-azul-marino-nike-barcelona_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/269e1b74b3103bfdcedfc50166f4f52775c63c65-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/h/v/hv3822-455_1.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV3822-455_gorra-azul-marino-nike-barcelona_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df84d86b3c4654fed2a9eb4e6b78228d30609bd7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/269e1b74b3103bfdcedfc50166f4f52775c63c65-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

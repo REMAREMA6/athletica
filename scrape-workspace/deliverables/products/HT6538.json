@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/T/HT6538_medias-color-negro-adidas-milano-23_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/T/HT6538_medias-color-negro-adidas-milano-23_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/61d9543c9de9fea5b5139c0f28ae8025a13bab84-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/61d9543c9de9fea5b5139c0f28ae8025a13bab84-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/T/HT6538_medias-negras-adidas-milano-23_2_detalle-talon.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/T/HT6538_medias-adidas-milano-23-color-negro_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/74b8afc2ae6053c5727eb665928b9f6e5e96174b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/75f94c3c108a575a99f8936a04fcb5d5fc435a68-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/T/HT6538_medias-color-negro-adidas-milano-23_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/T/HT6538_medias-negras-adidas-milano-23_2_detalle-talon.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/T/HT6538_medias-adidas-milano-23-color-negro_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61d9543c9de9fea5b5139c0f28ae8025a13bab84-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/74b8afc2ae6053c5727eb665928b9f6e5e96174b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/75f94c3c108a575a99f8936a04fcb5d5fc435a68-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

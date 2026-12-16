@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV1709-133_camiseta-color-marron-nike-t90_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV1709-133_camiseta-color-marron-nike-t90_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/cff6bb4eaaf4f6fabffafd1b3b323d5b746bf2d2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/cff6bb4eaaf4f6fabffafd1b3b323d5b746bf2d2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV1709-133_camiseta-beige-nike-t90_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV1709-133_camiseta-nike-t90-color-marron_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b2f32151dfd60bc699dc44c23ddb75677580fa7a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f9c85f6ff5107030048dafd4d1a39019ef1a248-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV1709-133_camiseta-color-marron-nike-t90_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV1709-133_camiseta-beige-nike-t90_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV1709-133_camiseta-nike-t90-color-marron_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cff6bb4eaaf4f6fabffafd1b3b323d5b746bf2d2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b2f32151dfd60bc699dc44c23ddb75677580fa7a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f9c85f6ff5107030048dafd4d1a39019ef1a248-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -38,26 +38,26 @@
   "traction": "AG",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ2322-446_botas-de-futbol-para-cesped-artificial-color-azul-y-blanco-nike-phantom-6-low-academy-ag_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ2322-446_botas-de-futbol-para-cesped-artificial-color-azul-y-blanco-nike-phantom-6-low-academy-ag_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ddd27e2a88f625999d62121ec06d09c2d8116f06-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ddd27e2a88f625999d62121ec06d09c2d8116f06-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ2322-446_botas-de-futbol-cesped-artificial-azules--blancas-nike-phantom-6-low-academy-ag_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ2322-446_botas-de-futbol-hierba-artificial-nike-phantom-6-low-academy-ag-color-azul-y-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ2322-446_zapatillas-de-futbol-para-hierba-sintetica-nike-phantom-6-low-academy-ag-azules--blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ2322-446_botas-de-futbol-con-tacos-color-azul-y-blanco-nike-phantom-6-low-academy-ag_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ2322-446_botas-de-futbol-para-cesped-artificial-azules--blancas-nike-phantom-6-low-academy-ag_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ2322-446_botas-de-futbol-cesped-artificial-nike-phantom-6-low-academy-ag-color-azul-y-blanco_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ2322-446_botas-de-futbol-hierba-artificial-nike-phantom-6-low-academy-ag-azules--blancas_8_detalle-tacos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd71a9facf771aedfab2c7e5331dc4db95ff2b04-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a395a44621eabb25b005f746be6fd625ab4f4b9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/62e219d611f3bbb05567c5abe46150251056cebf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9417b6046915a4c708082f0d841e877a019e3e7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ccb16e3d9ffa0810afc624b84ecf69222ca5e3f7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2cc7304f355f4c0762214b4d04b341b6496cb12-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/965629f5dd689982909c1b9b815f974c484bd9a8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ2322-446_botas-de-futbol-para-cesped-artificial-color-azul-y-blanco-nike-phantom-6-low-academy-ag_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ2322-446_botas-de-futbol-cesped-artificial-azules--blancas-nike-phantom-6-low-academy-ag_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ2322-446_botas-de-futbol-hierba-artificial-nike-phantom-6-low-academy-ag-color-azul-y-blanco_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ2322-446_zapatillas-de-futbol-para-hierba-sintetica-nike-phantom-6-low-academy-ag-azules--blancas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ2322-446_botas-de-futbol-con-tacos-color-azul-y-blanco-nike-phantom-6-low-academy-ag_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ2322-446_botas-de-futbol-para-cesped-artificial-azules--blancas-nike-phantom-6-low-academy-ag_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ2322-446_botas-de-futbol-cesped-artificial-nike-phantom-6-low-academy-ag-color-azul-y-blanco_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ2322-446_botas-de-futbol-hierba-artificial-nike-phantom-6-low-academy-ag-azules--blancas_8_detalle-tacos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ddd27e2a88f625999d62121ec06d09c2d8116f06-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd71a9facf771aedfab2c7e5331dc4db95ff2b04-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a395a44621eabb25b005f746be6fd625ab4f4b9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/62e219d611f3bbb05567c5abe46150251056cebf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e9417b6046915a4c708082f0d841e877a019e3e7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ccb16e3d9ffa0810afc624b84ecf69222ca5e3f7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2cc7304f355f4c0762214b4d04b341b6496cb12-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/965629f5dd689982909c1b9b815f974c484bd9a8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

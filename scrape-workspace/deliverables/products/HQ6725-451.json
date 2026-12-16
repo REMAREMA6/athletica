@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ6725-451_mochila-color-azul-nike-inter-heritage_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ6725-451_mochila-color-azul-nike-inter-heritage_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c6813674984bfc3459d9100e1a7c1aa9dea3103d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c6813674984bfc3459d9100e1a7c1aa9dea3103d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ6725-451_mochila-azul-marino-nike-inter-heritage_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ6725-451_mochila-nike-inter-heritage-color-azul_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ6725-451_mochila-nike-inter-heritage-azul-marino_4_detalle-compartimento-interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ6725-451_mochila-color-azul-nike-inter-heritage_5_detalle-cierre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ6725-451_mochila-azul-marino-nike-inter-heritage_6_detalle-uso.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f6da4b3e887f3d612de3f082ff757ba6acb4993b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/da33f25e58b4f13d5a55d36fd59853179923640f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4c00ef38e69d5b4ab350fd1d4f31e2191ae1c720-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/24a5e8adb8871dd4c5d3baf7fc6bc82608abd214-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/da0c987ac97e610ad88d9ad1c9310e74caa97b46-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ6725-451_mochila-color-azul-nike-inter-heritage_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ6725-451_mochila-azul-marino-nike-inter-heritage_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ6725-451_mochila-nike-inter-heritage-color-azul_3_detalle-capacidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ6725-451_mochila-nike-inter-heritage-azul-marino_4_detalle-compartimento-interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ6725-451_mochila-color-azul-nike-inter-heritage_5_detalle-cierre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ6725-451_mochila-azul-marino-nike-inter-heritage_6_detalle-uso.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c6813674984bfc3459d9100e1a7c1aa9dea3103d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f6da4b3e887f3d612de3f082ff757ba6acb4993b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/da33f25e58b4f13d5a55d36fd59853179923640f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4c00ef38e69d5b4ab350fd1d4f31e2191ae1c720-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/24a5e8adb8871dd4c5d3baf7fc6bc82608abd214-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/da0c987ac97e610ad88d9ad1c9310e74caa97b46-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

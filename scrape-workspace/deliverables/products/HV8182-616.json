@@ -38,20 +38,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8182-616_camiseta-color-rosa-nike-nino-dri-fit-park-8_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8182-616_camiseta-color-rosa-nike-nino-dri-fit-park-8_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5bb2678aaa34c78b908f9508c875683232cbbf92-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5bb2678aaa34c78b908f9508c875683232cbbf92-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8182-616_camiseta-rosa-nike-nino-dri-fit-park-8_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8182-616_camiseta-nike-nino-dri-fit-park-8-color-rosa_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8182-616_camiseta-nike-nino-dri-fit-park-8-rosa_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8182-616_camiseta-color-rosa-nike-nino-dri-fit-park-8_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/60d24669fbd300e49b50220a021ee96a2fdffcc3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/54cad99dd76c2226c322a17102b12ef511f7ee4d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2b8c1c2c3ef7043c604815696dd076a05db65634-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5341ea61817e466a59ad75b073caebc4d10fd275-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8182-616_camiseta-color-rosa-nike-nino-dri-fit-park-8_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8182-616_camiseta-rosa-nike-nino-dri-fit-park-8_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8182-616_camiseta-nike-nino-dri-fit-park-8-color-rosa_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8182-616_camiseta-nike-nino-dri-fit-park-8-rosa_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8182-616_camiseta-color-rosa-nike-nino-dri-fit-park-8_5_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5bb2678aaa34c78b908f9508c875683232cbbf92-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/60d24669fbd300e49b50220a021ee96a2fdffcc3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/54cad99dd76c2226c322a17102b12ef511f7ee4d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2b8c1c2c3ef7043c604815696dd076a05db65634-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5341ea61817e466a59ad75b073caebc4d10fd275-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

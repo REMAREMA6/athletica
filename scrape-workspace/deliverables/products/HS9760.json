@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/S/HS9760_guantes-termicos-color-negro-adidas-tiro-league_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/S/HS9760_guantes-termicos-color-negro-adidas-tiro-league_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fcfc46916d4f9a88c746555c1bd84fc2dd41cac4-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fcfc46916d4f9a88c746555c1bd84fc2dd41cac4-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/S/HS9760_guantes-frio-negros-adidas-tiro-league_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/S/HS9760_guantes-adidas-tiro-league-color-negro_3_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/S/HS9760_guantes-invierno-adidas-tiro-league-negros_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/S/HS9760_guantes-de-frio-color-negro-adidas-tiro-league_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1c56a6aec9b6e2f3e3857680d7974b4a707af909-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4bbed2d2f6eb3ab4beca61ee2909c703ef7a6811-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4b811036ec5022ffbb2250cbfe1a40c25b2b776d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/682b2d5ca1857e1bf5695bfba666435d4d2a846d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/S/HS9760_guantes-termicos-color-negro-adidas-tiro-league_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/S/HS9760_guantes-frio-negros-adidas-tiro-league_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/S/HS9760_guantes-adidas-tiro-league-color-negro_3_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/S/HS9760_guantes-invierno-adidas-tiro-league-negros_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/S/HS9760_guantes-de-frio-color-negro-adidas-tiro-league_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fcfc46916d4f9a88c746555c1bd84fc2dd41cac4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1c56a6aec9b6e2f3e3857680d7974b4a707af909-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4bbed2d2f6eb3ab4beca61ee2909c703ef7a6811-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4b811036ec5022ffbb2250cbfe1a40c25b2b776d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/682b2d5ca1857e1bf5695bfba666435d4d2a846d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

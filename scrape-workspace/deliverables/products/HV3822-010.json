@@ -40,14 +40,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV3822-010_gorra-color-negro-nike-barcelona_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV3822-010_gorra-color-negro-nike-barcelona_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0357de018517e751ef814ab50670ff9fa4152ef8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0357de018517e751ef814ab50670ff9fa4152ef8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV3822-010_gorra-negra-nike-barcelona_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/41afebe6bc1a7d209351bf0872f541c9b2de4dbc-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV3822-010_gorra-color-negro-nike-barcelona_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV3822-010_gorra-negra-nike-barcelona_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0357de018517e751ef814ab50670ff9fa4152ef8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/41afebe6bc1a7d209351bf0872f541c9b2de4dbc-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

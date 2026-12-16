@@ -38,20 +38,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8173-657_camiseta-color-rojo-nike-dri-fit-park-8_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8173-657_camiseta-color-rojo-nike-dri-fit-park-8_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a8b1170213452d25efb6f654d806b64fd881bd64-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a8b1170213452d25efb6f654d806b64fd881bd64-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8173-657_camiseta-roja-nike-dri-fit-park-8_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8173-657_camiseta-nike-dri-fit-park-8-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8173-657_camiseta-nike-dri-fit-park-8-roja_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8173-657_camiseta-color-rojo-nike-dri-fit-park-8_5_detalle-utilizacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/10d139dd208a68f366dbb4188c891b549ff4802f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/70401f80f17d223168bfea20ea0c4648967176bd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a6affede9336f0f284e40a120c8457001a17471-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9757eab8af64541dba799ccab08227581beafdab-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8173-657_camiseta-color-rojo-nike-dri-fit-park-8_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8173-657_camiseta-roja-nike-dri-fit-park-8_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8173-657_camiseta-nike-dri-fit-park-8-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8173-657_camiseta-nike-dri-fit-park-8-roja_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8173-657_camiseta-color-rojo-nike-dri-fit-park-8_5_detalle-utilizacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a8b1170213452d25efb6f654d806b64fd881bd64-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/10d139dd208a68f366dbb4188c891b549ff4802f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/70401f80f17d223168bfea20ea0c4648967176bd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a6affede9336f0f284e40a120c8457001a17471-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9757eab8af64541dba799ccab08227581beafdab-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8182-657_camiseta-color-rojo-nike-nino-dri-fit-park-8_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8182-657_camiseta-color-rojo-nike-nino-dri-fit-park-8_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c126d423d6b15a3fe318e14d3aaa5badb2cd4e8f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c126d423d6b15a3fe318e14d3aaa5badb2cd4e8f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8182-657_camiseta-roja-nike-nino-dri-fit-park-8_2_detalle-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8182-657_camiseta-nike-nino-dri-fit-park-8-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8182-657_camiseta-nike-nino-dri-fit-park-8-roja_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/134a32cf638cb9e33cfc65e8eb87b79f9875cb8a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce3603e3504abc308423d5a444e524a9345cd5c2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9262adc7c6551712c9bc4dde7ccfb6ef4253098a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8182-657_camiseta-color-rojo-nike-nino-dri-fit-park-8_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8182-657_camiseta-roja-nike-nino-dri-fit-park-8_2_detalle-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8182-657_camiseta-nike-nino-dri-fit-park-8-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8182-657_camiseta-nike-nino-dri-fit-park-8-roja_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c126d423d6b15a3fe318e14d3aaa5badb2cd4e8f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/134a32cf638cb9e33cfc65e8eb87b79f9875cb8a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ce3603e3504abc308423d5a444e524a9345cd5c2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9262adc7c6551712c9bc4dde7ccfb6ef4253098a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

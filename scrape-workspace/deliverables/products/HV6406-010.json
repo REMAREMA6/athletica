@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV6406-010_chaqueta-color-negro-nike-repel-t90_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV6406-010_chaqueta-color-negro-nike-repel-t90_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/77fefb0cb663492ae3e11b6d1f07415d94d7c10e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/77fefb0cb663492ae3e11b6d1f07415d94d7c10e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV6406-010_chaqueta-chandal-negra-nike-repel-t90_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV6406-010_chaqueta-entretiempo-nike-repel-t90-color-negro_3_detalle-manga-y-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV6406-010_chaqueta-nike-repel-t90-negra_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d161243f6c94e55c2fcf42d602e2115e69cacd7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ad2e807c4f795c5a44f0b8b39ae8998fdb2042be-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c8956db141b59a12b6930c266b0ca149a4c1b61f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV6406-010_chaqueta-color-negro-nike-repel-t90_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV6406-010_chaqueta-chandal-negra-nike-repel-t90_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV6406-010_chaqueta-entretiempo-nike-repel-t90-color-negro_3_detalle-manga-y-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV6406-010_chaqueta-nike-repel-t90-negra_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/77fefb0cb663492ae3e11b6d1f07415d94d7c10e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d161243f6c94e55c2fcf42d602e2115e69cacd7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ad2e807c4f795c5a44f0b8b39ae8998fdb2042be-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c8956db141b59a12b6930c266b0ca149a4c1b61f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

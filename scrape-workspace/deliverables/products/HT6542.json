@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/T/HT6542_medias-sin-pie-color-azul-adidas-team-23_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/T/HT6542_medias-sin-pie-color-azul-adidas-team-23_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9e8e74d63fd3311bbcb51b839a82fe829e2ee485-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9e8e74d63fd3311bbcb51b839a82fe829e2ee485-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/T/HT6542_medias-cortadas-azul-marino-adidas-team-23_2_detalle-acabados.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/T/HT6542_medias-sin-pie-adidas-team-23-color-azul_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/42c1f920863161379bd781e302865c1a0197e152-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8f1d8fc7647b18dc7b2ea2d597e148edaab81449-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/T/HT6542_medias-sin-pie-color-azul-adidas-team-23_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/T/HT6542_medias-cortadas-azul-marino-adidas-team-23_2_detalle-acabados.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/T/HT6542_medias-sin-pie-adidas-team-23-color-azul_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e8e74d63fd3311bbcb51b839a82fe829e2ee485-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/42c1f920863161379bd781e302865c1a0197e152-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8f1d8fc7647b18dc7b2ea2d597e148edaab81449-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

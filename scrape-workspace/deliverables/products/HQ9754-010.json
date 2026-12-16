@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9754-010_pantalon-largo-color-negro-nike-atletico-t90_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9754-010_pantalon-largo-color-negro-nike-atletico-t90_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b843d8b8edb316b3dab35f8c2e1c457e6a68c712-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b843d8b8edb316b3dab35f8c2e1c457e6a68c712-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9754-010_pantalon-chandal-negro-nike-atletico-t90_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9754-010_pantalon-chandal-nike-atletico-t90-color-negro_3_detalle-cintura-bolsillo-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/18c0e0648cd52c2e0887898b8aa2397f580a2316-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7ecf54cef5d57fcea2cb99eb113043949e0ed5f5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9754-010_pantalon-largo-color-negro-nike-atletico-t90_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9754-010_pantalon-chandal-negro-nike-atletico-t90_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9754-010_pantalon-chandal-nike-atletico-t90-color-negro_3_detalle-cintura-bolsillo-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b843d8b8edb316b3dab35f8c2e1c457e6a68c712-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/18c0e0648cd52c2e0887898b8aa2397f580a2316-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7ecf54cef5d57fcea2cb99eb113043949e0ed5f5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9735-410_chaqueta-color-azul-nike-barcelona-t90_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9735-410_chaqueta-color-azul-nike-barcelona-t90_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fe5e7d17b6ef8067bf64adb4cffec859d7ef1539-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fe5e7d17b6ef8067bf64adb4cffec859d7ef1539-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9735-410_chaqueta-chandal-azul-marino-nike-barcelona-t90_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9735-410_chaqueta-entretiempo-nike-barcelona-t90-color-azul_3_detalle-cierre-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d003144aead2ac2a7db0730ea2e73235af3bb8fa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aa1db607308c28267ece721ced1529d0b66bf07b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9735-410_chaqueta-color-azul-nike-barcelona-t90_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9735-410_chaqueta-chandal-azul-marino-nike-barcelona-t90_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9735-410_chaqueta-entretiempo-nike-barcelona-t90-color-azul_3_detalle-cierre-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fe5e7d17b6ef8067bf64adb4cffec859d7ef1539-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d003144aead2ac2a7db0730ea2e73235af3bb8fa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aa1db607308c28267ece721ced1529d0b66bf07b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV3507-010_chaqueta-invierno-color-negro-nike-t90-therma-fit-puffer_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV3507-010_chaqueta-invierno-color-negro-nike-t90-therma-fit-puffer_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5ddecc03561c7f7be30a85ab49c13ee647fc83be-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5ddecc03561c7f7be30a85ab49c13ee647fc83be-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV3507-010_chaqueta-invierno-negra-nike-t90-therma-fit-puffer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV3507-010_chaqueta-invierno-nike-t90-therma-fit-puffer-color-negro_3_detalle-cuello-pecho-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV3507-010_chaqueta-invierno-nike-t90-therma-fit-puffer-negra_4_detalle-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV3507-010_chaqueta-invierno-color-negro-nike-t90-therma-fit-puffer_5_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/08efa5b5de1a145f95ff6fbd126aeb4886aad488-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ce68fd4475633260d6e8cfacd55ffd5d15609e7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ca27a1bf988c579d34df5c0b5e36e6214202f85-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/751bb34ea4cd871884b7abceaf3c7fe82fb405b1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV3507-010_chaqueta-invierno-color-negro-nike-t90-therma-fit-puffer_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV3507-010_chaqueta-invierno-negra-nike-t90-therma-fit-puffer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV3507-010_chaqueta-invierno-nike-t90-therma-fit-puffer-color-negro_3_detalle-cuello-pecho-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV3507-010_chaqueta-invierno-nike-t90-therma-fit-puffer-negra_4_detalle-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV3507-010_chaqueta-invierno-color-negro-nike-t90-therma-fit-puffer_5_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ddecc03561c7f7be30a85ab49c13ee647fc83be-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/08efa5b5de1a145f95ff6fbd126aeb4886aad488-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ce68fd4475633260d6e8cfacd55ffd5d15609e7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ca27a1bf988c579d34df5c0b5e36e6214202f85-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/751bb34ea4cd871884b7abceaf3c7fe82fb405b1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

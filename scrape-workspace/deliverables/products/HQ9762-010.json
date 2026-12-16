@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9762-010_pantalon-largo-color-negro-nike-psg-t90_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9762-010_pantalon-largo-color-negro-nike-psg-t90_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5110eb855d985245ddbe44089780692ba6d4d958-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5110eb855d985245ddbe44089780692ba6d4d958-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9762-010_pantalon-chandal-negro-nike-psg-t90_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9762-010_pantalon-chandal-nike-psg-t90-color-negro_3_detalle-cintura-bolsillo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9762-010_pantalon-chandal-color-negro-nike-psg-t90-woven_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9762-010_pantalon-largo-nike-psg-t90-woven-negro_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/804ed81987c62d9e93525fd8484b4f33444ed1bb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/752431beb9e1c1239f000b2eb38b7cfc7c03aa3c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1e3998d3125094343c1dc892495e04461241f8b0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c924108db41e2a2036e0999fcf4dd4e23a9f2d92-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9762-010_pantalon-largo-color-negro-nike-psg-t90_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9762-010_pantalon-chandal-negro-nike-psg-t90_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9762-010_pantalon-chandal-nike-psg-t90-color-negro_3_detalle-cintura-bolsillo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9762-010_pantalon-chandal-color-negro-nike-psg-t90-woven_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ9762-010_pantalon-largo-nike-psg-t90-woven-negro_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5110eb855d985245ddbe44089780692ba6d4d958-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/804ed81987c62d9e93525fd8484b4f33444ed1bb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/752431beb9e1c1239f000b2eb38b7cfc7c03aa3c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1e3998d3125094343c1dc892495e04461241f8b0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c924108db41e2a2036e0999fcf4dd4e23a9f2d92-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

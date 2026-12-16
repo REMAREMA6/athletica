@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8995-491_pantalon-corto-color-gris-y-azul-nike-psg-tech-fleece_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8995-491_pantalon-corto-color-gris-y-azul-nike-psg-tech-fleece_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9742ac6a0c7a9862e9184a6d15a3d41b1781fe86-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9742ac6a0c7a9862e9184a6d15a3d41b1781fe86-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8995-491_short-gris-nike-psg-tech-fleece_2_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8995-491_pantalon-corto-nike-psg-tech-fleece-color-gris-y-azul_3_detalle-lateral-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0e5bb9a4be7091facd1435cd71ba4b96a110eb9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/97a980c4dedcdb1078a7ea80ebc47f849e35a1ef-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8995-491_pantalon-corto-color-gris-y-azul-nike-psg-tech-fleece_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8995-491_short-gris-nike-psg-tech-fleece_2_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8995-491_pantalon-corto-nike-psg-tech-fleece-color-gris-y-azul_3_detalle-lateral-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9742ac6a0c7a9862e9184a6d15a3d41b1781fe86-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0e5bb9a4be7091facd1435cd71ba4b96a110eb9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/97a980c4dedcdb1078a7ea80ebc47f849e35a1ef-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

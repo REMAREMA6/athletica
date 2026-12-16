@@ -38,20 +38,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8173-100_camiseta-color-blanco-nike-dri-fit-park-8_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8173-100_camiseta-color-blanco-nike-dri-fit-park-8_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a39fac6312c26f9488378ff211a1ad2c2f9ac042-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a39fac6312c26f9488378ff211a1ad2c2f9ac042-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8173-100_camiseta-blanca-nike-dri-fit-park-8_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8173-100_camiseta-nike-dri-fit-park-8-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8173-100_camiseta-nike-dri-fit-park-8-blanca_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8173-100_camiseta-color-blanco-nike-dri-fit-park-8_5_detalle-utilizacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/939d638c05d39838d1fafc97def4594594ed0dd7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/84a59f13739e024410cc7cbe9c8bb949ee07e420-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/06262c8efd760dcb69656edca8535cc3d14920e6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b003fb8d818a1ebcd69d8e91232b90bc7c037050-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8173-100_camiseta-color-blanco-nike-dri-fit-park-8_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8173-100_camiseta-blanca-nike-dri-fit-park-8_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8173-100_camiseta-nike-dri-fit-park-8-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8173-100_camiseta-nike-dri-fit-park-8-blanca_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8173-100_camiseta-color-blanco-nike-dri-fit-park-8_5_detalle-utilizacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a39fac6312c26f9488378ff211a1ad2c2f9ac042-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/939d638c05d39838d1fafc97def4594594ed0dd7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/84a59f13739e024410cc7cbe9c8bb949ee07e420-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/06262c8efd760dcb69656edca8535cc3d14920e6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b003fb8d818a1ebcd69d8e91232b90bc7c037050-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -38,16 +38,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV1182-010_pantalon-corto-color-negro-nike-t90-mujer-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV1182-010_pantalon-corto-color-negro-nike-t90-mujer-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/db9e6b65a9c5f06418b2182f600e452484682e61-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/db9e6b65a9c5f06418b2182f600e452484682e61-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV1182-010_short-negro-nike-t90-mujer-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV1182-010_pantalon-corto-nike-t90-mujer-dri-fit-color-negro_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d621a099b7b4e57374e7b802e295c2510aad9b0b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a6d6b12400ed8a33c4d921e68babc18d24093240-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV1182-010_pantalon-corto-color-negro-nike-t90-mujer-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV1182-010_short-negro-nike-t90-mujer-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV1182-010_pantalon-corto-nike-t90-mujer-dri-fit-color-negro_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db9e6b65a9c5f06418b2182f600e452484682e61-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d621a099b7b4e57374e7b802e295c2510aad9b0b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a6d6b12400ed8a33c4d921e68babc18d24093240-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

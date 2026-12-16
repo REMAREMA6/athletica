@@ -38,16 +38,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ8405-455_camiseta-color-azul-nike-barcelona-flag_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ8405-455_camiseta-color-azul-nike-barcelona-flag_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fc82b0f2eb032f3867da4fb7643d9034ad98774e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fc82b0f2eb032f3867da4fb7643d9034ad98774e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ8405-455_camiseta-azul-marino-nike-barcelona-flag_2_detalle-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ8405-455_camiseta-nike-barcelona-flag-color-azul_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/015673bea72c1ab745062cc0f35dd711dd32baa6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd3cbacfbc394048797b0830158557c9b468dc75-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ8405-455_camiseta-color-azul-nike-barcelona-flag_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ8405-455_camiseta-azul-marino-nike-barcelona-flag_2_detalle-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/Q/HQ8405-455_camiseta-nike-barcelona-flag-color-azul_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc82b0f2eb032f3867da4fb7643d9034ad98774e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/015673bea72c1ab745062cc0f35dd711dd32baa6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd3cbacfbc394048797b0830158557c9b468dc75-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

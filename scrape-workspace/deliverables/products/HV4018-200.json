@@ -34,26 +34,26 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4018-200_zapatillas-futbol-sala-color-oro-y-marron-nike-street-gato_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4018-200_zapatillas-futbol-sala-color-oro-y-marron-nike-street-gato_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/38e031830bfb30387ef275b653c98beb9e04a382-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/38e031830bfb30387ef275b653c98beb9e04a382-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4018-200_zapatillas-de-futbol-sala-doradas-nike-street-gato_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4018-200_botas-futbol-sala-nike-street-gato-color-oro-y-marron_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4018-200_bambas-futbol-sala-nike-street-gato-doradas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4018-200_tenis-futbol-sala-color-oro-y-marron-nike-street-gato_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4018-200_zapatillas-futbol-sala-doradas-nike-street-gato_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4018-200_zapatillas-de-futbol-sala-nike-street-gato-color-oro-y-marron_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4018-200_botas-futbol-sala-nike-street-gato-doradas_8_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/448fc7ab261e32928af27e7c23bea2ce698d9dbc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/435d2733c7a59a7f849ea41caf502cc6a70f8070-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a4264a934d81143c9ec64b1898ca0c87c6d7475b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c51f29dedcd44b84b19b2de895d0ec93cc893de6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/55355ef8bf559664f04f5bdf8246433e6644c411-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7e5a42b78299a40a28d13ba11401533f04727676-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c7020df6609cc4d9e889b83d9795bc5002471f4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4018-200_zapatillas-futbol-sala-color-oro-y-marron-nike-street-gato_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4018-200_zapatillas-de-futbol-sala-doradas-nike-street-gato_2_suela-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4018-200_botas-futbol-sala-nike-street-gato-color-oro-y-marron_3_interior-pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4018-200_bambas-futbol-sala-nike-street-gato-doradas_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4018-200_tenis-futbol-sala-color-oro-y-marron-nike-street-gato_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4018-200_zapatillas-futbol-sala-doradas-nike-street-gato_6_detalle-suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4018-200_zapatillas-de-futbol-sala-nike-street-gato-color-oro-y-marron_7_pie-izquierdo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4018-200_botas-futbol-sala-nike-street-gato-doradas_8_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/38e031830bfb30387ef275b653c98beb9e04a382-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/448fc7ab261e32928af27e7c23bea2ce698d9dbc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/435d2733c7a59a7f849ea41caf502cc6a70f8070-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a4264a934d81143c9ec64b1898ca0c87c6d7475b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c51f29dedcd44b84b19b2de895d0ec93cc893de6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/55355ef8bf559664f04f5bdf8246433e6644c411-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7e5a42b78299a40a28d13ba11401533f04727676-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c7020df6609cc4d9e889b83d9795bc5002471f4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

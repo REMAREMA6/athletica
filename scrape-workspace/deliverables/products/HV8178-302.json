@@ -38,14 +38,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8178-302_camiseta-color-verde-nike-mujer-dri-fit-park-8_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8178-302_camiseta-color-verde-nike-mujer-dri-fit-park-8_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d4176f8628ee4daf988e71cda010ed8706b5eb69-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d4176f8628ee4daf988e71cda010ed8706b5eb69-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8178-302_camiseta-verde-nike-mujer-dri-fit-park-8_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/49f88ac17b75feac67660184a381e7367b3dbe6e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8178-302_camiseta-color-verde-nike-mujer-dri-fit-park-8_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV8178-302_camiseta-verde-nike-mujer-dri-fit-park-8_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d4176f8628ee4daf988e71cda010ed8706b5eb69-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/49f88ac17b75feac67660184a381e7367b3dbe6e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

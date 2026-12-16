@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4386-100-5_balon-de-futbol-color-blanco-nike-academy-talla-5_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4386-100-5_balon-de-futbol-color-blanco-nike-academy-talla-5_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ca215accb24de5a0118dcf4121527915854f1e06-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ca215accb24de5a0118dcf4121527915854f1e06-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4386-100-5_pelota-futbol-11-blanca-nike-academy-talla-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4386-100-5_pelota-futbol-nike-academy-talla-5-color-blanco_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/da39ee229203d820b981a16869d7f394fcc8fd6b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/85c67bca39e2c7863f76fcf96dd4c5ed3ed5e1e5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4386-100-5_balon-de-futbol-color-blanco-nike-academy-talla-5_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4386-100-5_pelota-futbol-11-blanca-nike-academy-talla-5_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/V/HV4386-100-5_pelota-futbol-nike-academy-talla-5-color-blanco_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca215accb24de5a0118dcf4121527915854f1e06-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/da39ee229203d820b981a16869d7f394fcc8fd6b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/85c67bca39e2c7863f76fcf96dd4c5ed3ed5e1e5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

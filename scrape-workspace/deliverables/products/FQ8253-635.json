@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8253-635_medias-color-naranja-nike-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8253-635_medias-color-naranja-nike-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6e927da607b84149165c60e4dd7c39f666c937de-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6e927da607b84149165c60e4dd7c39f666c937de-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8253-635_medias-salmon-nike-strike_2_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8253-635_medias-nike-strike-color-naranja_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8253-635_medias-nike-strike-salmon_4_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8253-635_medias-color-naranja-nike-strike_5_detalle-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/80571b94a048ce075a37dd1753b25fc607116829-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/21012f60c7e4693fb319fd573a603aa54bf07d12-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0417193b74a443619d3f0b2244b34f147b27008b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf0c5bda16e15d6534daccfc038c7496d6bb3a8d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8253-635_medias-color-naranja-nike-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8253-635_medias-salmon-nike-strike_2_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8253-635_medias-nike-strike-color-naranja_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8253-635_medias-nike-strike-salmon_4_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8253-635_medias-color-naranja-nike-strike_5_detalle-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e927da607b84149165c60e4dd7c39f666c937de-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/80571b94a048ce075a37dd1753b25fc607116829-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/21012f60c7e4693fb319fd573a603aa54bf07d12-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0417193b74a443619d3f0b2244b34f147b27008b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf0c5bda16e15d6534daccfc038c7496d6bb3a8d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2422-060_pantalon-corto-color-negro-nike--barcelona-entrenamiento-strike-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2422-060_pantalon-corto-color-negro-nike--barcelona-entrenamiento-strike-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ea2e34df14b80f79f363a4364d53ea2a124dc4a4-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ea2e34df14b80f79f363a4364d53ea2a124dc4a4-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2422-060_short-negro-nike--barcelona-entrenamiento-strike-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2422-060_pantalon-corto-nike--barcelona-entrenamiento-strike-dri-fit-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2422-060_short-nike--barcelona-entrenamiento-strike-dri-fit-negro_4_detalle-bolsillo-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5b0081314916734c4cf70470e1b8a3a3aca383e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6ed072ff6c5b650a49c476bdddd53e0e73b3f6c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea7ca291a22d459f5d52a70bc1256606c54f2db7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2422-060_pantalon-corto-color-negro-nike--barcelona-entrenamiento-strike-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2422-060_short-negro-nike--barcelona-entrenamiento-strike-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2422-060_pantalon-corto-nike--barcelona-entrenamiento-strike-dri-fit-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2422-060_short-nike--barcelona-entrenamiento-strike-dri-fit-negro_4_detalle-bolsillo-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea2e34df14b80f79f363a4364d53ea2a124dc4a4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5b0081314916734c4cf70470e1b8a3a3aca383e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6ed072ff6c5b650a49c476bdddd53e0e73b3f6c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ea7ca291a22d459f5d52a70bc1256606c54f2db7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

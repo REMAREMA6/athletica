@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2521-010_pantalon-largo-color-negro-nike-psg-mujer-strike-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2521-010_pantalon-largo-color-negro-nike-psg-mujer-strike-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d0c8b97f3285618d9b7d8b937ad730495bc64706-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d0c8b97f3285618d9b7d8b937ad730495bc64706-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2521-010_pantalon-chandal-negro-nike-psg-mujer-strike-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2521-010_pantalon-chandal-nike-psg-mujer-strike-dri-fit-color-negro_3_detalle-bolsillo-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3efa6236369465c50952cf0d8fd7e3107adc7e23-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/69e5b6bf0e858545b5dc80cff591391ca4c80839-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2521-010_pantalon-largo-color-negro-nike-psg-mujer-strike-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2521-010_pantalon-chandal-negro-nike-psg-mujer-strike-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2521-010_pantalon-chandal-nike-psg-mujer-strike-dri-fit-color-negro_3_detalle-bolsillo-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0c8b97f3285618d9b7d8b937ad730495bc64706-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3efa6236369465c50952cf0d8fd7e3107adc7e23-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/69e5b6bf0e858545b5dc80cff591391ca4c80839-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

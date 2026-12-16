@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0242-687_medias-color-rojo-nike-liverpool-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0242-687_medias-color-rojo-nike-liverpool-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c4beb1e738be1b6867f4c5c9c278fd17d9b3d5f6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c4beb1e738be1b6867f4c5c9c278fd17d9b3d5f6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0242-687_medias-rojo-nike-liverpool-strike_2_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0242-687_medias-nike-liverpool-strike-color-rojo_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0242-687_medias-nike-liverpool-strike-rojo_4_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0242-687_medias-color-rojo-nike-liverpool-strike_5_detalle-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/55be8a0c1b880dbbc55272678177538244581ce1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c09324c7da1193cbf860b14a5aea2dd2f119b548-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/95005f68998662953c81c7d3b436ae42874f5a4e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7c1c1cb90bfd0c97900e969d276761bb179ab778-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0242-687_medias-color-rojo-nike-liverpool-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0242-687_medias-rojo-nike-liverpool-strike_2_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0242-687_medias-nike-liverpool-strike-color-rojo_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0242-687_medias-nike-liverpool-strike-rojo_4_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0242-687_medias-color-rojo-nike-liverpool-strike_5_detalle-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c4beb1e738be1b6867f4c5c9c278fd17d9b3d5f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/55be8a0c1b880dbbc55272678177538244581ce1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c09324c7da1193cbf860b14a5aea2dd2f119b548-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/95005f68998662953c81c7d3b436ae42874f5a4e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7c1c1cb90bfd0c97900e969d276761bb179ab778-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

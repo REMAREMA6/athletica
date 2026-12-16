@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9860-013_camiseta-color-negro-nike-liverpool-nino-strike-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9860-013_camiseta-color-negro-nike-liverpool-nino-strike-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/074b9a974850319f3249e6f1d15c9d64e5f0a71f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/074b9a974850319f3249e6f1d15c9d64e5f0a71f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9860-013_camiseta-negra-nike-liverpool-nino-strike-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9860-013_camiseta-nike-liverpool-nino-strike-dri-fit-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9860-013_camiseta-nike-liverpool-nino-strike-dri-fit-negra_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb39b152fcccd089e86d9056ebc7fda6501feead-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ffdbac61f8ae88cb720c47715287d6bb547f0bb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6245a858c0dad5f1ddaaf38012aef01b28cb587a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9860-013_camiseta-color-negro-nike-liverpool-nino-strike-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9860-013_camiseta-negra-nike-liverpool-nino-strike-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9860-013_camiseta-nike-liverpool-nino-strike-dri-fit-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/N/FN9860-013_camiseta-nike-liverpool-nino-strike-dri-fit-negra_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/074b9a974850319f3249e6f1d15c9d64e5f0a71f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb39b152fcccd089e86d9056ebc7fda6501feead-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ffdbac61f8ae88cb720c47715287d6bb547f0bb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6245a858c0dad5f1ddaaf38012aef01b28cb587a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

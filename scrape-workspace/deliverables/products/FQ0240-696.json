@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0240-696_medias-color-rojo-nike-atletico-2024-2025-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0240-696_medias-color-rojo-nike-atletico-2024-2025-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/adce336b370e39d80458d45a2411bf86930f6580-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/adce336b370e39d80458d45a2411bf86930f6580-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0240-696_medias-nike-atletico-2024-2025-strike-color-rojo_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0240-696_medias-nike-atletico-2024-2025-strike-rojas_4_vista-completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0240-696_medias-color-rojo-nike-atletico-2024-2025-strike_5_vista-completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0240-696_medias-rojas-nike-atletico-2024-2025-strike_2_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/210ad9f4361c58bcd9f845835ace37de138ccbce-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b4a5f12e13511bbf2ca360b280bee40aeaa3ded9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/013f6aaf66be08f3d9d59fbc19c9341398ad3a32-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b791569e677568b67ca7d2915acf995c4fc9aa3f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0240-696_medias-color-rojo-nike-atletico-2024-2025-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0240-696_medias-nike-atletico-2024-2025-strike-color-rojo_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0240-696_medias-nike-atletico-2024-2025-strike-rojas_4_vista-completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0240-696_medias-color-rojo-nike-atletico-2024-2025-strike_5_vista-completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0240-696_medias-rojas-nike-atletico-2024-2025-strike_2_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/adce336b370e39d80458d45a2411bf86930f6580-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/210ad9f4361c58bcd9f845835ace37de138ccbce-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b4a5f12e13511bbf2ca360b280bee40aeaa3ded9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/013f6aaf66be08f3d9d59fbc19c9341398ad3a32-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b791569e677568b67ca7d2915acf995c4fc9aa3f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

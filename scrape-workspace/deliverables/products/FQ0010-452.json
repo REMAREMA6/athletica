@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0010-452_camiseta-color-azul-nike-chelsea-nino-pre-match-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0010-452_camiseta-color-azul-nike-chelsea-nino-pre-match-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/96c45cc6757c2a8e2823cb8b0b4ecf9a6044799a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/96c45cc6757c2a8e2823cb8b0b4ecf9a6044799a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0010-452_camiseta-azul-marino-nike-chelsea-nino-pre-match-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0010-452_camiseta-nike-chelsea-nino-pre-match-dri-fit-azul-marino_4_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0010-452_camiseta-color-azul-nike-chelsea-nino-pre-match-dri-fit_5_d.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0010-452_camiseta-nike-chelsea-nino-pre-match-dri-fit-color-azul_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/15f65c18da832d71411978bb94fa56ade803f995-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9cca9c007072b864de6cab8d0aa70e0ce21196c7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b99f5679102562059a57f8d506e6b9343959cc6b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e2ff4227c8fd629e1653b546833a792cefced1b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0010-452_camiseta-color-azul-nike-chelsea-nino-pre-match-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0010-452_camiseta-azul-marino-nike-chelsea-nino-pre-match-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0010-452_camiseta-nike-chelsea-nino-pre-match-dri-fit-azul-marino_4_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0010-452_camiseta-color-azul-nike-chelsea-nino-pre-match-dri-fit_5_d.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0010-452_camiseta-nike-chelsea-nino-pre-match-dri-fit-color-azul_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/96c45cc6757c2a8e2823cb8b0b4ecf9a6044799a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/15f65c18da832d71411978bb94fa56ade803f995-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9cca9c007072b864de6cab8d0aa70e0ce21196c7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b99f5679102562059a57f8d506e6b9343959cc6b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e2ff4227c8fd629e1653b546833a792cefced1b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

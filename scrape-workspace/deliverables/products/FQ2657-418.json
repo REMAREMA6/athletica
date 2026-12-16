@@ -34,22 +34,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2657-418_chandal-color-azul-nike--barcelona-nino-entrenamiento-strike-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2657-418_chandal-color-azul-nike--barcelona-nino-entrenamiento-strike-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/dae16528ee5b1b4bc8d2afe64b8e70fd189a926a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/dae16528ee5b1b4bc8d2afe64b8e70fd189a926a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2657-418_chandal-azul-nike--barcelona-nino-entrenamiento-strike-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2657-418_chandal-nike--barcelona-nino-entrenamiento-strike-dri-fit-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2657-418_chandal-nike--barcelona-nino-entrenamiento-strike-dri-fit-azul_4_detalle-manga-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2657-418_chandal-color-azul-nike--barcelona-nino-entrenamiento-strike-dri-fit_5_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2657-418_chandal-azul-nike--barcelona-nino-entrenamiento-strike-dri-fit_6_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ffeebc4bdaa5fb6bbb48f184964a8860e25ee2b0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eaa284f8c7aad60a5222b9b0d5e59e99c60307eb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca70a448a720f633f9de076c8e2e99f5e7a7b021-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0edbef1a5616c994af2d1e1454d006c71135faa8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f3fea3d5a70006a14791042f6f0f071fe750c88f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2657-418_chandal-color-azul-nike--barcelona-nino-entrenamiento-strike-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2657-418_chandal-azul-nike--barcelona-nino-entrenamiento-strike-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2657-418_chandal-nike--barcelona-nino-entrenamiento-strike-dri-fit-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2657-418_chandal-nike--barcelona-nino-entrenamiento-strike-dri-fit-azul_4_detalle-manga-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2657-418_chandal-color-azul-nike--barcelona-nino-entrenamiento-strike-dri-fit_5_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2657-418_chandal-azul-nike--barcelona-nino-entrenamiento-strike-dri-fit_6_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dae16528ee5b1b4bc8d2afe64b8e70fd189a926a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ffeebc4bdaa5fb6bbb48f184964a8860e25ee2b0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eaa284f8c7aad60a5222b9b0d5e59e99c60307eb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca70a448a720f633f9de076c8e2e99f5e7a7b021-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0edbef1a5616c994af2d1e1454d006c71135faa8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f3fea3d5a70006a14791042f6f0f071fe750c88f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

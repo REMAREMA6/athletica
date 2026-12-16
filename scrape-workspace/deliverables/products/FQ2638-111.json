@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2638-111_sudadera-color-blanco-nike-psg-nino-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2638-111_sudadera-color-blanco-nike-psg-nino-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ca74a0b5b5f9a98974f85f046dbb4100a86a9b13-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ca74a0b5b5f9a98974f85f046dbb4100a86a9b13-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2638-111_sudadera-blanco-nike-psg-nino-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2638-111_sudadera-nike-psg-nino-entrenamiento-dri-fit-strike-color-blanco_3_detalle-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c56d995f585c359408f8ff67c8aa4a2e6d79015d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3eeaffcd3029345dd42818bf908171731e2824a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2638-111_sudadera-color-blanco-nike-psg-nino-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2638-111_sudadera-blanco-nike-psg-nino-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2638-111_sudadera-nike-psg-nino-entrenamiento-dri-fit-strike-color-blanco_3_detalle-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca74a0b5b5f9a98974f85f046dbb4100a86a9b13-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c56d995f585c359408f8ff67c8aa4a2e6d79015d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3eeaffcd3029345dd42818bf908171731e2824a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

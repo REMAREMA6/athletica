@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ3469-010_sudadera-con-capucha-color-negro-nike-2a-barcelona-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ3469-010_sudadera-con-capucha-color-negro-nike-2a-barcelona-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/040d9bb316788ce0f36c687090d6391b71e4cc8e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/040d9bb316788ce0f36c687090d6391b71e4cc8e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ3469-010_sudadera-con-capucha-negra-nike-2a-barcelona-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ3469-010_sudadera-con-capucha-nike-2a-barcelona-nino-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ3469-010_sudadera-con-capucha-nike-2a-barcelona-nino-negra_4_detalle-manga-y-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ3469-010_sudadera-con-capucha-color-negro-nike-2a-barcelona-nino_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f52a2fca93e8d86ed6ef6d76a194222a9c2dc07b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/405d4ceda6aa2f498c1f2512309bb1d15d5608a7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1928533c38c877647a8a90fd2033a4fec548211-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1554b3fd92acab1e2839b1c9cc029799177e3aa2-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ3469-010_sudadera-con-capucha-color-negro-nike-2a-barcelona-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ3469-010_sudadera-con-capucha-negra-nike-2a-barcelona-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ3469-010_sudadera-con-capucha-nike-2a-barcelona-nino-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ3469-010_sudadera-con-capucha-nike-2a-barcelona-nino-negra_4_detalle-manga-y-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ3469-010_sudadera-con-capucha-color-negro-nike-2a-barcelona-nino_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/040d9bb316788ce0f36c687090d6391b71e4cc8e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f52a2fca93e8d86ed6ef6d76a194222a9c2dc07b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/405d4ceda6aa2f498c1f2512309bb1d15d5608a7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1928533c38c877647a8a90fd2033a4fec548211-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1554b3fd92acab1e2839b1c9cc029799177e3aa2-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

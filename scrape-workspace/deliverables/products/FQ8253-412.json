@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8253-412_medias-color-azul-nike-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8253-412_medias-color-azul-nike-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e41b408c5d848bcd0af7202b247cc54923bc8692-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e41b408c5d848bcd0af7202b247cc54923bc8692-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8253-412_medias-cian-nike-strike_2_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8253-412_medias-nike-strike-color-azul_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8253-412_medias-nike-strike-cian_4_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8253-412_medias-color-azul-nike-strike_5_detalle-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/da722606e9e97f0238ea2283dcf86140bd987385-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/832f87c2898311ff870bb4ce393553489488bb6c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b917ffe7a484e04c623549a099af68c8dabedfe4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dab63ef13f04da4a79d605fdc864091a22c3cf20-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8253-412_medias-color-azul-nike-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8253-412_medias-cian-nike-strike_2_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8253-412_medias-nike-strike-color-azul_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8253-412_medias-nike-strike-cian_4_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ8253-412_medias-color-azul-nike-strike_5_detalle-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e41b408c5d848bcd0af7202b247cc54923bc8692-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/da722606e9e97f0238ea2283dcf86140bd987385-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/832f87c2898311ff870bb4ce393553489488bb6c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b917ffe7a484e04c623549a099af68c8dabedfe4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dab63ef13f04da4a79d605fdc864091a22c3cf20-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2425-010_pantalon-corto-color-negro-nike-psg-strike-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2425-010_pantalon-corto-color-negro-nike-psg-strike-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b98b915765a94c2d7010a62773ce9eb02afabba6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b98b915765a94c2d7010a62773ce9eb02afabba6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2425-010_short-negro-nike-psg-strike-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2425-010_pantalon-corto-nike-psg-strike-dri-fit-color-negro_3_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2425-010_short-nike-psg-strike-dri-fit-negro_4_detalle-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc14c2880535630e7385a0fda0569b2cb39a11af-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a5c2a8b9a39d9f4ca65db0cfb5eb3655ee44efa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/11adfebde761aaa38fa94904985bc379aa109067-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2425-010_pantalon-corto-color-negro-nike-psg-strike-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2425-010_short-negro-nike-psg-strike-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2425-010_pantalon-corto-nike-psg-strike-dri-fit-color-negro_3_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ2425-010_short-nike-psg-strike-dri-fit-negro_4_detalle-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b98b915765a94c2d7010a62773ce9eb02afabba6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc14c2880535630e7385a0fda0569b2cb39a11af-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a5c2a8b9a39d9f4ca65db0cfb5eb3655ee44efa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/11adfebde761aaa38fa94904985bc379aa109067-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

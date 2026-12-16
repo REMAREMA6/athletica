@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0244-410_medias-color-azul-nike-barcelona-2024-2025-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0244-410_medias-color-azul-nike-barcelona-2024-2025-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1324334e874437a4f76b965e9b6a33343aebab36-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1324334e874437a4f76b965e9b6a33343aebab36-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0244-410_medias-azul-marino-nike-barcelona-2024-2025-strike_2_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0244-410_medias-nike-barcelona-2024-2025-strike-color-azul_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0244-410_medias-nike-barcelona-2024-2025-strike-azul-marino_4_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0244-410_medias-color-azul-nike-barcelona-2024-2025-strike_5_detalle-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/62d9fc70f3509713213cb035b02ad18083484a00-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e89eb6656c5dc0d04ef9ba54148e96b8615efd7b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b24a581ab46871f9a888b21d78810b395a6d7fa1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/417fdf58d1a23aab8e12d9df577ec3a05294b4cd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0244-410_medias-color-azul-nike-barcelona-2024-2025-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0244-410_medias-azul-marino-nike-barcelona-2024-2025-strike_2_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0244-410_medias-nike-barcelona-2024-2025-strike-color-azul_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0244-410_medias-nike-barcelona-2024-2025-strike-azul-marino_4_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0244-410_medias-color-azul-nike-barcelona-2024-2025-strike_5_detalle-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1324334e874437a4f76b965e9b6a33343aebab36-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/62d9fc70f3509713213cb035b02ad18083484a00-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e89eb6656c5dc0d04ef9ba54148e96b8615efd7b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b24a581ab46871f9a888b21d78810b395a6d7fa1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/417fdf58d1a23aab8e12d9df577ec3a05294b4cd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

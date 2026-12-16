@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0013-688_camiseta-color-rojo-nike-liverpool-nino-pre-match-dri-fit_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0013-688_camiseta-color-rojo-nike-liverpool-nino-pre-match-dri-fit_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/aac652610f70b340078877681d5824b8a5fb17ff-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/aac652610f70b340078877681d5824b8a5fb17ff-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0013-688_camiseta-roja-nike-liverpool-nino-pre-match-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0013-688_camiseta-nike-liverpool-nino-pre-match-dri-fit-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0013-688_camiseta-nike-liverpool-nino-pre-match-dri-fit-roja_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/748c5aa4775e0f8d0f383d879399f154ebf05eca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/53410d3126024c2021c733b63c1f75f8374b100a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2b1ed2fe4fed00a57a698789fd3eed8ca3cf077a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0013-688_camiseta-color-rojo-nike-liverpool-nino-pre-match-dri-fit_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0013-688_camiseta-roja-nike-liverpool-nino-pre-match-dri-fit_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0013-688_camiseta-nike-liverpool-nino-pre-match-dri-fit-color-rojo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ0013-688_camiseta-nike-liverpool-nino-pre-match-dri-fit-roja_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aac652610f70b340078877681d5824b8a5fb17ff-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/748c5aa4775e0f8d0f383d879399f154ebf05eca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/53410d3126024c2021c733b63c1f75f8374b100a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2b1ed2fe4fed00a57a698789fd3eed8ca3cf077a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

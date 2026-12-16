@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ3557-100_medias-color-blanco-nike-tottenham-strike-_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ3557-100_medias-color-blanco-nike-tottenham-strike-_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7b175ddf50ae32eda46d1c8ceb97bd7b27a6ef34-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7b175ddf50ae32eda46d1c8ceb97bd7b27a6ef34-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ3557-100_medias-blancas-nike-tottenham-strike-_2_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ3557-100_medias-nike-tottenham-strike--color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ3557-100_medias-nike-tottenham-strike--blancas_4_conjunto-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ3557-100_medias-color-blanco-nike-tottenham-strike-_5_conjunto-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b253221693ea21f484e75fc40d5e9290248dba5a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1acf6ddc7d94e39fb70a92d0d52f21262e44bd96-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/370fb769ec9335f448f41912aeb5167812929654-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6765fe3430df53a6a78cd1ebcbdf313f3c49147-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ3557-100_medias-color-blanco-nike-tottenham-strike-_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ3557-100_medias-blancas-nike-tottenham-strike-_2_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ3557-100_medias-nike-tottenham-strike--color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ3557-100_medias-nike-tottenham-strike--blancas_4_conjunto-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/F/Q/FQ3557-100_medias-color-blanco-nike-tottenham-strike-_5_conjunto-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b175ddf50ae32eda46d1c8ceb97bd7b27a6ef34-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b253221693ea21f484e75fc40d5e9290248dba5a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1acf6ddc7d94e39fb70a92d0d52f21262e44bd96-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/370fb769ec9335f448f41912aeb5167812929654-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6765fe3430df53a6a78cd1ebcbdf313f3c49147-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

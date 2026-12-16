@@ -1,0 +1,39 @@
+/* source: https://www.futbolmania.com/skin/frontend/base/default/css/magestore/fblogin.css */
+.account-login .fb-login h2 {
+	background-image:url("fblogin/fb.png");
+	background-repeat: no-repeat;
+	/* padding-left: 40px; */
+	padding-bottom: 5px
+}
+button.fb_button.fb_button_medium span {
+    min-width: 140px;
+}
+span.fb_button_text {
+	display: block;      
+	height: 35px;      
+	text-align: center;      
+	padding-left: 40px;      
+	padding-right: 10px;      
+	line-height: 33px;      
+	color: white;
+	background: url("fblogin/fb.png") #2D78BD no-repeat;
+	min-width:140px;
+	}
+.col-1.new-users li.button {
+	min-width: 80px;
+	background: none;
+	display: block;
+	text-align: left;
+}	
+.fb-seprate{
+	margin-top:30px;
+}
+
+#connected{
+	text-align:center; 
+	margin-top:60px;
+}
+
+#connected #image{
+	margin-bottom:10px;
+}

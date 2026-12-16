@@ -1,0 +1,22 @@
+[
+ {
+  "slug": "home",
+  "url": "/es/",
+  "kind": "home",
+  "viewports": {
+   "desktop": {
+    "status": 403,
+    "error": "blocked or not a normal page: status=403 title='Un momento…'"
+   },
+   "tablet": {
+    "status": 403,
+    "error": "blocked or not a normal page: status=403 title='Un momento…'"
+   },
+   "mobile": {
+    "status": 200,
+    "error": "Page.evaluate: TypeError: Cannot read properties of undefined (reading 'includes')",
+    "cookie_banner": "dismissed"
+   }
+  }
+ }
+]

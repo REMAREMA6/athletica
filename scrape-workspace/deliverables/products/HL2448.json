@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/L/HL2448_camiseta-color-negro-adidas-techfit-nina_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/L/HL2448_camiseta-color-negro-adidas-techfit-nina_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e5f2f35e34267b84c73d4c1d3c2731cf05b129f5-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e5f2f35e34267b84c73d4c1d3c2731cf05b129f5-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/L/HL2448_camiseta-negra-adidas-techfit-nina_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/L/HL2448_camiseta-adidas-techfit-nina-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/L/HL2448_camiseta-adidas-techfit-nina-negra_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f75fa8996580dd288550a55981fc647d2cdc2d53-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dd313c9ddb9f39e26cd1cb434c29c8221f39a674-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a989ba280364ea294060e06b1d516351afc767c7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/L/HL2448_camiseta-color-negro-adidas-techfit-nina_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/L/HL2448_camiseta-negra-adidas-techfit-nina_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/L/HL2448_camiseta-adidas-techfit-nina-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/L/HL2448_camiseta-adidas-techfit-nina-negra_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5f2f35e34267b84c73d4c1d3c2731cf05b129f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f75fa8996580dd288550a55981fc647d2cdc2d53-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dd313c9ddb9f39e26cd1cb434c29c8221f39a674-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a989ba280364ea294060e06b1d516351afc767c7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3175-060_chaleco-color-negro-nike-barcelona-windrunner_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3175-060_chaleco-color-negro-nike-barcelona-windrunner_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d4d8b7a4f6bf5ee2ab9ea53c790be57285bf0c06-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d4d8b7a4f6bf5ee2ab9ea53c790be57285bf0c06-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3175-060_chaleco-negro-nike-barcelona-windrunner_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3175-060_chaleco-nike-barcelona-windrunner-color-negro_3_detalle-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73c84cc51e71877436b660f07d96fd60c47caef8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/00ca32873b0e9c78994dbf81dbada098f04b9ddd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3175-060_chaleco-color-negro-nike-barcelona-windrunner_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3175-060_chaleco-negro-nike-barcelona-windrunner_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3175-060_chaleco-nike-barcelona-windrunner-color-negro_3_detalle-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d4d8b7a4f6bf5ee2ab9ea53c790be57285bf0c06-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73c84cc51e71877436b660f07d96fd60c47caef8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/00ca32873b0e9c78994dbf81dbada098f04b9ddd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

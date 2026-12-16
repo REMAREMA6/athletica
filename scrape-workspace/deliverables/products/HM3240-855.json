@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3240-855_camiseta-color-naranja-nike-3a-barcelona-mujer-25-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3240-855_camiseta-color-naranja-nike-3a-barcelona-mujer-25-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/148cc5f97f7188167bd66d91c4584f05c3d74b29-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/148cc5f97f7188167bd66d91c4584f05c3d74b29-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3240-855_camiseta-salmon-nike-3a-barcelona-mujer-25-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3240-855_camiseta-nike-3a-barcelona-mujer-25-26-dri-fit-stadium-color-naranja_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3240-855_camiseta-nike-3a-barcelona-mujer-25-26-dri-fit-stadium-salmon_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63b8d07cffce8fc66f4d4247f3066ee5b2b77d99-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/19501adc66718ef2dcc6adc79eab5ec159bf062d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/646aec969dd235f10b87806d321eb1d947e88f5b-300x300.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3240-855_camiseta-color-naranja-nike-3a-barcelona-mujer-25-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3240-855_camiseta-salmon-nike-3a-barcelona-mujer-25-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3240-855_camiseta-nike-3a-barcelona-mujer-25-26-dri-fit-stadium-color-naranja_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3240-855_camiseta-nike-3a-barcelona-mujer-25-26-dri-fit-stadium-salmon_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/148cc5f97f7188167bd66d91c4584f05c3d74b29-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63b8d07cffce8fc66f4d4247f3066ee5b2b77d99-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/19501adc66718ef2dcc6adc79eab5ec159bf062d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/646aec969dd235f10b87806d321eb1d947e88f5b-300x300.jpg"
   ],
   "sanity_assets": [],
   "source": {

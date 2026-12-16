@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM2292_guantes-termicos-color-z-purpura-oscuro-adidas-espana_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM2292_guantes-termicos-color-z-purpura-oscuro-adidas-espana_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/91f3eb47ffaae041151fccc9b11c58a5f151a210-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/91f3eb47ffaae041151fccc9b11c58a5f151a210-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM2292_guantes-frio-azul-marino-adidas-espana_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM2292_guantes-adidas-espana-color-z-purpura-oscuro_3_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b458da29a23b6b337438134c8cc9d3f1e08403fa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/19a7b9992fdbccdc69127ea10cad97b4ba5b65d3-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM2292_guantes-termicos-color-z-purpura-oscuro-adidas-espana_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM2292_guantes-frio-azul-marino-adidas-espana_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM2292_guantes-adidas-espana-color-z-purpura-oscuro_3_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91f3eb47ffaae041151fccc9b11c58a5f151a210-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b458da29a23b6b337438134c8cc9d3f1e08403fa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/19a7b9992fdbccdc69127ea10cad97b4ba5b65d3-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

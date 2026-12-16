@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM2859-595_sudadera-con-capucha-color-purpura-nike-barcelona-sportswear-club_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM2859-595_sudadera-con-capucha-color-purpura-nike-barcelona-sportswear-club_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f8ffb491e741166fc47fb39697c691362adfdebf-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f8ffb491e741166fc47fb39697c691362adfdebf-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM2859-595_sudadera-con-capucha-lila-nike-barcelona-sportswear-club_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM2859-595_sudadera-con-capucha-nike-barcelona-sportswear-club-color-purpura_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b5886613fd028752d331fbf55706eaa1a36f8047-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/93167c592200ed76b6b543cc4c2385f1535e1191-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM2859-595_sudadera-con-capucha-color-purpura-nike-barcelona-sportswear-club_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM2859-595_sudadera-con-capucha-lila-nike-barcelona-sportswear-club_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM2859-595_sudadera-con-capucha-nike-barcelona-sportswear-club-color-purpura_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f8ffb491e741166fc47fb39697c691362adfdebf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b5886613fd028752d331fbf55706eaa1a36f8047-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/93167c592200ed76b6b543cc4c2385f1535e1191-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

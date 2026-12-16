@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6998-552_camiseta-color-purpura-nike-barcelona-mujer-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6998-552_camiseta-color-purpura-nike-barcelona-mujer-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9cc669ac0e7639e5a2578bc4112eecb5c5c2b963-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9cc669ac0e7639e5a2578bc4112eecb5c5c2b963-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6998-552_camiseta-purpura-nike-barcelona-mujer-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6998-552_camiseta-nike-barcelona-mujer-entrenamiento-dri-fit-strike-color-purpura_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4c763ddb9f2c9765d2933933409762a295ca1825-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d64369ce928052369b844bb358bb3f735a220c86-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6998-552_camiseta-color-purpura-nike-barcelona-mujer-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6998-552_camiseta-purpura-nike-barcelona-mujer-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6998-552_camiseta-nike-barcelona-mujer-entrenamiento-dri-fit-strike-color-purpura_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9cc669ac0e7639e5a2578bc4112eecb5c5c2b963-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4c763ddb9f2c9765d2933933409762a295ca1825-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d64369ce928052369b844bb358bb3f735a220c86-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

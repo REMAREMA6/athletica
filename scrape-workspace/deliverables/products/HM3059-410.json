@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3059-410_chandal-color-azul-nike-barcelona-nino-woven_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3059-410_chandal-color-azul-nike-barcelona-nino-woven_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/10c5ccfc9ea545fc59d9d7898507d58e3f98db03-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/10c5ccfc9ea545fc59d9d7898507d58e3f98db03-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3059-410_chandal-azul-marino-nike-barcelona-nino-woven_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3059-410_chandal-nike-barcelona-nino-woven-azul-marino_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3059-410_chandal-color-azul-nike-barcelona-nino-woven_5_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3059-410_chandal-azul-marino-nike-barcelona-nino-woven_6_detalle-bajos.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3059-410_chandal-nike-barcelona-nino-woven-color-azul_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32269dfa6e8efecf33a792fe86f991fdad5977d5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e27b6c588a2f7673693df8f37bf6e40fdacf0e92-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/27ee23ab8fb23ca4150279141af4cbaf1114574e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/973e70ff36e07595103610225c47a73e9661ed11-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/53a52a110ab36c3f11bbc54dc70ae52b42d29d43-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3059-410_chandal-color-azul-nike-barcelona-nino-woven_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3059-410_chandal-azul-marino-nike-barcelona-nino-woven_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3059-410_chandal-nike-barcelona-nino-woven-azul-marino_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3059-410_chandal-color-azul-nike-barcelona-nino-woven_5_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3059-410_chandal-azul-marino-nike-barcelona-nino-woven_6_detalle-bajos.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3059-410_chandal-nike-barcelona-nino-woven-color-azul_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/10c5ccfc9ea545fc59d9d7898507d58e3f98db03-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32269dfa6e8efecf33a792fe86f991fdad5977d5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e27b6c588a2f7673693df8f37bf6e40fdacf0e92-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/27ee23ab8fb23ca4150279141af4cbaf1114574e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/973e70ff36e07595103610225c47a73e9661ed11-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/53a52a110ab36c3f11bbc54dc70ae52b42d29d43-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

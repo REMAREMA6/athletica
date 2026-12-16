@@ -38,16 +38,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3174-010_chaleco-color-negro-nike-atletico-windrunner_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3174-010_chaleco-color-negro-nike-atletico-windrunner_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/458f9359f91c56b253f2af232e85ddb8de0e1dea-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/458f9359f91c56b253f2af232e85ddb8de0e1dea-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3174-010_chaleco-negro-nike-atletico-windrunner_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3174-010_chaleco-nike-atletico-windrunner-color-negro_3_detalle-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/588a43c3f45bc51ac8ac509fe2a687ef10bfeab1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b643a725f9e0057a80e94fdab744946d4e53a403-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3174-010_chaleco-color-negro-nike-atletico-windrunner_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3174-010_chaleco-negro-nike-atletico-windrunner_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3174-010_chaleco-nike-atletico-windrunner-color-negro_3_detalle-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/458f9359f91c56b253f2af232e85ddb8de0e1dea-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/588a43c3f45bc51ac8ac509fe2a687ef10bfeab1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b643a725f9e0057a80e94fdab744946d4e53a403-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

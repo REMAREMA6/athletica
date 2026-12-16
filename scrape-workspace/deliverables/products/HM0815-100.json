@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM0815-100_camiseta-color-blanco-nike-mujer-dri-fit-academy-25_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM0815-100_camiseta-color-blanco-nike-mujer-dri-fit-academy-25_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a386c24bf18b6bb095e98b5310002b515978e976-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a386c24bf18b6bb095e98b5310002b515978e976-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM0815-100_camiseta-blanca-nike-mujer-dri-fit-academy-25_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM0815-100_camiseta-nike-mujer-dri-fit-academy-25-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM0815-100_camiseta-nike-mujer-dri-fit-academy-25-blanca_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ad0d1edcd9d23837a304f58d8560a749ff0db99-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cbec342f6768812633e667b5f6506da468d9d0f9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e75a2e2a983a30243d7c902bc70c93d414f19357-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM0815-100_camiseta-color-blanco-nike-mujer-dri-fit-academy-25_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM0815-100_camiseta-blanca-nike-mujer-dri-fit-academy-25_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM0815-100_camiseta-nike-mujer-dri-fit-academy-25-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM0815-100_camiseta-nike-mujer-dri-fit-academy-25-blanca_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a386c24bf18b6bb095e98b5310002b515978e976-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ad0d1edcd9d23837a304f58d8560a749ff0db99-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cbec342f6768812633e667b5f6506da468d9d0f9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e75a2e2a983a30243d7c902bc70c93d414f19357-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

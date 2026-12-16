@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3041-428_polo-color-azul-nike-tottenham-dri-fit-2-0_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3041-428_polo-color-azul-nike-tottenham-dri-fit-2-0_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c9ddb3ef4501e6b311f6ae02dc0f5d8869850f73-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c9ddb3ef4501e6b311f6ae02dc0f5d8869850f73-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3041-428_niqui-azul-nike-tottenham-dri-fit-2-0_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3041-428_niqui-nike-tottenham-dri-fit-2-0-azul_4_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3041-428_polo-color-azul-nike-tottenham-dri-fit-2-0_5_detalle-general.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3041-428_polo-nike-tottenham-dri-fit-2-0-color-azul_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d70af41fbd361a876ed968f56686113eb2b71e02-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cacca727065df66ccd5c31fb94e05bdb151c3ef6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/68ab4cee352debe3d61bdf93581b0e73c63a4ecc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/58b2ccdfb7e21a91954ab4924af749f2be0477f6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3041-428_polo-color-azul-nike-tottenham-dri-fit-2-0_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3041-428_niqui-azul-nike-tottenham-dri-fit-2-0_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3041-428_niqui-nike-tottenham-dri-fit-2-0-azul_4_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3041-428_polo-color-azul-nike-tottenham-dri-fit-2-0_5_detalle-general.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3041-428_polo-nike-tottenham-dri-fit-2-0-color-azul_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c9ddb3ef4501e6b311f6ae02dc0f5d8869850f73-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d70af41fbd361a876ed968f56686113eb2b71e02-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cacca727065df66ccd5c31fb94e05bdb151c3ef6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/68ab4cee352debe3d61bdf93581b0e73c63a4ecc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/58b2ccdfb7e21a91954ab4924af749f2be0477f6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

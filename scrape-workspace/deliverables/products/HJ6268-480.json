@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6268-480_polo-color-azul-nike-atletico-dri-fit-2-0_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6268-480_polo-color-azul-nike-atletico-dri-fit-2-0_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/dec2eae8981f2c6d37bd1c2380c37ae1ebde0422-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/dec2eae8981f2c6d37bd1c2380c37ae1ebde0422-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6268-480_niqui-azul-nike-atletico-dri-fit-2-0_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6268-480_polo-nike-atletico-dri-fit-2-0-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6268-480_niqui-nike-atletico-dri-fit-2-0-azul_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1d4672ae39d91409db402c0e77b11b8de6637fcc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1479b75412c2be54b78776ef895ffa56ba351d6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7ab043c6ed94818b2e19c23ae713f8bd42ae144c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6268-480_polo-color-azul-nike-atletico-dri-fit-2-0_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6268-480_niqui-azul-nike-atletico-dri-fit-2-0_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6268-480_polo-nike-atletico-dri-fit-2-0-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6268-480_niqui-nike-atletico-dri-fit-2-0-azul_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dec2eae8981f2c6d37bd1c2380c37ae1ebde0422-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1d4672ae39d91409db402c0e77b11b8de6637fcc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1479b75412c2be54b78776ef895ffa56ba351d6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7ab043c6ed94818b2e19c23ae713f8bd42ae144c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

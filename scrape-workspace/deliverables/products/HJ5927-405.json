@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5927-405_medias-color-azul-nike-atletico-25-26-strike-_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5927-405_medias-color-azul-nike-atletico-25-26-strike-_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/bed28cfdf328d6339c43e50e23c2cab727c1a423-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/bed28cfdf328d6339c43e50e23c2cab727c1a423-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5927-405_medias-azules-nike-atletico-25-26-strike-_2_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5927-405_medias-nike-atletico-25-26-strike--color-azul_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5927-405_medias-nike-atletico-25-26-strike--azules_4_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5927-405_medias-color-azul-nike-atletico-25-26-strike-_5_detalle-trasero.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/06cd0f548d1376af5fbf783f56e45e8a455b6070-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5cf1d477737040d3c38cd90d121457ee8cd83664-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d3c69a02514a8efac98239272953ad9d02e4eac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8b44f5ebeac61bdd5366950e4776d353da232af1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5927-405_medias-color-azul-nike-atletico-25-26-strike-_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5927-405_medias-azules-nike-atletico-25-26-strike-_2_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5927-405_medias-nike-atletico-25-26-strike--color-azul_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5927-405_medias-nike-atletico-25-26-strike--azules_4_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5927-405_medias-color-azul-nike-atletico-25-26-strike-_5_detalle-trasero.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bed28cfdf328d6339c43e50e23c2cab727c1a423-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/06cd0f548d1376af5fbf783f56e45e8a455b6070-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5cf1d477737040d3c38cd90d121457ee8cd83664-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d3c69a02514a8efac98239272953ad9d02e4eac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8b44f5ebeac61bdd5366950e4776d353da232af1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

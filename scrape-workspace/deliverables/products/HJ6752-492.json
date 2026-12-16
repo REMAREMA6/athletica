@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6752-492_pantalon-corto-color-azul-nike-inter-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6752-492_pantalon-corto-color-azul-nike-inter-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/480de26ef9638f06ef04ba91f58c0050b2fdc0b1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/480de26ef9638f06ef04ba91f58c0050b2fdc0b1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6752-492_short-azul-marino-nike-inter-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6752-492_pantalon-corto-nike-inter-entrenamiento-dri-fit-strike-color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6752-492_short-nike-inter-entrenamiento-dri-fit-strike-azul-marino_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6752-492_pantalon-corto-color-azul-nike-inter-entrenamiento-dri-fit-strike_5_detalle-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6752-492_pantalon-corto-azul-marino-nike-inter-entrenamiento-dri-fit-strike_6_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c0d0fe13cefb29c2f2e87818ad1a5a072b1f8e51-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/127931d580bf9575f7d1b5cb0fcefbca8033ae13-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c7954f525b56943c22aa636a8305e3afca8ccb4e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c807dd586b2fe6a99ab2b112f55a145d26b6c6a6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc6b894dd01869b075af07cc4ffc6568fcc6b370-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6752-492_pantalon-corto-color-azul-nike-inter-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6752-492_short-azul-marino-nike-inter-entrenamiento-dri-fit-strike_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6752-492_pantalon-corto-nike-inter-entrenamiento-dri-fit-strike-color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6752-492_short-nike-inter-entrenamiento-dri-fit-strike-azul-marino_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6752-492_pantalon-corto-color-azul-nike-inter-entrenamiento-dri-fit-strike_5_detalle-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6752-492_pantalon-corto-azul-marino-nike-inter-entrenamiento-dri-fit-strike_6_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/480de26ef9638f06ef04ba91f58c0050b2fdc0b1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c0d0fe13cefb29c2f2e87818ad1a5a072b1f8e51-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/127931d580bf9575f7d1b5cb0fcefbca8033ae13-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c7954f525b56943c22aa636a8305e3afca8ccb4e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c807dd586b2fe6a99ab2b112f55a145d26b6c6a6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc6b894dd01869b075af07cc4ffc6568fcc6b370-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5922-100_medias-color-blanco-nike-tottenham-25-26-strike-_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5922-100_medias-color-blanco-nike-tottenham-25-26-strike-_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/09c136706af82cee900f1b2a8e7b9f94edc2081d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/09c136706af82cee900f1b2a8e7b9f94edc2081d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5922-100_medias-blanco-nike-tottenham-25-26-strike-_2_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5922-100_medias-nike-tottenham-25-26-strike--color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5922-100_medias-nike-tottenham-25-26-strike--blanco_4_detalle-medias-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5922-100_medias-color-blanco-nike-tottenham-25-26-strike-_5_detalle-medias-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3686b4d1ad0f895da254d0ed4d8051fbf5b926b0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db037742c4e46adc5c1c05eef3c12d4232bf481a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8bca43e17a698565a28010dd494d5dc4e3ee6fb2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/83625e451da5afbb6d8b3b6743b35dfa32cbd9cc-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5922-100_medias-color-blanco-nike-tottenham-25-26-strike-_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5922-100_medias-blanco-nike-tottenham-25-26-strike-_2_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5922-100_medias-nike-tottenham-25-26-strike--color-blanco_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5922-100_medias-nike-tottenham-25-26-strike--blanco_4_detalle-medias-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5922-100_medias-color-blanco-nike-tottenham-25-26-strike-_5_detalle-medias-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09c136706af82cee900f1b2a8e7b9f94edc2081d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3686b4d1ad0f895da254d0ed4d8051fbf5b926b0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/db037742c4e46adc5c1c05eef3c12d4232bf481a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8bca43e17a698565a28010dd494d5dc4e3ee6fb2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/83625e451da5afbb6d8b3b6743b35dfa32cbd9cc-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

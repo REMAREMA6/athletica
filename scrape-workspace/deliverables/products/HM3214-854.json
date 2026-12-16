@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3214-854_pantalon-corto-color-azul-nike-3a-barcelona-match-25-26-dfadv_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3214-854_pantalon-corto-color-azul-nike-3a-barcelona-match-25-26-dfadv_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/04f7337d9a2cc06e7dcd9ea11ab50b23b6a6e05a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/04f7337d9a2cc06e7dcd9ea11ab50b23b6a6e05a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3214-854_short-azul-marino-nike-3a-barcelona-match-25-26-dfadv_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3214-854_pantalon-corto-nike-3a-barcelona-match-25-26-dfadv-color-azul_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3214-854_short-nike-3a-barcelona-match-25-26-dfadv-azul-marino_4_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3214-854_pantalon-corto-color-azul-nike-3a-barcelona-match-25-26-dfadv_5_detalle-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/785f290220f22afe282d32c0df6d28c34673ae24-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f4138a5e50d2044d9285b5d86ddd47d4b0eafc2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/46129ca0e51ec88631586a78cf92e4a549e81768-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d815615557a6b61d56573c39411eeb48a414e351-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3214-854_pantalon-corto-color-azul-nike-3a-barcelona-match-25-26-dfadv_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3214-854_short-azul-marino-nike-3a-barcelona-match-25-26-dfadv_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3214-854_pantalon-corto-nike-3a-barcelona-match-25-26-dfadv-color-azul_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3214-854_short-nike-3a-barcelona-match-25-26-dfadv-azul-marino_4_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3214-854_pantalon-corto-color-azul-nike-3a-barcelona-match-25-26-dfadv_5_detalle-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/04f7337d9a2cc06e7dcd9ea11ab50b23b6a6e05a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/785f290220f22afe282d32c0df6d28c34673ae24-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f4138a5e50d2044d9285b5d86ddd47d4b0eafc2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/46129ca0e51ec88631586a78cf92e4a549e81768-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d815615557a6b61d56573c39411eeb48a414e351-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

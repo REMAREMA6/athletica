@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ7136-614_camiseta-color-rojo-nike-atletico-pre-match-dri-fit-academy-pro_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ7136-614_camiseta-color-rojo-nike-atletico-pre-match-dri-fit-academy-pro_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f4a3da800387d2ea141ce08066bb72242c9bdbc4-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f4a3da800387d2ea141ce08066bb72242c9bdbc4-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ7136-614_camiseta-roja-nike-atletico-pre-match-dri-fit-academy-pro_2_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ7136-614_camiseta-nike-atletico-pre-match-dri-fit-academy-pro-color-rojo_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b75e6d14e0004e6747cdf3a552807c1bbecbbf19-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f60acf9d062831597f8009f8294b7592b8ff7892-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ7136-614_camiseta-color-rojo-nike-atletico-pre-match-dri-fit-academy-pro_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ7136-614_camiseta-roja-nike-atletico-pre-match-dri-fit-academy-pro_2_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ7136-614_camiseta-nike-atletico-pre-match-dri-fit-academy-pro-color-rojo_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f4a3da800387d2ea141ce08066bb72242c9bdbc4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b75e6d14e0004e6747cdf3a552807c1bbecbbf19-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f60acf9d062831597f8009f8294b7592b8ff7892-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3267-808_camiseta-color-naranja-nike-barcelona-entrenamiento-dfadv-strike-elite_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3267-808_camiseta-color-naranja-nike-barcelona-entrenamiento-dfadv-strike-elite_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/78b49c05a4c1a33f0741d236cd80c74d4ebd21cc-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/78b49c05a4c1a33f0741d236cd80c74d4ebd21cc-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3267-808_camiseta-melocoton-nike-barcelona-entrenamiento-dfadv-strike-elite_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3267-808_camiseta-nike-barcelona-entrenamiento-dfadv-strike-elite-color-naranja_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1f175c6ac09402e881f6a6e7301ea8cf2e7c3667-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8094b3edfa7c65b82cc4a67db47ee64774fae513-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3267-808_camiseta-color-naranja-nike-barcelona-entrenamiento-dfadv-strike-elite_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3267-808_camiseta-melocoton-nike-barcelona-entrenamiento-dfadv-strike-elite_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3267-808_camiseta-nike-barcelona-entrenamiento-dfadv-strike-elite-color-naranja_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/78b49c05a4c1a33f0741d236cd80c74d4ebd21cc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1f175c6ac09402e881f6a6e7301ea8cf2e7c3667-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8094b3edfa7c65b82cc4a67db47ee64774fae513-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

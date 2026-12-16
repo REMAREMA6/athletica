@@ -34,22 +34,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/L/HL8638_mallas-cortas-color-negro-adidas-techfit-mujer_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/L/HL8638_mallas-cortas-color-negro-adidas-techfit-mujer_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0ea5f11a948d0808f109e9fe2113bcc210c412ac-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0ea5f11a948d0808f109e9fe2113bcc210c412ac-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/L/HL8638_licras-cortas-azul-marino-adidas-techfit-mujer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/L/HL8638_calentadores-adidas-techfit-mujer-color-azul-marino_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/L/HL8638_mallas-cortas-adidas-techfit-mujer-azul-marino_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/L/HL8638_calentadores-color-azul-marino-adidas-techfit-mujer_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/L/HL8638_mallas-cortas-color-azul-marino-adidas-techfit-mujer_1_completa-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d5b212971847a42d57221387595e0bbcfc1c1bbf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f2654c463bac7b6fc651f7efd981095f320b43d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/099632960efc4c1289f89592f9c215f00c89abc2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f25363eb413aec521b6ecdb9bd58aaac3d7310a6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0ea5f11a948d0808f109e9fe2113bcc210c412ac-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/L/HL8638_mallas-cortas-color-negro-adidas-techfit-mujer_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/L/HL8638_licras-cortas-azul-marino-adidas-techfit-mujer_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/L/HL8638_calentadores-adidas-techfit-mujer-color-azul-marino_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/L/HL8638_mallas-cortas-adidas-techfit-mujer-azul-marino_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/L/HL8638_calentadores-color-azul-marino-adidas-techfit-mujer_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/L/HL8638_mallas-cortas-color-azul-marino-adidas-techfit-mujer_1_completa-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0ea5f11a948d0808f109e9fe2113bcc210c412ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d5b212971847a42d57221387595e0bbcfc1c1bbf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f2654c463bac7b6fc651f7efd981095f320b43d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/099632960efc4c1289f89592f9c215f00c89abc2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f25363eb413aec521b6ecdb9bd58aaac3d7310a6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0ea5f11a948d0808f109e9fe2113bcc210c412ac-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

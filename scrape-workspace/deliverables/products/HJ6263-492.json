@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6263-492_polo-color-azul-nike-inter-dri-fit-2-0_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6263-492_polo-color-azul-nike-inter-dri-fit-2-0_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0750fedc92409a4eaa4521f322feb394093a9aed-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0750fedc92409a4eaa4521f322feb394093a9aed-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6263-492_niqui-azul-marino-nike-inter-dri-fit-2-0_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6263-492_polo-nike-inter-dri-fit-2-0-color-azul_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bed0ba1f66a7f09d9359526b91e0b7ce5e5d98e0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c924e26552571a3bd29debc0af40c2a3c961f53-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6263-492_polo-color-azul-nike-inter-dri-fit-2-0_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6263-492_niqui-azul-marino-nike-inter-dri-fit-2-0_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6263-492_polo-nike-inter-dri-fit-2-0-color-azul_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0750fedc92409a4eaa4521f322feb394093a9aed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bed0ba1f66a7f09d9359526b91e0b7ce5e5d98e0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c924e26552571a3bd29debc0af40c2a3c961f53-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

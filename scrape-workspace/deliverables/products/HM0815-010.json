@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM0815-010_camiseta-color-negro-nike-mujer-dri-fit-academy-25_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM0815-010_camiseta-color-negro-nike-mujer-dri-fit-academy-25_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/10943f078fd549c764f36a99a253405f365f68ed-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/10943f078fd549c764f36a99a253405f365f68ed-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM0815-010_camiseta-negra-nike-mujer-dri-fit-academy-25_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM0815-010_camiseta-nike-mujer-dri-fit-academy-25-color-negro_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f8eafe7d8885d45820802291f986bd84eee1d1a2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3a8bea9a0dc6b4b62b1dd8304c45d6ad33683ae4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM0815-010_camiseta-color-negro-nike-mujer-dri-fit-academy-25_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM0815-010_camiseta-negra-nike-mujer-dri-fit-academy-25_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM0815-010_camiseta-nike-mujer-dri-fit-academy-25-color-negro_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/10943f078fd549c764f36a99a253405f365f68ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f8eafe7d8885d45820802291f986bd84eee1d1a2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3a8bea9a0dc6b4b62b1dd8304c45d6ad33683ae4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3257-855_pantalon-corto-color-azul-nike-3a-barcelona-mujer-25-26-dri-fit-stadium_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3257-855_pantalon-corto-color-azul-nike-3a-barcelona-mujer-25-26-dri-fit-stadium_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6c8b41a1727da53796ac7853a2195a9efb9e625b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6c8b41a1727da53796ac7853a2195a9efb9e625b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3257-855_short-azul-marino-nike-3a-barcelona-mujer-25-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3257-855_pantalon-corto-nike-3a-barcelona-mujer-25-26-dri-fit-stadium-color-azul_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3257-855_short-nike-3a-barcelona-mujer-25-26-dri-fit-stadium-azul-marino_4_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0df1730895c8fd797b898d21f681c487283e17f1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f3da41e3139f5d4e7e9f7183865646be5b86007d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/87c83bde5c24dbe8b8001c9c3734c3271366dcd3-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3257-855_pantalon-corto-color-azul-nike-3a-barcelona-mujer-25-26-dri-fit-stadium_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3257-855_short-azul-marino-nike-3a-barcelona-mujer-25-26-dri-fit-stadium_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3257-855_pantalon-corto-nike-3a-barcelona-mujer-25-26-dri-fit-stadium-color-azul_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3257-855_short-nike-3a-barcelona-mujer-25-26-dri-fit-stadium-azul-marino_4_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6c8b41a1727da53796ac7853a2195a9efb9e625b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0df1730895c8fd797b898d21f681c487283e17f1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f3da41e3139f5d4e7e9f7183865646be5b86007d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/87c83bde5c24dbe8b8001c9c3734c3271366dcd3-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

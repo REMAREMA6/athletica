@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3062-010_chandal-color-negro-nike-inter-nino-woven_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3062-010_chandal-color-negro-nike-inter-nino-woven_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/885fa9d1f0eb8205fbad8260e9472b534dbf03ed-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/885fa9d1f0eb8205fbad8260e9472b534dbf03ed-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3062-010_chandal-negro-nike-inter-nino-woven_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3062-010_chandal-nike-inter-nino-woven-negro_4_detalle-manga-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3062-010_chandal-color-negro-nike-inter-nino-woven_5_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3062-010_chandal-negro-nike-inter-nino-woven_6_detalle-bajos.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3062-010_chandal-nike-inter-nino-woven-color-negro_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/948603614d76ba8eb345cb6ed5d6c4375cfa000a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4c1ecfc38c6837c76a7dd1315e17856483a6a05d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3bd31da5d9914c39c1772f3855ccbdd26d869694-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09a10ba0115efc5d4ed73765302d951d83b912bc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a042cc3a1f814a54e2db9e1478826465b899b60f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3062-010_chandal-color-negro-nike-inter-nino-woven_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3062-010_chandal-negro-nike-inter-nino-woven_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3062-010_chandal-nike-inter-nino-woven-negro_4_detalle-manga-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3062-010_chandal-color-negro-nike-inter-nino-woven_5_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3062-010_chandal-negro-nike-inter-nino-woven_6_detalle-bajos.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3062-010_chandal-nike-inter-nino-woven-color-negro_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/885fa9d1f0eb8205fbad8260e9472b534dbf03ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/948603614d76ba8eb345cb6ed5d6c4375cfa000a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4c1ecfc38c6837c76a7dd1315e17856483a6a05d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3bd31da5d9914c39c1772f3855ccbdd26d869694-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09a10ba0115efc5d4ed73765302d951d83b912bc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a042cc3a1f814a54e2db9e1478826465b899b60f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

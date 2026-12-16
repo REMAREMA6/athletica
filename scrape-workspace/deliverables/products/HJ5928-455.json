@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5928-455_medias-color-azul-nike-barcelona-nino-25-26-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5928-455_medias-color-azul-nike-barcelona-nino-25-26-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c5422ec921832f0303ff34143a06286cf541630f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c5422ec921832f0303ff34143a06286cf541630f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5928-455_medias-azul-marino-nike-barcelona-nino-25-26-strike_2_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5928-455_medias-nike-barcelona-nino-25-26-strike-color-azul_3_conjunto-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5928-455_medias-nike-barcelona-nino-25-26-strike-azul-marino_4_conjunto-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5928-455_medias-color-azul-nike-barcelona-nino-25-26-strike_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c8d0820653e6ef34998e1f0188fecf633952081d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e0506a7d26a5d923d1eb81b1f12102fcf3b4e510-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aa85ac0b78f3496b0ea8eddad0c557e52b244e1a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/96fc8a37dcc84488b7f254416e5ca3a0f74bb025-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5928-455_medias-color-azul-nike-barcelona-nino-25-26-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5928-455_medias-azul-marino-nike-barcelona-nino-25-26-strike_2_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5928-455_medias-nike-barcelona-nino-25-26-strike-color-azul_3_conjunto-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5928-455_medias-nike-barcelona-nino-25-26-strike-azul-marino_4_conjunto-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ5928-455_medias-color-azul-nike-barcelona-nino-25-26-strike_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c5422ec921832f0303ff34143a06286cf541630f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c8d0820653e6ef34998e1f0188fecf633952081d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e0506a7d26a5d923d1eb81b1f12102fcf3b4e510-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aa85ac0b78f3496b0ea8eddad0c557e52b244e1a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/96fc8a37dcc84488b7f254416e5ca3a0f74bb025-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

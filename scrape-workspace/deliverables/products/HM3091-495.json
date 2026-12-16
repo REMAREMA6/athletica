@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3091-495_chaqueta-color-azul-nike-chelsea-mujer-woven_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3091-495_chaqueta-color-azul-nike-chelsea-mujer-woven_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ceb9ea790801460f8f04b5ab2f6e1bdd8ac26bcf-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ceb9ea790801460f8f04b5ab2f6e1bdd8ac26bcf-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3091-495_chaqueta-chandal-azul-nike-chelsea-mujer-woven_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3091-495_chaqueta-entretiempo-nike-chelsea-mujer-woven-color-azul_3_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3e008e3139965a4fafefbd083f3f5a5957f89601-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8dc93c95668cd75b7cae72f985f36dff984401d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3091-495_chaqueta-color-azul-nike-chelsea-mujer-woven_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3091-495_chaqueta-chandal-azul-nike-chelsea-mujer-woven_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/M/HM3091-495_chaqueta-entretiempo-nike-chelsea-mujer-woven-color-azul_3_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ceb9ea790801460f8f04b5ab2f6e1bdd8ac26bcf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3e008e3139965a4fafefbd083f3f5a5957f89601-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8dc93c95668cd75b7cae72f985f36dff984401d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

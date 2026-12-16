@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6922-349_pantalon-largo-color-verde-nike-chelsea-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6922-349_pantalon-largo-color-verde-nike-chelsea-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6c1842c3418ca6320258df6373379d33fefd7c81-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6c1842c3418ca6320258df6373379d33fefd7c81-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6922-349_pantalon-chandal-verde-nike-chelsea-entrenamiento-dri-fit-strike_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6922-349_pantalon-chandal-nike-chelsea-entrenamiento-dri-fit-strike-color-verde_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6922-349_pantalon-largo-nike-chelsea-entrenamiento-dri-fit-strike-verde_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c1d58a7f78ae2d2e8b6ed4ebd784bdb33837eb24-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/568b3d2e291555056f958b093876ca563558fc3d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3782e1bf27d2dfaeebe8b998276946af140a877c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6922-349_pantalon-largo-color-verde-nike-chelsea-entrenamiento-dri-fit-strike_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6922-349_pantalon-chandal-verde-nike-chelsea-entrenamiento-dri-fit-strike_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6922-349_pantalon-chandal-nike-chelsea-entrenamiento-dri-fit-strike-color-verde_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/H/J/HJ6922-349_pantalon-largo-nike-chelsea-entrenamiento-dri-fit-strike-verde_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6c1842c3418ca6320258df6373379d33fefd7c81-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c1d58a7f78ae2d2e8b6ed4ebd784bdb33837eb24-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/568b3d2e291555056f958b093876ca563558fc3d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3782e1bf27d2dfaeebe8b998276946af140a877c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

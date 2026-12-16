@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3713_camiseta-color-amarillo-adidas-2a-colombia-1990_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3713_camiseta-color-amarillo-adidas-2a-colombia-1990_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/231d4b24eba6ab592ca65ab9144beb35ecfcdac3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/231d4b24eba6ab592ca65ab9144beb35ecfcdac3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3713_camiseta-amarilla-adidas-2a-colombia-1990_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3713_camiseta-adidas-2a-colombia-1990-color-amarillo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3713_camiseta-adidas-2a-colombia-1990-amarilla_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4b469bc173678fb750033c2b071eb7eae33c8335-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1a43112bf10370906c3b3a9f245b75fc3e609fc4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/03ca6815dc08710a27d570e14e52350b6d2eacb1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3713_camiseta-color-amarillo-adidas-2a-colombia-1990_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3713_camiseta-amarilla-adidas-2a-colombia-1990_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3713_camiseta-adidas-2a-colombia-1990-color-amarillo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3713_camiseta-adidas-2a-colombia-1990-amarilla_4_detalle-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/231d4b24eba6ab592ca65ab9144beb35ecfcdac3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4b469bc173678fb750033c2b071eb7eae33c8335-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1a43112bf10370906c3b3a9f245b75fc3e609fc4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/03ca6815dc08710a27d570e14e52350b6d2eacb1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

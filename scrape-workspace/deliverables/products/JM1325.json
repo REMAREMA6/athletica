@@ -38,16 +38,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM1325_pantalon-corto-color-azul-adidas-argentina-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM1325_pantalon-corto-color-azul-adidas-argentina-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/967a88062adb23ed2f414c0af886e57d52450d96-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/967a88062adb23ed2f414c0af886e57d52450d96-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM1325_short-azul-marino-adidas-argentina-26_2_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM1325_pantalon-corto-adidas-argentina-26-color-azul_3_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/00b6a2ff33a82b32a5b631569bdbb8425a7db016-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c39d2de4c52a025c0568ddbeafdf38111c951c14-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM1325_pantalon-corto-color-azul-adidas-argentina-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM1325_short-azul-marino-adidas-argentina-26_2_detalle-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM1325_pantalon-corto-adidas-argentina-26-color-azul_3_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/967a88062adb23ed2f414c0af886e57d52450d96-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/00b6a2ff33a82b32a5b631569bdbb8425a7db016-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c39d2de4c52a025c0568ddbeafdf38111c951c14-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

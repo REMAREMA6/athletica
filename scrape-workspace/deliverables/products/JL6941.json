@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6941_pantalon-corto-color-blanco-adidas-italia-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6941_pantalon-corto-color-blanco-adidas-italia-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7a1c3d0a59674f43f896fd5913945a7bc81e581b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7a1c3d0a59674f43f896fd5913945a7bc81e581b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6941_pantalon-corto-adidas-italia-26-color-blanco_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6941_short-adidas-italia-26-blanco_4_detalle-lateral-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6941_short-blanco-adidas-italia-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/069d9cf86335330f2a74e12bc8d9fa98b662ab04-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f101e5f243b888ef2c929fa094adc338c5ce97d8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67f225eebe6c305cb43b62f6880b3f991caedba4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6941_pantalon-corto-color-blanco-adidas-italia-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6941_pantalon-corto-adidas-italia-26-color-blanco_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6941_short-adidas-italia-26-blanco_4_detalle-lateral-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6941_short-blanco-adidas-italia-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a1c3d0a59674f43f896fd5913945a7bc81e581b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/069d9cf86335330f2a74e12bc8d9fa98b662ab04-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f101e5f243b888ef2c929fa094adc338c5ce97d8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67f225eebe6c305cb43b62f6880b3f991caedba4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

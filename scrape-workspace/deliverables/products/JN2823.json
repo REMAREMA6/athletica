@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN2823_camiseta-color-azul-adidas-manchester-united-icon_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN2823_camiseta-color-azul-adidas-manchester-united-icon_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fa59dc706d4bdf21f3c93ad0684ba0b8537a8b9e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fa59dc706d4bdf21f3c93ad0684ba0b8537a8b9e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN2823_camiseta-azul-marino-adidas-manchester-united-icon_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN2823_camiseta-adidas-manchester-united-icon-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN2823_camiseta-adidas-manchester-united-icon-azul-marino_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/82d6638b0450ba0c31867d6b9ce884d05d960ddb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc6b5a93a9d45c1f045f53fb190ac7c8c323e838-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7845350e7a73611ed713df69b0b0269c9ddc6d95-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN2823_camiseta-color-azul-adidas-manchester-united-icon_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN2823_camiseta-azul-marino-adidas-manchester-united-icon_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN2823_camiseta-adidas-manchester-united-icon-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN2823_camiseta-adidas-manchester-united-icon-azul-marino_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fa59dc706d4bdf21f3c93ad0684ba0b8537a8b9e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/82d6638b0450ba0c31867d6b9ce884d05d960ddb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc6b5a93a9d45c1f045f53fb190ac7c8c323e838-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7845350e7a73611ed713df69b0b0269c9ddc6d95-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

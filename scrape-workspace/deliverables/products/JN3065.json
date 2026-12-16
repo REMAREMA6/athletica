@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3065_polo-color-blanco-adidas-real-madrid-icon_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3065_polo-color-blanco-adidas-real-madrid-icon_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6d1b8cb2b0d27a36671b4f00aaec6fde7360829c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6d1b8cb2b0d27a36671b4f00aaec6fde7360829c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3065_niqui-blanca-adidas-real-madrid-icon_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3065_polo-adidas-real-madrid-icon-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3065_niqui-adidas-real-madrid-icon-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/afe2736f03c500bfc4a41cfd021c07f734649320-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c3868479499cfffe0dfce6f7bb28601a71ab91a6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/28bb109c1a34b764e00f0b2922b36245a96b6b4a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3065_polo-color-blanco-adidas-real-madrid-icon_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3065_niqui-blanca-adidas-real-madrid-icon_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3065_polo-adidas-real-madrid-icon-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3065_niqui-adidas-real-madrid-icon-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6d1b8cb2b0d27a36671b4f00aaec6fde7360829c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/afe2736f03c500bfc4a41cfd021c07f734649320-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c3868479499cfffe0dfce6f7bb28601a71ab91a6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/28bb109c1a34b764e00f0b2922b36245a96b6b4a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

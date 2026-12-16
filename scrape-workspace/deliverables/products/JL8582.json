@@ -39,18 +39,18 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8582_camiseta-color-negro-adidas-3a-mexico-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8582_camiseta-color-negro-adidas-3a-mexico-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/940d59ff06d159595948605110f6bd01659d4cf4-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/940d59ff06d159595948605110f6bd01659d4cf4-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8582_camiseta-negra-adidas-3a-mexico-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8582_camiseta-adidas-3a-mexico-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8582_camiseta-adidas-3a-mexico-26-negra_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/90aab34b74ae1631dec3e875f26b506b8cc74368-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9c7a22f83b82e86d98384b3f7ea82b5d0a1d129a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4aafc934c1344f49af2b576ab6e483b762658844-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8582_camiseta-color-negro-adidas-3a-mexico-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8582_camiseta-negra-adidas-3a-mexico-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8582_camiseta-adidas-3a-mexico-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8582_camiseta-adidas-3a-mexico-26-negra_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/940d59ff06d159595948605110f6bd01659d4cf4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/90aab34b74ae1631dec3e875f26b506b8cc74368-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9c7a22f83b82e86d98384b3f7ea82b5d0a1d129a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4aafc934c1344f49af2b576ab6e483b762658844-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

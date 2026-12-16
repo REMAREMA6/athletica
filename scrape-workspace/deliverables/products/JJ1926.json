@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1926_pantalon-corto-color-blanco-adidas-real-madrid-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1926_pantalon-corto-color-blanco-adidas-real-madrid-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1640e807287807da1164b5ac84306dd67e312e15-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1640e807287807da1164b5ac84306dd67e312e15-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1926_pantalon-corto-adidas-real-madrid-25-26-color-blanco_3_detalle-lateral-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1926_short-adidas-real-madrid-25-26-blanco_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1926_short-blanco-adidas-real-madrid-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b7492af4bbaeaf4769c93f6cf8ad0072f0d761cb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86c7bda529ba8ff99f31c96226e3e82198d1ec7a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/784946b8bad5ff92c59e32fe5ff5a4e8fa1b1ff6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1926_pantalon-corto-color-blanco-adidas-real-madrid-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1926_pantalon-corto-adidas-real-madrid-25-26-color-blanco_3_detalle-lateral-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1926_short-adidas-real-madrid-25-26-blanco_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1926_short-blanco-adidas-real-madrid-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1640e807287807da1164b5ac84306dd67e312e15-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b7492af4bbaeaf4769c93f6cf8ad0072f0d761cb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86c7bda529ba8ff99f31c96226e3e82198d1ec7a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/784946b8bad5ff92c59e32fe5ff5a4e8fa1b1ff6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

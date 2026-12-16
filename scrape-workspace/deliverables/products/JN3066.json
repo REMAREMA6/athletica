@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3066_sudadera-color-azul-adidas-real-madrid-icon_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3066_sudadera-color-azul-adidas-real-madrid-icon_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/bd55f65fd6caef56e87f8a9182e5b14fe3828654-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/bd55f65fd6caef56e87f8a9182e5b14fe3828654-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3066_sudadera-azul-adidas-real-madrid-icon_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3066_sudadera-adidas-real-madrid-icon-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3066_sudadera-adidas-real-madrid-icon-azul_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/879c8357e9d031f9aff3561813ebdb22ca8b0ce9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/26afb3473714f66b00e42d129328645a75b0e903-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cdcc6b840fbb1e5f908ccfcda0d1dc67581df4c8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3066_sudadera-color-azul-adidas-real-madrid-icon_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3066_sudadera-azul-adidas-real-madrid-icon_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3066_sudadera-adidas-real-madrid-icon-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3066_sudadera-adidas-real-madrid-icon-azul_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd55f65fd6caef56e87f8a9182e5b14fe3828654-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/879c8357e9d031f9aff3561813ebdb22ca8b0ce9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/26afb3473714f66b00e42d129328645a75b0e903-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cdcc6b840fbb1e5f908ccfcda0d1dc67581df4c8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3571_chaqueta-color-rojo-adidas-sevilla-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3571_chaqueta-color-rojo-adidas-sevilla-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/27ec8a5db4c9f692e222f9fc24e5dbfa143bf923-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/27ec8a5db4c9f692e222f9fc24e5dbfa143bf923-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3571_chaqueta-chandal-roja-adidas-sevilla-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3571_chaqueta-entretiempo-adidas-sevilla-entrenamiento-color-rojo_3_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66caca13bb7bf8b10b10935f7754d7c56b06fd82-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd232a49e5555840c70f1115a5788508af515d12-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3571_chaqueta-color-rojo-adidas-sevilla-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3571_chaqueta-chandal-roja-adidas-sevilla-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3571_chaqueta-entretiempo-adidas-sevilla-entrenamiento-color-rojo_3_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/27ec8a5db4c9f692e222f9fc24e5dbfa143bf923-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66caca13bb7bf8b10b10935f7754d7c56b06fd82-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd232a49e5555840c70f1115a5788508af515d12-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

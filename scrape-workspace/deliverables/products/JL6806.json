@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6806_camiseta-color-negro-adidas-los-angeles-fc-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6806_camiseta-color-negro-adidas-los-angeles-fc-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9f9f2f3aa2ed416cb560ef6a849c64a783bf79b5-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9f9f2f3aa2ed416cb560ef6a849c64a783bf79b5-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6806_camiseta-negra-adidas-los-angeles-fc-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6806_camiseta-adidas-los-angeles-fc-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6806_camiseta-adidas-los-angeles-fc-26-negra_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5e44d04cf8628d377ebae91bc2c3d8ae2242fb10-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/44f883bb7eba5d6597b0e64608978bc865309d8c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/59fc96bf2890077ee213f310104ddf473eaf4637-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6806_camiseta-color-negro-adidas-los-angeles-fc-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6806_camiseta-negra-adidas-los-angeles-fc-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6806_camiseta-adidas-los-angeles-fc-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6806_camiseta-adidas-los-angeles-fc-26-negra_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f9f2f3aa2ed416cb560ef6a849c64a783bf79b5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5e44d04cf8628d377ebae91bc2c3d8ae2242fb10-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/44f883bb7eba5d6597b0e64608978bc865309d8c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/59fc96bf2890077ee213f310104ddf473eaf4637-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

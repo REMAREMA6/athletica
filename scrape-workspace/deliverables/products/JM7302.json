@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM7302_pantalon-corto-color-azul-adidas-inter-miami-og_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM7302_pantalon-corto-color-azul-adidas-inter-miami-og_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4766785852d1d032c5b5e34ed1db6d217f70a6e8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4766785852d1d032c5b5e34ed1db6d217f70a6e8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM7302_short-azul-claro-adidas-inter-miami-og_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM7302_pantalon-corto-adidas-inter-miami-og-color-azul_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM7302_short-adidas-inter-miami-og-azul-claro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c72521b801542304a2c819f55f00bf6e1318ddb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1bbe639d8830bfdb6ad15001302d65c7dcf82461-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b058af1e0e7a629cbe31b4a1bf2b611264b279bb-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM7302_pantalon-corto-color-azul-adidas-inter-miami-og_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM7302_short-azul-claro-adidas-inter-miami-og_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM7302_pantalon-corto-adidas-inter-miami-og-color-azul_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM7302_short-adidas-inter-miami-og-azul-claro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4766785852d1d032c5b5e34ed1db6d217f70a6e8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c72521b801542304a2c819f55f00bf6e1318ddb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1bbe639d8830bfdb6ad15001302d65c7dcf82461-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b058af1e0e7a629cbe31b4a1bf2b611264b279bb-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8891_medias-color-azul-adidas-argentina-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8891_medias-color-azul-adidas-argentina-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8d77cb08437718679b4a87a5b7870d7dc17b34e0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8d77cb08437718679b4a87a5b7870d7dc17b34e0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8891_medias-azul-marino-adidas-argentina-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8891_medias-adidas-argentina-26-color-azul_3_detalle-punta.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8891_medias-adidas-argentina-26-azul-marino_4_detalle-talon.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5e19b9966f72bfa816236455b37ffc5664376e6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/74ff763b6c3d5371d952120ef61566e0b6e17042-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1122c1ff9a9a3a1234f50bcbbbd8e4246161ba78-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8891_medias-color-azul-adidas-argentina-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8891_medias-azul-marino-adidas-argentina-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8891_medias-adidas-argentina-26-color-azul_3_detalle-punta.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8891_medias-adidas-argentina-26-azul-marino_4_detalle-talon.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8d77cb08437718679b4a87a5b7870d7dc17b34e0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5e19b9966f72bfa816236455b37ffc5664376e6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/74ff763b6c3d5371d952120ef61566e0b6e17042-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1122c1ff9a9a3a1234f50bcbbbd8e4246161ba78-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,20 +39,20 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8546_camiseta-color-negro-adidas-3a-mexico-authentic-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8546_camiseta-color-negro-adidas-3a-mexico-authentic-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9ee023ff140e29ba13935ff72114364d1b4b7f7a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9ee023ff140e29ba13935ff72114364d1b4b7f7a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8546_camiseta-adidas-3a-mexico-authentic-26-color-negro_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8546_camiseta-adidas-3a-mexico-authentic-26-negra_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8546_camiseta-color-negro-adidas-3a-mexico-authentic-26_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8546_camiseta-negra-adidas-3a-mexico-authentic-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9236338c8b4999844b6323ae42413b61e72258a8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a66ac9f659951194eb9b6b9873def046c18c57f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dd41b12f92f4fa7644a4b56d17b6eb409847a7b4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ab30d8ad9d1101e445039514b730c2187241032-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8546_camiseta-color-negro-adidas-3a-mexico-authentic-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8546_camiseta-adidas-3a-mexico-authentic-26-color-negro_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8546_camiseta-adidas-3a-mexico-authentic-26-negra_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8546_camiseta-color-negro-adidas-3a-mexico-authentic-26_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8546_camiseta-negra-adidas-3a-mexico-authentic-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ee023ff140e29ba13935ff72114364d1b4b7f7a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9236338c8b4999844b6323ae42413b61e72258a8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a66ac9f659951194eb9b6b9873def046c18c57f2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dd41b12f92f4fa7644a4b56d17b6eb409847a7b4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ab30d8ad9d1101e445039514b730c2187241032-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

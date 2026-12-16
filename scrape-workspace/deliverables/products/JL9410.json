@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL9410_pantalon-corto-color-negro-adidas-olympique-lyon-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL9410_pantalon-corto-color-negro-adidas-olympique-lyon-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/34ec49051a9904fe8bc8116374f3eaff662d8505-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/34ec49051a9904fe8bc8116374f3eaff662d8505-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL9410_short-negro-adidas-olympique-lyon-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL9410_pantalon-corto-adidas-olympique-lyon-entrenamiento-color-negro_3_detalle-logotipo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL9410_short-adidas-olympique-lyon-entrenamiento-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8bf4390711f5725ba38b3072db8b5ac2bd4c30c2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e09cce2339566bbcda8b023d8b8063775f43f368-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1bc9d81ca176616a6f6b12acf3b3daa38547fe70-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL9410_pantalon-corto-color-negro-adidas-olympique-lyon-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL9410_short-negro-adidas-olympique-lyon-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL9410_pantalon-corto-adidas-olympique-lyon-entrenamiento-color-negro_3_detalle-logotipo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL9410_short-adidas-olympique-lyon-entrenamiento-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34ec49051a9904fe8bc8116374f3eaff662d8505-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8bf4390711f5725ba38b3072db8b5ac2bd4c30c2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e09cce2339566bbcda8b023d8b8063775f43f368-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1bc9d81ca176616a6f6b12acf3b3daa38547fe70-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

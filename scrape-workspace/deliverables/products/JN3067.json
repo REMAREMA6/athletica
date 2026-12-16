@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3067_pantalon-corto-color-gris-adidas-real-madrid-ubp_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3067_pantalon-corto-color-gris-adidas-real-madrid-ubp_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/32dc362f389cb9091cd6506dd52a7cc0e836135f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/32dc362f389cb9091cd6506dd52a7cc0e836135f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3067_short-gris-adidas-real-madrid-ubp_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3067_pantalon-corto-adidas-real-madrid-ubp-color-gris_3_detalle-lateral-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3067_short-adidas-real-madrid-ubp-gris_4_detalle-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3067_pantalon-corto-color-gris-adidas-real-madrid-ubp_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5bef395884262e413179e9e0ae9c2bbe2c46af0d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b0bc50af971fe344ce11d770820bb95c6f7b939-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/18860777636eb2a8631284b060f43e03889d1957-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/abcd25fa64471bc9b9d748cb0f415d110dbfc0a4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3067_pantalon-corto-color-gris-adidas-real-madrid-ubp_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3067_short-gris-adidas-real-madrid-ubp_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3067_pantalon-corto-adidas-real-madrid-ubp-color-gris_3_detalle-lateral-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3067_short-adidas-real-madrid-ubp-gris_4_detalle-bolsillo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3067_pantalon-corto-color-gris-adidas-real-madrid-ubp_5_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32dc362f389cb9091cd6506dd52a7cc0e836135f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5bef395884262e413179e9e0ae9c2bbe2c46af0d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b0bc50af971fe344ce11d770820bb95c6f7b939-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/18860777636eb2a8631284b060f43e03889d1957-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/abcd25fa64471bc9b9d748cb0f415d110dbfc0a4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

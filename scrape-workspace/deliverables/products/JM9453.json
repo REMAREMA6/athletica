@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM9453_camiseta-color-naranja-adidas-juventus-icon_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM9453_camiseta-color-naranja-adidas-juventus-icon_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0f5642411046e2bbb686cd7f9638b055898d13a3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0f5642411046e2bbb686cd7f9638b055898d13a3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM9453_camiseta-melocoton-adidas-juventus-icon_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM9453_camiseta-adidas-juventus-icon-color-naranja_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM9453_camiseta-adidas-juventus-icon-melocoton_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b7737b14aa122c85f6528f17fc334e83e2181af-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1e8c8e338354e4f9c0bb93c31750e57f116da552-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/33cd4acb08dd55ad9e80002fd278fe93ad17b202-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM9453_camiseta-color-naranja-adidas-juventus-icon_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM9453_camiseta-melocoton-adidas-juventus-icon_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM9453_camiseta-adidas-juventus-icon-color-naranja_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM9453_camiseta-adidas-juventus-icon-melocoton_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f5642411046e2bbb686cd7f9638b055898d13a3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b7737b14aa122c85f6528f17fc334e83e2181af-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1e8c8e338354e4f9c0bb93c31750e57f116da552-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/33cd4acb08dd55ad9e80002fd278fe93ad17b202-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

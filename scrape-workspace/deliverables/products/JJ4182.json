@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ4182_camiseta-color-azul-adidas-2a-real-madrid-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ4182_camiseta-color-azul-adidas-2a-real-madrid-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ad1a8b8647b9aa690f652eadee1a94341d3fe75e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ad1a8b8647b9aa690f652eadee1a94341d3fe75e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ4182_camiseta-azul-marino-adidas-2a-real-madrid-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ4182_camiseta-adidas-2a-real-madrid-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ4182_camiseta-adidas-2a-real-madrid-25-26-azul-marino_4_detalle-hombro-derecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f5bd532b02508bced517d12b71cb982a520cc7c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a8a8148224e5003a48b04598cf06f52f9a57bc3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71a04b659b92391ffa35f9f50f0805819be1346c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ4182_camiseta-color-azul-adidas-2a-real-madrid-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ4182_camiseta-azul-marino-adidas-2a-real-madrid-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ4182_camiseta-adidas-2a-real-madrid-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ4182_camiseta-adidas-2a-real-madrid-25-26-azul-marino_4_detalle-hombro-derecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ad1a8b8647b9aa690f652eadee1a94341d3fe75e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f5bd532b02508bced517d12b71cb982a520cc7c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a8a8148224e5003a48b04598cf06f52f9a57bc3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/71a04b659b92391ffa35f9f50f0805819be1346c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

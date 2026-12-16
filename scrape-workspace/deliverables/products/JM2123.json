@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM2123_camiseta-color-azul-adidas-real-madrid-icon_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM2123_camiseta-color-azul-adidas-real-madrid-icon_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b769456a2fef594cf700a15220fde7772ad9e296-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b769456a2fef594cf700a15220fde7772ad9e296-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM2123_camiseta-azul-adidas-real-madrid-icon_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM2123_camiseta-adidas-real-madrid-icon-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM2123_camiseta-adidas-real-madrid-icon-azul_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ea2221fe45b511aef256d6aabc3c6cecb3b57de-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b7e74b7659a8eb8d6620bd857be8eb599475c370-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba4cb5d432ecc3beab334b8ed3c4f0456a5ef37d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM2123_camiseta-color-azul-adidas-real-madrid-icon_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM2123_camiseta-azul-adidas-real-madrid-icon_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM2123_camiseta-adidas-real-madrid-icon-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM2123_camiseta-adidas-real-madrid-icon-azul_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b769456a2fef594cf700a15220fde7772ad9e296-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ea2221fe45b511aef256d6aabc3c6cecb3b57de-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b7e74b7659a8eb8d6620bd857be8eb599475c370-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba4cb5d432ecc3beab334b8ed3c4f0456a5ef37d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

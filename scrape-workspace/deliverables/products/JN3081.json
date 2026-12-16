@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3081_pantalon-corto-color-negro-adidas-real-madrid-us_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3081_pantalon-corto-color-negro-adidas-real-madrid-us_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/efaf85f19f136b295684ea6712d09125051363d3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/efaf85f19f136b295684ea6712d09125051363d3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3081_short-negro-adidas-real-madrid-us_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3081_pantalon-corto-adidas-real-madrid-us-color-negro_3_detalle-bolsillo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3081_short-adidas-real-madrid-us-negro_4_detalle-lateral-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fce05b2d17dcd144b3d91492d57d5baa0f6e9c28-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/140b3620a29f8d660563f90f482d8f6d53fac2ba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/abcd25fa64471bc9b9d748cb0f415d110dbfc0a4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3081_pantalon-corto-color-negro-adidas-real-madrid-us_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3081_short-negro-adidas-real-madrid-us_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3081_pantalon-corto-adidas-real-madrid-us-color-negro_3_detalle-bolsillo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3081_short-adidas-real-madrid-us-negro_4_detalle-lateral-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/efaf85f19f136b295684ea6712d09125051363d3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fce05b2d17dcd144b3d91492d57d5baa0f6e9c28-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/140b3620a29f8d660563f90f482d8f6d53fac2ba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/abcd25fa64471bc9b9d748cb0f415d110dbfc0a4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

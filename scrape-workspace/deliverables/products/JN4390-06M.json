@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390-06M_camiseta-color-rojo-adidas-espana-merino-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390-06M_camiseta-color-rojo-adidas-espana-merino-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/833aedf71f82b21f260a112f5549f21ca99ae461-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/833aedf71f82b21f260a112f5549f21ca99ae461-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390-06M_camiseta-roja-adidas-espana-merino-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390-06M_camiseta-adidas-espana-merino-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390-06M_camiseta-adidas-espana-merino-26-roja_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/babbd30fd25e477f4db33688e288c6810656fb5b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e95974aa3d99fbaee23c21d98c6621ccb676ed6a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c8c7277f90b9c72a61060b229c9263f139d23cc9-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390-06M_camiseta-color-rojo-adidas-espana-merino-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390-06M_camiseta-roja-adidas-espana-merino-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390-06M_camiseta-adidas-espana-merino-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN4390-06M_camiseta-adidas-espana-merino-26-roja_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/833aedf71f82b21f260a112f5549f21ca99ae461-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/babbd30fd25e477f4db33688e288c6810656fb5b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e95974aa3d99fbaee23c21d98c6621ccb676ed6a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c8c7277f90b9c72a61060b229c9263f139d23cc9-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

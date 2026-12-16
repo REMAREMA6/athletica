@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN2813_camiseta-color-azul-adidas-manchester-united-lifestyle_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN2813_camiseta-color-azul-adidas-manchester-united-lifestyle_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/34194c419e64f850551dd8f69362aa163b7cbcdd-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/34194c419e64f850551dd8f69362aa163b7cbcdd-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN2813_camiseta-azul-marino-adidas-manchester-united-lifestyle_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN2813_camiseta-adidas-manchester-united-lifestyle-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN2813_camiseta-adidas-manchester-united-lifestyle-azul-marino_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7c42d2ccbf6ec08fe57739b5776530f456dd0c86-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c9e27b5924fe5c4ebe75c3e451ab070566b088c9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/83f8581be56355eb9a64ba8a97fa93da72b64995-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN2813_camiseta-color-azul-adidas-manchester-united-lifestyle_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN2813_camiseta-azul-marino-adidas-manchester-united-lifestyle_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN2813_camiseta-adidas-manchester-united-lifestyle-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN2813_camiseta-adidas-manchester-united-lifestyle-azul-marino_4_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34194c419e64f850551dd8f69362aa163b7cbcdd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7c42d2ccbf6ec08fe57739b5776530f456dd0c86-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c9e27b5924fe5c4ebe75c3e451ab070566b088c9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/83f8581be56355eb9a64ba8a97fa93da72b64995-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

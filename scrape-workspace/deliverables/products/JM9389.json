@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM9389_pantalon-largo-color-marron-adidas-arsenal-icon_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM9389_pantalon-largo-color-marron-adidas-arsenal-icon_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/720f1a22ab2e94bd8725ed006c287a5fb07e87b8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/720f1a22ab2e94bd8725ed006c287a5fb07e87b8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM9389_pantalon-chandal-borgona-adidas-arsenal-icon_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM9389_pantalon-chandal-adidas-arsenal-icon-color-marron_3_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3dcb5b5d5c185a705746a3e0cb60349c25abfbc6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5e2a0603859b25d1fac3660fae1c7915bf35b73b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM9389_pantalon-largo-color-marron-adidas-arsenal-icon_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM9389_pantalon-chandal-borgona-adidas-arsenal-icon_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM9389_pantalon-chandal-adidas-arsenal-icon-color-marron_3_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/720f1a22ab2e94bd8725ed006c287a5fb07e87b8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3dcb5b5d5c185a705746a3e0cb60349c25abfbc6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5e2a0603859b25d1fac3660fae1c7915bf35b73b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

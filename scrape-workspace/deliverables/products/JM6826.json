@@ -34,18 +34,18 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM6826_guantes-de-portero-color-negro-adidas-predator-training-j_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM6826_guantes-de-portero-color-negro-adidas-predator-training-j_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/df5e29558bb68e56ed635844031d0414831b86c5-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/df5e29558bb68e56ed635844031d0414831b86c5-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM6826_guantes-portero-negros-adidas-predator-training-j_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM6826_guantes-de-arquero-adidas-predator-training-j-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM6826_guantes-de-futbol-adidas-predator-training-j-negros_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0cf3e476b5dc525cdf13de8618b91c864f6edc99-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a2b8ce7e1b866c736aed12be55794dc90fbf398f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73e477c6b3346a745fee2fda9321f84161f40054-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM6826_guantes-de-portero-color-negro-adidas-predator-training-j_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM6826_guantes-portero-negros-adidas-predator-training-j_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM6826_guantes-de-arquero-adidas-predator-training-j-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM6826_guantes-de-futbol-adidas-predator-training-j-negros_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df5e29558bb68e56ed635844031d0414831b86c5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0cf3e476b5dc525cdf13de8618b91c864f6edc99-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a2b8ce7e1b866c736aed12be55794dc90fbf398f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73e477c6b3346a745fee2fda9321f84161f40054-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

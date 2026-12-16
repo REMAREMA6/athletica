@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8386-11D_camiseta-color-azul-y-rosa-adidas-2a-belgica-doku-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8386-11D_camiseta-color-azul-y-rosa-adidas-2a-belgica-doku-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7699a29fb77284fa743f8bd4ff39f5d6abcde2fb-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7699a29fb77284fa743f8bd4ff39f5d6abcde2fb-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8386-11D_camiseta-azul-claro--rosa-adidas-2a-belgica-doku-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8386-11D_camiseta-adidas-2a-belgica-doku-26-color-azul-y-rosa_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8386-11D_camiseta-adidas-2a-belgica-doku-26-azul-claro--rosa_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ceb3e52d86e6e1090ab59e5b0fb6afc7b7d3ce7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d7ccc7bc0707d865d65f0950eacabc601354092e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0cd966c525dbfe0e9706abb212f9eabea067b66-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8386-11D_camiseta-color-azul-y-rosa-adidas-2a-belgica-doku-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8386-11D_camiseta-azul-claro--rosa-adidas-2a-belgica-doku-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8386-11D_camiseta-adidas-2a-belgica-doku-26-color-azul-y-rosa_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8386-11D_camiseta-adidas-2a-belgica-doku-26-azul-claro--rosa_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7699a29fb77284fa743f8bd4ff39f5d6abcde2fb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ceb3e52d86e6e1090ab59e5b0fb6afc7b7d3ce7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d7ccc7bc0707d865d65f0950eacabc601354092e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0cd966c525dbfe0e9706abb212f9eabea067b66-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

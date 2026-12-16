@@ -41,20 +41,20 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8580-16Q_camiseta-color-verde-adidas-mexico-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8580-16Q_camiseta-color-verde-adidas-mexico-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d83f9561028bca54f4cca5ff7e33fdc61a57db9a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d83f9561028bca54f4cca5ff7e33fdc61a57db9a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8580-16Q_camiseta-color-verde-adidas-mexico-quinones-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8580-16Q_camiseta-adidas-mexico-quinones-26-color-verde_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8580-16Q_camiseta-adidas-mexico-quinones-26-verde_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8580-16Q_camiseta-verde-adidas-mexico-quinones-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d83f9561028bca54f4cca5ff7e33fdc61a57db9a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca8d0b8d8480e5bb7ec86f911fe3a29892b57567-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/194f123779859f15a66453773077c69411327363-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b15124d04526f8048c308dc8025544fe6e99cfc9-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8580-16Q_camiseta-color-verde-adidas-mexico-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8580-16Q_camiseta-color-verde-adidas-mexico-quinones-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8580-16Q_camiseta-adidas-mexico-quinones-26-color-verde_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8580-16Q_camiseta-adidas-mexico-quinones-26-verde_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL8580-16Q_camiseta-verde-adidas-mexico-quinones-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d83f9561028bca54f4cca5ff7e33fdc61a57db9a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d83f9561028bca54f4cca5ff7e33fdc61a57db9a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ca8d0b8d8480e5bb7ec86f911fe3a29892b57567-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/194f123779859f15a66453773077c69411327363-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b15124d04526f8048c308dc8025544fe6e99cfc9-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

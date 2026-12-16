@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8385_pantalon-corto-color-negro-adidas-belgica-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8385_pantalon-corto-color-negro-adidas-belgica-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7f0d062324918065d1e5f3df09ae26f4c0b1865f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7f0d062324918065d1e5f3df09ae26f4c0b1865f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8385_short-negro-adidas-belgica-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8385_pantalon-corto-adidas-belgica-26-color-negro_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8385_short-adidas-belgica-26-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a73245493a1124b9ca5b6f3cc61a9bc89ded357a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f355e79609a538362144355266b4d16d70403db2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8f0e2a264934219d9fcf2c3d6b752c2e4a89a81-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8385_pantalon-corto-color-negro-adidas-belgica-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8385_short-negro-adidas-belgica-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8385_pantalon-corto-adidas-belgica-26-color-negro_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8385_short-adidas-belgica-26-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7f0d062324918065d1e5f3df09ae26f4c0b1865f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a73245493a1124b9ca5b6f3cc61a9bc89ded357a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f355e79609a538362144355266b4d16d70403db2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d8f0e2a264934219d9fcf2c3d6b752c2e4a89a81-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ3533_guantes-de-portero-color-naranja-adidas-predator-pro_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ3533_guantes-de-portero-color-naranja-adidas-predator-pro_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e4fb2e8fe1598c0622dec7dd57f7817cb2dbdf8e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e4fb2e8fe1598c0622dec7dd57f7817cb2dbdf8e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ3533_guantes-portero-naranjas-adidas-predator-pro_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ3533_guantes-de-arquero-adidas-predator-pro-color-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ3533_guantes-de-futbol-adidas-predator-pro-naranjas_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b5436db7be027fba3f1d9275762086cbaecd649-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9bbfad7cc9893a04bb5b5777184f5d653ef312d6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/202cd8e9a99652b5334e992a86730c0e0be6ab13-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ3533_guantes-de-portero-color-naranja-adidas-predator-pro_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ3533_guantes-portero-naranjas-adidas-predator-pro_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ3533_guantes-de-arquero-adidas-predator-pro-color-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ3533_guantes-de-futbol-adidas-predator-pro-naranjas_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e4fb2e8fe1598c0622dec7dd57f7817cb2dbdf8e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b5436db7be027fba3f1d9275762086cbaecd649-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9bbfad7cc9893a04bb5b5777184f5d653ef312d6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/202cd8e9a99652b5334e992a86730c0e0be6ab13-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

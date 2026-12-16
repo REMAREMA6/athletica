@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3058_chaqueta-color-azul-adidas-real-madrid-icon_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3058_chaqueta-color-azul-adidas-real-madrid-icon_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f0e24a4a5f55b00b2f83542e28439a59d7be8a62-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f0e24a4a5f55b00b2f83542e28439a59d7be8a62-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3058_chaqueta-chandal-azul-adidas-real-madrid-icon_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3058_chaqueta-entretiempo-adidas-real-madrid-icon-color-azul_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3058_chaqueta-adidas-real-madrid-icon-azul_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3a63d584c7b11bb6b8b654f1ee6460aedec71cf3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1d23d9c3bb88fc1e480b047e6c25243a3d8f98f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8d66626e1fa659507ddd78298ff0611a73bc01ff-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3058_chaqueta-color-azul-adidas-real-madrid-icon_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3058_chaqueta-chandal-azul-adidas-real-madrid-icon_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3058_chaqueta-entretiempo-adidas-real-madrid-icon-color-azul_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3058_chaqueta-adidas-real-madrid-icon-azul_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0e24a4a5f55b00b2f83542e28439a59d7be8a62-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3a63d584c7b11bb6b8b654f1ee6460aedec71cf3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1d23d9c3bb88fc1e480b047e6c25243a3d8f98f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8d66626e1fa659507ddd78298ff0611a73bc01ff-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

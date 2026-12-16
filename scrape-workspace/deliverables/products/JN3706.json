@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3706_camiseta-color-azul-adidas-italia-1970_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3706_camiseta-color-azul-adidas-italia-1970_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c5d734618ca8e0a22034c4dc488ae6c81384f032-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c5d734618ca8e0a22034c4dc488ae6c81384f032-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3706_camiseta-azul-adidas-italia-1970_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3706_camiseta-adidas-italia-1970-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3706_camiseta-adidas-italia-1970-azul_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63ed6066c788d966ee5c6c88c5d2e7779a6a7641-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/92206daae7659f97a531e22b94ce968213a0cce8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f6b25f32c84ae556d63cefbfd31d320d6710e82-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3706_camiseta-color-azul-adidas-italia-1970_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3706_camiseta-azul-adidas-italia-1970_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3706_camiseta-adidas-italia-1970-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3706_camiseta-adidas-italia-1970-azul_4_detalle-cuello-y-espalda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c5d734618ca8e0a22034c4dc488ae6c81384f032-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63ed6066c788d966ee5c6c88c5d2e7779a6a7641-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/92206daae7659f97a531e22b94ce968213a0cce8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f6b25f32c84ae556d63cefbfd31d320d6710e82-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8396_camiseta-color-blanco-y-azul-adidas-argentina-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8396_camiseta-color-blanco-y-azul-adidas-argentina-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1676123aadef05bba117a9d2e0e4e9dc14b2fa1d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1676123aadef05bba117a9d2e0e4e9dc14b2fa1d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8396_camiseta-albiceleste-adidas-argentina-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8396_camiseta-adidas-argentina-26-color-blanco-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8396_camiseta-adidas-argentina-26-albiceleste_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66fc22bc3f8f31a0df37bc820bdf795b80c1feeb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2bf73d58fda9c50b01808b80fd8348b1b4fb3ba6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/77915bcafddf7477456c2e9e3d4400270802c20d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8396_camiseta-color-blanco-y-azul-adidas-argentina-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8396_camiseta-albiceleste-adidas-argentina-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8396_camiseta-adidas-argentina-26-color-blanco-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8396_camiseta-adidas-argentina-26-albiceleste_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1676123aadef05bba117a9d2e0e4e9dc14b2fa1d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66fc22bc3f8f31a0df37bc820bdf795b80c1feeb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2bf73d58fda9c50b01808b80fd8348b1b4fb3ba6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/77915bcafddf7477456c2e9e3d4400270802c20d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

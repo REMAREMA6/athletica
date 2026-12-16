@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1925_pantalon-corto-color-azul-adidas-3a-real-madrid-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1925_pantalon-corto-color-azul-adidas-3a-real-madrid-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1f479ece18313fec19ab4a9d1df6a0f23f703f53-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1f479ece18313fec19ab4a9d1df6a0f23f703f53-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1925_short-azul-adidas-3a-real-madrid-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1925_pantalon-corto-adidas-3a-real-madrid-25-26-color-azul_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1925_short-adidas-3a-real-madrid-25-26-azul_4_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dd24333baf518e8bba38d57b2698879920f44dc8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/49a411111da19b111be282b4c1595aeda9cf3b4e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd35582c6fdc63ea799c47c8b907c0e048b6c7bc-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1925_pantalon-corto-color-azul-adidas-3a-real-madrid-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1925_short-azul-adidas-3a-real-madrid-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1925_pantalon-corto-adidas-3a-real-madrid-25-26-color-azul_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1925_short-adidas-3a-real-madrid-25-26-azul_4_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1f479ece18313fec19ab4a9d1df6a0f23f703f53-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dd24333baf518e8bba38d57b2698879920f44dc8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/49a411111da19b111be282b4c1595aeda9cf3b4e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd35582c6fdc63ea799c47c8b907c0e048b6c7bc-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

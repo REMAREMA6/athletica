@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3842_medias-color-azul-adidas-espana-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3842_medias-color-azul-adidas-espana-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9375d7591b8239503c6473d8ca8514488c4fb383-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9375d7591b8239503c6473d8ca8514488c4fb383-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3842_medias-azul-marino-adidas-espana-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3842_medias-adidas-espana-26-color-azul_3_detalle-talon.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3842_medias-adidas-espana-26-azul-marino_4_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9de1da3dab5af8af79501e635c0f9fa7a21b2068-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f46e3d6acd2639614daee69438fb949181c2d63e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4af9f8d4e5c0ef80f4af66c1183fbd87edaba5f6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3842_medias-color-azul-adidas-espana-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3842_medias-azul-marino-adidas-espana-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3842_medias-adidas-espana-26-color-azul_3_detalle-talon.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3842_medias-adidas-espana-26-azul-marino_4_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9375d7591b8239503c6473d8ca8514488c4fb383-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9de1da3dab5af8af79501e635c0f9fa7a21b2068-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f46e3d6acd2639614daee69438fb949181c2d63e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4af9f8d4e5c0ef80f4af66c1183fbd87edaba5f6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

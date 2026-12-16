@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1942_mallas-cortas-color-negro-adidas-squadra25-padded-gk-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1942_mallas-cortas-color-negro-adidas-squadra25-padded-gk-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/23245c4e3b8b02689d0cb7e97b7b61acb9f18572-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/23245c4e3b8b02689d0cb7e97b7b61acb9f18572-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1942_licras-cortas-negro-adidas-squadra25-padded-gk-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1942_calentadores-adidas-squadra25-padded-gk-nino-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1942_mallas-cortas-adidas-squadra25-padded-gk-nino-negro_4_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35496dd20fd64312168d8d60a5ce369d5e325885-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c30ac6f93933389a637deddb4af499fa9dacd21-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63cb27a4e6cc66e6aa09e34eb21b1e1543fa3d90-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1942_mallas-cortas-color-negro-adidas-squadra25-padded-gk-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1942_licras-cortas-negro-adidas-squadra25-padded-gk-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1942_calentadores-adidas-squadra25-padded-gk-nino-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/J/JJ1942_mallas-cortas-adidas-squadra25-padded-gk-nino-negro_4_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/23245c4e3b8b02689d0cb7e97b7b61acb9f18572-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35496dd20fd64312168d8d60a5ce369d5e325885-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c30ac6f93933389a637deddb4af499fa9dacd21-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63cb27a4e6cc66e6aa09e34eb21b1e1543fa3d90-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3057_pantalon-largo-color-azul-adidas-real-madrid-icon_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3057_pantalon-largo-color-azul-adidas-real-madrid-icon_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ffe2a89c5aa14389cb6e41c00a19a3075b69d78f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ffe2a89c5aa14389cb6e41c00a19a3075b69d78f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3057_pantalon-chandal-azul-adidas-real-madrid-icon_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3057_pantalon-chandal-adidas-real-madrid-icon-color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3057_pantalon-largo-adidas-real-madrid-icon-azul_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1631979a92c55cd0bbb37da8b052d07a202daca8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3e267f8f2ecc0bee104759308919f3abb72d5a80-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/07be70add1027d602b7a65151c9c77c8ef3179a1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3057_pantalon-largo-color-azul-adidas-real-madrid-icon_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3057_pantalon-chandal-azul-adidas-real-madrid-icon_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3057_pantalon-chandal-adidas-real-madrid-icon-color-azul_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3057_pantalon-largo-adidas-real-madrid-icon-azul_4_detalle-bajos.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ffe2a89c5aa14389cb6e41c00a19a3075b69d78f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1631979a92c55cd0bbb37da8b052d07a202daca8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3e267f8f2ecc0bee104759308919f3abb72d5a80-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/07be70add1027d602b7a65151c9c77c8ef3179a1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

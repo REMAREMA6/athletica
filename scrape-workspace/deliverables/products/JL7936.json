@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL7936_camiseta-color-negro-adidas-olympique-lyon-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL7936_camiseta-color-negro-adidas-olympique-lyon-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/86d4c86067048c3ec0aa3bdef06e1ab451e226e1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/86d4c86067048c3ec0aa3bdef06e1ab451e226e1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL7936_camiseta-adidas-olympique-lyon-pre-match-color-negro-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL7936_camiseta-adidas-olympique-lyon-pre-match-negra--roja_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL7936_camiseta-negra-adidas-olympique-lyon-pre-match_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6464cd5cdd7ebff6166b4b28a393a8d73bea4e37-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd126388aa3f385e974c1aac605e3eaf5a75a869-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/327831f63340cf21e686428e3fa14bd6be313930-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL7936_camiseta-color-negro-adidas-olympique-lyon-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL7936_camiseta-adidas-olympique-lyon-pre-match-color-negro-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL7936_camiseta-adidas-olympique-lyon-pre-match-negra--roja_4_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL7936_camiseta-negra-adidas-olympique-lyon-pre-match_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86d4c86067048c3ec0aa3bdef06e1ab451e226e1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6464cd5cdd7ebff6166b4b28a393a8d73bea4e37-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cd126388aa3f385e974c1aac605e3eaf5a75a869-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/327831f63340cf21e686428e3fa14bd6be313930-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

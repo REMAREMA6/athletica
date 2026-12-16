@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3841_medias-color-marron-adidas-2a-espana-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3841_medias-color-marron-adidas-2a-espana-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ab7e9e38354fc1cf9ea03bf4e7df714b248b742b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ab7e9e38354fc1cf9ea03bf4e7df714b248b742b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3841_medias-borgona-adidas-2a-espana-26_2_detalle-talon.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3841_medias-adidas-2a-espana-26-color-marron_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0bedeef22d93bc7dcaae222afa317c0110d22dc9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a28129b9dac3e218614957248ca57e6f95228f4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3841_medias-color-marron-adidas-2a-espana-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3841_medias-borgona-adidas-2a-espana-26_2_detalle-talon.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM3841_medias-adidas-2a-espana-26-color-marron_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab7e9e38354fc1cf9ea03bf4e7df714b248b742b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0bedeef22d93bc7dcaae222afa317c0110d22dc9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a28129b9dac3e218614957248ca57e6f95228f4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8395-22L.M_camiseta-color-negro-adidas-2a-argentina-lautaro-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8395-22L.M_camiseta-color-negro-adidas-2a-argentina-lautaro-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0a28ab60cff616118650801712b222967984f621-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0a28ab60cff616118650801712b222967984f621-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8395-22L.M_camiseta-negra-adidas-2a-argentina-lautaro-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8395-22L.M_camiseta-adidas-2a-argentina-lautaro-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8395-22L.M_camiseta-adidas-2a-argentina-lautaro-26-negra_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72879aa9e5bbdfaaa3463b10e20965ca3f9ed35c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b898fcd088f9b0ce8b59d35dac1d5502ab42f533-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/754b9e508d1cb8246c2b47085af932c1b40820ce-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8395-22L.M_camiseta-color-negro-adidas-2a-argentina-lautaro-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8395-22L.M_camiseta-negra-adidas-2a-argentina-lautaro-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8395-22L.M_camiseta-adidas-2a-argentina-lautaro-26-color-negro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM8395-22L.M_camiseta-adidas-2a-argentina-lautaro-26-negra_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a28ab60cff616118650801712b222967984f621-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72879aa9e5bbdfaaa3463b10e20965ca3f9ed35c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b898fcd088f9b0ce8b59d35dac1d5502ab42f533-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/754b9e508d1cb8246c2b47085af932c1b40820ce-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

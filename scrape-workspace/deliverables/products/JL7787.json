@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL7787_camiseta-color-negro-adidas-olympique-lyon-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL7787_camiseta-color-negro-adidas-olympique-lyon-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/02f46ae8bcd10aa06223618a71317b8d736c8f54-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/02f46ae8bcd10aa06223618a71317b8d736c8f54-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL7787_camiseta-negra-adidas-olympique-lyon-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL7787_camiseta-adidas-olympique-lyon-entrenamiento-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL7787_camiseta-adidas-olympique-lyon-entrenamiento-negra_4_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a85980a16c73ddfb4b82201e8ebcdbe2218013cf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1328243364a319587260f8f851b59342d90fa74b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/53dc43648cad3f6ef4d4c89b30bab3280e604906-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL7787_camiseta-color-negro-adidas-olympique-lyon-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL7787_camiseta-negra-adidas-olympique-lyon-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL7787_camiseta-adidas-olympique-lyon-entrenamiento-color-negro_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL7787_camiseta-adidas-olympique-lyon-entrenamiento-negra_4_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/02f46ae8bcd10aa06223618a71317b8d736c8f54-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a85980a16c73ddfb4b82201e8ebcdbe2218013cf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1328243364a319587260f8f851b59342d90fa74b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/53dc43648cad3f6ef4d4c89b30bab3280e604906-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

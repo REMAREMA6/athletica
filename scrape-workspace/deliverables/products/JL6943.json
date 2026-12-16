@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6943_pantalon-corto-color-azul-adidas-2a-italia-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6943_pantalon-corto-color-azul-adidas-2a-italia-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ebe9a592462fd2b8d251b7e2ee42124c8cb88ded-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ebe9a592462fd2b8d251b7e2ee42124c8cb88ded-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6943_short-azul-marino-adidas-2a-italia-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6943_pantalon-corto-adidas-2a-italia-26-color-azul_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6943_short-adidas-2a-italia-26-azul-marino_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fde076188a03859ca6e48c7a6b59dfaf338e35e7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b060d9fea58b7cd5affa91deba9b0836ea5b013c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cb9e550d626aa2984f25eb19c6924bc1f1773dd8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6943_pantalon-corto-color-azul-adidas-2a-italia-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6943_short-azul-marino-adidas-2a-italia-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6943_pantalon-corto-adidas-2a-italia-26-color-azul_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL6943_short-adidas-2a-italia-26-azul-marino_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ebe9a592462fd2b8d251b7e2ee42124c8cb88ded-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fde076188a03859ca6e48c7a6b59dfaf338e35e7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b060d9fea58b7cd5affa91deba9b0836ea5b013c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cb9e550d626aa2984f25eb19c6924bc1f1773dd8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

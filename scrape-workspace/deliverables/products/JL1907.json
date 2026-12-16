@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL1907_camiseta-color-blanco-adidas-olympique-lyon-mujer-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL1907_camiseta-color-blanco-adidas-olympique-lyon-mujer-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/deb05dbdfe04b8845cf06aaf901b4b69d0bb977a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/deb05dbdfe04b8845cf06aaf901b4b69d0bb977a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL1907_camiseta-blanca-adidas-olympique-lyon-mujer-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL1907_camiseta-adidas-olympique-lyon-mujer-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL1907_camiseta-adidas-olympique-lyon-mujer-25-26-blanca_4_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e19319a20a27edf3374fe3f1de649efb3d896358-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/faee78c92c106d62baa9f41fa811faf6cc5273e5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6509edfcb82cc52aadcaac7cc135e41f466ee744-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL1907_camiseta-color-blanco-adidas-olympique-lyon-mujer-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL1907_camiseta-blanca-adidas-olympique-lyon-mujer-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL1907_camiseta-adidas-olympique-lyon-mujer-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/L/JL1907_camiseta-adidas-olympique-lyon-mujer-25-26-blanca_4_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/deb05dbdfe04b8845cf06aaf901b4b69d0bb977a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e19319a20a27edf3374fe3f1de649efb3d896358-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/faee78c92c106d62baa9f41fa811faf6cc5273e5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6509edfcb82cc52aadcaac7cc135e41f466ee744-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

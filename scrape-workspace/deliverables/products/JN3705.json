@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3705_camiseta-color-blanco-adidas-alemania-1994_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3705_camiseta-color-blanco-adidas-alemania-1994_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7a273c1272f6e2103e9643d17982440edfd1ef1c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7a273c1272f6e2103e9643d17982440edfd1ef1c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3705_camiseta-blanca-adidas-alemania-1994_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3705_camiseta-adidas-alemania-1994-color-blanco_3_detalle-pecho-logotipo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3705_camiseta-adidas-alemania-1994-blanca_4_detalle-cuello.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3705_camiseta-color-blanco-adidas-alemania-1994_5_imagen-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1224d11541b03fabb478e1239667bef7a6c4e29b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8e3a3b64b61541780af277a3952fe9c709619c85-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/96807782661144272ba52451238127250c1df605-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/addb80c2f4d870739926a282a982abf28f94fa50-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3705_camiseta-color-blanco-adidas-alemania-1994_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3705_camiseta-blanca-adidas-alemania-1994_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3705_camiseta-adidas-alemania-1994-color-blanco_3_detalle-pecho-logotipo-y-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3705_camiseta-adidas-alemania-1994-blanca_4_detalle-cuello.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/N/JN3705_camiseta-color-blanco-adidas-alemania-1994_5_imagen-general.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a273c1272f6e2103e9643d17982440edfd1ef1c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1224d11541b03fabb478e1239667bef7a6c4e29b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8e3a3b64b61541780af277a3952fe9c709619c85-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/96807782661144272ba52451238127250c1df605-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/addb80c2f4d870739926a282a982abf28f94fa50-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

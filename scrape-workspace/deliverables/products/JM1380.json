@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM1380_camiseta-manga-larga-color-blanco-adidas-alemania-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM1380_camiseta-manga-larga-color-blanco-adidas-alemania-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/544b9edad6c3ddea538d11b65dc46a83e3bd0e3d-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/544b9edad6c3ddea538d11b65dc46a83e3bd0e3d-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM1380_camiseta-manga-larga-blanca-adidas-alemania-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM1380_camiseta-manga-larga-adidas-alemania-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM1380_camiseta-manga-larga-adidas-alemania-26-blanca_4_detalle-acabado-mangas-y-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/15ef87139a60a928f9fb7768ef0ac3a7986d956d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ccfbb7b45dd754729a451258866608268e40f32d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3bd13aa8426a05849aff12f396a718667161966d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM1380_camiseta-manga-larga-color-blanco-adidas-alemania-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM1380_camiseta-manga-larga-blanca-adidas-alemania-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM1380_camiseta-manga-larga-adidas-alemania-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/J/M/JM1380_camiseta-manga-larga-adidas-alemania-26-blanca_4_detalle-acabado-mangas-y-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/544b9edad6c3ddea538d11b65dc46a83e3bd0e3d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/15ef87139a60a928f9fb7768ef0ac3a7986d956d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ccfbb7b45dd754729a451258866608268e40f32d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3bd13aa8426a05849aff12f396a718667161966d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

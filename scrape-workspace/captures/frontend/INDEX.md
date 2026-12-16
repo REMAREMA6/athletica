@@ -1,6 +1,6 @@
 # futbolmania front-end capture
 
-Captured: 2026-12-16 21:42 UTC
+Captured: 2026-12-16 21:43 UTC
 
 | page | desktop | tablet | mobile |
 |---|---|---|---|
@@ -10,6 +10,7 @@ Captured: 2026-12-16 21:42 UTC
 | boots-brand-nike | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 744 looks, 2 states |
 | jerseys-category | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 716 looks, 2 states |
 | balls-category | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 692 looks, 2 states |
+| gloves-category | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 757 looks, 2 states |
 
 ## Not captured (by design or by limit)
 

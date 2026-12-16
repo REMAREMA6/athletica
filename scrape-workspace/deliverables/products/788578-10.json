@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788578-10_pantalon-largo-color-gris-puma-valencia-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788578-10_pantalon-largo-color-gris-puma-valencia-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9a15a04799b490979ebb91cbd5e05c09781c6931-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9a15a04799b490979ebb91cbd5e05c09781c6931-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788578-10_pantalon-chandal-gris-puma-valencia-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788578-10_pantalon-chandal-puma-valencia-entrenamiento-color-gris_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788578-10_pantalon-chandal-color-gris-puma-valencia-entrenamiento_5_detalle-bajos.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788578-10_pantalon-largo-puma-valencia-entrenamiento-gris_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/47763926a7f9cac7fe460b7166c21313902f6db1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ad94f9cb76ef6aa90121bb4a288f3542ada22678-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/53ca9b4579446e22951735296a260131dbe365fb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c7ac9b249be0bc5788e895ca436affc8c4261c68-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788578-10_pantalon-largo-color-gris-puma-valencia-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788578-10_pantalon-chandal-gris-puma-valencia-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788578-10_pantalon-chandal-puma-valencia-entrenamiento-color-gris_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788578-10_pantalon-chandal-color-gris-puma-valencia-entrenamiento_5_detalle-bajos.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788578-10_pantalon-largo-puma-valencia-entrenamiento-gris_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9a15a04799b490979ebb91cbd5e05c09781c6931-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/47763926a7f9cac7fe460b7166c21313902f6db1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ad94f9cb76ef6aa90121bb4a288f3542ada22678-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/53ca9b4579446e22951735296a260131dbe365fb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c7ac9b249be0bc5788e895ca436affc8c4261c68-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

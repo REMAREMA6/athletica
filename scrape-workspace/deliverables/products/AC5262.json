@@ -34,14 +34,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC5262_imagen-de-las-medias-adidas-milano-azul-marino_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC5262_imagen-de-las-medias-adidas-milano-azul-marino_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/207e3992b1a0e50d9866e6f3c860d2c6ee7e50cf-800x800.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/207e3992b1a0e50d9866e6f3c860d2c6ee7e50cf-800x800.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC5262_imagen-de-las-medias-adidas-milano-azul-marino_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2599cd18f2f4d7f1978ec785db095fe08076f7d4-800x800.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC5262_imagen-de-las-medias-adidas-milano-azul-marino_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC5262_imagen-de-las-medias-adidas-milano-azul-marino_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/207e3992b1a0e50d9866e6f3c860d2c6ee7e50cf-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2599cd18f2f4d7f1978ec785db095fe08076f7d4-800x800.jpg"
   ],
   "sanity_assets": [],
   "source": {

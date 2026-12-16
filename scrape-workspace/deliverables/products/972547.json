@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/7/972547_botellin-agua-color-blanco-runbott-termo-real-madrid-600-ml_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/7/972547_botellin-agua-color-blanco-runbott-termo-real-madrid-600-ml_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/292e06f96309917878b3e0072f0eee2af94aceec-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/292e06f96309917878b3e0072f0eee2af94aceec-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/7/972547_botellin-agua-blanco-runbott-termo-real-madrid-600-ml_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/7/972547_botellin-agua-runbott-termo-real-madrid-600-ml-color-blanco_3_detalle-boquilla.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/7/972547_botellin-agua-runbott-termo-real-madrid-600-ml-blanco_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/7/972547_botellin-agua-color-blanco-runbott-termo-real-madrid-600-ml_5_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d80029211308ca38cd92815ff0cb1b953f3680d8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/82836561337d8b5811ca52de0fada0ebbe30c95e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/22ad4d4b897d8e8e41388960d18452a2bade4f2a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d394ac5ec5dc1cc283697d0e5997a3da178d4f2-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/7/972547_botellin-agua-color-blanco-runbott-termo-real-madrid-600-ml_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/7/972547_botellin-agua-blanco-runbott-termo-real-madrid-600-ml_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/7/972547_botellin-agua-runbott-termo-real-madrid-600-ml-color-blanco_3_detalle-boquilla.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/7/972547_botellin-agua-runbott-termo-real-madrid-600-ml-blanco_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/7/972547_botellin-agua-color-blanco-runbott-termo-real-madrid-600-ml_5_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/292e06f96309917878b3e0072f0eee2af94aceec-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d80029211308ca38cd92815ff0cb1b953f3680d8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/82836561337d8b5811ca52de0fada0ebbe30c95e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/22ad4d4b897d8e8e41388960d18452a2bade4f2a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d394ac5ec5dc1cc283697d0e5997a3da178d4f2-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

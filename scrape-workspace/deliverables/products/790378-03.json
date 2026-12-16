@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/790378-03_camiseta-color-azul-puma-2a-valencia-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/790378-03_camiseta-color-azul-puma-2a-valencia-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2f2a39eaf73d26bebec49021fc14e56c97107b22-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2f2a39eaf73d26bebec49021fc14e56c97107b22-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/790378-03_camiseta-trullo-puma-2a-valencia-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/790378-03_camiseta-puma-2a-valencia-26-27-color-azul_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/790378-03_camiseta-puma-2a-valencia-26-27-trullo_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/790378-03_camiseta-color-azul-puma-2a-valencia-26-27_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/790378-03_camiseta-trullo-puma-2a-valencia-26-27_6_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/82182ccd25a5755de0af4cab2f2f8d8e6d039794-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7524ca1b17b99e9e52519baf4b07b771fad6fcf2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f330b2930a08a4cdc4f99f084eaeed63676af30-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/356039d499f9b202fd8fece5a69594213d70e440-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0fcf7aee4776e0502ec620913a33ce3e2343b374-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/790378-03_camiseta-color-azul-puma-2a-valencia-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/790378-03_camiseta-trullo-puma-2a-valencia-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/790378-03_camiseta-puma-2a-valencia-26-27-color-azul_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/790378-03_camiseta-puma-2a-valencia-26-27-trullo_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/790378-03_camiseta-color-azul-puma-2a-valencia-26-27_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/790378-03_camiseta-trullo-puma-2a-valencia-26-27_6_detalle-hombro-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f2a39eaf73d26bebec49021fc14e56c97107b22-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/82182ccd25a5755de0af4cab2f2f8d8e6d039794-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7524ca1b17b99e9e52519baf4b07b771fad6fcf2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f330b2930a08a4cdc4f99f084eaeed63676af30-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/356039d499f9b202fd8fece5a69594213d70e440-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0fcf7aee4776e0502ec620913a33ce3e2343b374-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

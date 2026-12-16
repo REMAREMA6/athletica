@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/949226-01_camiseta-color-rojo-y-blanco-puma-girona-nino-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/949226-01_camiseta-color-rojo-y-blanco-puma-girona-nino-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6f99fb5f5de9a3c2b3af4fb45cf171f6b72cd744-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6f99fb5f5de9a3c2b3af4fb45cf171f6b72cd744-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/949226-01_camiseta-roja--blanca-puma-girona-nino-26-27_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f31921c84e2944e85d1aa2583d1c5f847b6a9558-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/949226-01_camiseta-color-rojo-y-blanco-puma-girona-nino-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/949226-01_camiseta-roja--blanca-puma-girona-nino-26-27_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f99fb5f5de9a3c2b3af4fb45cf171f6b72cd744-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f31921c84e2944e85d1aa2583d1c5f847b6a9558-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

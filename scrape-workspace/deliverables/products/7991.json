@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/7991_imagen-de-las-mallas-de-futbol-con-proteccion-mcdavid-hex-2019-negro_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/7991_imagen-de-las-mallas-de-futbol-con-proteccion-mcdavid-hex-2019-negro_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/808947f283116945817d13c715c1061e9ba57e80-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/808947f283116945817d13c715c1061e9ba57e80-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/7991_imagen-de-las-mallas-de-futbol-con-proteccion-mcdavid-hex-2019-negro_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/7991_imagen-de-las-mallas-de-futbol-con-proteccion-mcdavid-hex-2019-negro_3_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/040a1eb556299f7359af2e36a49540166ce5d541-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9cd42363b1efac045d9e3cbe5400a141a49429ac-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/7991_imagen-de-las-mallas-de-futbol-con-proteccion-mcdavid-hex-2019-negro_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/7991_imagen-de-las-mallas-de-futbol-con-proteccion-mcdavid-hex-2019-negro_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/7991_imagen-de-las-mallas-de-futbol-con-proteccion-mcdavid-hex-2019-negro_3_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/808947f283116945817d13c715c1061e9ba57e80-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/040a1eb556299f7359af2e36a49540166ce5d541-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9cd42363b1efac045d9e3cbe5400a141a49429ac-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/7/972193_botellin-agua-color-rojo-runbott-termo-barcelona-fem-600-ml_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/7/972193_botellin-agua-color-rojo-runbott-termo-barcelona-fem-600-ml_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c9628172f68e610de5274856f3dc88967c1df123-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c9628172f68e610de5274856f3dc88967c1df123-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/7/972193_botellin-agua-granate-runbott-termo-barcelona-fem-600-ml_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/7/972193_botellin-agua-runbott-termo-barcelona-fem-600-ml-color-rojo_3_detalle-boquilla.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/7/972193_botellin-agua-runbott-termo-barcelona-fem-600-ml-granate_4_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1e3bd9b39cd308a0b70b3c1acc93fcf96d6e4236-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66d8a43edaba03330363aec57524084b113ff042-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f82bf83accf6a47eef2b8392cec8d165a150dfc-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/7/972193_botellin-agua-color-rojo-runbott-termo-barcelona-fem-600-ml_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/7/972193_botellin-agua-granate-runbott-termo-barcelona-fem-600-ml_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/7/972193_botellin-agua-runbott-termo-barcelona-fem-600-ml-color-rojo_3_detalle-boquilla.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/7/972193_botellin-agua-runbott-termo-barcelona-fem-600-ml-granate_4_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c9628172f68e610de5274856f3dc88967c1df123-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1e3bd9b39cd308a0b70b3c1acc93fcf96d6e4236-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/66d8a43edaba03330363aec57524084b113ff042-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6f82bf83accf6a47eef2b8392cec8d165a150dfc-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

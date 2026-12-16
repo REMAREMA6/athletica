@@ -38,20 +38,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788141-73_1.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788141-73_1.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/dc8b4e2557f97564500f2b5609c0ea4f3fc786f0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/dc8b4e2557f97564500f2b5609c0ea4f3fc786f0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788141-73_2.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788141-73_camiseta-puma-portugal-vitinha-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788141-73_camiseta-puma-portugal-vitinha-26-roja_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788141-73_camiseta-color-rojo-puma-portugal-vitinha-26_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ee50e8b20d72522077509a50dadb3f511fe6b09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc1d41fb920d551809325c6e3f4f2cb0f0098096-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14b1e188fa054ca215140b40a2c954035251b093-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f7b761152c20aaca7b460648a26282bfde9c48d0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788141-73_1.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788141-73_2.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788141-73_camiseta-puma-portugal-vitinha-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788141-73_camiseta-puma-portugal-vitinha-26-roja_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788141-73_camiseta-color-rojo-puma-portugal-vitinha-26_5_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc8b4e2557f97564500f2b5609c0ea4f3fc786f0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ee50e8b20d72522077509a50dadb3f511fe6b09-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc1d41fb920d551809325c6e3f4f2cb0f0098096-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14b1e188fa054ca215140b40a2c954035251b093-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f7b761152c20aaca7b460648a26282bfde9c48d0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/E/AEPA110_guantes-de-portero-color-blanco-rinat-aegix-pro_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/E/AEPA110_guantes-de-portero-color-blanco-rinat-aegix-pro_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3743ac6a90a4e97130d7e99b57a0f3f7995d2cf7-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3743ac6a90a4e97130d7e99b57a0f3f7995d2cf7-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/E/AEPA110_guantes-portero-blancos-rinat-aegix-pro_2_detalle-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/E/AEPA110_guantes-de-arquero-rinat-aegix-pro-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/E/AEPA110_guantes-de-futbol-rinat-aegix-pro-blancos_4_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/E/AEPA110_guantes-guardameta-color-blanco-rinat-aegix-pro_5_detalle-cierre-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/E/AEPA110_guantes-de-portero-blancos-rinat-aegix-pro_6_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5e1ff01874ddee8216a7824ec2bd9ee7a2f4743-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61ba0b4de273abd6b4d7c305c738067c6bd11b85-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9d1197518e2ff5605a9a367b5553565c14bf266-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf5fc36b4ab1eb9403400307a1bc6087c30de24b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4e2a57d2b68e3a0e269dce35bbb46003c1fa7fbe-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/E/AEPA110_guantes-de-portero-color-blanco-rinat-aegix-pro_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/E/AEPA110_guantes-portero-blancos-rinat-aegix-pro_2_detalle-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/E/AEPA110_guantes-de-arquero-rinat-aegix-pro-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/E/AEPA110_guantes-de-futbol-rinat-aegix-pro-blancos_4_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/E/AEPA110_guantes-guardameta-color-blanco-rinat-aegix-pro_5_detalle-cierre-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/E/AEPA110_guantes-de-portero-blancos-rinat-aegix-pro_6_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3743ac6a90a4e97130d7e99b57a0f3f7995d2cf7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5e1ff01874ddee8216a7824ec2bd9ee7a2f4743-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61ba0b4de273abd6b4d7c305c738067c6bd11b85-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f9d1197518e2ff5605a9a367b5553565c14bf266-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf5fc36b4ab1eb9403400307a1bc6087c30de24b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4e2a57d2b68e3a0e269dce35bbb46003c1fa7fbe-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

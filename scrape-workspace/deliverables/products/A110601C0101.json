@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/1/A110601C0101_camiseta-color-rojo-joma-torino-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/1/A110601C0101_camiseta-color-rojo-joma-torino-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ae9e5cba1c151095339413b8d5673c008928c9b6-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ae9e5cba1c151095339413b8d5673c008928c9b6-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/1/A110601C0101_camiseta-granate-joma-torino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/1/A110601C0101_camiseta-joma-torino-25-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/1/A110601C0101_camiseta-color-rojo-joma-torino-25-26_5_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/1/A110601C0101_camiseta-joma-torino-25-26-granate_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67a87ba656ce3bcc1db6536c66ff1a7b315414b6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/26ebfafed8ad65a94b95e4b5ee0edbbe54c23f3e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/38ebe6d4c736cb7c115225b73b8c3665de586ed1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ac0892eced8c9d42827a08ce32691162e24143f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/1/A110601C0101_camiseta-color-rojo-joma-torino-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/1/A110601C0101_camiseta-granate-joma-torino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/1/A110601C0101_camiseta-joma-torino-25-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/1/A110601C0101_camiseta-color-rojo-joma-torino-25-26_5_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/1/A110601C0101_camiseta-joma-torino-25-26-granate_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ae9e5cba1c151095339413b8d5673c008928c9b6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67a87ba656ce3bcc1db6536c66ff1a7b315414b6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/26ebfafed8ad65a94b95e4b5ee0edbbe54c23f3e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/38ebe6d4c736cb7c115225b73b8c3665de586ed1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9ac0892eced8c9d42827a08ce32691162e24143f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

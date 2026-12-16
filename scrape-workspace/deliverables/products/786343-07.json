@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786343-07_camiseta-color-negro-puma-borussia-dortmund-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786343-07_camiseta-color-negro-puma-borussia-dortmund-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/10bd8799fa111f9d116c18768dcdb57678eb26d5-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/10bd8799fa111f9d116c18768dcdb57678eb26d5-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786343-07_camiseta-negra-puma-borussia-dortmund-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786343-07_camiseta-puma-borussia-dortmund-pre-match-color-negro_3_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786343-07_camiseta-puma-borussia-dortmund-pre-match-negra_4_dorsal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c655d5b7c86670e415be91c48a206c6b7cdda0a8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/765e918aae21eaa8c9e237e1cf140cc7f4069d0b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35e0bd30702577ed0e177b6c14f4f2470bcb9734-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786343-07_camiseta-color-negro-puma-borussia-dortmund-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786343-07_camiseta-negra-puma-borussia-dortmund-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786343-07_camiseta-puma-borussia-dortmund-pre-match-color-negro_3_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786343-07_camiseta-puma-borussia-dortmund-pre-match-negra_4_dorsal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/10bd8799fa111f9d116c18768dcdb57678eb26d5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c655d5b7c86670e415be91c48a206c6b7cdda0a8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/765e918aae21eaa8c9e237e1cf140cc7f4069d0b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/35e0bd30702577ed0e177b6c14f4f2470bcb9734-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

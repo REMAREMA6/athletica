@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/787742-07_camiseta-color-blanco-puma-girona-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/787742-07_camiseta-color-blanco-puma-girona-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/235e42aacca768166b7ac5937096df5bcd24cca1-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/235e42aacca768166b7ac5937096df5bcd24cca1-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/787742-07_camiseta-blanca-puma-girona-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/787742-07_camiseta-puma-girona-pre-match-color-blanco_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/787742-07_camiseta-puma-girona-pre-match-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dfd3058306ade3f749ec1d106530f886e5cb3e15-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c33a11092e2162a071b7341bbb8402b5b7ac1d4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d735061b816601e06fad45f181a1486677c6365f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/787742-07_camiseta-color-blanco-puma-girona-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/787742-07_camiseta-blanca-puma-girona-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/787742-07_camiseta-puma-girona-pre-match-color-blanco_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/787742-07_camiseta-puma-girona-pre-match-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/235e42aacca768166b7ac5937096df5bcd24cca1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dfd3058306ade3f749ec1d106530f886e5cb3e15-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c33a11092e2162a071b7341bbb8402b5b7ac1d4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d735061b816601e06fad45f181a1486677c6365f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

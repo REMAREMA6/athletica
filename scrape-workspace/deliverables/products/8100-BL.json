@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/8100-BL_imagen-de-las-mallas-de-futbol-mcdavid-compression-2019-negro_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/8100-BL_imagen-de-las-mallas-de-futbol-mcdavid-compression-2019-negro_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a001f3f194a1381897e9a7650d6e54c2b8eeeb99-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a001f3f194a1381897e9a7650d6e54c2b8eeeb99-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/8100-BL_imagen-de-las-mallas-de-futbol-mcdavid-compression-2019-negro_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/8100-BL_imagen-de-las-mallas-de-futbol-mcdavid-compression-2019-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/8100-BL_imagen-de-las-mallas-de-futbol-mcdavid-compression-2019-negro_4_detalle-logo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf7d9ec110ac63dfaffc21b9056e6ae1ccb6510d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4806988ec19109c74c0a104778874840e447c181-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f44ac82deb6189fb71020db256a883e9e53bce78-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/8100-BL_imagen-de-las-mallas-de-futbol-mcdavid-compression-2019-negro_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/8100-BL_imagen-de-las-mallas-de-futbol-mcdavid-compression-2019-negro_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/8100-BL_imagen-de-las-mallas-de-futbol-mcdavid-compression-2019-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/8100-BL_imagen-de-las-mallas-de-futbol-mcdavid-compression-2019-negro_4_detalle-logo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a001f3f194a1381897e9a7650d6e54c2b8eeeb99-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf7d9ec110ac63dfaffc21b9056e6ae1ccb6510d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4806988ec19109c74c0a104778874840e447c181-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f44ac82deb6189fb71020db256a883e9e53bce78-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

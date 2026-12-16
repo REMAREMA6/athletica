@@ -38,20 +38,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601C0201_camiseta-color-azul-joma-getafe-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601C0201_camiseta-color-azul-joma-getafe-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2a419d5223e463c919df1f6801dd1cf81b7f4604-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2a419d5223e463c919df1f6801dd1cf81b7f4604-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601C0201_camiseta-azul-joma-getafe-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601C0201_camiseta-joma-getafe-25-26-azul_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601C0201_camiseta-color-azul-joma-getafe-25-26_5_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601C0201_camiseta-joma-getafe-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2456e687d8afe0d95a4ad1a29160ade61ae7343c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/89d93951761f6ddceb2cd0c08718295ef8554f92-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a80d20c7f9d6e76b4c918bc565a232af70f4943-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cac2685a3f319ab24fb7e734d12e7158d79899da-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601C0201_camiseta-color-azul-joma-getafe-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601C0201_camiseta-azul-joma-getafe-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601C0201_camiseta-joma-getafe-25-26-azul_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601C0201_camiseta-color-azul-joma-getafe-25-26_5_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601C0201_camiseta-joma-getafe-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2a419d5223e463c919df1f6801dd1cf81b7f4604-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2456e687d8afe0d95a4ad1a29160ade61ae7343c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/89d93951761f6ddceb2cd0c08718295ef8554f92-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a80d20c7f9d6e76b4c918bc565a232af70f4943-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cac2685a3f319ab24fb7e734d12e7158d79899da-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

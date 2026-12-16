@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8836-BK-AB_medias-compresion-color-negro-mcdavid-elite-compression_1_general.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8836-BK-AB_medias-compresion-color-negro-mcdavid-elite-compression_1_general.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/06046b84a93d934181747d4f37ca75b5dbc4c5b4-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/06046b84a93d934181747d4f37ca75b5dbc4c5b4-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8836-BK-AB_medias-compresion-negros-azulados-mcdavid-elite-compression_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8836-BK-AB_medias-compresion-mcdavid-elite-compression-color-negro_3_detalle-colocacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8836-BK-AB_medias-compresion-mcdavid-elite-compression-negros-azulados_4_detalle-inferior.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d63ab498e59126f58c77103e8389d42425a6bb1b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b71882da20684f328f93ee10e410e9598ee365e9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9daac995cb15507cc86f97a119b3d618a77a65c1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8836-BK-AB_medias-compresion-color-negro-mcdavid-elite-compression_1_general.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8836-BK-AB_medias-compresion-negros-azulados-mcdavid-elite-compression_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8836-BK-AB_medias-compresion-mcdavid-elite-compression-color-negro_3_detalle-colocacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8836-BK-AB_medias-compresion-mcdavid-elite-compression-negros-azulados_4_detalle-inferior.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/06046b84a93d934181747d4f37ca75b5dbc4c5b4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d63ab498e59126f58c77103e8389d42425a6bb1b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b71882da20684f328f93ee10e410e9598ee365e9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9daac995cb15507cc86f97a119b3d618a77a65c1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

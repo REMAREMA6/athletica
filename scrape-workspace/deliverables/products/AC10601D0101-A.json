@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601D0101-A_camiseta-color-azul-joma-getafe-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601D0101-A_camiseta-color-azul-joma-getafe-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e5950579af9ec06f10fadf520a74e14555628771-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e5950579af9ec06f10fadf520a74e14555628771-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601D0101-A_camiseta-azul-joma-getafe-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601D0101-A_camiseta-joma-getafe-26-27-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff840b68b86fd6a5e202cbfe0960118e8c25ca5e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a2f45454ff0e5f0631c7e4aa394e7e14b4a7115-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601D0101-A_camiseta-color-azul-joma-getafe-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601D0101-A_camiseta-azul-joma-getafe-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601D0101-A_camiseta-joma-getafe-26-27-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5950579af9ec06f10fadf520a74e14555628771-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff840b68b86fd6a5e202cbfe0960118e8c25ca5e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8a2f45454ff0e5f0631c7e4aa394e7e14b4a7115-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

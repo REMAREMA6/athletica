@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/1/913011-686_gorra-color-rosa-nike-sportswear-heritage86-futura-washed_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/1/913011-686_gorra-color-rosa-nike-sportswear-heritage86-futura-washed_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9afb8ab82212ead6df7b3917095ea15152a26b0f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9afb8ab82212ead6df7b3917095ea15152a26b0f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/1/913011-686_gorra-rosa-nike-sportswear-heritage86-futura-washed_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/1/913011-686_gorra-nike-sportswear-heritage86-futura-washed-color-rosa_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/1/913011-686_gorra-nike-sportswear-heritage86-futura-washed-rosa_4_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ecf9c556c1501d974eabcd3cd083c47f59ad979-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a9e006fd24db4933ae2148d621b7c3c30e6001f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d6af778b95bbc78a653a9c3646f8e7e83a9b25d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/1/913011-686_gorra-color-rosa-nike-sportswear-heritage86-futura-washed_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/1/913011-686_gorra-rosa-nike-sportswear-heritage86-futura-washed_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/1/913011-686_gorra-nike-sportswear-heritage86-futura-washed-color-rosa_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/1/913011-686_gorra-nike-sportswear-heritage86-futura-washed-rosa_4_detalle-frontal.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9afb8ab82212ead6df7b3917095ea15152a26b0f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3ecf9c556c1501d974eabcd3cd083c47f59ad979-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a9e006fd24db4933ae2148d621b7c3c30e6001f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d6af778b95bbc78a653a9c3646f8e7e83a9b25d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

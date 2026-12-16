@@ -40,18 +40,18 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/787642-05_chaqueta-color-gris-y-negro-puma-milan-x-slam-jam_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/787642-05_chaqueta-color-gris-y-negro-puma-milan-x-slam-jam_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/98ac3f5ffe150c744ba1ed766ef125e207f3c7da-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/98ac3f5ffe150c744ba1ed766ef125e207f3c7da-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/787642-05_chaqueta-chandal-gris--negra-puma-milan-x-slam-jam_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/787642-05_chaqueta-entretiempo-puma-milan-x-slam-jam-color-gris-y-negro_3_detalle-capcucha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/787642-05_chaqueta-puma-milan-x-slam-jam-gris--negra_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b47d268df2948db176fbf00bc2eb81519eca6258-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b36022fb10f6e9551507db82adb3a1055d8c1df8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b3a5df810a702f02e99dd9850b2633038c25ead4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/787642-05_chaqueta-color-gris-y-negro-puma-milan-x-slam-jam_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/787642-05_chaqueta-chandal-gris--negra-puma-milan-x-slam-jam_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/787642-05_chaqueta-entretiempo-puma-milan-x-slam-jam-color-gris-y-negro_3_detalle-capcucha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/787642-05_chaqueta-puma-milan-x-slam-jam-gris--negra_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/98ac3f5ffe150c744ba1ed766ef125e207f3c7da-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b47d268df2948db176fbf00bc2eb81519eca6258-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b36022fb10f6e9551507db82adb3a1055d8c1df8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b3a5df810a702f02e99dd9850b2633038c25ead4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/790375-01_camiseta-color-blanco-puma-valencia-nino-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/790375-01_camiseta-color-blanco-puma-valencia-nino-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6c3ab8ec1014a7336a83571bb976f583e0eadf99-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6c3ab8ec1014a7336a83571bb976f583e0eadf99-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/790375-01_camiseta-blanca-puma-valencia-nino-26-27_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/68aa9238d8f4df45b655bb02c06ae0bb9c1b584e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/790375-01_camiseta-color-blanco-puma-valencia-nino-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/9/790375-01_camiseta-blanca-puma-valencia-nino-26-27_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6c3ab8ec1014a7336a83571bb976f583e0eadf99-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/68aa9238d8f4df45b655bb02c06ae0bb9c1b584e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/8100-WH_imagen-de-las-mallas-de-futbol-mcdavid-compression-2019-blanco_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/8100-WH_imagen-de-las-mallas-de-futbol-mcdavid-compression-2019-blanco_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d89ccd555e33a0bccaf2ac283d66e03ec4a8a57a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d89ccd555e33a0bccaf2ac283d66e03ec4a8a57a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/8100-WH_imagen-de-las-mallas-de-futbol-mcdavid-compression-2019-blanco_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/8100-WH_imagen-de-las-mallas-de-futbol-mcdavid-compression-2019-blanco_3_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/94ba59f5aed1bd839faf25eb40ef35665c1ece25-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9cff91a4f8ce9092a8f24d37a19ac646b0f061c8-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/8100-WH_imagen-de-las-mallas-de-futbol-mcdavid-compression-2019-blanco_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/8100-WH_imagen-de-las-mallas-de-futbol-mcdavid-compression-2019-blanco_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/8100-WH_imagen-de-las-mallas-de-futbol-mcdavid-compression-2019-blanco_3_detalle-cintura.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d89ccd555e33a0bccaf2ac283d66e03ec4a8a57a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/94ba59f5aed1bd839faf25eb40ef35665c1ece25-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9cff91a4f8ce9092a8f24d37a19ac646b0f061c8-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

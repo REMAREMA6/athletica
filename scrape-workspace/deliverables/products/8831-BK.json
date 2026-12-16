@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8831-BK_imagen-de-las-medias-de-compresion-portero-futbol-mc-david-2019-negro_1_lateral.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8831-BK_imagen-de-las-medias-de-compresion-portero-futbol-mc-david-2019-negro_1_lateral.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9b2856386af7f37578a559381a41bf3c998ba391-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9b2856386af7f37578a559381a41bf3c998ba391-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8831-BK_medias-compresion-mcdavid-elite-recovery-color-negro_3_detalle-talon.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8831-BK_medias-compresion-mcdavid-elite-recovery-negras_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8831-BK_medias-compresion-negras-mcdavid-elite-recovery_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d57df7518e05130e21f05e04454fa456acb02bee-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fdd11f73588bfec83de443d9d9d7ce0f9f9369b2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aef4e9ef29718c5c03769082968bdafb4d500f9e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8831-BK_imagen-de-las-medias-de-compresion-portero-futbol-mc-david-2019-negro_1_lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8831-BK_medias-compresion-mcdavid-elite-recovery-color-negro_3_detalle-talon.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8831-BK_medias-compresion-mcdavid-elite-recovery-negras_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8831-BK_medias-compresion-negras-mcdavid-elite-recovery_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9b2856386af7f37578a559381a41bf3c998ba391-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d57df7518e05130e21f05e04454fa456acb02bee-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fdd11f73588bfec83de443d9d9d7ce0f9f9369b2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aef4e9ef29718c5c03769082968bdafb4d500f9e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

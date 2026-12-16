@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/3/939229-01_gorra-color-rojo-puma-girona_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/3/939229-01_gorra-color-rojo-puma-girona_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fa429db101bc22229cea95da662218a3d2459c3a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fa429db101bc22229cea95da662218a3d2459c3a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/3/939229-01_gorra-roja-puma-girona_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/56f3321c1d9537c0f076dbd0292ae371c01b75e7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/3/939229-01_gorra-color-rojo-puma-girona_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/3/939229-01_gorra-roja-puma-girona_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fa429db101bc22229cea95da662218a3d2459c3a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/56f3321c1d9537c0f076dbd0292ae371c01b75e7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

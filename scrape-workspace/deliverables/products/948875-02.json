@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948875-02_camiseta-color-negro-puma-valencia-pre-match-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948875-02_camiseta-color-negro-puma-valencia-pre-match-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b42e230477007865abb757ac8c5d7a0673b0917c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b42e230477007865abb757ac8c5d7a0673b0917c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948875-02_camiseta-negra-puma-valencia-pre-match-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fa05a43468cd1cdc27118e3032451f0104900115-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948875-02_camiseta-color-negro-puma-valencia-pre-match-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948875-02_camiseta-negra-puma-valencia-pre-match-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b42e230477007865abb757ac8c5d7a0673b0917c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fa05a43468cd1cdc27118e3032451f0104900115-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

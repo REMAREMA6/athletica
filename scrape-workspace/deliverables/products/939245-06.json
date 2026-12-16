@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/3/939245-06_chaqueta-color-azul-puma-girona-casual_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/3/939245-06_chaqueta-color-azul-puma-girona-casual_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3b74a67744ede6212a3681cc34be41df9a45373c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3b74a67744ede6212a3681cc34be41df9a45373c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/3/939245-06_chaqueta-chandal-azul-puma-girona-casual_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/3/939245-06_chaqueta-entretiempo-puma-girona-casual-color-azul_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/3/939245-06_chaqueta-puma-girona-casual-azul_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2729d5aab745a05690c87df9424af305608f00bf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d5ea35dd12c80cb2a37e529a58fb46f757fab7b1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1073e067fd9164e0c1f8cfa51ff2aaef4267f7d6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/3/939245-06_chaqueta-color-azul-puma-girona-casual_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/3/939245-06_chaqueta-chandal-azul-puma-girona-casual_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/3/939245-06_chaqueta-entretiempo-puma-girona-casual-color-azul_3_detalle-cierre-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/3/939245-06_chaqueta-puma-girona-casual-azul_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3b74a67744ede6212a3681cc34be41df9a45373c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2729d5aab745a05690c87df9424af305608f00bf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d5ea35dd12c80cb2a37e529a58fb46f757fab7b1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1073e067fd9164e0c1f8cfa51ff2aaef4267f7d6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

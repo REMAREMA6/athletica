@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8841-BK_medias-compresion-color-negro-mcdavid-compression_1_general.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8841-BK_medias-compresion-color-negro-mcdavid-compression_1_general.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/bf1802cf9e205f6fb9b95eb7960f24ad6607732c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/bf1802cf9e205f6fb9b95eb7960f24ad6607732c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8841-BK_medias-compresion-negras-mcdavid-compression_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8841-BK_medias-compresion-mcdavid-compression-color-negro_3_detalle-colocacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8841-BK_medias-compresion-mcdavid-compression-negras_4_detalle-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f830bfd7925a966af97889179196ea899d784829-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/85aaf1434dae4546ea14dcaef0ac48cba1a7ee36-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/047b21258e0b95021ffdf42ae20f54b90e99a186-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8841-BK_medias-compresion-color-negro-mcdavid-compression_1_general.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8841-BK_medias-compresion-negras-mcdavid-compression_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8841-BK_medias-compresion-mcdavid-compression-color-negro_3_detalle-colocacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/8/8841-BK_medias-compresion-mcdavid-compression-negras_4_detalle-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bf1802cf9e205f6fb9b95eb7960f24ad6607732c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f830bfd7925a966af97889179196ea899d784829-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/85aaf1434dae4546ea14dcaef0ac48cba1a7ee36-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/047b21258e0b95021ffdf42ae20f54b90e99a186-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

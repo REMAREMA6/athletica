@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/819352-001_chanclas-color-negro-nike-kawa-nino_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/819352-001_chanclas-color-negro-nike-kawa-nino_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/750ba85083d2184583b3899df63638dbbafb76a3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/750ba85083d2184583b3899df63638dbbafb76a3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/819352-001_sandalias-ducha-negras-nike-kawa-nino_2_superior-ambos-pies.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/819352-001_chancletas-nike-kawa-nino-color-negro_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a429a75c4d2df788fc0ed305e076f89834ec7ece-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/598e2c4a243aa5f92f329928bb5a517203b31847-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/819352-001_chanclas-color-negro-nike-kawa-nino_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/819352-001_sandalias-ducha-negras-nike-kawa-nino_2_superior-ambos-pies.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/1/819352-001_chancletas-nike-kawa-nino-color-negro_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/750ba85083d2184583b3899df63638dbbafb76a3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a429a75c4d2df788fc0ed305e076f89834ec7ece-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/598e2c4a243aa5f92f329928bb5a517203b31847-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

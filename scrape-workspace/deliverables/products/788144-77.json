@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788144-77_camiseta-color-rojo-puma-portugal-ronaldo-nino-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788144-77_camiseta-color-rojo-puma-portugal-ronaldo-nino-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/077c4c5b9b8a96d131007b25c32255e718397003-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/077c4c5b9b8a96d131007b25c32255e718397003-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788144-77_camiseta-roja-puma-portugal-ronaldo-nino-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788144-77_camiseta-puma-portugal-ronaldo-nino-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788144-77_camiseta-puma-portugal-ronaldo-nino-26-roja_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3985c8a98411793bcd48daddcb0465128a564db7-300x300.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/82dfc9a6d2487abc187566c92eb4cb45697f112b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fec8e6bdb583a37409adb4842c85fc92bf4105a8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788144-77_camiseta-color-rojo-puma-portugal-ronaldo-nino-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788144-77_camiseta-roja-puma-portugal-ronaldo-nino-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788144-77_camiseta-puma-portugal-ronaldo-nino-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788144-77_camiseta-puma-portugal-ronaldo-nino-26-roja_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/077c4c5b9b8a96d131007b25c32255e718397003-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3985c8a98411793bcd48daddcb0465128a564db7-300x300.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/82dfc9a6d2487abc187566c92eb4cb45697f112b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fec8e6bdb583a37409adb4842c85fc92bf4105a8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

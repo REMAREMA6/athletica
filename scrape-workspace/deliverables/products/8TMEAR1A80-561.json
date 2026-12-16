@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/T/8TMEAR1A80-561_calcetines-antideslizantes-color-azul-rinat-non-slip-semi-acolchados_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/T/8TMEAR1A80-561_calcetines-antideslizantes-color-azul-rinat-non-slip-semi-acolchados_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/28700436a18cbb6ed1044b7df3940797581938ff-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/28700436a18cbb6ed1044b7df3940797581938ff-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/T/8TMEAR1A80-561_calcetines-antideslizantes-azules-rinat-non-slip-semi-acolchados_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/T/8TMEAR1A80-561_calcetines-antideslizantes-rinat-non-slip-semi-acolchados-color-azul_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fa2897671feec0e8744a4f276bb57f5c37c1f7c5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7f7b6e04fcd24ecb634151de5f61f99cd4ed6900-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/T/8TMEAR1A80-561_calcetines-antideslizantes-color-azul-rinat-non-slip-semi-acolchados_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/T/8TMEAR1A80-561_calcetines-antideslizantes-azules-rinat-non-slip-semi-acolchados_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/8/T/8TMEAR1A80-561_calcetines-antideslizantes-rinat-non-slip-semi-acolchados-color-azul_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/28700436a18cbb6ed1044b7df3940797581938ff-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fa2897671feec0e8744a4f276bb57f5c37c1f7c5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7f7b6e04fcd24ecb634151de5f61f99cd4ed6900-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

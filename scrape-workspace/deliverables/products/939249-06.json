@@ -34,16 +34,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/3/939249-06_camiseta-color-azul-puma-girona-casual_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/3/939249-06_camiseta-color-azul-puma-girona-casual_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/94d1cdfca0d85c11282570b5290bfc9a85d02f54-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/94d1cdfca0d85c11282570b5290bfc9a85d02f54-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/3/939249-06_camiseta-azul-marino-puma-girona-casual_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/3/939249-06_camiseta-puma-girona-casual-color-azul_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e23d0a2f4ee981f140cbf7404dfed87ed01a510c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c148c455d9bf53cfb592efb7d85c3a7e2fd9fd4f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/3/939249-06_camiseta-color-azul-puma-girona-casual_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/3/939249-06_camiseta-azul-marino-puma-girona-casual_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/3/939249-06_camiseta-puma-girona-casual-color-azul_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/94d1cdfca0d85c11282570b5290bfc9a85d02f54-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e23d0a2f4ee981f140cbf7404dfed87ed01a510c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c148c455d9bf53cfb592efb7d85c3a7e2fd9fd4f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

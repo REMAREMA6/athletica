@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786610-07_camiseta-color-negro-puma-borussia-dortmund-entrenamiento_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786610-07_camiseta-color-negro-puma-borussia-dortmund-entrenamiento_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d0a37d8a6e51f5e1fc33182712596b0ab3824abc-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d0a37d8a6e51f5e1fc33182712596b0ab3824abc-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786610-07_camiseta-negra-puma-borussia-dortmund-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786610-07_camiseta-puma-borussia-dortmund-entrenamiento-color-negro_3_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786610-07_camiseta-puma-borussia-dortmund-entrenamiento-negra_4_detalle-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7e3e782e761d0d7e9b479d99c31c0beb922bbcc4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/217b8a06dfb2ed21a7b399bb561c8b96df8a00b3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1a244b6d68ff2398edd602c94589dd7edd0dc4a4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786610-07_camiseta-color-negro-puma-borussia-dortmund-entrenamiento_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786610-07_camiseta-negra-puma-borussia-dortmund-entrenamiento_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786610-07_camiseta-puma-borussia-dortmund-entrenamiento-color-negro_3_detalle-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786610-07_camiseta-puma-borussia-dortmund-entrenamiento-negra_4_detalle-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0a37d8a6e51f5e1fc33182712596b0ab3824abc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7e3e782e761d0d7e9b479d99c31c0beb922bbcc4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/217b8a06dfb2ed21a7b399bb561c8b96df8a00b3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1a244b6d68ff2398edd602c94589dd7edd0dc4a4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788072-01_camiseta-color-blanco-puma-parma-calcio-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788072-01_camiseta-color-blanco-puma-parma-calcio-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/999d77dd2974da43637f5b40b7d892343ed613be-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/999d77dd2974da43637f5b40b7d892343ed613be-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788072-01_camiseta-blanca-puma-parma-calcio-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788072-01_camiseta-puma-parma-calcio-26-27-color-blanco_3_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788072-01_camiseta-puma-parma-calcio-26-27-blanca_4_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788072-01_camiseta-color-blanco-puma-parma-calcio-26-27_5_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5525d56f10176d83fd46aa76093d119f0c9e2624-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/52761b7224abd567987e279dc859005655686bd0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/355c320ac8814237fcaef929d141a32ce3a05181-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/996d26ad3e7cd1bd737b793d517be955be7e467d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788072-01_camiseta-color-blanco-puma-parma-calcio-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788072-01_camiseta-blanca-puma-parma-calcio-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788072-01_camiseta-puma-parma-calcio-26-27-color-blanco_3_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788072-01_camiseta-puma-parma-calcio-26-27-blanca_4_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788072-01_camiseta-color-blanco-puma-parma-calcio-26-27_5_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/999d77dd2974da43637f5b40b7d892343ed613be-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5525d56f10176d83fd46aa76093d119f0c9e2624-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/52761b7224abd567987e279dc859005655686bd0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/355c320ac8814237fcaef929d141a32ce3a05181-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/996d26ad3e7cd1bd737b793d517be955be7e467d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

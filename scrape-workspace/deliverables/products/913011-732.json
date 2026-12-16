@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/1/913011-732_gorra-color-amarillo-nike-sportswear-heritage86-futura-washed_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/1/913011-732_gorra-color-amarillo-nike-sportswear-heritage86-futura-washed_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/73722d8b45cc6b30c508150e5a3c89d807c95547-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/73722d8b45cc6b30c508150e5a3c89d807c95547-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/1/913011-732_gorra-amarilla-nike-sportswear-heritage86-futura-washed_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/1/913011-732_gorra-nike-sportswear-heritage86-futura-washed-color-amarillo_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/1/913011-732_gorra-nike-sportswear-heritage86-futura-washed-amarilla_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2e3062d033fa4202e31826ed23ab923d2c455dd2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/19e843993ac339db965ef5553346b017aea4c9bb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f56edb4ba1f31decd930868087345c745ecd2412-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/1/913011-732_gorra-color-amarillo-nike-sportswear-heritage86-futura-washed_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/1/913011-732_gorra-amarilla-nike-sportswear-heritage86-futura-washed_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/1/913011-732_gorra-nike-sportswear-heritage86-futura-washed-color-amarillo_3_detalle-aplicacion.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/1/913011-732_gorra-nike-sportswear-heritage86-futura-washed-amarilla_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73722d8b45cc6b30c508150e5a3c89d807c95547-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2e3062d033fa4202e31826ed23ab923d2c455dd2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/19e843993ac339db965ef5553346b017aea4c9bb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f56edb4ba1f31decd930868087345c745ecd2412-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

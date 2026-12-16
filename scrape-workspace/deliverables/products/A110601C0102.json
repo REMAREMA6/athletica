@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/1/A110601C0102_camiseta-color-blanco-joma-2a-torino-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/1/A110601C0102_camiseta-color-blanco-joma-2a-torino-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/88355a822c104abd870a329ee801aad75695f689-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/88355a822c104abd870a329ee801aad75695f689-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/1/A110601C0102_camiseta-blanca-joma-2a-torino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/1/A110601C0102_camiseta-joma-2a-torino-25-26-blanca_4_d.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/1/A110601C0102_camiseta-joma-2a-torino-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/58eab61e03d3ea96588c5361749c3d30ac30bf7b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2569bba4ad02f05e5b2774b2b4e88d2e51b3807-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb67a3203e247d4065437ccffee5be5b876ad1ec-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/1/A110601C0102_camiseta-color-blanco-joma-2a-torino-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/1/A110601C0102_camiseta-blanca-joma-2a-torino-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/1/A110601C0102_camiseta-joma-2a-torino-25-26-blanca_4_d.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/1/A110601C0102_camiseta-joma-2a-torino-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/88355a822c104abd870a329ee801aad75695f689-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/58eab61e03d3ea96588c5361749c3d30ac30bf7b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c2569bba4ad02f05e5b2774b2b4e88d2e51b3807-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb67a3203e247d4065437ccffee5be5b876ad1ec-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

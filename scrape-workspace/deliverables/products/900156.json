@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/0/900156_espayi-adherencia-color-negro-gloveglu-moisturise---grip-200-ml_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/0/900156_espayi-adherencia-color-negro-gloveglu-moisturise---grip-200-ml_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4daac84da07521aeda83bce171aab9dacd659039-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4daac84da07521aeda83bce171aab9dacd659039-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/0/900156_espray-para-guantes-portero-negro-gloveglu-moisturise---grip-200-ml_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/0/900156_espayi-adherencia-gloveglu-moisturise---grip-200-ml-color-negro_3_detalle-instrucciones.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/0/900156_espray-para-guantes-portero-gloveglu-moisturise---grip-200-ml-negro_4_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/94d3a6924bd8369c6fb1d6ab26be307bf399a842-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cbf56c4daea2a066d3bfc389c99c966d0453efb9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3dfa2d22805e3a8c3ae27ac2c603f4dc1f4b1fdd-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/0/900156_espayi-adherencia-color-negro-gloveglu-moisturise---grip-200-ml_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/0/900156_espray-para-guantes-portero-negro-gloveglu-moisturise---grip-200-ml_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/0/900156_espayi-adherencia-gloveglu-moisturise---grip-200-ml-color-negro_3_detalle-instrucciones.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/0/900156_espray-para-guantes-portero-gloveglu-moisturise---grip-200-ml-negro_4_detalle-aplicacion.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4daac84da07521aeda83bce171aab9dacd659039-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/94d3a6924bd8369c6fb1d6ab26be307bf399a842-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cbf56c4daea2a066d3bfc389c99c966d0453efb9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3dfa2d22805e3a8c3ae27ac2c603f4dc1f4b1fdd-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

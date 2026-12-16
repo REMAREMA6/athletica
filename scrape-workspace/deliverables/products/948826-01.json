@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948826-01_camiseta-color-blanco-puma-valencia-evostripe_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948826-01_camiseta-color-blanco-puma-valencia-evostripe_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b2e065afbf4a75b0750a730a428778c2fcaa7802-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b2e065afbf4a75b0750a730a428778c2fcaa7802-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948826-01_camiseta-blanca-puma-valencia-evostripe_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948826-01_camiseta-puma-valencia-evostripe-color-blanco_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/38defeed9c965039adcc71a512b595aff0a42655-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab9bb80f4955f1b4cbd9b32fe2e1bc3ea869e538-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948826-01_camiseta-color-blanco-puma-valencia-evostripe_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948826-01_camiseta-blanca-puma-valencia-evostripe_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948826-01_camiseta-puma-valencia-evostripe-color-blanco_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b2e065afbf4a75b0750a730a428778c2fcaa7802-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/38defeed9c965039adcc71a512b595aff0a42655-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab9bb80f4955f1b4cbd9b32fe2e1bc3ea869e538-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

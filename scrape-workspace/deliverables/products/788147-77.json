@@ -40,14 +40,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788147-77_camiseta-manga-larga-color-blanco-y-verde-puma-2a-portugal-ronaldo-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788147-77_camiseta-manga-larga-color-blanco-y-verde-puma-2a-portugal-ronaldo-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fccb8d8e90ce4e63540898cc471c795943bfb803-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fccb8d8e90ce4e63540898cc471c795943bfb803-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788147-77_camiseta-manga-larga-blanca--verde-puma-2a-portugal-ronaldo-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9cd71747652d9aa9e0b32973c46dbb12b6056aac-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788147-77_camiseta-manga-larga-color-blanco-y-verde-puma-2a-portugal-ronaldo-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/788147-77_camiseta-manga-larga-blanca--verde-puma-2a-portugal-ronaldo-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fccb8d8e90ce4e63540898cc471c795943bfb803-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9cd71747652d9aa9e0b32973c46dbb12b6056aac-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

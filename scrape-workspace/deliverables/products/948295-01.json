@@ -38,22 +38,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948295-01_camiseta-color-blanco-y-azul-puma-alaves-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948295-01_camiseta-color-blanco-y-azul-puma-alaves-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9311fddded5e568a1b25e47d683a72c6aeeadf03-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9311fddded5e568a1b25e47d683a72c6aeeadf03-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948295-01_camiseta-blanca--azul-puma-alaves-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948295-01_camiseta-puma-alaves-25-26-blanca--azul_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948295-01_camiseta-color-blanco-y-azul-puma-alaves-25-26_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948295-01_camiseta-blanca--azul-puma-alaves-25-26_6_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948295-01_camiseta-puma-alaves-25-26-color-blanco-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c81833431d1ac751205fe8d187a7c4f00759077-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/84448b9bd0ad0751c9c8e52607a610c7a7c218ee-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/644c6fba5a3b59827af656a27b6ebbb845d844ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/880ef297a282c2b343d150ac3581324fd2d7849c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91d4f935e28b0e4eb9c7f154976c5eff0dc66e51-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948295-01_camiseta-color-blanco-y-azul-puma-alaves-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948295-01_camiseta-blanca--azul-puma-alaves-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948295-01_camiseta-puma-alaves-25-26-blanca--azul_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948295-01_camiseta-color-blanco-y-azul-puma-alaves-25-26_5_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948295-01_camiseta-blanca--azul-puma-alaves-25-26_6_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/948295-01_camiseta-puma-alaves-25-26-color-blanco-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9311fddded5e568a1b25e47d683a72c6aeeadf03-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c81833431d1ac751205fe8d187a7c4f00759077-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/84448b9bd0ad0751c9c8e52607a610c7a7c218ee-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/644c6fba5a3b59827af656a27b6ebbb845d844ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/880ef297a282c2b343d150ac3581324fd2d7849c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91d4f935e28b0e4eb9c7f154976c5eff0dc66e51-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

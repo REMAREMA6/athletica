@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601D0101-Y_camiseta-color-azul-joma-getafe-nino-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601D0101-Y_camiseta-color-azul-joma-getafe-nino-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/533b4116bc3383053eb5b5c13789e80f754871e0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/533b4116bc3383053eb5b5c13789e80f754871e0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601D0101-Y_camiseta-azul-joma-getafe-nino-26-27_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/75db6c016c513922a7e7b14fd8c11615bbdd3a81-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601D0101-Y_camiseta-color-azul-joma-getafe-nino-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/C/AC10601D0101-Y_camiseta-azul-joma-getafe-nino-26-27_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/533b4116bc3383053eb5b5c13789e80f754871e0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/75db6c016c513922a7e7b14fd8c11615bbdd3a81-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

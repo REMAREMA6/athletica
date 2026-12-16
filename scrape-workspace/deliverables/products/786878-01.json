@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786878-01_camiseta-color-blanco-puma-valencia-pre-match_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786878-01_camiseta-color-blanco-puma-valencia-pre-match_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/398503b47d8ab79786d698349b88e3db4b74a6ab-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/398503b47d8ab79786d698349b88e3db4b74a6ab-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786878-01_camiseta-blanca-puma-valencia-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786878-01_camiseta-puma-valencia-pre-match-color-blanco_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786878-01_camiseta-puma-valencia-pre-match-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/041b6e382b710d7c25a55f85b5899ddef1fc3ebc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/56b3c3446ef11546a23126fff00a91c03273c92d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a7cbe85d339f60e41273c0cd292b372abaeb0dec-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786878-01_camiseta-color-blanco-puma-valencia-pre-match_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786878-01_camiseta-blanca-puma-valencia-pre-match_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786878-01_camiseta-puma-valencia-pre-match-color-blanco_3_detalle-cuello-pecho-escudo-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/8/786878-01_camiseta-puma-valencia-pre-match-blanca_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/398503b47d8ab79786d698349b88e3db4b74a6ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/041b6e382b710d7c25a55f85b5899ddef1fc3ebc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/56b3c3446ef11546a23126fff00a91c03273c92d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a7cbe85d339f60e41273c0cd292b372abaeb0dec-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -38,22 +38,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/949230-01_camiseta-color-azul-y-blanco-puma-leganes-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/949230-01_camiseta-color-azul-y-blanco-puma-leganes-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/86a8a6d21ebe0e26874be93925777cb583c02b14-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/86a8a6d21ebe0e26874be93925777cb583c02b14-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/949230-01_camiseta-blanca--azul-puma-leganes-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/949230-01_camiseta-puma-leganes-26-27-color-azul-y-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/949230-01_camiseta-puma-leganes-26-27-blanca--azul_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/949230-01_camiseta-color-azul-y-blanco-puma-leganes-26-27_5_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/949230-01_camiseta-blanca--azul-puma-leganes-26-27_6_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/507f5dc47d55b5851ff3431b1e01cb27c934cf83-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d35b361f03a706815ffdb3fac5251c0ad171ae56-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3801f8857caae84e00be5153d2b05d3c471cc23-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fe62fdfd078703b7694d9f2ecf7b264b2e0100d4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5a9a7ff9a8b2d67370ecac53a32713ebc82dd51b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/949230-01_camiseta-color-azul-y-blanco-puma-leganes-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/949230-01_camiseta-blanca--azul-puma-leganes-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/949230-01_camiseta-puma-leganes-26-27-color-azul-y-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/949230-01_camiseta-puma-leganes-26-27-blanca--azul_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/949230-01_camiseta-color-azul-y-blanco-puma-leganes-26-27_5_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/9/4/949230-01_camiseta-blanca--azul-puma-leganes-26-27_6_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86a8a6d21ebe0e26874be93925777cb583c02b14-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/507f5dc47d55b5851ff3431b1e01cb27c934cf83-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d35b361f03a706815ffdb3fac5251c0ad171ae56-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3801f8857caae84e00be5153d2b05d3c471cc23-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fe62fdfd078703b7694d9f2ecf7b264b2e0100d4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5a9a7ff9a8b2d67370ecac53a32713ebc82dd51b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

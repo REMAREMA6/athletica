@@ -1,0 +1,430 @@
+{
+ "title": "Fútbol internacional | futbolmania",
+ "lang": "es",
+ "canonical": "https://www.futbolmania.com/es/futbol-internacional",
+ "viewportMeta": "initial-scale=1.0, maximum-scale=1.0, width=device-width, user-scalable=no",
+ "themeColor": "",
+ "docHeight": 11023,
+ "docWidth": 1425,
+ "elements": 8817,
+ "images": 344,
+ "links": 1187,
+ "buttons": 14,
+ "forms": 5,
+ "inputs": 12,
+ "fonts": [
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "italic",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "italic",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "italic",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "italic",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "italic",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "italic",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "italic",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "italic",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "italic",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "italic",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "italic",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Google Sans Code",
+   "weight": "300 800",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "400",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "VideoJS",
+   "weight": "normal",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "300",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "300",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "300",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "300",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "300",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "300",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "300",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "300",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "300",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "300",
+   "style": "normal",
+   "status": "loaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "400",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "400",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "400",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "400",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "400",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "400",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "400",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "400",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "400",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "400",
+   "style": "normal",
+   "status": "loaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "600",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "600",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "600",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "600",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "600",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "600",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "600",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "600",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "600",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "600",
+   "style": "normal",
+   "status": "loaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "unloaded"
+  },
+  {
+   "family": "Open Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "loaded"
+  }
+ ],
+ "selects": [
+  {
+   "name": "age",
+   "options": [
+    "adulto",
+    "infantil"
+   ]
+  },
+  {
+   "name": "age",
+   "options": [
+    "adulto",
+    "infantil"
+   ]
+  },
+  {
+   "name": "age",
+   "options": [
+    "Adulto",
+    "Infantil"
+   ]
+  }
+ ]
+}

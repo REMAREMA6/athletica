@@ -383,10 +383,33 @@
   "kind": "listing",
   "viewports": {
    "desktop": {
-    "error": "skipped: this width was stopped by the site's human check earlier (not bypassed)"
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [
+      "card-hover",
+      "filter-group-open"
+     ],
+     "failed": []
+    },
+    "elements": 8817,
+    "distinct_looks": 727,
+    "doc_height": 11023,
+    "requests": 827,
+    "css_files": 56
    },
    "tablet": {
-    "error": "skipped: this width was stopped by the site's human check earlier (not bypassed)"
+    "status": 200,
+    "error": null,
+    "states": {
+     "applied": [],
+     "failed": []
+    },
+    "elements": 8740,
+    "distinct_looks": 647,
+    "doc_height": 11574,
+    "requests": 418,
+    "css_files": 28
    },
    "mobile": {
     "status": 200,

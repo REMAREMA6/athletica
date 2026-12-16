@@ -11,7 +11,7 @@ Captured: 2026-12-16 22:35 UTC
 | jerseys-category | ok, 729 looks, 2 states | ok, 644 looks, 0 states | ok, 716 looks, 2 states |
 | balls-category | ok, 709 looks, 2 states | ok, 630 looks, 0 states | ok, 692 looks, 2 states |
 | gloves-category | ok, 724 looks, 2 states | ok, 647 looks, 0 states | ok, 757 looks, 2 states |
-| teams | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 705 looks, 2 states |
+| teams | ok, 727 looks, 2 states | ok, 647 looks, 0 states | ok, 705 looks, 2 states |
 | offers | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 683 looks, 2 states |
 | product-boots | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 1406 looks, 1 states |
 | product-jersey | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 925 looks, 1 states |

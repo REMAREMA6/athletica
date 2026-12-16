@@ -9,7 +9,7 @@ Captured: 2026-12-16 22:34 UTC
 | boots-category | ok, 728 looks, 2 states | ok, 649 looks, 0 states | ok, 745 looks, 2 states |
 | boots-brand-nike | ok, 725 looks, 2 states | ok, 648 looks, 0 states | ok, 744 looks, 2 states |
 | jerseys-category | ok, 729 looks, 2 states | ok, 644 looks, 0 states | ok, 716 looks, 2 states |
-| balls-category | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 692 looks, 2 states |
+| balls-category | ok, 709 looks, 2 states | ok, 630 looks, 0 states | ok, 692 looks, 2 states |
 | gloves-category | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 757 looks, 2 states |
 | teams | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 705 looks, 2 states |
 | offers | ERROR: skipped: this width was stopped by the site's human check ea | ERROR: skipped: this width was stopped by the site's human check ea | ok, 683 looks, 2 states |

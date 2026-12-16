@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-03_medias-color-negro-puma-team-liga-core_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-03_medias-color-negro-puma-team-liga-core_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1ca582c1f6207087099db76f901eddd7045e7973-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1ca582c1f6207087099db76f901eddd7045e7973-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-03_medias-negras-puma-team-liga-core_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-03_medias-puma-team-liga-core-color-negro_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-03_medias-puma-team-liga-core-negras_4_detalle-talon.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1350f649bb88e3d8737a9bad83f269170be470a3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4eac7832300be5623661dbf82184b5a2793870d8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5fc10aeb783c7c529bcbf12ac5050338512d7b9e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-03_medias-color-negro-puma-team-liga-core_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-03_medias-negras-puma-team-liga-core_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-03_medias-puma-team-liga-core-color-negro_3_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-03_medias-puma-team-liga-core-negras_4_detalle-talon.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1ca582c1f6207087099db76f901eddd7045e7973-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1350f649bb88e3d8737a9bad83f269170be470a3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4eac7832300be5623661dbf82184b5a2793870d8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5fc10aeb783c7c529bcbf12ac5050338512d7b9e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

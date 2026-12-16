@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672955-4126_guantes-de-portero-color-azul-reusch-attrakt-gold-x-nc-jr_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672955-4126_guantes-de-portero-color-azul-reusch-attrakt-gold-x-nc-jr_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f40ce476a552ac6e3efbdbdfae4be0b474669153-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f40ce476a552ac6e3efbdbdfae4be0b474669153-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672955-4126_guantes-de-arquero-reusch-attrakt-gold-x-nc-jr-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672955-4126_guantes-de-futbol-reusch-attrakt-gold-x-nc-jr-azules_4_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672955-4126_guantes-guardameta-color-azul-reusch-attrakt-gold-x-nc-jr_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672955-4126_guantes-portero-azules-reusch-attrakt-gold-x-nc-jr_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7db1fa658b1a3b8aa4893bd03ffac8fbc203bf58-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7eaad7c7f98b726ee6df7747103de0fc1c9cdc3d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/96d445238a6c0dd840f6fae3b1737f62cc1a5de3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a268501909b01557b47f92e4d962a31ef5f097a1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672955-4126_guantes-de-portero-color-azul-reusch-attrakt-gold-x-nc-jr_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672955-4126_guantes-de-arquero-reusch-attrakt-gold-x-nc-jr-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672955-4126_guantes-de-futbol-reusch-attrakt-gold-x-nc-jr-azules_4_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672955-4126_guantes-guardameta-color-azul-reusch-attrakt-gold-x-nc-jr_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672955-4126_guantes-portero-azules-reusch-attrakt-gold-x-nc-jr_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f40ce476a552ac6e3efbdbdfae4be0b474669153-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7db1fa658b1a3b8aa4893bd03ffac8fbc203bf58-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7eaad7c7f98b726ee6df7747103de0fc1c9cdc3d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/96d445238a6c0dd840f6fae3b1737f62cc1a5de3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a268501909b01557b47f92e4d962a31ef5f097a1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

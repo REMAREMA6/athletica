@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670515-4126_guantes-de-portero-color-azul-reusch-attrakt-solid_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670515-4126_guantes-de-portero-color-azul-reusch-attrakt-solid_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/45347f29fa17d088a7516a6c0e650de4faf000db-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/45347f29fa17d088a7516a6c0e650de4faf000db-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670515-4126_guantes-portero-azules-reusch-attrakt-solid_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670515-4126_guantes-de-arquero-reusch-attrakt-solid-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670515-4126_guantes-de-futbol-reusch-attrakt-solid-azules_4_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e7b852ff1f17526a1cb1d0d6140ddaf1dffeee0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4363f5cf3337877fec0e9fcc5498ed9d0590170f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34cba93d08ebf746d4eb86ea05fe2d583d925c64-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670515-4126_guantes-de-portero-color-azul-reusch-attrakt-solid_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670515-4126_guantes-portero-azules-reusch-attrakt-solid_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670515-4126_guantes-de-arquero-reusch-attrakt-solid-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670515-4126_guantes-de-futbol-reusch-attrakt-solid-azules_4_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/45347f29fa17d088a7516a6c0e650de4faf000db-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9e7b852ff1f17526a1cb1d0d6140ddaf1dffeee0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4363f5cf3337877fec0e9fcc5498ed9d0590170f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34cba93d08ebf746d4eb86ea05fe2d583d925c64-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

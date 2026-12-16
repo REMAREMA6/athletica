@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/60004305_camiseta-color-rojo-macron-armenia-2024-2025_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/60004305_camiseta-color-rojo-macron-armenia-2024-2025_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3c2fee509f9599604ef434791d63686d2c3d9d22-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3c2fee509f9599604ef434791d63686d2c3d9d22-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/60004305_camiseta-roja-macron-armenia-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/60004305_camiseta-macron-armenia-2024-2025-color-rojo_3_detalle-de-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/60004305_camiseta-macron-armenia-2024-2025-roja_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09f11208ac76b754c8092947d2c4afdfaa5e67a2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f4c6870b4a0cba1aeb11ca5d52542709f5b12b3f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fbc85ac8e4884f77cc680fcb5fc04aee63e5992f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/60004305_camiseta-color-rojo-macron-armenia-2024-2025_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/60004305_camiseta-roja-macron-armenia-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/60004305_camiseta-macron-armenia-2024-2025-color-rojo_3_detalle-de-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/60004305_camiseta-macron-armenia-2024-2025-roja_4_detalle-tecnologia.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c2fee509f9599604ef434791d63686d2c3d9d22-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09f11208ac76b754c8092947d2c4afdfaa5e67a2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f4c6870b4a0cba1aeb11ca5d52542709f5b12b3f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fbc85ac8e4884f77cc680fcb5fc04aee63e5992f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

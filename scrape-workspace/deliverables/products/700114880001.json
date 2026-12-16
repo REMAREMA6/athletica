@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/700114880001_camiseta-color-amarillo-macron-nantes-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/700114880001_camiseta-color-amarillo-macron-nantes-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1a15cfce0bfe5831ec9aefbcf81a9da0b969691b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1a15cfce0bfe5831ec9aefbcf81a9da0b969691b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/700114880001_camiseta-amarilla-macron-nantes-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/700114880001_camiseta-macron-nantes-25-26-amarilla_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/700114880001_camiseta-macron-nantes-25-26-color-amarillo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7ee1e57ee015d021603ea94dc64c915b99eec92e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2512355048964bb65bcf9fc5c02f3420e57cf9f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48cdb53c5addd3b265089e36dc369f48f127fe80-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/700114880001_camiseta-color-amarillo-macron-nantes-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/700114880001_camiseta-amarilla-macron-nantes-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/700114880001_camiseta-macron-nantes-25-26-amarilla_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/700114880001_camiseta-macron-nantes-25-26-color-amarillo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1a15cfce0bfe5831ec9aefbcf81a9da0b969691b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7ee1e57ee015d021603ea94dc64c915b99eec92e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2512355048964bb65bcf9fc5c02f3420e57cf9f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48cdb53c5addd3b265089e36dc369f48f127fe80-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

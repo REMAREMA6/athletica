@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600091560001_camiseta-color-rojo-y-blanco-macron-almeria-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600091560001_camiseta-color-rojo-y-blanco-macron-almeria-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d2b056ed4df95d4d7aa626315aea9868d2b1c339-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d2b056ed4df95d4d7aa626315aea9868d2b1c339-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600091560001_camiseta-macron-almeria-25-26-color-rojo-y-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600091560001_camiseta-macron-almeria-25-26-roja--blanca_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600091560001_camiseta-roja--blanca-macron-almeria-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e6a5338ad9f9ff3f3b6745cefedfb7682ba781d1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8205d579a45412d5b9ea5868a3ebe4ddb8c0434d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d81d96e0b56773348feafa2d5040a6287981ba34-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600091560001_camiseta-color-rojo-y-blanco-macron-almeria-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600091560001_camiseta-macron-almeria-25-26-color-rojo-y-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600091560001_camiseta-macron-almeria-25-26-roja--blanca_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600091560001_camiseta-roja--blanca-macron-almeria-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d2b056ed4df95d4d7aa626315aea9868d2b1c339-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e6a5338ad9f9ff3f3b6745cefedfb7682ba781d1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8205d579a45412d5b9ea5868a3ebe4ddb8c0434d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d81d96e0b56773348feafa2d5040a6287981ba34-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

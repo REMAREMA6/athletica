@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670005-2290_guantes-de-portero-color-naranja-reusch-attrakt-fusion-nc_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670005-2290_guantes-de-portero-color-naranja-reusch-attrakt-fusion-nc_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f677ea28f9a0395f9a5139b8c00059f7ebd4c17b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f677ea28f9a0395f9a5139b8c00059f7ebd4c17b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670005-2290_guantes-de-arquero-reusch-attrakt-fusion-nc-color-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670005-2290_guantes-de-futbol-reusch-attrakt-fusion-nc-naranjas_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670005-2290_guantes-guardameta-color-naranja-reusch-attrakt-fusion-nc_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670005-2290_guantes-portero-naranjas-reusch-attrakt-fusion-nc_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fae14f8ccf44d95a052ba16d4cfe510f2d2bb288-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ab02d1185b339dd4ed383d30eab4061e70bc8ae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5dd2d862a3f6bb8e0f94d997fc86256ac0d71906-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d47a021ccef91ace6ff9f5e998ce54a6d29d156-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670005-2290_guantes-de-portero-color-naranja-reusch-attrakt-fusion-nc_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670005-2290_guantes-de-arquero-reusch-attrakt-fusion-nc-color-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670005-2290_guantes-de-futbol-reusch-attrakt-fusion-nc-naranjas_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670005-2290_guantes-guardameta-color-naranja-reusch-attrakt-fusion-nc_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670005-2290_guantes-portero-naranjas-reusch-attrakt-fusion-nc_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f677ea28f9a0395f9a5139b8c00059f7ebd4c17b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fae14f8ccf44d95a052ba16d4cfe510f2d2bb288-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ab02d1185b339dd4ed383d30eab4061e70bc8ae-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5dd2d862a3f6bb8e0f94d997fc86256ac0d71906-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d47a021ccef91ace6ff9f5e998ce54a6d29d156-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

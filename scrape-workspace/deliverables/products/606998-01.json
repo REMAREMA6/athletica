@@ -34,20 +34,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/606998-01_pantalon-largo-color-negro-puma-girona_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/606998-01_pantalon-largo-color-negro-puma-girona_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e6191aad2cbb532f6e4808bcaf4dca22fbbd8b17-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e6191aad2cbb532f6e4808bcaf4dca22fbbd8b17-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/606998-01_pantalon-chandal-negro-puma-girona_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/606998-01_pantalon-chandal-puma-girona-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/606998-01_pantalon-largo-puma-girona-negro_4_detalle-bajos.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/606998-01_pantalon-chandal-color-negro-puma-girona_5_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1f768e5bc9ce5a4ddea98be43b3c1ed1975f2652-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/82da2544fa6b3d0e74830a36545ea9de1bd59cd5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cb28007eb0bc771be7ead485eb5e6653c0bc06b9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c67ef1ef6e2787b0c57a397ffdaa1470128e9af5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/606998-01_pantalon-largo-color-negro-puma-girona_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/606998-01_pantalon-chandal-negro-puma-girona_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/606998-01_pantalon-chandal-puma-girona-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/606998-01_pantalon-largo-puma-girona-negro_4_detalle-bajos.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/606998-01_pantalon-chandal-color-negro-puma-girona_5_detalle-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e6191aad2cbb532f6e4808bcaf4dca22fbbd8b17-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1f768e5bc9ce5a4ddea98be43b3c1ed1975f2652-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/82da2544fa6b3d0e74830a36545ea9de1bd59cd5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cb28007eb0bc771be7ead485eb5e6653c0bc06b9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c67ef1ef6e2787b0c57a397ffdaa1470128e9af5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

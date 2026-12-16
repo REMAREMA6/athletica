@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600175620001_camiseta-color-rojo-y-blanco-macron-estrella-roja-belgrado-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600175620001_camiseta-color-rojo-y-blanco-macron-estrella-roja-belgrado-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5cc90f400b56c3d67995f9fec5bba8aaea14aa08-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5cc90f400b56c3d67995f9fec5bba8aaea14aa08-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600175620001_camiseta-macron-estrella-roja-belgrado-26-27-color-rojo-y-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600175620001_camiseta-macron-estrella-roja-belgrado-26-27-roja--blanca_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600175620001_camiseta-roja--blanca-macron-estrella-roja-belgrado-26-27_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/78b078fca46c6fdc6e647745b6a2bdee757a7700-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b498d8a8cdf101bb08628f8622b11bb6b6328ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/10f84a60a6fa123b0e1d0eb6c33d5406b050e5e5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600175620001_camiseta-color-rojo-y-blanco-macron-estrella-roja-belgrado-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600175620001_camiseta-macron-estrella-roja-belgrado-26-27-color-rojo-y-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600175620001_camiseta-macron-estrella-roja-belgrado-26-27-roja--blanca_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600175620001_camiseta-roja--blanca-macron-estrella-roja-belgrado-26-27_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5cc90f400b56c3d67995f9fec5bba8aaea14aa08-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/78b078fca46c6fdc6e647745b6a2bdee757a7700-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b498d8a8cdf101bb08628f8622b11bb6b6328ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/10f84a60a6fa123b0e1d0eb6c33d5406b050e5e5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

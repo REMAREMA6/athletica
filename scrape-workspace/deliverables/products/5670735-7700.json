@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670735-7700_guantes-de-portero-color-negro-reusch-attrakt-freegel-infinity_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670735-7700_guantes-de-portero-color-negro-reusch-attrakt-freegel-infinity_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/89ba73a807b63a018702a49cf30c0ae4e3eec97f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/89ba73a807b63a018702a49cf30c0ae4e3eec97f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670735-7700_guantes-portero-negros-reusch-attrakt-freegel-infinity_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670735-7700_guantes-de-arquero-reusch-attrakt-freegel-infinity-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670735-7700_guantes-de-futbol-reusch-attrakt-freegel-infinity-negros_4_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670735-7700_guantes-guardameta-color-negro-reusch-attrakt-freegel-infinity_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/023774ca13ce59c9500d8f13a10c5a1c1d82ad55-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/76af6d93d7c87dbc0941386980c504cf68ab196e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a3c4a7489fb19d73ee52f7c677f4da78e9ac6eb6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0bf8e8fb7c96e05882fa30d97e1181e249d6a20-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670735-7700_guantes-de-portero-color-negro-reusch-attrakt-freegel-infinity_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670735-7700_guantes-portero-negros-reusch-attrakt-freegel-infinity_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670735-7700_guantes-de-arquero-reusch-attrakt-freegel-infinity-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670735-7700_guantes-de-futbol-reusch-attrakt-freegel-infinity-negros_4_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670735-7700_guantes-guardameta-color-negro-reusch-attrakt-freegel-infinity_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/89ba73a807b63a018702a49cf30c0ae4e3eec97f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/023774ca13ce59c9500d8f13a10c5a1c1d82ad55-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/76af6d93d7c87dbc0941386980c504cf68ab196e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a3c4a7489fb19d73ee52f7c677f4da78e9ac6eb6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f0bf8e8fb7c96e05882fa30d97e1181e249d6a20-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

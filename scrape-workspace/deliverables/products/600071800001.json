@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600071800001_camiseta-color-blanco-y-azul-macron-west-bromwich-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600071800001_camiseta-color-blanco-y-azul-macron-west-bromwich-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e5adcc4d4d2eb5b4c350397acb0d4728a473f696-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e5adcc4d4d2eb5b4c350397acb0d4728a473f696-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600071800001_camiseta-blanca--azul-macron-west-bromwich-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600071800001_camiseta-macron-west-bromwich-25-26-blanca--azul_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600071800001_camiseta-color-blanco-y-azul-macron-west-bromwich-25-26_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600071800001_camiseta-macron-west-bromwich-25-26-color-blanco-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/40b72daa14a6dbef83f7ca930c57b7943363fe0a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb6a2a8844857af9af28756d84ce6448c7eb77c8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9869007910e24aeeb62cc4b1f728b299c10a39f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/320964ad01e2b7546021dc1d7a116ba08ed5141b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600071800001_camiseta-color-blanco-y-azul-macron-west-bromwich-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600071800001_camiseta-blanca--azul-macron-west-bromwich-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600071800001_camiseta-macron-west-bromwich-25-26-blanca--azul_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600071800001_camiseta-color-blanco-y-azul-macron-west-bromwich-25-26_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600071800001_camiseta-macron-west-bromwich-25-26-color-blanco-y-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5adcc4d4d2eb5b4c350397acb0d4728a473f696-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/40b72daa14a6dbef83f7ca930c57b7943363fe0a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb6a2a8844857af9af28756d84ce6448c7eb77c8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9869007910e24aeeb62cc4b1f728b299c10a39f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/320964ad01e2b7546021dc1d7a116ba08ed5141b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

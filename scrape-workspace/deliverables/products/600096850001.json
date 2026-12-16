@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096850001_camiseta-color-rojo-macron-osasuna-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096850001_camiseta-color-rojo-macron-osasuna-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4b7941af464fa044aac7784c0d92405d4dd1d433-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4b7941af464fa044aac7784c0d92405d4dd1d433-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096850001_camiseta-macron-osasuna-25-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096850001_camiseta-macron-osasuna-25-26-roja_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096850001_camiseta-color-rojo-macron-osasuna-25-26_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096850001_camiseta-roja-macron-osasuna-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1cc60be57a2e0b6008a89dfc14958e714da7d600-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c9c6f38bcaef48fb008958e1fd38097ff359672-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/52bf7a7952731eecd038044a7601da6df42adfcc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/be47d64df3ea56d645f59b81c43c92e242887f40-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096850001_camiseta-color-rojo-macron-osasuna-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096850001_camiseta-macron-osasuna-25-26-color-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096850001_camiseta-macron-osasuna-25-26-roja_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096850001_camiseta-color-rojo-macron-osasuna-25-26_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096850001_camiseta-roja-macron-osasuna-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4b7941af464fa044aac7784c0d92405d4dd1d433-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1cc60be57a2e0b6008a89dfc14958e714da7d600-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c9c6f38bcaef48fb008958e1fd38097ff359672-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/52bf7a7952731eecd038044a7601da6df42adfcc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/be47d64df3ea56d645f59b81c43c92e242887f40-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

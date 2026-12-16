@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600078510001_camiseta-color-blanco-macron-vitoria-guimaraes-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600078510001_camiseta-color-blanco-macron-vitoria-guimaraes-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/6691db4abbedb74bee4df9d212b924dad55c3eeb-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/6691db4abbedb74bee4df9d212b924dad55c3eeb-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600078510001_camiseta-blanca-macron-vitoria-guimaraes-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600078510001_camiseta-macron-vitoria-guimaraes-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600078510001_camiseta-macron-vitoria-guimaraes-25-26-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a52b9c7ebe77241cb1e1bd61ed0114e41fb7d555-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/83cb29aa542a0fa85a609a5cf4e07cc9bcec063d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/33d5a0a75960c17414df2c03c5a25d3a9e7831e7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600078510001_camiseta-color-blanco-macron-vitoria-guimaraes-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600078510001_camiseta-blanca-macron-vitoria-guimaraes-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600078510001_camiseta-macron-vitoria-guimaraes-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600078510001_camiseta-macron-vitoria-guimaraes-25-26-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6691db4abbedb74bee4df9d212b924dad55c3eeb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a52b9c7ebe77241cb1e1bd61ed0114e41fb7d555-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/83cb29aa542a0fa85a609a5cf4e07cc9bcec063d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/33d5a0a75960c17414df2c03c5a25d3a9e7831e7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

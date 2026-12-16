@@ -34,14 +34,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-12_medias-color-blanco-puma-team-core_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-12_medias-color-blanco-puma-team-core_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/2e671b59e1ac6f449b424b136258a04d4bc198fd-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/2e671b59e1ac6f449b424b136258a04d4bc198fd-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-12_medias-blancas-puma-team-core_2_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/967e86f06c305ee2bb272a2a72ff8305994d8ec2-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-12_medias-color-blanco-puma-team-core_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-12_medias-blancas-puma-team-core_2_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2e671b59e1ac6f449b424b136258a04d4bc198fd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/967e86f06c305ee2bb272a2a72ff8305994d8ec2-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

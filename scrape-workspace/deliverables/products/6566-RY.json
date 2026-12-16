@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/6566-RY_imagen-de-la-las-Mangas-de-compresion-mcdavid-2018-2019-azul-royal_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/6566-RY_imagen-de-la-las-Mangas-de-compresion-mcdavid-2018-2019-azul-royal_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/eb7b672c3470ea60336979f4ed7fd9f98ea70a7b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/eb7b672c3470ea60336979f4ed7fd9f98ea70a7b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/6566-RY_imagen-de-la-las-Mangas-de-compresion-mcdavid-2018-2019-azul-royal_2_modelo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/6566-RY_manguitos-para-portero-mcdavid-compression-color-azul_3_lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/6566-RY_manguitos-portero-mcdavid-compression-azules_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb7b672c3470ea60336979f4ed7fd9f98ea70a7b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/05bd48fe09e058849bc17649686f907a1a6becd1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/276005961b9a7a817e815f579b7ef0aa11e76886-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/6566-RY_imagen-de-la-las-Mangas-de-compresion-mcdavid-2018-2019-azul-royal_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/6566-RY_imagen-de-la-las-Mangas-de-compresion-mcdavid-2018-2019-azul-royal_2_modelo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/6566-RY_manguitos-para-portero-mcdavid-compression-color-azul_3_lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/6566-RY_manguitos-portero-mcdavid-compression-azules_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb7b672c3470ea60336979f4ed7fd9f98ea70a7b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb7b672c3470ea60336979f4ed7fd9f98ea70a7b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/05bd48fe09e058849bc17649686f907a1a6becd1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/276005961b9a7a817e815f579b7ef0aa11e76886-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

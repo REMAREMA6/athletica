@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670215-4126_guantes-de-portero-color-azul-reusch-attrakt-advance_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670215-4126_guantes-de-portero-color-azul-reusch-attrakt-advance_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1afbadf1501e612e3c0893e3060178a120446112-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1afbadf1501e612e3c0893e3060178a120446112-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670215-4126_guantes-portero-azules-reusch-attrakt-advance_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670215-4126_guantes-de-arquero-reusch-attrakt-advance-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670215-4126_guantes-de-futbol-reusch-attrakt-advance-azules_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670215-4126_guantes-guardameta-color-azul-reusch-attrakt-advance_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3fb35d94ce79e53457dc0097eb888db458dbce20-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dd3a107b5265b180820d76f60ed8fe5e0a55b29a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1b9da40318f07a3ef022cc6a5a841f8e4e7b51b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3f5f0f57fb9e952cecb9793fdd135db6c434959-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670215-4126_guantes-de-portero-color-azul-reusch-attrakt-advance_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670215-4126_guantes-portero-azules-reusch-attrakt-advance_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670215-4126_guantes-de-arquero-reusch-attrakt-advance-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670215-4126_guantes-de-futbol-reusch-attrakt-advance-azules_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670215-4126_guantes-guardameta-color-azul-reusch-attrakt-advance_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1afbadf1501e612e3c0893e3060178a120446112-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3fb35d94ce79e53457dc0097eb888db458dbce20-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dd3a107b5265b180820d76f60ed8fe5e0a55b29a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1b9da40318f07a3ef022cc6a5a841f8e4e7b51b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3f5f0f57fb9e952cecb9793fdd135db6c434959-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

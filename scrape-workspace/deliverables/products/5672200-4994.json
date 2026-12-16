@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672200-4994_guantes-de-portero-color-azul-reusch-fastgrip-advance-jr_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672200-4994_guantes-de-portero-color-azul-reusch-fastgrip-advance-jr_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e62131116d7ecc1116a8beeab99dab754b378cf8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e62131116d7ecc1116a8beeab99dab754b378cf8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672200-4994_guantes-portero-azules-reusch-fastgrip-advance-jr_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672200-4994_guantes-de-arquero-reusch-fastgrip-advance-jr-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672200-4994_guantes-de-futbol-reusch-fastgrip-advance-jr-azules_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672200-4994_guantes-guardameta-color-azul-reusch-fastgrip-advance-jr_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4b285a381ac6cb5aa177fd786be68bdf9f0c7ba2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/982fe2d794076795c484375ce1f611d4a14109dd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/242a60810132169d5325994c52a1ebfa8991fea5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c35c89e2a3d915c122ab2c263c8fefe8aa626c5c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672200-4994_guantes-de-portero-color-azul-reusch-fastgrip-advance-jr_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672200-4994_guantes-portero-azules-reusch-fastgrip-advance-jr_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672200-4994_guantes-de-arquero-reusch-fastgrip-advance-jr-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672200-4994_guantes-de-futbol-reusch-fastgrip-advance-jr-azules_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672200-4994_guantes-guardameta-color-azul-reusch-fastgrip-advance-jr_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e62131116d7ecc1116a8beeab99dab754b378cf8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4b285a381ac6cb5aa177fd786be68bdf9f0c7ba2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/982fe2d794076795c484375ce1f611d4a14109dd-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/242a60810132169d5325994c52a1ebfa8991fea5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c35c89e2a3d915c122ab2c263c8fefe8aa626c5c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

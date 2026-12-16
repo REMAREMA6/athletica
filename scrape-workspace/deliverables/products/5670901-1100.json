@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670901-1100_guantes-de-portero-color-blanco-reusch-fastgrip-gold-x_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670901-1100_guantes-de-portero-color-blanco-reusch-fastgrip-gold-x_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b3975330e582e8a0f1e9243b081dfceade64bfb9-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b3975330e582e8a0f1e9243b081dfceade64bfb9-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670901-1100_guantes-portero-blancos-reusch-fastgrip-gold-x_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670901-1100_guantes-de-arquero-reusch-fastgrip-gold-x-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670901-1100_guantes-de-futbol-reusch-fastgrip-gold-x-blancos_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670901-1100_guantes-guardameta-color-blanco-reusch-fastgrip-gold-x_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ffb4159220b4223a811168136b80d505b7e21387-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/833e51eaa58388a0098fbb5cb80acc03eadfe29c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d44ab3b6cb63ac2fc5747efd75d36a160d0decee-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a4af3f4cf531dd20919cd32e66fe2e3355a14c7a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670901-1100_guantes-de-portero-color-blanco-reusch-fastgrip-gold-x_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670901-1100_guantes-portero-blancos-reusch-fastgrip-gold-x_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670901-1100_guantes-de-arquero-reusch-fastgrip-gold-x-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670901-1100_guantes-de-futbol-reusch-fastgrip-gold-x-blancos_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670901-1100_guantes-guardameta-color-blanco-reusch-fastgrip-gold-x_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b3975330e582e8a0f1e9243b081dfceade64bfb9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ffb4159220b4223a811168136b80d505b7e21387-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/833e51eaa58388a0098fbb5cb80acc03eadfe29c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d44ab3b6cb63ac2fc5747efd75d36a160d0decee-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a4af3f4cf531dd20919cd32e66fe2e3355a14c7a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

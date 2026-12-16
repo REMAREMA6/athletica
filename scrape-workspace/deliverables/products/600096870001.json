@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096870001_pantalon-corto-color-azul-macron-osasuna-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096870001_pantalon-corto-color-azul-macron-osasuna-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/527bdebdf57dde9dd66adadb377106538a793084-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/527bdebdf57dde9dd66adadb377106538a793084-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096870001_pantalon-corto-macron-osasuna-25-26-color-azul_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096870001_short-azul-marino-macron-osasuna-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096870001_pantalon-corto-color-azul-macron-osasuna-25-26_5_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096870001_pantalon-corto-azul-marino-macron-osasuna-25-26_6_detalle-lateral-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096870001_short-macron-osasuna-25-26-azul-marino_4_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/11bf6e895377b09c1961162c51ae4a7a93266bd6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a37c09cb3ee282a7fb68ee944cf6937850ea0477-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f30f9b3e17f8e5d3e5a0ee9687ae4a56334149a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/65903cbb1d0fcf3598a4cc669d191571dc0fa2a2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee632b7c2c5e29fd0b1ebef26c412e7425b576ff-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096870001_pantalon-corto-color-azul-macron-osasuna-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096870001_pantalon-corto-macron-osasuna-25-26-color-azul_3_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096870001_short-azul-marino-macron-osasuna-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096870001_pantalon-corto-color-azul-macron-osasuna-25-26_5_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096870001_pantalon-corto-azul-marino-macron-osasuna-25-26_6_detalle-lateral-y-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600096870001_short-macron-osasuna-25-26-azul-marino_4_detalle-lateral.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/527bdebdf57dde9dd66adadb377106538a793084-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/11bf6e895377b09c1961162c51ae4a7a93266bd6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a37c09cb3ee282a7fb68ee944cf6937850ea0477-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f30f9b3e17f8e5d3e5a0ee9687ae4a56334149a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/65903cbb1d0fcf3598a4cc669d191571dc0fa2a2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ee632b7c2c5e29fd0b1ebef26c412e7425b576ff-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

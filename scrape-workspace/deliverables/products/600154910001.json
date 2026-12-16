@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600154910001_camiseta-color-azul-macron-basel-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600154910001_camiseta-color-azul-macron-basel-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3a80dc8639ebea5b03fe2b90ec4d50a1ecec58b5-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3a80dc8639ebea5b03fe2b90ec4d50a1ecec58b5-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600154910001_camiseta-azul-macron-basel-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600154910001_camiseta-macron-basel-26-27-azul_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600154910001_camiseta-macron-basel-26-27-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63f6e70d61cbe3d17c891558b38f7bec52a520f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e279ab8c1afb8f4bb89387353b636b80a565e06a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1eba187bcda02a72102549adf9778fdc1a2ec664-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600154910001_camiseta-color-azul-macron-basel-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600154910001_camiseta-azul-macron-basel-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600154910001_camiseta-macron-basel-26-27-azul_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600154910001_camiseta-macron-basel-26-27-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3a80dc8639ebea5b03fe2b90ec4d50a1ecec58b5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63f6e70d61cbe3d17c891558b38f7bec52a520f5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e279ab8c1afb8f4bb89387353b636b80a565e06a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1eba187bcda02a72102549adf9778fdc1a2ec664-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

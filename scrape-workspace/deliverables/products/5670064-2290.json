@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670064-2290_guantes-de-portero-color-naranja-reusch-attrakt-gold-x-evolution_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670064-2290_guantes-de-portero-color-naranja-reusch-attrakt-gold-x-evolution_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/800d5b764c937e889c2926f010824aaa583a8d62-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/800d5b764c937e889c2926f010824aaa583a8d62-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670064-2290_guantes-de-arquero-reusch-attrakt-gold-x-evolution-color-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670064-2290_guantes-de-futbol-reusch-attrakt-gold-x-evolution-naranjas_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670064-2290_guantes-guardameta-color-naranja-reusch-attrakt-gold-x-evolution_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670064-2290_guantes-de-portero-naranjas-reusch-attrakt-gold-x-evolution_6_detalle-cierre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670064-2290_guantes-portero-naranjas-reusch-attrakt-gold-x-evolution_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09fec7aa449e77521e5eec517ebb51df946f5452-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f540756f67b8c3479b315d3ee9e0e0fc00527b9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb1ffec952caef112bf5363ad4b9a0fe7f18fd56-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/31e218db769c9fb58a28f3288bcbda67cf3549a4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab3cb9005cfb233fb55f00713aec0b71285586aa-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670064-2290_guantes-de-portero-color-naranja-reusch-attrakt-gold-x-evolution_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670064-2290_guantes-de-arquero-reusch-attrakt-gold-x-evolution-color-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670064-2290_guantes-de-futbol-reusch-attrakt-gold-x-evolution-naranjas_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670064-2290_guantes-guardameta-color-naranja-reusch-attrakt-gold-x-evolution_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670064-2290_guantes-de-portero-naranjas-reusch-attrakt-gold-x-evolution_6_detalle-cierre.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670064-2290_guantes-portero-naranjas-reusch-attrakt-gold-x-evolution_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/800d5b764c937e889c2926f010824aaa583a8d62-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09fec7aa449e77521e5eec517ebb51df946f5452-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9f540756f67b8c3479b315d3ee9e0e0fc00527b9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eb1ffec952caef112bf5363ad4b9a0fe7f18fd56-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/31e218db769c9fb58a28f3288bcbda67cf3549a4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab3cb9005cfb233fb55f00713aec0b71285586aa-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

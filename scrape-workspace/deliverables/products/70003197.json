@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/70003197_camiseta-color-blanco-macron-2a-bologna-2024-2025_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/70003197_camiseta-color-blanco-macron-2a-bologna-2024-2025_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ba80cf7ff3428c7e0a5ed2a45fe565a0e21d964f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ba80cf7ff3428c7e0a5ed2a45fe565a0e21d964f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/70003197_camiseta-blanca-macron-2a-bologna-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/70003197_camiseta-macron-2a-bologna-2024-2025-blanca_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/70003197_camiseta-macron-2a-bologna-2024-2025-color-blanco_3_detalle-logo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81608a3d6bb1f2c1b000a909330673c7f6ae09f0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ede877558a5f50c508664df44dd074aab9f5e99-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1938737fd35e9be5d2feadc97614f4269a08d91-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/70003197_camiseta-color-blanco-macron-2a-bologna-2024-2025_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/70003197_camiseta-blanca-macron-2a-bologna-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/70003197_camiseta-macron-2a-bologna-2024-2025-blanca_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/70003197_camiseta-macron-2a-bologna-2024-2025-color-blanco_3_detalle-logo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ba80cf7ff3428c7e0a5ed2a45fe565a0e21d964f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81608a3d6bb1f2c1b000a909330673c7f6ae09f0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5ede877558a5f50c508664df44dd074aab9f5e99-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1938737fd35e9be5d2feadc97614f4269a08d91-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

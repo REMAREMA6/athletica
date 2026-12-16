@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/657251-41_peto-color-azul-puma-bib_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/657251-41_peto-color-azul-puma-bib_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/dcd76160afb6b7854ceac3d7b310a903b8591047-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/dcd76160afb6b7854ceac3d7b310a903b8591047-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/657251-41_peto-entrenamiento-azul-fluor-puma-bib_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/07eca6b4d5b44b6454722389671112ae8b6c7027-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/657251-41_peto-color-azul-puma-bib_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/657251-41_peto-entrenamiento-azul-fluor-puma-bib_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dcd76160afb6b7854ceac3d7b310a903b8591047-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/07eca6b4d5b44b6454722389671112ae8b6c7027-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

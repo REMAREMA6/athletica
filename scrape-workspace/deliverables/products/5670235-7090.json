@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670235-7090_guantes-de-portero-color-negro-reusch-attrakt-freegel-advance_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670235-7090_guantes-de-portero-color-negro-reusch-attrakt-freegel-advance_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f7da1fee363a74b0b305392a70791bd84feb4399-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f7da1fee363a74b0b305392a70791bd84feb4399-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670235-7090_guantes-de-arquero-reusch-attrakt-freegel-advance-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670235-7090_guantes-de-futbol-reusch-attrakt-freegel-advance-negros_4_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670235-7090_guantes-portero-negros-reusch-attrakt-freegel-advance_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6fadf0aa289a6c98298b47e4cd4696d952f3c40a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ada88552d233e71fb1aad11c5b80d9ccc6a305f4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8dd419354a3af55bb3d72198456543bb38a59c3d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670235-7090_guantes-de-portero-color-negro-reusch-attrakt-freegel-advance_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670235-7090_guantes-de-arquero-reusch-attrakt-freegel-advance-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670235-7090_guantes-de-futbol-reusch-attrakt-freegel-advance-negros_4_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670235-7090_guantes-portero-negros-reusch-attrakt-freegel-advance_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f7da1fee363a74b0b305392a70791bd84feb4399-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6fadf0aa289a6c98298b47e4cd4696d952f3c40a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ada88552d233e71fb1aad11c5b80d9ccc6a305f4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8dd419354a3af55bb3d72198456543bb38a59c3d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

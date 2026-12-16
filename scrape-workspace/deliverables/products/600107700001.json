@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600107700001_camiseta-color-blanco-macron-burgos-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600107700001_camiseta-color-blanco-macron-burgos-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/44069c6c83016b784ff6803c6645546596cd40ea-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/44069c6c83016b784ff6803c6645546596cd40ea-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600107700001_camiseta-blanca-macron-burgos-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600107700001_camiseta-macron-burgos-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600107700001_camiseta-macron-burgos-25-26-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/44e6768074034144c18b0b531116e921ca4c34ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/33f9e215d258e880b4fcb0732d48b47e87d2a250-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b04e77cfbb0bc2767ffb399c60dc635731b4aae-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600107700001_camiseta-color-blanco-macron-burgos-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600107700001_camiseta-blanca-macron-burgos-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600107700001_camiseta-macron-burgos-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600107700001_camiseta-macron-burgos-25-26-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/44069c6c83016b784ff6803c6645546596cd40ea-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/44e6768074034144c18b0b531116e921ca4c34ac-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/33f9e215d258e880b4fcb0732d48b47e87d2a250-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6b04e77cfbb0bc2767ffb399c60dc635731b4aae-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

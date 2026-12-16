@@ -38,20 +38,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672514-1080_guantes-de-portero-color-blanco-reusch-attrakt-starter-solid-jr_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672514-1080_guantes-de-portero-color-blanco-reusch-attrakt-starter-solid-jr_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/347898229827bdbe1d740b2775827ed9429f212e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/347898229827bdbe1d740b2775827ed9429f212e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672514-1080_guantes-portero-blancos-reusch-attrakt-starter-solid-jr_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672514-1080_guantes-de-arquero-reusch-attrakt-starter-solid-jr-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672514-1080_guantes-de-futbol-reusch-attrakt-starter-solid-jr-blancos_4_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672514-1080_guantes-guardameta-color-blanco-reusch-attrakt-starter-solid-jr_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d513b205db9b9393adfd520fa41d0840da15d1a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af34b303c9dbaad694dc05fd72815ec69b76ecfe-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4a63c232d8f4b444dddd831ec1b5c4122f898f1d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d08bbae5a590466857a04a0197efbf3d7fbd4a4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672514-1080_guantes-de-portero-color-blanco-reusch-attrakt-starter-solid-jr_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672514-1080_guantes-portero-blancos-reusch-attrakt-starter-solid-jr_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672514-1080_guantes-de-arquero-reusch-attrakt-starter-solid-jr-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672514-1080_guantes-de-futbol-reusch-attrakt-starter-solid-jr-blancos_4_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672514-1080_guantes-guardameta-color-blanco-reusch-attrakt-starter-solid-jr_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/347898229827bdbe1d740b2775827ed9429f212e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d513b205db9b9393adfd520fa41d0840da15d1a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/af34b303c9dbaad694dc05fd72815ec69b76ecfe-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4a63c232d8f4b444dddd831ec1b5c4122f898f1d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5d08bbae5a590466857a04a0197efbf3d7fbd4a4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

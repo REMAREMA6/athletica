@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/9/6906-0500_silbato-color-negro-fox-40-3-silbatos--estuche-y-moneda_1_completa.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/9/6906-0500_silbato-color-negro-fox-40-3-silbatos--estuche-y-moneda_1_completa.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5758b0551d3e36000490d82cd1533b5695f411cf-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5758b0551d3e36000490d82cd1533b5695f411cf-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/9/6906-0500_pito-negro-fox-40-3-silbatos--estuche-y-moneda_2_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/9/6906-0500_silbato-fox-40-3-silbatos--estuche-y-moneda-color-negro_3_detalle-cuerda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/9/6906-0500_pito-fox-40-3-silbatos--estuche-y-moneda-negro_4_detalle-monedas.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91766b8ab95761fa389353d7035de6f81e74b55f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac7517c0f0db1f26141e7dcec3a17dd56f332ae4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/46b96382ffbc7e1186905399745cdc4303ab2f47-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/9/6906-0500_silbato-color-negro-fox-40-3-silbatos--estuche-y-moneda_1_completa.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/9/6906-0500_pito-negro-fox-40-3-silbatos--estuche-y-moneda_2_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/9/6906-0500_silbato-fox-40-3-silbatos--estuche-y-moneda-color-negro_3_detalle-cuerda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/9/6906-0500_pito-fox-40-3-silbatos--estuche-y-moneda-negro_4_detalle-monedas.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5758b0551d3e36000490d82cd1533b5695f411cf-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/91766b8ab95761fa389353d7035de6f81e74b55f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac7517c0f0db1f26141e7dcec3a17dd56f332ae4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/46b96382ffbc7e1186905399745cdc4303ab2f47-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

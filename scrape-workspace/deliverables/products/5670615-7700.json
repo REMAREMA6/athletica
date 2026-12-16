@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670615-7700_guantes-de-portero-color-negro-reusch-attrakt-resist_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670615-7700_guantes-de-portero-color-negro-reusch-attrakt-resist_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/022168da1d82ea69716d326f4fb29212d1634247-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/022168da1d82ea69716d326f4fb29212d1634247-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670615-7700_guantes-portero-negros-reusch-attrakt-resist_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670615-7700_guantes-de-arquero-reusch-attrakt-resist-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670615-7700_guantes-de-futbol-reusch-attrakt-resist-negros_4_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e41ad619364954493196bc6bcff3c0acc4002c3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a64d61c5d22cd9a94a3f54d4d8964e518be0fbba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48991b30e6ac8c8a6b19fd9fba88dc4dd53ac232-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670615-7700_guantes-de-portero-color-negro-reusch-attrakt-resist_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670615-7700_guantes-portero-negros-reusch-attrakt-resist_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670615-7700_guantes-de-arquero-reusch-attrakt-resist-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670615-7700_guantes-de-futbol-reusch-attrakt-resist-negros_4_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/022168da1d82ea69716d326f4fb29212d1634247-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0e41ad619364954493196bc6bcff3c0acc4002c3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a64d61c5d22cd9a94a3f54d4d8964e518be0fbba-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/48991b30e6ac8c8a6b19fd9fba88dc4dd53ac232-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600153300001_camiseta-color-azul-y-rojo-macron-crystal-palace-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600153300001_camiseta-color-azul-y-rojo-macron-crystal-palace-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e5f53842b51238db4f1b408cb20979f7ce7ef837-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e5f53842b51238db4f1b408cb20979f7ce7ef837-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600153300001_camiseta-azul--roja-macron-3a-crystal-palace-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600153300001_camiseta-color-azul-y-rojo-macron-3a-crystal-palace-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600153300001_camiseta-macron-3a-crystal-palace-26-27-azul--roja_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600153300001_camiseta-macron-crystal-palace-26-27-color-azul-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600153300001_camiseta-macron-3a-crystal-palace-26-27-color-azul-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f4dac6dc4e4669dcd00b2a52d374de78eca3acb2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5f53842b51238db4f1b408cb20979f7ce7ef837-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/219c3fbc2397a2071ab199c5209871f0cdc54b33-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3a4531ff5577c82c0e237a31087aaa277e827a0f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3a4531ff5577c82c0e237a31087aaa277e827a0f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600153300001_camiseta-color-azul-y-rojo-macron-crystal-palace-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600153300001_camiseta-azul--roja-macron-3a-crystal-palace-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600153300001_camiseta-color-azul-y-rojo-macron-3a-crystal-palace-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600153300001_camiseta-macron-3a-crystal-palace-26-27-azul--roja_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600153300001_camiseta-macron-crystal-palace-26-27-color-azul-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600153300001_camiseta-macron-3a-crystal-palace-26-27-color-azul-y-rojo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5f53842b51238db4f1b408cb20979f7ce7ef837-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f4dac6dc4e4669dcd00b2a52d374de78eca3acb2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e5f53842b51238db4f1b408cb20979f7ce7ef837-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/219c3fbc2397a2071ab199c5209871f0cdc54b33-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3a4531ff5577c82c0e237a31087aaa277e827a0f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3a4531ff5577c82c0e237a31087aaa277e827a0f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

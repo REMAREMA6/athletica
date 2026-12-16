@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600097250001_camiseta-color-azul-macron-osasuna-himno-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600097250001_camiseta-color-azul-macron-osasuna-himno-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fcb9c107ca3e27d8b5b42e03d2246053fdbe24e0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fcb9c107ca3e27d8b5b42e03d2246053fdbe24e0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600097250001_camiseta-azul-marino-macron-osasuna-himno-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600097250001_camiseta-macron-osasuna-himno-25-26-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600097250001_camiseta-macron-osasuna-himno-25-26-azul-marino_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/24bddecfc54fbb69d3d20bb1fe64df24b2f74451-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fa894f87932870e24ad1b5374a85d5c574528f04-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67f0b16a594a38d5d8f6e500792b5d5a87caa678-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600097250001_camiseta-color-azul-macron-osasuna-himno-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600097250001_camiseta-azul-marino-macron-osasuna-himno-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600097250001_camiseta-macron-osasuna-himno-25-26-color-azul_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600097250001_camiseta-macron-osasuna-himno-25-26-azul-marino_4_detalle-manga-y-bolsillo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fcb9c107ca3e27d8b5b42e03d2246053fdbe24e0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/24bddecfc54fbb69d3d20bb1fe64df24b2f74451-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fa894f87932870e24ad1b5374a85d5c574528f04-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67f0b16a594a38d5d8f6e500792b5d5a87caa678-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

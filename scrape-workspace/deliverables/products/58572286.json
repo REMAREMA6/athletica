@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/8/58572286_camiseta-color-blanco-macron-2a-albania-2024_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/8/58572286_camiseta-color-blanco-macron-2a-albania-2024_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7fea8ef108d511fb2e5dc77d90cba8d77f8d747e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7fea8ef108d511fb2e5dc77d90cba8d77f8d747e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/8/58572286_camiseta-blanca-macron-2a-albania-2024_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/8/58572286_camiseta-macron-2a-albania-2024-blanca_4_tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/8/58572286_camiseta-macron-2a-albania-2024-color-blanco_3_cuello-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e85cc9044c6ce0c3cdb162825f6c26b662913151-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab8edd6291b55dfc0bb394579c0a724ab5511eb8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac31ec5ec36a9b661dbf48374585cbb509bb9103-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/8/58572286_camiseta-color-blanco-macron-2a-albania-2024_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/8/58572286_camiseta-blanca-macron-2a-albania-2024_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/8/58572286_camiseta-macron-2a-albania-2024-blanca_4_tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/8/58572286_camiseta-macron-2a-albania-2024-color-blanco_3_cuello-y-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7fea8ef108d511fb2e5dc77d90cba8d77f8d747e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e85cc9044c6ce0c3cdb162825f6c26b662913151-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab8edd6291b55dfc0bb394579c0a724ab5511eb8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac31ec5ec36a9b661dbf48374585cbb509bb9103-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

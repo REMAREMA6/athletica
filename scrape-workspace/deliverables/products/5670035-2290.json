@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670035-2290_guantes-de-portero-color-naranja-reusch-attrakt-freegel-advance_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670035-2290_guantes-de-portero-color-naranja-reusch-attrakt-freegel-advance_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4f404b6d6d7b6af70006f75e4f570357cf87e7ab-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4f404b6d6d7b6af70006f75e4f570357cf87e7ab-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670035-2290_guantes-portero-naranjas-reusch-attrakt-freegel-advance_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670035-2290_guantes-de-arquero-reusch-attrakt-freegel-advance-color-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670035-2290_guantes-de-futbol-reusch-attrakt-freegel-advance-naranjas_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670035-2290_guantes-guardameta-color-naranja-reusch-attrakt-freegel-advance_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670035-2290_guantes-de-portero-naranjas-reusch-attrakt-freegel-advance_6_detalle-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bc52f9622aab1a63e8b3dd9da1e0b98588693723-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4006167a12bd4cf64e27ce64e7ae367708265829-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/87d28338d1886e8c0e981b9a3accf2c45dc9bacb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bcda2f59e9cfaf7303d84e825bec653c0a6b71ca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b86413111c4b764e835dcc0824559a805a4cc17b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670035-2290_guantes-de-portero-color-naranja-reusch-attrakt-freegel-advance_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670035-2290_guantes-portero-naranjas-reusch-attrakt-freegel-advance_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670035-2290_guantes-de-arquero-reusch-attrakt-freegel-advance-color-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670035-2290_guantes-de-futbol-reusch-attrakt-freegel-advance-naranjas_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670035-2290_guantes-guardameta-color-naranja-reusch-attrakt-freegel-advance_5_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670035-2290_guantes-de-portero-naranjas-reusch-attrakt-freegel-advance_6_detalle-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4f404b6d6d7b6af70006f75e4f570357cf87e7ab-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bc52f9622aab1a63e8b3dd9da1e0b98588693723-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4006167a12bd4cf64e27ce64e7ae367708265829-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/87d28338d1886e8c0e981b9a3accf2c45dc9bacb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bcda2f59e9cfaf7303d84e825bec653c0a6b71ca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b86413111c4b764e835dcc0824559a805a4cc17b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670700-7700_guantes-de-portero-color-negro-reusch-fastgrip-infinity_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670700-7700_guantes-de-portero-color-negro-reusch-fastgrip-infinity_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7b8f4db985306895f03c4f12e6fdadf33f1d5cb0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7b8f4db985306895f03c4f12e6fdadf33f1d5cb0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670700-7700_guantes-portero-negros-reusch-fastgrip-infinity_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670700-7700_guantes-de-arquero-reusch-fastgrip-infinity-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670700-7700_guantes-de-futbol-reusch-fastgrip-infinity-negros_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9011d4e7c4854e6e17314ae10f0b95cb3657e635-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e374fd0f8c5cbe73ba959d12887584c8acac7791-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f62c3848db0372c4cad7023891c69cfb1c279f5a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670700-7700_guantes-de-portero-color-negro-reusch-fastgrip-infinity_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670700-7700_guantes-portero-negros-reusch-fastgrip-infinity_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670700-7700_guantes-de-arquero-reusch-fastgrip-infinity-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670700-7700_guantes-de-futbol-reusch-fastgrip-infinity-negros_4_detalle-cierre-muneca.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b8f4db985306895f03c4f12e6fdadf33f1d5cb0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9011d4e7c4854e6e17314ae10f0b95cb3657e635-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e374fd0f8c5cbe73ba959d12887584c8acac7791-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f62c3848db0372c4cad7023891c69cfb1c279f5a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

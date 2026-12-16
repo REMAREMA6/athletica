@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672535-7272_guantes-de-portero-color-negro-y-azul-reusch-attrakt-re-grip-nc-jr_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672535-7272_guantes-de-portero-color-negro-y-azul-reusch-attrakt-re-grip-nc-jr_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c8b5e0d90bf5f6dc88238708dec960483cc40e7c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c8b5e0d90bf5f6dc88238708dec960483cc40e7c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672535-7272_guantes-portero-negros--azules-reusch-attrakt-re-grip-nc-jr_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672535-7272_guantes-de-arquero-reusch-attrakt-re-grip-nc-jr-color-negro-y-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672535-7272_guantes-de-futbol-reusch-attrakt-re-grip-nc-jr-negros--azules_4_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672535-7272_guantes-guardameta-color-negro-y-azul-reusch-attrakt-re-grip-nc-jr_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e6e10e1d0bc835aac05eae2e74a567c834107c6b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1c0cb62f026ff01350e8ce5f6836d997b1cf032d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2f891c800b5a2c1b57c1db733510e219a40ffe9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8b65f2c06dcacb1bb77439045c0f9f279c20c04f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672535-7272_guantes-de-portero-color-negro-y-azul-reusch-attrakt-re-grip-nc-jr_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672535-7272_guantes-portero-negros--azules-reusch-attrakt-re-grip-nc-jr_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672535-7272_guantes-de-arquero-reusch-attrakt-re-grip-nc-jr-color-negro-y-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672535-7272_guantes-de-futbol-reusch-attrakt-re-grip-nc-jr-negros--azules_4_vista-conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5672535-7272_guantes-guardameta-color-negro-y-azul-reusch-attrakt-re-grip-nc-jr_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c8b5e0d90bf5f6dc88238708dec960483cc40e7c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e6e10e1d0bc835aac05eae2e74a567c834107c6b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1c0cb62f026ff01350e8ce5f6836d997b1cf032d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2f891c800b5a2c1b57c1db733510e219a40ffe9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8b65f2c06dcacb1bb77439045c0f9f279c20c04f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

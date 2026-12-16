@@ -34,22 +34,22 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/7/677357_imagen-de-las-botas-de-futbol-multitaco-adidas-kaiser-5-team-2020-negro_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/7/677357_imagen-de-las-botas-de-futbol-multitaco-adidas-kaiser-5-team-2020-negro_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1b5b6cb1040e7c798059b9c38e75f7d2b4373594-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1b5b6cb1040e7c798059b9c38e75f7d2b4373594-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/7/677357_imagen-de-las-botas-de-futbol-multitaco-adidas-kaiser-5-team-2020-negro_2_suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/7/677357_imagen-de-las-botas-de-futbol-multitaco-adidas-kaiser-5-team-2020-negro_3_interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/7/677357_imagen-de-las-botas-de-futbol-multitaco-adidas-kaiser-5-team-2020-negro_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/7/677357_imagen-de-las-botas-de-futbol-multitaco-adidas-kaiser-5-team-2020-negro_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/7/677357_imagen-de-las-botas-de-futbol-multitaco-adidas-kaiser-5-team-2020-negro_6_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/45797b2d5886f7cd1da5af776d9fd97add00bac9-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f907be0e5901c57bb1561b34f3b4841f19821ede-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/21da8c02edb0b7d7aaa5fde3b0d712973ff6470a-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b074f1205c5c0d18d5361b3f98dea3152171cb7d-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/03ee898b65427db958d5e11837e42f517485c012-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/7/677357_imagen-de-las-botas-de-futbol-multitaco-adidas-kaiser-5-team-2020-negro_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/7/677357_imagen-de-las-botas-de-futbol-multitaco-adidas-kaiser-5-team-2020-negro_2_suela.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/7/677357_imagen-de-las-botas-de-futbol-multitaco-adidas-kaiser-5-team-2020-negro_3_interior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/7/677357_imagen-de-las-botas-de-futbol-multitaco-adidas-kaiser-5-team-2020-negro_4_superior.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/7/677357_imagen-de-las-botas-de-futbol-multitaco-adidas-kaiser-5-team-2020-negro_5_perspectiva.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/7/677357_imagen-de-las-botas-de-futbol-multitaco-adidas-kaiser-5-team-2020-negro_6_pie-izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1b5b6cb1040e7c798059b9c38e75f7d2b4373594-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/45797b2d5886f7cd1da5af776d9fd97add00bac9-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f907be0e5901c57bb1561b34f3b4841f19821ede-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/21da8c02edb0b7d7aaa5fde3b0d712973ff6470a-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b074f1205c5c0d18d5361b3f98dea3152171cb7d-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/03ee898b65427db958d5e11837e42f517485c012-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

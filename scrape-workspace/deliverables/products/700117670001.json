@@ -39,22 +39,22 @@
   "traction": "",
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/700117670001_camiseta-color-blanco-macron-auxerre-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/700117670001_camiseta-color-blanco-macron-auxerre-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9045f2ea724ebabece92b644444241738b0309cc-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9045f2ea724ebabece92b644444241738b0309cc-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/700117670001_camiseta-blanca-macron-auxerre-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/700117670001_camiseta-macron-auxerre-25-26-blanca_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/700117670001_camiseta-color-blanco-macron-auxerre-25-26_5_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/700117670001_camiseta-blanca-macron-auxerre-25-26_6_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/700117670001_camiseta-macron-auxerre-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d9821c59471a380f79957b44ab86f6640c088c34-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/26d3bf76215fc190840aa6e3ca994d88137e3a0f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/710b9d3d2c3f4c8e6d3be20c3be410dc3fce57e1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/30343b59d76e12ec80a54a50fba737dea6b794f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac5c4555fdf484c06d1f49454ca7025de213e73f-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/700117670001_camiseta-color-blanco-macron-auxerre-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/700117670001_camiseta-blanca-macron-auxerre-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/700117670001_camiseta-macron-auxerre-25-26-blanca_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/700117670001_camiseta-color-blanco-macron-auxerre-25-26_5_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/700117670001_camiseta-blanca-macron-auxerre-25-26_6_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/700117670001_camiseta-macron-auxerre-25-26-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9045f2ea724ebabece92b644444241738b0309cc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d9821c59471a380f79957b44ab86f6640c088c34-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/26d3bf76215fc190840aa6e3ca994d88137e3a0f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/710b9d3d2c3f4c8e6d3be20c3be410dc3fce57e1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/30343b59d76e12ec80a54a50fba737dea6b794f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ac5c4555fdf484c06d1f49454ca7025de213e73f-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

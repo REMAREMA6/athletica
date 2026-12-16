@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670555-7272_guantes-de-portero-color-negro-y-azul-reusch-attrakt-re-grip-evolution_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670555-7272_guantes-de-portero-color-negro-y-azul-reusch-attrakt-re-grip-evolution_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/778ff26101c0d589de75308ed92cd14772ac6acb-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/778ff26101c0d589de75308ed92cd14772ac6acb-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670555-7272_guantes-portero-negros--azules-reusch-attrakt-re-grip-evolution_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670555-7272_guantes-de-arquero-reusch-attrakt-re-grip-evolution-color-negro-y-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670555-7272_guantes-de-futbol-reusch-attrakt-re-grip-evolution-negros--azules_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670555-7272_guantes-guardameta-color-negro-y-azul-reusch-attrakt-re-grip-evolution_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/746d2d0ea2369ac0f9e984c701128d13c42cae1f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67e4729de4a2800a9ffe8dc0fe64c8df154d32d3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6f44a94f25b0f66674a9afef318d17fba94c092-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6726f46fa18e35aca73b38540ab9c46088132be4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670555-7272_guantes-de-portero-color-negro-y-azul-reusch-attrakt-re-grip-evolution_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670555-7272_guantes-portero-negros--azules-reusch-attrakt-re-grip-evolution_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670555-7272_guantes-de-arquero-reusch-attrakt-re-grip-evolution-color-negro-y-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670555-7272_guantes-de-futbol-reusch-attrakt-re-grip-evolution-negros--azules_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670555-7272_guantes-guardameta-color-negro-y-azul-reusch-attrakt-re-grip-evolution_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/778ff26101c0d589de75308ed92cd14772ac6acb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/746d2d0ea2369ac0f9e984c701128d13c42cae1f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/67e4729de4a2800a9ffe8dc0fe64c8df154d32d3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6f44a94f25b0f66674a9afef318d17fba94c092-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6726f46fa18e35aca73b38540ab9c46088132be4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

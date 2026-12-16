@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/657251-42_peto-color-amarillo-puma-bib_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/657251-42_peto-color-amarillo-puma-bib_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8e79a6ac02deab22eb31fbf582c89987397a9716-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8e79a6ac02deab22eb31fbf582c89987397a9716-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/657251-42_peto-entrenamiento-amarillo-fluor-puma-bib_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/657251-42_peto-para-jugar-puma-bib-color-amarillo_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5eedb021ee811431e9a9a1fb4f89f5a41e022e58-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/150985ff27c25c794decb43f12213b7e7b0af863-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/657251-42_peto-color-amarillo-puma-bib_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/657251-42_peto-entrenamiento-amarillo-fluor-puma-bib_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/657251-42_peto-para-jugar-puma-bib-color-amarillo_3_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8e79a6ac02deab22eb31fbf582c89987397a9716-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5eedb021ee811431e9a9a1fb4f89f5a41e022e58-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/150985ff27c25c794decb43f12213b7e7b0af863-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

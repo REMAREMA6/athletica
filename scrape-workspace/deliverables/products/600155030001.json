@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600155030001_camiseta-color-azul-macron-eslovaquia-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600155030001_camiseta-color-azul-macron-eslovaquia-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/4ef4cc9ad21e1c3895dd4d551363fe41a21739b0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/4ef4cc9ad21e1c3895dd4d551363fe41a21739b0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600155030001_camiseta-cian-macron-eslovaquia-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600155030001_camiseta-macron-eslovaquia-26-27-cian_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600155030001_camiseta-macron-eslovaquia-26-27-color-azul_3_detalle-cuello-pecho-escudo-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34d5c665c823d6faf30a270c08a42a415d69cf69-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9c8b066b9ba93a2f6fe3241ddf81805e1c359aa7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a981b165e178c88185b1292bf10aab1e8b82d18b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600155030001_camiseta-color-azul-macron-eslovaquia-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600155030001_camiseta-cian-macron-eslovaquia-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600155030001_camiseta-macron-eslovaquia-26-27-cian_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600155030001_camiseta-macron-eslovaquia-26-27-color-azul_3_detalle-cuello-pecho-escudo-y-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4ef4cc9ad21e1c3895dd4d551363fe41a21739b0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/34d5c665c823d6faf30a270c08a42a415d69cf69-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9c8b066b9ba93a2f6fe3241ddf81805e1c359aa7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a981b165e178c88185b1292bf10aab1e8b82d18b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

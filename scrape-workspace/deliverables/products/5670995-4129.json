@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670995-4129_guantes-de-portero-color-azul-reusch-attrakt-freegel-fusion-goaliator_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670995-4129_guantes-de-portero-color-azul-reusch-attrakt-freegel-fusion-goaliator_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b6c02202a954e17f3274598805c17a26cdf70038-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b6c02202a954e17f3274598805c17a26cdf70038-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670995-4129_guantes-portero-azules-reusch-attrakt-freegel-fusion-goaliator_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670995-4129_guantes-de-arquero-reusch-attrakt-freegel-fusion-goaliator-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670995-4129_guantes-de-futbol-reusch-attrakt-freegel-fusion-goaliator-azules_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670995-4129_guantes-guardameta-color-azul-reusch-attrakt-freegel-fusion-goaliator_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f415afa6927a61eb490191fe6684109ccc93aa6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7039170bcb4d762552dda1525926383f336e7c42-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd993b74bcafbac38a008c3aea76b703f6d6c798-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b70fcfe84d94974516db5fd6d52f37d9f3b079ee-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670995-4129_guantes-de-portero-color-azul-reusch-attrakt-freegel-fusion-goaliator_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670995-4129_guantes-portero-azules-reusch-attrakt-freegel-fusion-goaliator_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670995-4129_guantes-de-arquero-reusch-attrakt-freegel-fusion-goaliator-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670995-4129_guantes-de-futbol-reusch-attrakt-freegel-fusion-goaliator-azules_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670995-4129_guantes-guardameta-color-azul-reusch-attrakt-freegel-fusion-goaliator_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6c02202a954e17f3274598805c17a26cdf70038-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3f415afa6927a61eb490191fe6684109ccc93aa6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7039170bcb4d762552dda1525926383f336e7c42-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd993b74bcafbac38a008c3aea76b703f6d6c798-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b70fcfe84d94974516db5fd6d52f37d9f3b079ee-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

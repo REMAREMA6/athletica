@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/656927-3_imagen-del-balon-de-futbol-adidas-tango-rosario-t3_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/656927-3_imagen-del-balon-de-futbol-adidas-tango-rosario-t3_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c15ae19d72ffce5e1e1d11a425174f65f369635e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c15ae19d72ffce5e1e1d11a425174f65f369635e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/656927-3_balon-futbol-adidas-tango-rosario-fifa-talla-3-color-blanco_3_detalle-fifa.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/656927-3_imagen-del-balon-de-futbol-adidas-tango-rosario-t3_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/656927-3_pelota-futbol-adidas-tango-rosario-fifa-talla-3-blanco--negro_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/acee1886478129da42281bee1e870540c1133b95-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c4ffc1bfd301d2a8a8a8caee5df51246bdd3a28-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a3e2836be92bd32fc08a18ff12338e8d890f6a5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/656927-3_imagen-del-balon-de-futbol-adidas-tango-rosario-t3_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/656927-3_balon-futbol-adidas-tango-rosario-fifa-talla-3-color-blanco_3_detalle-fifa.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/656927-3_imagen-del-balon-de-futbol-adidas-tango-rosario-t3_2_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/5/656927-3_pelota-futbol-adidas-tango-rosario-fifa-talla-3-blanco--negro_4_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c15ae19d72ffce5e1e1d11a425174f65f369635e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/acee1886478129da42281bee1e870540c1133b95-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2c4ffc1bfd301d2a8a8a8caee5df51246bdd3a28-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6a3e2836be92bd32fc08a18ff12338e8d890f6a5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

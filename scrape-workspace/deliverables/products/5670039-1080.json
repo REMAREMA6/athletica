@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670039-1080_guantes-de-portero-color-blanco-reusch-attrakt-speedbump_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670039-1080_guantes-de-portero-color-blanco-reusch-attrakt-speedbump_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/219a3a64f500ed1595a6d342593e7c11b11cd9cb-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/219a3a64f500ed1595a6d342593e7c11b11cd9cb-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670039-1080_guantes-portero-blancos-reusch-attrakt-speedbump_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670039-1080_guantes-de-arquero-reusch-attrakt-speedbump-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670039-1080_guantes-de-futbol-reusch-attrakt-speedbump-blancos_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670039-1080_guantes-guardameta-color-blanco-reusch-attrakt-speedbump_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2e7223fb1bd613095aa18f20031f4ca68282640e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/40ddaea4e5cb66a328703d11791c3a2abda2021b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff7bc4974ae35cdcbca5f9bdbdd369c395715f3e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e1dda6c0d481cbcf4416710b81463fbc7f95fe2d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670039-1080_guantes-de-portero-color-blanco-reusch-attrakt-speedbump_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670039-1080_guantes-portero-blancos-reusch-attrakt-speedbump_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670039-1080_guantes-de-arquero-reusch-attrakt-speedbump-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670039-1080_guantes-de-futbol-reusch-attrakt-speedbump-blancos_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670039-1080_guantes-guardameta-color-blanco-reusch-attrakt-speedbump_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/219a3a64f500ed1595a6d342593e7c11b11cd9cb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2e7223fb1bd613095aa18f20031f4ca68282640e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/40ddaea4e5cb66a328703d11791c3a2abda2021b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ff7bc4974ae35cdcbca5f9bdbdd369c395715f3e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e1dda6c0d481cbcf4416710b81463fbc7f95fe2d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

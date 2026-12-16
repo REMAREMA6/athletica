@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/2/620635_sujeta-espinilleras-color-negro-adidas-ankle-strap_1_conjunto.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/2/620635_sujeta-espinilleras-color-negro-adidas-ankle-strap_1_conjunto.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3b0395e45b8cdee71de72e196f8b56ae28fc524a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3b0395e45b8cdee71de72e196f8b56ae28fc524a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/2/620635_sujeta-espinilleras-negras-adidas-ankle-strap_2_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/2/620635_sujeta-espinilleras-adidas-ankle-strap-color-negro_3_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f8666300c81d4cc48b8d6fe098918e5e84a8e65-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a06a46f1c3fe3d0e3032f05ac313ad120dd1ef2-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/2/620635_sujeta-espinilleras-color-negro-adidas-ankle-strap_1_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/2/620635_sujeta-espinilleras-negras-adidas-ankle-strap_2_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/2/620635_sujeta-espinilleras-adidas-ankle-strap-color-negro_3_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3b0395e45b8cdee71de72e196f8b56ae28fc524a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f8666300c81d4cc48b8d6fe098918e5e84a8e65-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7a06a46f1c3fe3d0e3032f05ac313ad120dd1ef2-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

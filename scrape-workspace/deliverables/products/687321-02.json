@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/8/687321-02_camiseta-color-blanco-puma-girona_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/8/687321-02_camiseta-color-blanco-puma-girona_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e94bde417dbc0abf12d592f92d91c3c6e69abe1a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e94bde417dbc0abf12d592f92d91c3c6e69abe1a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/8/687321-02_camiseta-blanca-puma-girona_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/8/687321-02_camiseta-puma-girona-blanca_4_detalle-cuello-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/8/687321-02_camiseta-puma-girona-color-blanco_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1a73b955a90aff5e010fb995f52b90795eb497aa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32353cbe466d8dc9bbc51e450abb200e8ab83925-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f518e96f71eeb35004e83e97b0ecc0bde50d4dee-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/8/687321-02_camiseta-color-blanco-puma-girona_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/8/687321-02_camiseta-blanca-puma-girona_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/8/687321-02_camiseta-puma-girona-blanca_4_detalle-cuello-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/8/687321-02_camiseta-puma-girona-color-blanco_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e94bde417dbc0abf12d592f92d91c3c6e69abe1a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1a73b955a90aff5e010fb995f52b90795eb497aa-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32353cbe466d8dc9bbc51e450abb200e8ab83925-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f518e96f71eeb35004e83e97b0ecc0bde50d4dee-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

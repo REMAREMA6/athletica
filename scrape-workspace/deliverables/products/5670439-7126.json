@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670439-7126_guantes-de-portero-color-negro-reusch-attrakt-freegel-aqua_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670439-7126_guantes-de-portero-color-negro-reusch-attrakt-freegel-aqua_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/eccb3f83b5e692e566d684c53162eeaac9fb6356-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/eccb3f83b5e692e566d684c53162eeaac9fb6356-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670439-7126_guantes-de-arquero-reusch-attrakt-freegel-aqua-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670439-7126_guantes-de-futbol-reusch-attrakt-freegel-aqua-negros_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670439-7126_guantes-guardameta-color-negro-reusch-attrakt-freegel-aqua_5_completa-dorso-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670439-7126_guantes-portero-negros-reusch-attrakt-freegel-aqua_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7679cc62de4ca5956f1fb7c6ba0eec4feeb1f691-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d025cd35fda1c4d1cd61fe38df237e5ab1a2499-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6ebcc2e7a8230562caf5cbcb7c0e0786c70f1d08-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73e53bc54cf71614a19f8d48faa3d90b6758abf3-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670439-7126_guantes-de-portero-color-negro-reusch-attrakt-freegel-aqua_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670439-7126_guantes-de-arquero-reusch-attrakt-freegel-aqua-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670439-7126_guantes-de-futbol-reusch-attrakt-freegel-aqua-negros_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670439-7126_guantes-guardameta-color-negro-reusch-attrakt-freegel-aqua_5_completa-dorso-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670439-7126_guantes-portero-negros-reusch-attrakt-freegel-aqua_2_completa-palma-mano-izquierda.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eccb3f83b5e692e566d684c53162eeaac9fb6356-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7679cc62de4ca5956f1fb7c6ba0eec4feeb1f691-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d025cd35fda1c4d1cd61fe38df237e5ab1a2499-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6ebcc2e7a8230562caf5cbcb7c0e0786c70f1d08-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/73e53bc54cf71614a19f8d48faa3d90b6758abf3-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

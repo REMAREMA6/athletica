@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5660200-1100_guantes-de-portero-color-blanco-reusch-fastgrip-advance_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5660200-1100_guantes-de-portero-color-blanco-reusch-fastgrip-advance_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1c38c23425998477a317b1914d5335c38a29e4d3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1c38c23425998477a317b1914d5335c38a29e4d3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5660200-1100_guantes-portero-blancos-reusch-fastgrip-advance_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5660200-1100_guantes-de-arquero-reusch-fastgrip-advance-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5660200-1100_guantes-de-futbol-reusch-fastgrip-advance-blancos_4_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6ab06f87cffa03ff9d654f318d0628995891689-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72e25240bb63ac7f866d0576ea116c37aeabb6c5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c252322aa4946c134faaf24da40ca7cec40eedcb-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5660200-1100_guantes-de-portero-color-blanco-reusch-fastgrip-advance_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5660200-1100_guantes-portero-blancos-reusch-fastgrip-advance_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5660200-1100_guantes-de-arquero-reusch-fastgrip-advance-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5660200-1100_guantes-de-futbol-reusch-fastgrip-advance-blancos_4_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1c38c23425998477a317b1914d5335c38a29e4d3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b6ab06f87cffa03ff9d654f318d0628995891689-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/72e25240bb63ac7f866d0576ea116c37aeabb6c5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c252322aa4946c134faaf24da40ca7cec40eedcb-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

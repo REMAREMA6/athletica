@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670163-7090_guantes-de-portero-color-negro-reusch-attrakt-advance-evolution-glueprint_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670163-7090_guantes-de-portero-color-negro-reusch-attrakt-advance-evolution-glueprint_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/0aa7d8380c0bcde61f09f589e43c752846abc065-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/0aa7d8380c0bcde61f09f589e43c752846abc065-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670163-7090_guantes-portero-negros-reusch-attrakt-advance-evolution-glueprint_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670163-7090_guantes-de-arquero-reusch-attrakt-advance-evolution-glueprint-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670163-7090_guantes-de-futbol-reusch-attrakt-advance-evolution-glueprint-negros_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670163-7090_guantes-guardameta-color-negro-reusch-attrakt-advance-evolution-glueprint_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/021809e70ff9bf71703da66de57da76ff64ce7a2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f304b749841bcb0eda1e3dc57e7a8ee683bc3c03-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e2669aefbcdf7a4b9e482d2ff9e0f2b65408d652-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/440c25e14b9f5839befad01545ec1844c9220ad7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670163-7090_guantes-de-portero-color-negro-reusch-attrakt-advance-evolution-glueprint_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670163-7090_guantes-portero-negros-reusch-attrakt-advance-evolution-glueprint_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670163-7090_guantes-de-arquero-reusch-attrakt-advance-evolution-glueprint-color-negro_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670163-7090_guantes-de-futbol-reusch-attrakt-advance-evolution-glueprint-negros_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670163-7090_guantes-guardameta-color-negro-reusch-attrakt-advance-evolution-glueprint_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0aa7d8380c0bcde61f09f589e43c752846abc065-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/021809e70ff9bf71703da66de57da76ff64ce7a2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f304b749841bcb0eda1e3dc57e7a8ee683bc3c03-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e2669aefbcdf7a4b9e482d2ff9e0f2b65408d652-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/440c25e14b9f5839befad01545ec1844c9220ad7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

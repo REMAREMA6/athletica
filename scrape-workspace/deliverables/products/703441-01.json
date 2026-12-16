@@ -34,14 +34,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-01_medias-color-rojo-puma-team-core_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-01_medias-color-rojo-puma-team-core_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3c881366e6c9139b5751cbe8e2f683b74c283cca-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3c881366e6c9139b5751cbe8e2f683b74c283cca-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-01_medias-rojas-puma-team-core_2_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1a80b6a0b83e6c4f5fa0510d41910a212cc7ee3c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-01_medias-color-rojo-puma-team-core_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/703441-01_medias-rojas-puma-team-core_2_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c881366e6c9139b5751cbe8e2f683b74c283cca-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1a80b6a0b83e6c4f5fa0510d41910a212cc7ee3c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

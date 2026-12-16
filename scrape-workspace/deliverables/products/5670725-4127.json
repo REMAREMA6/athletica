@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670725-4127_guantes-de-portero-color-azul-reusch-attrakt-infinity-evolution-nc_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670725-4127_guantes-de-portero-color-azul-reusch-attrakt-infinity-evolution-nc_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/13d18902c56ccb3bb339685e09e4ece86883cfe3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/13d18902c56ccb3bb339685e09e4ece86883cfe3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670725-4127_guantes-portero-azules-reusch-attrakt-infinity-evolution-nc_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670725-4127_guantes-de-arquero-reusch-attrakt-infinity-evolution-nc-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670725-4127_guantes-de-futbol-reusch-attrakt-infinity-evolution-nc-azules_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670725-4127_guantes-guardameta-color-azul-reusch-attrakt-infinity-evolution-nc_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09d4715224240501ec06c37b2809b85661f9d625-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3a277413191367d11650ce72adda82c1edeb225-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e38099d25c86c94f2fb481309c8aba47eba30ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c49a2f4ce374c8d550de222d1cee4690232101d1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670725-4127_guantes-de-portero-color-azul-reusch-attrakt-infinity-evolution-nc_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670725-4127_guantes-portero-azules-reusch-attrakt-infinity-evolution-nc_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670725-4127_guantes-de-arquero-reusch-attrakt-infinity-evolution-nc-color-azul_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670725-4127_guantes-de-futbol-reusch-attrakt-infinity-evolution-nc-azules_4_detalle-cierre-muneca.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/5/6/5670725-4127_guantes-guardameta-color-azul-reusch-attrakt-infinity-evolution-nc_5_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13d18902c56ccb3bb339685e09e4ece86883cfe3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/09d4715224240501ec06c37b2809b85661f9d625-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3a277413191367d11650ce72adda82c1edeb225-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e38099d25c86c94f2fb481309c8aba47eba30ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c49a2f4ce374c8d550de222d1cee4690232101d1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

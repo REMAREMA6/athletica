@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/70003187_camiseta-color-rojo-y-azul-macron-bologna-2024-2025_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/70003187_camiseta-color-rojo-y-azul-macron-bologna-2024-2025_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8437d8ebd8458397f3cf4b349f06412cd0b7895a-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8437d8ebd8458397f3cf4b349f06412cd0b7895a-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/70003187_camiseta-rojo--azul-oscuro-macron-bologna-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/70003187_camiseta-macron-bologna-2024-2025-color-rojo-y-azul_3_detalle-escudo-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/70003187_camiseta-macron-bologna-2024-2025-rojo--azul-oscuro_4_logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc6ff7a260da13021703cdc24f01bfa830cce359-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0ce8ba81e8d35f16805a1adada009fea36cbc6d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c60b1daa6114d82db4fcbd843fa6248abec26ffb-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/70003187_camiseta-color-rojo-y-azul-macron-bologna-2024-2025_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/70003187_camiseta-rojo--azul-oscuro-macron-bologna-2024-2025_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/70003187_camiseta-macron-bologna-2024-2025-color-rojo-y-azul_3_detalle-escudo-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/7/0/70003187_camiseta-macron-bologna-2024-2025-rojo--azul-oscuro_4_logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8437d8ebd8458397f3cf4b349f06412cd0b7895a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dc6ff7a260da13021703cdc24f01bfa830cce359-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d0ce8ba81e8d35f16805a1adada009fea36cbc6d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c60b1daa6114d82db4fcbd843fa6248abec26ffb-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

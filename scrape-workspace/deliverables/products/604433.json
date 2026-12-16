@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/604433_sujeta-espinilleras-color-blanco-adidas-ankle-strap_1_conjunto.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/604433_sujeta-espinilleras-color-blanco-adidas-ankle-strap_1_conjunto.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a384ba6010e4f09974593f735fd0dab8394f8d97-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a384ba6010e4f09974593f735fd0dab8394f8d97-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/604433_sujeta-espinilleras-blancas-adidas-ankle-strap_2_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/604433_sujeta-espinilleras-adidas-ankle-strap-color-blanco_3_dorsal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/604433_sujeta-espinilleras-adidas-ankle-strap-blancas_4_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/604433_sujeta-espinilleras-color-blanco-adidas-ankle-strap_5_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/604433_sujeta-espinilleras-blancas-adidas-ankle-strap_6_detalle-velcro.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/24e16fdc5153c36f1d674ebdc510fe441dc2d4f0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3bdc9b5a858b2ac0e939e1af5e8c87dcc66a482b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6923ed1923d31c0c6587a8a908ca9c984f707a5c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7067fb6f19e7ef1a2605f81ecc2c43f6ceea6195-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3727581137b15bc81fe9c57fe31a99f95e191949-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/604433_sujeta-espinilleras-color-blanco-adidas-ankle-strap_1_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/604433_sujeta-espinilleras-blancas-adidas-ankle-strap_2_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/604433_sujeta-espinilleras-adidas-ankle-strap-color-blanco_3_dorsal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/604433_sujeta-espinilleras-adidas-ankle-strap-blancas_4_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/604433_sujeta-espinilleras-color-blanco-adidas-ankle-strap_5_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/604433_sujeta-espinilleras-blancas-adidas-ankle-strap_6_detalle-velcro.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a384ba6010e4f09974593f735fd0dab8394f8d97-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/24e16fdc5153c36f1d674ebdc510fe441dc2d4f0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3bdc9b5a858b2ac0e939e1af5e8c87dcc66a482b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6923ed1923d31c0c6587a8a908ca9c984f707a5c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7067fb6f19e7ef1a2605f81ecc2c43f6ceea6195-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3727581137b15bc81fe9c57fe31a99f95e191949-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

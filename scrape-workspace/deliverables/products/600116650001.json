@@ -39,20 +39,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600116650001_camiseta-color-marron-y-oro-macron-3a-crystal-palace-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600116650001_camiseta-color-marron-y-oro-macron-3a-crystal-palace-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/1ba7eb5774a26aff37a0788bf6a543c23859f79b-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/1ba7eb5774a26aff37a0788bf6a543c23859f79b-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600116650001_camiseta-macron-3a-crystal-palace-25-26-color-marron-y-oro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600116650001_camiseta-macron-3a-crystal-palace-25-26-tan_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600116650001_camiseta-color-marron-y-oro-macron-3a-crystal-palace-25-26_5_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600116650001_camiseta-tan-macron-3a-crystal-palace-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b29dc6d328f45562e11e5a1de54b30e59f3503d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e4865c67dd38ec69c9c8b394576ccff1a0d72ba2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1649f89b9767f41c3daf31f2645c56999af480d3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aa156d08a945b4a2718eeae98c2a2e4fffffd663-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600116650001_camiseta-color-marron-y-oro-macron-3a-crystal-palace-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600116650001_camiseta-macron-3a-crystal-palace-25-26-color-marron-y-oro_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600116650001_camiseta-macron-3a-crystal-palace-25-26-tan_4_detalle-tecnologia.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600116650001_camiseta-color-marron-y-oro-macron-3a-crystal-palace-25-26_5_detalle-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/6/0/600116650001_camiseta-tan-macron-3a-crystal-palace-25-26_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1ba7eb5774a26aff37a0788bf6a543c23859f79b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0b29dc6d328f45562e11e5a1de54b30e59f3503d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e4865c67dd38ec69c9c8b394576ccff1a0d72ba2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1649f89b9767f41c3daf31f2645c56999af480d3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aa156d08a945b4a2718eeae98c2a2e4fffffd663-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

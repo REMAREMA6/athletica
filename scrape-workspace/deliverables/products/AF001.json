@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/F/AF001_Carnet-Futbolmaniaco-de-Fidelizacion_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/F/AF001_Carnet-Futbolmaniaco-de-Fidelizacion_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/c9efbc0f989ad41bcbff0ebb785e0a7a0edca2ad-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/c9efbc0f989ad41bcbff0ebb785e0a7a0edca2ad-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/F/AF001_Carnet-de-Fidelizacion-Futbolmaniaco_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd3edcbe07a0dc4e01d8ffcfb1de9fae7028f32c-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/F/AF001_Carnet-Futbolmaniaco-de-Fidelizacion_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/F/AF001_Carnet-de-Fidelizacion-Futbolmaniaco_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c9efbc0f989ad41bcbff0ebb785e0a7a0edca2ad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/bd3edcbe07a0dc4e01d8ffcfb1de9fae7028f32c-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

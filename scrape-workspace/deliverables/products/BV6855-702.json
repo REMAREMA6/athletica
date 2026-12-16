@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-702_pantalon-corto-color-amarillo-nike-dri-fit-park-3_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-702_pantalon-corto-color-amarillo-nike-dri-fit-park-3_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/fee9da177a812d8b1ca644877b17af2adfbb87b0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/fee9da177a812d8b1ca644877b17af2adfbb87b0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-702_pantalon-corto-nike-dri-fit-park-3-color-amarillo_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-702_short-amarillo-fluor-nike-dri-fit-park-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-702_short-nike-dri-fit-park-3-amarillo-fluor_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2cf20885cd1618ff1b1cb7a702ee43eb97cf7410-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ebe95391f941d22f4952e12fb1126ae88fc586e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d3365c5c03c6093e355291569784f582ff87d34-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-702_pantalon-corto-color-amarillo-nike-dri-fit-park-3_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-702_pantalon-corto-nike-dri-fit-park-3-color-amarillo_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-702_short-amarillo-fluor-nike-dri-fit-park-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-702_short-nike-dri-fit-park-3-amarillo-fluor_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fee9da177a812d8b1ca644877b17af2adfbb87b0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2cf20885cd1618ff1b1cb7a702ee43eb97cf7410-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ebe95391f941d22f4952e12fb1126ae88fc586e2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d3365c5c03c6093e355291569784f582ff87d34-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

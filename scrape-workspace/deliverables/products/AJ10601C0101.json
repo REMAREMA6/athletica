@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/J/AJ10601C0101_camiseta-color-blanco-joma-swansea-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/J/AJ10601C0101_camiseta-color-blanco-joma-swansea-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/eabe976dfa65f422d91b43bd0892c0014ac1c399-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/eabe976dfa65f422d91b43bd0892c0014ac1c399-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/J/AJ10601C0101_camiseta-blanca-joma-swansea-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/J/AJ10601C0101_camiseta-joma-swansea-25-26-blanca_4_detalle-au.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/J/AJ10601C0101_camiseta-joma-swansea-25-26-color-blanco_3_detalle-cu.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ef26e2284880f3e678abbc673de5d68fd83ad04-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2df622c4275d85335998e97333a86e52ae7e0cad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/68967bb2d4e6ead9b50d2ce351ef0c9318e850b4-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/J/AJ10601C0101_camiseta-color-blanco-joma-swansea-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/J/AJ10601C0101_camiseta-blanca-joma-swansea-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/J/AJ10601C0101_camiseta-joma-swansea-25-26-blanca_4_detalle-au.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/J/AJ10601C0101_camiseta-joma-swansea-25-26-color-blanco_3_detalle-cu.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eabe976dfa65f422d91b43bd0892c0014ac1c399-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ef26e2284880f3e678abbc673de5d68fd83ad04-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2df622c4275d85335998e97333a86e52ae7e0cad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/68967bb2d4e6ead9b50d2ce351ef0c9318e850b4-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

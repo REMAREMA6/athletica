@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-010_pantalon-corto-color-negro-nike-mujer-dri-fit-park-3_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-010_pantalon-corto-color-negro-nike-mujer-dri-fit-park-3_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9676a50c237dd8b057d4dedde3d4fa878e918498-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9676a50c237dd8b057d4dedde3d4fa878e918498-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-010_short-negro-nike-mujer-dri-fit-park-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-010_pantalon-corto-nike-mujer-dri-fit-park-3-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-010_short-nike-mujer-dri-fit-park-3-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ded9ca183bee5c539d2470683847078d968a23c5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf8aa5990b426e1ab4a5d9621e707acbf2e8e3bb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4643cffc62908bf48adaea94788342f34417e3c8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-010_pantalon-corto-color-negro-nike-mujer-dri-fit-park-3_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-010_short-negro-nike-mujer-dri-fit-park-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-010_pantalon-corto-nike-mujer-dri-fit-park-3-color-negro_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-010_short-nike-mujer-dri-fit-park-3-negro_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9676a50c237dd8b057d4dedde3d4fa878e918498-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ded9ca183bee5c539d2470683847078d968a23c5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf8aa5990b426e1ab4a5d9621e707acbf2e8e3bb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4643cffc62908bf48adaea94788342f34417e3c8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

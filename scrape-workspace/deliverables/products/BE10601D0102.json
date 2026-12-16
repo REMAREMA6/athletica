@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/E/BE10601D0102_camiseta-color-blanco-joma-elpozo-murcia-26-27_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/E/BE10601D0102_camiseta-color-blanco-joma-elpozo-murcia-26-27_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9872053113852a5d45f00cf73bcc0ff6aa146554-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9872053113852a5d45f00cf73bcc0ff6aa146554-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/E/BE10601D0102_camiseta-blanca-joma-elpozo-murcia-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/E/BE10601D0102_camiseta-joma-elpozo-murcia-26-27-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/E/BE10601D0102_camiseta-joma-elpozo-murcia-26-27-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4302d7ccb59634ebe98df4942f341027c1a05cc0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/be96a821ebb2e51025e03d8495c7a70b47520e18-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/296e1b386a7a4d1a3ccd4bcf3578e497dd7b4725-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/E/BE10601D0102_camiseta-color-blanco-joma-elpozo-murcia-26-27_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/E/BE10601D0102_camiseta-blanca-joma-elpozo-murcia-26-27_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/E/BE10601D0102_camiseta-joma-elpozo-murcia-26-27-color-blanco_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/E/BE10601D0102_camiseta-joma-elpozo-murcia-26-27-blanca_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9872053113852a5d45f00cf73bcc0ff6aa146554-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4302d7ccb59634ebe98df4942f341027c1a05cc0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/be96a821ebb2e51025e03d8495c7a70b47520e18-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/296e1b386a7a4d1a3ccd4bcf3578e497dd7b4725-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

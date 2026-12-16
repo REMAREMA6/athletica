@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-547_pantalon-corto-color-purpura-nike-dri-fit-park-3_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-547_pantalon-corto-color-purpura-nike-dri-fit-park-3_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d2d694a9fbe64a1c32599915bc5265bcb7ba8d16-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d2d694a9fbe64a1c32599915bc5265bcb7ba8d16-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-547_short-purpura-nike-dri-fit-park-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-547_pantalon-corto-nike-dri-fit-park-3-color-purpura_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-547_short-nike-dri-fit-park-3-purpura_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e023b58892a0a98266937b995da1328ac4713adb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63e14304c2dda866e3ad4a78c59cb8f0449acd7e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/25ca4898f4631b4b5bf0da67eb5cdd8b39d48c84-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-547_pantalon-corto-color-purpura-nike-dri-fit-park-3_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-547_short-purpura-nike-dri-fit-park-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-547_pantalon-corto-nike-dri-fit-park-3-color-purpura_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-547_short-nike-dri-fit-park-3-purpura_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d2d694a9fbe64a1c32599915bc5265bcb7ba8d16-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e023b58892a0a98266937b995da1328ac4713adb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/63e14304c2dda866e3ad4a78c59cb8f0449acd7e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/25ca4898f4631b4b5bf0da67eb5cdd8b39d48c84-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

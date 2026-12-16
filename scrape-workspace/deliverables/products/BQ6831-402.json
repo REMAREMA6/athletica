@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/Q/BQ6831-402_chanclas-color-azul-nike-kawa-nino_1_pie-derecho.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/Q/BQ6831-402_chanclas-color-azul-nike-kawa-nino_1_pie-derecho.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/99efd29c6c6b677c43565e0e47daddefb4c48ec8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/99efd29c6c6b677c43565e0e47daddefb4c48ec8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/Q/BQ6831-402_sandalias-ducha-azul-marino-nike-kawa-nino_2_superior-ambos-pies.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/Q/BQ6831-402_chancletas-nike-kawa-nino-color-azul_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/Q/BQ6831-402_chanclas-nike-kawa-nino-azul-marino_4_izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b58a6085ef7124edb7f8fb84298a3083103f44d7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a51992e650f1f9b83b120d30f3e75177e2c69197-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e378262c49115bf729bcaabbdb3727aef9ca759e-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/Q/BQ6831-402_chanclas-color-azul-nike-kawa-nino_1_pie-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/Q/BQ6831-402_sandalias-ducha-azul-marino-nike-kawa-nino_2_superior-ambos-pies.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/Q/BQ6831-402_chancletas-nike-kawa-nino-color-azul_3_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/Q/BQ6831-402_chanclas-nike-kawa-nino-azul-marino_4_izquierdo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/99efd29c6c6b677c43565e0e47daddefb4c48ec8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b58a6085ef7124edb7f8fb84298a3083103f44d7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a51992e650f1f9b83b120d30f3e75177e2c69197-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e378262c49115bf729bcaabbdb3727aef9ca759e-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

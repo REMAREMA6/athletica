@@ -38,16 +38,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/a/v/av2609-302_imagen-de-la-camiseta-interior-termica-nike-dri-fit-park-2020-2021-verde_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/a/v/av2609-302_imagen-de-la-camiseta-interior-termica-nike-dri-fit-park-2020-2021-verde_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f2852a3c80f57b0e5a273516082c36cb1cae1261-1600x1600.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f2852a3c80f57b0e5a273516082c36cb1cae1261-1600x1600.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/a/v/av2609-302_imagen-de-la-camiseta-interior-termica-nike-dri-fit-park-2020-2021-verde_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/a/v/av2609-302_imagen-de-la-camiseta-interior-termica-nike-dri-fit-park-2020-2021-verde_4_detalle-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a1723cb2b75e9fa97164681a02bc10252c23639e-1000x1000.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/545789449cbdc30aea9da62510dcb59e0d16aff3-1600x1600.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/a/v/av2609-302_imagen-de-la-camiseta-interior-termica-nike-dri-fit-park-2020-2021-verde_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/a/v/av2609-302_imagen-de-la-camiseta-interior-termica-nike-dri-fit-park-2020-2021-verde_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/a/v/av2609-302_imagen-de-la-camiseta-interior-termica-nike-dri-fit-park-2020-2021-verde_4_detalle-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f2852a3c80f57b0e5a273516082c36cb1cae1261-1600x1600.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a1723cb2b75e9fa97164681a02bc10252c23639e-1000x1000.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/545789449cbdc30aea9da62510dcb59e0d16aff3-1600x1600.jpg"
   ],
   "sanity_assets": [],
   "source": {

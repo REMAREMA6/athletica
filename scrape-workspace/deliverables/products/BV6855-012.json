@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-012_pantalon-corto-color-gris-nike-dri-fit-park-3_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-012_pantalon-corto-color-gris-nike-dri-fit-park-3_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/61119cfcb476614a311e1f7079f51e73ee8b6c31-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/61119cfcb476614a311e1f7079f51e73ee8b6c31-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-012_short-gris-nike-dri-fit-park-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-012_pantalon-corto-nike-dri-fit-park-3-color-gris_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-012_short-nike-dri-fit-park-3-gris_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0469df37fdde6bac1e7b06651ee6ac89815fcbf3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/762009a02be18574d3b0a18ec3319bfa48216358-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/507dac66387bbecd33b3077e4988648c556431e7-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-012_pantalon-corto-color-gris-nike-dri-fit-park-3_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-012_short-gris-nike-dri-fit-park-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-012_pantalon-corto-nike-dri-fit-park-3-color-gris_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-012_short-nike-dri-fit-park-3-gris_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/61119cfcb476614a311e1f7079f51e73ee8b6c31-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0469df37fdde6bac1e7b06651ee6ac89815fcbf3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/762009a02be18574d3b0a18ec3319bfa48216358-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/507dac66387bbecd33b3077e4988648c556431e7-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -39,22 +39,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0201_camiseta-color-amarillo-joma-villarreal-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0201_camiseta-color-amarillo-joma-villarreal-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e13e4450496a99ac7dd8e0e83559b19bf33ac867-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e13e4450496a99ac7dd8e0e83559b19bf33ac867-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0201_camiseta-amarilla-joma-villarreal-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0201_camiseta-joma-villarreal-25-26-amarilla_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0201_camiseta-color-amarillo-joma-villarreal-25-26_5_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0201_camiseta-amarilla-joma-villarreal-25-26_6_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0201_camiseta-joma-villarreal-25-26-color-amarillo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c571a8e9714371b2ce1ff1617a53343a60a2855c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df5c98cba99f2e2b465e985feb726af55bec181c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/41a4c179f864d912e5d5d499eb9086a77c15d44e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a821ed7317d20b2e58f2ee5c8fc6285901dbe030-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d0b7ac38b8758d3ddbe46e5ea48e71f0dc6ae29-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0201_camiseta-color-amarillo-joma-villarreal-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0201_camiseta-amarilla-joma-villarreal-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0201_camiseta-joma-villarreal-25-26-amarilla_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0201_camiseta-color-amarillo-joma-villarreal-25-26_5_detalle-cuello-y-espalda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0201_camiseta-amarilla-joma-villarreal-25-26_6_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0201_camiseta-joma-villarreal-25-26-color-amarillo_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e13e4450496a99ac7dd8e0e83559b19bf33ac867-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c571a8e9714371b2ce1ff1617a53343a60a2855c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/df5c98cba99f2e2b465e985feb726af55bec181c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/41a4c179f864d912e5d5d499eb9086a77c15d44e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a821ed7317d20b2e58f2ee5c8fc6285901dbe030-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0d0b7ac38b8758d3ddbe46e5ea48e71f0dc6ae29-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

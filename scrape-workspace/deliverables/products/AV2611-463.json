@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2611-463_imagen-de-la-camiseta-manga-larga-entrenamiento-nike-Dri-FIT-Park-First-Layer-2019-azul_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2611-463_imagen-de-la-camiseta-manga-larga-entrenamiento-nike-Dri-FIT-Park-First-Layer-2019-azul_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/185296a608bef802701b4d66a359e5f62a510ccb-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/185296a608bef802701b4d66a359e5f62a510ccb-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2611-463_imagen-de-la-camiseta-manga-larga-entrenamiento-nike-Dri-FIT-Park-First-Layer-2019-azul_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2611-463_imagen-de-la-camiseta-manga-larga-entrenamiento-nike-Dri-FIT-Park-First-Layer-2019-azul_3_detalle-cuello.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2611-463_imagen-de-la-camiseta-manga-larga-entrenamiento-nike-Dri-FIT-Park-First-Layer-2019-azul_4_detalle-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf5f389349c6c14c3383d9828cf41dec61097759-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d1e2ed63b833b9c9b057eff7157683799e2db6c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/76e59ae4bfdbfad7858d7bc996c416069bd17050-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2611-463_imagen-de-la-camiseta-manga-larga-entrenamiento-nike-Dri-FIT-Park-First-Layer-2019-azul_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2611-463_imagen-de-la-camiseta-manga-larga-entrenamiento-nike-Dri-FIT-Park-First-Layer-2019-azul_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2611-463_imagen-de-la-camiseta-manga-larga-entrenamiento-nike-Dri-FIT-Park-First-Layer-2019-azul_3_detalle-cuello.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2611-463_imagen-de-la-camiseta-manga-larga-entrenamiento-nike-Dri-FIT-Park-First-Layer-2019-azul_4_detalle-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/185296a608bef802701b4d66a359e5f62a510ccb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cf5f389349c6c14c3383d9828cf41dec61097759-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d1e2ed63b833b9c9b057eff7157683799e2db6c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/76e59ae4bfdbfad7858d7bc996c416069bd17050-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

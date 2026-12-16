@@ -38,16 +38,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6741-702_camiseta-color-amarillo-nike-nino-dri-fit-park-7_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6741-702_camiseta-color-amarillo-nike-nino-dri-fit-park-7_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/60ca1091540a71ac426bcedaaa196c7a177e5c02-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/60ca1091540a71ac426bcedaaa196c7a177e5c02-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6741-702_camiseta-amarillo-fluor-nike-nino-dri-fit-park-7_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6741-702_camiseta-nike-nino-dri-fit-park-7-color-amarillo_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c676c6eaed6bbf99e2c5da4882f739a88eae1d23-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e0c6171a81203768eb6ca8f70d35fec98747792-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6741-702_camiseta-color-amarillo-nike-nino-dri-fit-park-7_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6741-702_camiseta-amarillo-fluor-nike-nino-dri-fit-park-7_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6741-702_camiseta-nike-nino-dri-fit-park-7-color-amarillo_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/60ca1091540a71ac426bcedaaa196c7a177e5c02-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c676c6eaed6bbf99e2c5da4882f739a88eae1d23-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/6e0c6171a81203768eb6ca8f70d35fec98747792-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

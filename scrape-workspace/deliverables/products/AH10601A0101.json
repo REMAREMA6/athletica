@@ -34,18 +34,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/H/AH10601A0101_camiseta-color-amarillo-joma-rumania-2023-2024_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/H/AH10601A0101_camiseta-color-amarillo-joma-rumania-2023-2024_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/d7b878d54dffaaec1071bf94d0ad7526419ee4d8-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/d7b878d54dffaaec1071bf94d0ad7526419ee4d8-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/H/AH10601A0101_camiseta-amarilla-joma-rumania-2023-2024_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/H/AH10601A0101_camiseta-joma-rumania-2023-2024-color-amarillo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/H/AH10601A0101_camiseta-joma-rumania-2023-2024-amarilla_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7f8e08130ba2c329a8ce1d19a2a5b1aa526ddfde-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8890551f311a06664b953993fd7f1ca39f48ec04-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/169ebc60df99323ee011f990a91740eef7324c04-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/H/AH10601A0101_camiseta-color-amarillo-joma-rumania-2023-2024_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/H/AH10601A0101_camiseta-amarilla-joma-rumania-2023-2024_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/H/AH10601A0101_camiseta-joma-rumania-2023-2024-color-amarillo_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/H/AH10601A0101_camiseta-joma-rumania-2023-2024-amarilla_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d7b878d54dffaaec1071bf94d0ad7526419ee4d8-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7f8e08130ba2c329a8ce1d19a2a5b1aa526ddfde-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8890551f311a06664b953993fd7f1ca39f48ec04-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/169ebc60df99323ee011f990a91740eef7324c04-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

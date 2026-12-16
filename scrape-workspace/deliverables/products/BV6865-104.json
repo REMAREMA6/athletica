@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-104_pantalon-corto-color-blanco-nike-nino-dri-fit-park-3_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-104_pantalon-corto-color-blanco-nike-nino-dri-fit-park-3_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/70c134eaf083a79ef5d7bba69ceb8460c833af14-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/70c134eaf083a79ef5d7bba69ceb8460c833af14-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-104_short-blanco-nike-nino-dri-fit-park-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-104_pantalon-corto-nike-nino-dri-fit-park-3-color-blanco_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-104_short-nike-nino-dri-fit-park-3-blanco_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/606071a407f0700b75524837b7e267481dbd5f0f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/074d5d23193596246f396ec7aecdb734e6e1b602-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/110c29e8503cced27d0166af22bffcdb2158b9f2-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-104_pantalon-corto-color-blanco-nike-nino-dri-fit-park-3_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-104_short-blanco-nike-nino-dri-fit-park-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-104_pantalon-corto-nike-nino-dri-fit-park-3-color-blanco_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-104_short-nike-nino-dri-fit-park-3-blanco_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/70c134eaf083a79ef5d7bba69ceb8460c833af14-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/606071a407f0700b75524837b7e267481dbd5f0f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/074d5d23193596246f396ec7aecdb734e6e1b602-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/110c29e8503cced27d0166af22bffcdb2158b9f2-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

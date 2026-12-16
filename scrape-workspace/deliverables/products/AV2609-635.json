@@ -38,16 +38,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2609-635_camiseta-manga-larga-color-rojo-nike-dri-fit-park_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2609-635_camiseta-manga-larga-color-rojo-nike-dri-fit-park_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/79281f18599ad7211c6718c0504a82e21059a9e3-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/79281f18599ad7211c6718c0504a82e21059a9e3-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2609-635_camiseta-manga-larga-roja-nike-dri-fit-park_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2609-635_camiseta-manga-larga-nike-dri-fit-park-color-rojo_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d7969a4d0b10e972fd03fc9820ccce15ed66c25a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/33255a05fd8017e7d3d93f688ad4b1b27576bc43-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2609-635_camiseta-manga-larga-color-rojo-nike-dri-fit-park_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2609-635_camiseta-manga-larga-roja-nike-dri-fit-park_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2609-635_camiseta-manga-larga-nike-dri-fit-park-color-rojo_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/79281f18599ad7211c6718c0504a82e21059a9e3-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d7969a4d0b10e972fd03fc9820ccce15ed66c25a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/33255a05fd8017e7d3d93f688ad4b1b27576bc43-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

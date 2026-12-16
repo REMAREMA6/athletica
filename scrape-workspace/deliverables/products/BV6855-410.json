@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-410_pantalon-corto-color-azul-nike-dri-fit-park-3_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-410_pantalon-corto-color-azul-nike-dri-fit-park-3_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/46d72828e1c10a21e66164775ea8628d05f52f22-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/46d72828e1c10a21e66164775ea8628d05f52f22-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-410_pantalon-corto-nike-dri-fit-park-3-color-azul_3_cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-410_short-azul-marino-nike-dri-fit-park-3_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-410_short-nike-dri-fit-park-3-azul-marino_4_logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13091d492f40a02cb4211d9df52ccd489fff4038-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2fafbcd7604b50d17def5ffb73e5581961318ec9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/079f7a50e65c5b65f82907500ae4ea7d0dc52d92-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-410_pantalon-corto-color-azul-nike-dri-fit-park-3_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-410_pantalon-corto-nike-dri-fit-park-3-color-azul_3_cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-410_short-azul-marino-nike-dri-fit-park-3_2_trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-410_short-nike-dri-fit-park-3-azul-marino_4_logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/46d72828e1c10a21e66164775ea8628d05f52f22-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/13091d492f40a02cb4211d9df52ccd489fff4038-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2fafbcd7604b50d17def5ffb73e5581961318ec9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/079f7a50e65c5b65f82907500ae4ea7d0dc52d92-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

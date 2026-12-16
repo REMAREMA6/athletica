@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-657_pantalon-corto-color-rojo-nike-mujer-dri-fit-park-3_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-657_pantalon-corto-color-rojo-nike-mujer-dri-fit-park-3_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/7b3407c94cddcc8a816c6dc3a10b0c98003481a0-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/7b3407c94cddcc8a816c6dc3a10b0c98003481a0-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-657_pantalon-corto-nike-mujer-dri-fit-park-3-color-rojo_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-657_short-nike-mujer-dri-fit-park-3-rojo_4_detalle-logo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-657_short-rojo-nike-mujer-dri-fit-park-3_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32952d47c65c9324664afe0cb9d32fa68a38657d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a3a06837cb28f62f57736faf41b0f6cd0a9a5c9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b66952cff07bf1993295b77f4b576a2ad675d7e6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-657_pantalon-corto-color-rojo-nike-mujer-dri-fit-park-3_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-657_pantalon-corto-nike-mujer-dri-fit-park-3-color-rojo_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-657_short-nike-mujer-dri-fit-park-3-rojo_4_detalle-logo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-657_short-rojo-nike-mujer-dri-fit-park-3_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/7b3407c94cddcc8a816c6dc3a10b0c98003481a0-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/32952d47c65c9324664afe0cb9d32fa68a38657d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0a3a06837cb28f62f57736faf41b0f6cd0a9a5c9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b66952cff07bf1993295b77f4b576a2ad675d7e6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

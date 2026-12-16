@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6708-102_camiseta-color-blanco-nike-dri-fit-park-7_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6708-102_camiseta-color-blanco-nike-dri-fit-park-7_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/3b9469b0fd544f7afc47b15a6ddc6d4bc0dc66b2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/3b9469b0fd544f7afc47b15a6ddc6d4bc0dc66b2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6708-102_camiseta-blanca-nike-dri-fit-park-7_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6708-102_camiseta-nike-dri-fit-park-7-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6708-102_camiseta-nike-dri-fit-park-7-blanca_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9171577c7baad9b5d7babfd22ba99a1a1df79ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/447f4bf4c87abcb13713085ab6e8097a2075bf02-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3729e261c5c63ba9594c55b388b9db6bcec46ff2-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6708-102_camiseta-color-blanco-nike-dri-fit-park-7_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6708-102_camiseta-blanca-nike-dri-fit-park-7_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6708-102_camiseta-nike-dri-fit-park-7-color-blanco_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6708-102_camiseta-nike-dri-fit-park-7-blanca_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3b9469b0fd544f7afc47b15a6ddc6d4bc0dc66b2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b9171577c7baad9b5d7babfd22ba99a1a1df79ed-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/447f4bf4c87abcb13713085ab6e8097a2075bf02-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3729e261c5c63ba9594c55b388b9db6bcec46ff2-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

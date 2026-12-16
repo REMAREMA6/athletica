@@ -38,16 +38,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6728-719_camiseta-color-amarillo-nike-mujer-dri-fit-park-7_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6728-719_camiseta-color-amarillo-nike-mujer-dri-fit-park-7_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b7307902e61cc7683d655997d30cc6caadce6cb4-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b7307902e61cc7683d655997d30cc6caadce6cb4-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6728-719_camiseta-amarilla-nike-mujer-dri-fit-park-7_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6728-719_camiseta-nike-mujer-dri-fit-park-7-color-amarillo_3_cuello.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f414e1a7ca175a8932eac6b69279c2e0d26a113e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/45b5f234f85baa7e12bd3e893ae384dec549f599-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6728-719_camiseta-color-amarillo-nike-mujer-dri-fit-park-7_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6728-719_camiseta-amarilla-nike-mujer-dri-fit-park-7_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6728-719_camiseta-nike-mujer-dri-fit-park-7-color-amarillo_3_cuello.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b7307902e61cc7683d655997d30cc6caadce6cb4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f414e1a7ca175a8932eac6b69279c2e0d26a113e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/45b5f234f85baa7e12bd3e893ae384dec549f599-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-635_pantalon-corto-color-z-salmon-nike-dri-fit-park-3_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-635_pantalon-corto-color-z-salmon-nike-dri-fit-park-3_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/9cf851827f9701ed25414fb1d2fcc4f816d5659c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/9cf851827f9701ed25414fb1d2fcc4f816d5659c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-635_pantalon-corto-nike-dri-fit-park-3-color-z-salmon_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-635_short-nike-dri-fit-park-3-rosa-salmon_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-635_short-rosa-salmon-nike-dri-fit-park-3_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f00237ec0ad9957baa357b2692a6e1d83adf4862-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f627d6e7cefea2126472b62ce51555976d91059-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b8c6dded25a4f8bf480b4cd27b912f400876071d-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-635_pantalon-corto-color-z-salmon-nike-dri-fit-park-3_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-635_pantalon-corto-nike-dri-fit-park-3-color-z-salmon_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-635_short-nike-dri-fit-park-3-rosa-salmon_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-635_short-rosa-salmon-nike-dri-fit-park-3_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9cf851827f9701ed25414fb1d2fcc4f816d5659c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f00237ec0ad9957baa357b2692a6e1d83adf4862-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/2f627d6e7cefea2126472b62ce51555976d91059-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b8c6dded25a4f8bf480b4cd27b912f400876071d-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

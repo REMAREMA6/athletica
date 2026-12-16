@@ -39,14 +39,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/G/AG110201_tobillera-color-negro-g-form-pro-x4_1_completa.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/G/AG110201_tobillera-color-negro-g-form-pro-x4_1_completa.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e4f53951108c76826e3b07909801967ccb25a31c-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e4f53951108c76826e3b07909801967ccb25a31c-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/G/AG110201_tobillera-negras-g-form-pro-x4_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4a28e790e342d77659ed41aea7054a9fb447450b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/G/AG110201_tobillera-color-negro-g-form-pro-x4_1_completa.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/G/AG110201_tobillera-negras-g-form-pro-x4_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e4f53951108c76826e3b07909801967ccb25a31c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4a28e790e342d77659ed41aea7054a9fb447450b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI639_guantes-de-portero-color-negro-y-naranja-rinat-asimetrik-sgr-jr_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI639_guantes-de-portero-color-negro-y-naranja-rinat-asimetrik-sgr-jr_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/81cb5503474875f789d27abb8716af5944b741fb-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/81cb5503474875f789d27abb8716af5944b741fb-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI639_guantes-portero-negros--naranjas-rinat-asimetrik-sgr-jr_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI639_guantes-de-arquero-rinat-asimetrik-sgr-jr-color-negro-y-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI639_guantes-de-futbol-rinat-asimetrik-sgr-jr-negros--naranjas_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI639_guantes-guardameta-color-negro-y-naranja-rinat-asimetrik-sgr-jr_5_detalle-cierre-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI639_guantes-de-portero-negros--naranjas-rinat-asimetrik-sgr-jr_6_detalle-cierre-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b0885bfd281f7f8effae2b00da2442007413dcfc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d7b8516cbb3122ff681f465bbdf22a351c6a3211-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d8a4266b54e2748493c305208da50b5d742c2d4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dab4fa062476514727d792db56120424dac695fe-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/03cce4c6b701dc066d34fc34414a9bb8bef8a2a5-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI639_guantes-de-portero-color-negro-y-naranja-rinat-asimetrik-sgr-jr_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI639_guantes-portero-negros--naranjas-rinat-asimetrik-sgr-jr_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI639_guantes-de-arquero-rinat-asimetrik-sgr-jr-color-negro-y-naranja_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI639_guantes-de-futbol-rinat-asimetrik-sgr-jr-negros--naranjas_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI639_guantes-guardameta-color-negro-y-naranja-rinat-asimetrik-sgr-jr_5_detalle-cierre-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI639_guantes-de-portero-negros--naranjas-rinat-asimetrik-sgr-jr_6_detalle-cierre-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/81cb5503474875f789d27abb8716af5944b741fb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b0885bfd281f7f8effae2b00da2442007413dcfc-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d7b8516cbb3122ff681f465bbdf22a351c6a3211-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9d8a4266b54e2748493c305208da50b5d742c2d4-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/dab4fa062476514727d792db56120424dac695fe-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/03cce4c6b701dc066d34fc34414a9bb8bef8a2a5-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

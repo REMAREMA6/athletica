@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-547_pantalon-corto-color-purpura-nike-nino-dri-fit-park-3_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-547_pantalon-corto-color-purpura-nike-nino-dri-fit-park-3_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5f3756022949de160d1b0c50053a02c72e4aefd7-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5f3756022949de160d1b0c50053a02c72e4aefd7-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-547_short-purpura-nike-nino-dri-fit-park-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-547_pantalon-corto-nike-nino-dri-fit-park-3-color-purpura_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-547_short-nike-nino-dri-fit-park-3-purpura_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3b3c60651519744b3fe1531a66fed17c5608412-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9de342c99f26837dc10cbf9663ecba36cc29589f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f796e33d3d65cb27eed0761c84ebf64fafd0ad2a-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-547_pantalon-corto-color-purpura-nike-nino-dri-fit-park-3_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-547_short-purpura-nike-nino-dri-fit-park-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-547_pantalon-corto-nike-nino-dri-fit-park-3-color-purpura_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6865-547_short-nike-nino-dri-fit-park-3-purpura_4_detalle-logotipo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5f3756022949de160d1b0c50053a02c72e4aefd7-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d3b3c60651519744b3fe1531a66fed17c5608412-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/9de342c99f26837dc10cbf9663ecba36cc29589f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f796e33d3d65cb27eed0761c84ebf64fafd0ad2a-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

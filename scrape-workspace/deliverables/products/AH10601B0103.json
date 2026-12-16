@@ -41,18 +41,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/H/AH10601B0103_camiseta-color-azul-joma-3a-rumania-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/H/AH10601B0103_camiseta-color-azul-joma-3a-rumania-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f33c2a6d35d3cd15a8462a2f69fda49874759f53-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f33c2a6d35d3cd15a8462a2f69fda49874759f53-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/H/AH10601B0103_camiseta-azul-marino-joma-3a-rumania-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/H/AH10601B0103_camiseta-joma-3a-rumania-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/H/AH10601B0103_camiseta-joma-3a-rumania-25-26-azul-marino_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab9c3d693d189a89f3f1a2b167399e33fd92e2a1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0cf12d72dd3fcbddabb221604034ccdc682f17ef-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c0de17d134dee9227201c102199197245a920ec0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/H/AH10601B0103_camiseta-color-azul-joma-3a-rumania-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/H/AH10601B0103_camiseta-azul-marino-joma-3a-rumania-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/H/AH10601B0103_camiseta-joma-3a-rumania-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/H/AH10601B0103_camiseta-joma-3a-rumania-25-26-azul-marino_4_detalle-autenticidad.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f33c2a6d35d3cd15a8462a2f69fda49874759f53-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ab9c3d693d189a89f3f1a2b167399e33fd92e2a1-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0cf12d72dd3fcbddabb221604034ccdc682f17ef-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/c0de17d134dee9227201c102199197245a920ec0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

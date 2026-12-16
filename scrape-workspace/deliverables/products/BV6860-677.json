@@ -39,18 +39,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-677_pantalon-corto-color-z-granate-nike-mujer-dri-fit-park-3_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-677_pantalon-corto-color-z-granate-nike-mujer-dri-fit-park-3_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/5625a390acf496496184250da75045e841e4287f-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/5625a390acf496496184250da75045e841e4287f-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-677_pantalon-corto-nike-mujer-dri-fit-park-3-color-z-granate_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-677_short-granate-nike-mujer-dri-fit-park-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-677_short-nike-mujer-dri-fit-park-3-granate_4_detalle-logo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5c2f9a25a95c7ee820e59afbe91e851638eef3ce-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/148b590e3eeaf8008f38eeaddc21e45c3a2caee9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eccaecafce2329f9eeb7e992ae3f03c7fa369a79-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-677_pantalon-corto-color-z-granate-nike-mujer-dri-fit-park-3_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-677_pantalon-corto-nike-mujer-dri-fit-park-3-color-z-granate_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-677_short-granate-nike-mujer-dri-fit-park-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6860-677_short-nike-mujer-dri-fit-park-3-granate_4_detalle-logo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5625a390acf496496184250da75045e841e4287f-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5c2f9a25a95c7ee820e59afbe91e851638eef3ce-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/148b590e3eeaf8008f38eeaddc21e45c3a2caee9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/eccaecafce2329f9eeb7e992ae3f03c7fa369a79-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

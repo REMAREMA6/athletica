@@ -38,18 +38,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6741-102_camiseta-color-blanco-nike-nino-dri-fit-park-7_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6741-102_camiseta-color-blanco-nike-nino-dri-fit-park-7_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f1b11d3b011bf2d88fed7914aa22a4214a091753-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f1b11d3b011bf2d88fed7914aa22a4214a091753-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6741-102_camiseta-blanca-nike-nino-dri-fit-park-7_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6741-102_camiseta-nike-nino-dri-fit-park-7-blanca_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6741-102_camiseta-nike-nino-dri-fit-park-7-color-blanco_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14c311c66567b50bd4677323efd139c5884b4fe5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/184f673457c4bea67d82957e227fa789f21b3dcb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/387bdcf135a3f5530ce8358ac98025b3b93da9d0-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6741-102_camiseta-color-blanco-nike-nino-dri-fit-park-7_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6741-102_camiseta-blanca-nike-nino-dri-fit-park-7_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6741-102_camiseta-nike-nino-dri-fit-park-7-blanca_4_detalle.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6741-102_camiseta-nike-nino-dri-fit-park-7-color-blanco_3_detalle-cuello-y-pecho.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f1b11d3b011bf2d88fed7914aa22a4214a091753-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14c311c66567b50bd4677323efd139c5884b4fe5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/184f673457c4bea67d82957e227fa789f21b3dcb-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/387bdcf135a3f5530ce8358ac98025b3b93da9d0-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

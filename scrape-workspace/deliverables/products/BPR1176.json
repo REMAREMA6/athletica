@@ -39,16 +39,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/P/BPR1176_mochila-color-negro-mochila-rinat_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/P/BPR1176_mochila-color-negro-mochila-rinat_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/14d41e1349db81ae109843e47bdf6d8f5befab03-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/14d41e1349db81ae109843e47bdf6d8f5befab03-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/P/BPR1176_mochila-negras-performance-mochila-rinat_2_vista-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/P/BPR1176_mochila-mochila-rinat-color-negro_3_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/514180d20f093379352dc08616c746c0238ad78b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0396c1787c13ddbeab3e0076f61253c422376729-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/P/BPR1176_mochila-color-negro-mochila-rinat_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/P/BPR1176_mochila-negras-performance-mochila-rinat_2_vista-lateral.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/P/BPR1176_mochila-mochila-rinat-color-negro_3_detalle-cierre.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/14d41e1349db81ae109843e47bdf6d8f5befab03-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/514180d20f093379352dc08616c746c0238ad78b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0396c1787c13ddbeab3e0076f61253c422376729-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

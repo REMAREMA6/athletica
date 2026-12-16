@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/R/ARSA175_guantes-de-portero-color-blanco-rinat-ares-as_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/R/ARSA175_guantes-de-portero-color-blanco-rinat-ares-as_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/ae4afb1d8d62930a1bcdfaed88b1f6858e955399-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/ae4afb1d8d62930a1bcdfaed88b1f6858e955399-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/R/ARSA175_guantes-portero-blancos-rinat-ares-as_2_detalle-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/R/ARSA175_guantes-de-arquero-rinat-ares-as-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/R/ARSA175_guantes-de-futbol-rinat-ares-as-blancos_4_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4cc0f7f9eec365e8b4ec559f3cf8362b5c3a3034-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8feb9ade7ba00b4a8284a321de197fa9008028a5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c3648fdc8719246615a7a5bab0f2d91f0972fdb-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/R/ARSA175_guantes-de-portero-color-blanco-rinat-ares-as_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/R/ARSA175_guantes-portero-blancos-rinat-ares-as_2_detalle-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/R/ARSA175_guantes-de-arquero-rinat-ares-as-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/R/ARSA175_guantes-de-futbol-rinat-ares-as-blancos_4_vista-conjunto.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ae4afb1d8d62930a1bcdfaed88b1f6858e955399-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4cc0f7f9eec365e8b4ec559f3cf8362b5c3a3034-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8feb9ade7ba00b4a8284a321de197fa9008028a5-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3c3648fdc8719246615a7a5bab0f2d91f0972fdb-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

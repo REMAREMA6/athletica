@@ -40,16 +40,16 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-819_pantalon-corto-color-naranja-nike-dri-fit-park-3_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-819_pantalon-corto-color-naranja-nike-dri-fit-park-3_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/e1649cd169b74570a8cf3d2b99f299a92cef8174-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/e1649cd169b74570a8cf3d2b99f299a92cef8174-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-819_short-naranja-nike-dri-fit-park-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-819_short-naranja-nike-dri-fit-park-3_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/47cfbff307e9af4202f54fd3d782ee430ce0e521-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb98a3165aab298e4b9740bea243390a7482ea7b-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-819_pantalon-corto-color-naranja-nike-dri-fit-park-3_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-819_short-naranja-nike-dri-fit-park-3_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-819_short-naranja-nike-dri-fit-park-3_3_detalle.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e1649cd169b74570a8cf3d2b99f299a92cef8174-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/47cfbff307e9af4202f54fd3d782ee430ce0e521-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fb98a3165aab298e4b9740bea243390a7482ea7b-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

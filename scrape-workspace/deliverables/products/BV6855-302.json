@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-302_pantalon-corto-color-verde-nike-dri-fit-park-3_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-302_pantalon-corto-color-verde-nike-dri-fit-park-3_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/190bce8969ae3e46aef396bd00dfcfea140c117e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/190bce8969ae3e46aef396bd00dfcfea140c117e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-302_pantalon-corto-nike-dri-fit-park-3-color-verde_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-302_short-nike-dri-fit-park-3-verde_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-302_short-verde-nike-dri-fit-park-3_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/64c605c356723dd06f6b5d2b1dce09b8ccdfcf5a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/538bdc67a7d2948b982e455e4117fd0bdb087a5a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/de19d1998cbc70efd7a3118b2ddc8e501cb231b1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-302_pantalon-corto-color-verde-nike-dri-fit-park-3_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-302_pantalon-corto-nike-dri-fit-park-3-color-verde_3_detalle-cintura.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-302_short-nike-dri-fit-park-3-verde_4_detalle-logotipo.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/B/V/BV6855-302_short-verde-nike-dri-fit-park-3_2_completa-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/190bce8969ae3e46aef396bd00dfcfea140c117e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/64c605c356723dd06f6b5d2b1dce09b8ccdfcf5a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/538bdc67a7d2948b982e455e4117fd0bdb087a5a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/de19d1998cbc70efd7a3118b2ddc8e501cb231b1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

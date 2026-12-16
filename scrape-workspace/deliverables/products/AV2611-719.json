@@ -40,18 +40,18 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2611-719_camiseta-manga-larga-color-amarillo-nike-dri-fit-park-nino_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2611-719_camiseta-manga-larga-color-amarillo-nike-dri-fit-park-nino_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/83bf66c82f55781008e48f1989bcd839fd7a962e-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/83bf66c82f55781008e48f1989bcd839fd7a962e-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2611-719_camiseta-manga-larga-amarilla-nike-dri-fit-park-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2611-719_camiseta-manga-larga-nike-dri-fit-park-nino-color-amarillo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2611-719_camiseta-manga-larga-nike-dri-fit-park-nino-amarilla_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cdc25ef1de3772fddd863ddefe2acf18a970f19c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c43724dc4e7118ee87ff1fce2dc71ec10ab8b8b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aba266c7983970875eda3544a15d76d33f91e6c6-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2611-719_camiseta-manga-larga-color-amarillo-nike-dri-fit-park-nino_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2611-719_camiseta-manga-larga-amarilla-nike-dri-fit-park-nino_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2611-719_camiseta-manga-larga-nike-dri-fit-park-nino-color-amarillo_3_detalle-cuello-y-pecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/V/AV2611-719_camiseta-manga-larga-nike-dri-fit-park-nino-amarilla_4_detalle-acabado-manga.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/83bf66c82f55781008e48f1989bcd839fd7a962e-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/cdc25ef1de3772fddd863ddefe2acf18a970f19c-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8c43724dc4e7118ee87ff1fce2dc71ec10ab8b8b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/aba266c7983970875eda3544a15d76d33f91e6c6-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

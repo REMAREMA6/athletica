@@ -34,14 +34,14 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/J/AJ5906_imagen-de-las-medias-de-futbol-adidas-milano_1_frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/J/AJ5906_imagen-de-las-medias-de-futbol-adidas-milano_1_frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/a624dc9010d81f6f1eb8d8e723ebd7a40188970d-800x800.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/a624dc9010d81f6f1eb8d8e723ebd7a40188970d-800x800.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/J/AJ5906_imagen-de-las-medias-de-futbol-adidas-milano_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4791a5bc6f1218b115d9b8318a762454524fbb26-800x800.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/J/AJ5906_imagen-de-las-medias-de-futbol-adidas-milano_1_frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/J/AJ5906_imagen-de-las-medias-de-futbol-adidas-milano_2_trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a624dc9010d81f6f1eb8d8e723ebd7a40188970d-800x800.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/4791a5bc6f1218b115d9b8318a762454524fbb26-800x800.jpg"
   ],
   "sanity_assets": [],
   "source": {

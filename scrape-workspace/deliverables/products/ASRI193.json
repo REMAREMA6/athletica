@@ -40,20 +40,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI193_guantes-de-portero-color-blanco-y-azul-rinat-asimetrik-prime-jr_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI193_guantes-de-portero-color-blanco-y-azul-rinat-asimetrik-prime-jr_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/8ac6ce3af1e504fffaba3b3101d7c949cf181a70-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/8ac6ce3af1e504fffaba3b3101d7c949cf181a70-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI193_guantes-portero-blancos--azules-rinat-asimetrik-prime-jr_2_completa-palma-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI193_guantes-de-arquero-rinat-asimetrik-prime-jr-color-blanco-y-azul_3_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI193_guantes-de-futbol-rinat-asimetrik-prime-jr-blancos--azules_4_detalle-cierre-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI193_guantes-guardameta-color-blanco-y-azul-rinat-asimetrik-prime-jr_5_detalle-cierre-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e0eaf38c2d99f45bd4110445539ffb4c171ee14d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1de93a96ef30ca7c84762df3de3225a933a6c708-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a6a2e6c4ff3bf203eb36b16af016df7e89a953f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ef51dd731323d5ecb2299553968c5bdfd8381bf9-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI193_guantes-de-portero-color-blanco-y-azul-rinat-asimetrik-prime-jr_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI193_guantes-portero-blancos--azules-rinat-asimetrik-prime-jr_2_completa-palma-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI193_guantes-de-arquero-rinat-asimetrik-prime-jr-color-blanco-y-azul_3_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI193_guantes-de-futbol-rinat-asimetrik-prime-jr-blancos--azules_4_detalle-cierre-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASRI193_guantes-guardameta-color-blanco-y-azul-rinat-asimetrik-prime-jr_5_detalle-cierre-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/8ac6ce3af1e504fffaba3b3101d7c949cf181a70-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e0eaf38c2d99f45bd4110445539ffb4c171ee14d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/1de93a96ef30ca7c84762df3de3225a933a6c708-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/a6a2e6c4ff3bf203eb36b16af016df7e89a953f6-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/ef51dd731323d5ecb2299553968c5bdfd8381bf9-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

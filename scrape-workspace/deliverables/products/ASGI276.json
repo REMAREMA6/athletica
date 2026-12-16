@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASGI276_guantes-de-portero-color-blanco-y-rojo-rinat-asimetrik-gravity-jr_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASGI276_guantes-de-portero-color-blanco-y-rojo-rinat-asimetrik-gravity-jr_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/b4efe89e8f12df8f185599be281f2ad04b9b4669-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/b4efe89e8f12df8f185599be281f2ad04b9b4669-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASGI276_guantes-portero-blancos--rojos-rinat-asimetrik-gravity-jr_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASGI276_guantes-de-arquero-rinat-asimetrik-gravity-jr-color-blanco-y-rojo_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASGI276_guantes-de-futbol-rinat-asimetrik-gravity-jr-blancos--rojos_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASGI276_guantes-guardameta-color-blanco-y-rojo-rinat-asimetrik-gravity-jr_5_detalle-cierre-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASGI276_guantes-de-portero-blancos--rojos-rinat-asimetrik-gravity-jr_6_detalle-tallas.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d615e44369cf433bb732b2ab36391f0296296b31-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/097eda03d9f406d5857b1210db0f0aaab42f0dad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/341a7a460418d2962de75044cc20bd7af52c5542-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5b1eeb39bf6a6d17dc359ae31c06de0b78d4ad96-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e30e301c7c6a7b36146ffc77ded30798bead55a8-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASGI276_guantes-de-portero-color-blanco-y-rojo-rinat-asimetrik-gravity-jr_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASGI276_guantes-portero-blancos--rojos-rinat-asimetrik-gravity-jr_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASGI276_guantes-de-arquero-rinat-asimetrik-gravity-jr-color-blanco-y-rojo_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASGI276_guantes-de-futbol-rinat-asimetrik-gravity-jr-blancos--rojos_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASGI276_guantes-guardameta-color-blanco-y-rojo-rinat-asimetrik-gravity-jr_5_detalle-cierre-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASGI276_guantes-de-portero-blancos--rojos-rinat-asimetrik-gravity-jr_6_detalle-tallas.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/b4efe89e8f12df8f185599be281f2ad04b9b4669-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d615e44369cf433bb732b2ab36391f0296296b31-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/097eda03d9f406d5857b1210db0f0aaab42f0dad-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/341a7a460418d2962de75044cc20bd7af52c5542-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/5b1eeb39bf6a6d17dc359ae31c06de0b78d4ad96-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e30e301c7c6a7b36146ffc77ded30798bead55a8-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

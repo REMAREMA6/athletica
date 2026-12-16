@@ -41,20 +41,20 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0203_camiseta-color-azul-joma-3a-villareal-25-26_1_completa-frontal.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0203_camiseta-color-azul-joma-3a-villareal-25-26_1_completa-frontal.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/f38bb5c966b088e89983221049e4d2d1422e6cd2-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/f38bb5c966b088e89983221049e4d2d1422e6cd2-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0203_camiseta-azul-marino-joma-3a-villareal-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0203_camiseta-joma-3a-villareal-25-26-azul-marino_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0203_camiseta-color-azul-joma-3a-villareal-25-26_5_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0203_camiseta-joma-3a-villareal-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0392af82c90cc140a5746f9317c816b58cd15e92-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/96cf243ca1559c5a3aef88683bf9591b92a9ca4d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f2db0d1fe7f0de6e53115e2e055efd4e6814cb9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e279e3881dd84d20e53c5e685cf486b0535013f1-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0203_camiseta-color-azul-joma-3a-villareal-25-26_1_completa-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0203_camiseta-azul-marino-joma-3a-villareal-25-26_2_completa-trasera.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0203_camiseta-joma-3a-villareal-25-26-azul-marino_4_detalle-autenticidad.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0203_camiseta-color-azul-joma-3a-villareal-25-26_5_detalle-hombro-derecho.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/I/AI10601C0203_camiseta-joma-3a-villareal-25-26-color-azul_3_detalle-cuello-y-pecho-con-escudo.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/f38bb5c966b088e89983221049e4d2d1422e6cd2-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0392af82c90cc140a5746f9317c816b58cd15e92-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/96cf243ca1559c5a3aef88683bf9591b92a9ca4d-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/0f2db0d1fe7f0de6e53115e2e055efd4e6814cb9-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/e279e3881dd84d20e53c5e685cf486b0535013f1-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

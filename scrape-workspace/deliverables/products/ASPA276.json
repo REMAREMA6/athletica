@@ -40,22 +40,22 @@
   "traction": null,
   "asin": null,
   "status": "published",
-  "main_image": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASPA276_guantes-de-portero-color-blanco-rinat-asimetrik-pro_1_completa-dorso-mano-derecha.jpg",
-  "thumbnail": "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASPA276_guantes-de-portero-color-blanco-rinat-asimetrik-pro_1_completa-dorso-mano-derecha.jpg",
+  "main_image": "https://cdn.sanity.io/images/p9x9qtoy/production/86fc28f7e7b9c1c2e4e2f9300215e2d8cd3c1c51-1500x1500.jpg",
+  "thumbnail": "https://cdn.sanity.io/images/p9x9qtoy/production/86fc28f7e7b9c1c2e4e2f9300215e2d8cd3c1c51-1500x1500.jpg",
   "image_gallery": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASPA276_guantes-portero-blancos-rinat-asimetrik-pro_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASPA276_guantes-de-arquero-rinat-asimetrik-pro-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASPA276_guantes-de-futbol-rinat-asimetrik-pro-blancos_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASPA276_guantes-guardameta-color-blanco-rinat-asimetrik-pro_5_detalle-cierre-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASPA276_guantes-de-portero-blancos-rinat-asimetrik-pro_6_detalle-cierre-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc1434c6a9eaa4ee7ba98d6a7b8a39d16e841a2b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1b99881b9301a6f0f79ededc8974d3300896465-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/30041077bc9b0022a18a9745012162b6b0a33e5a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d280f0b2d1cbaaa0d053e5eb237ce32f13bf5b08-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d52dbbf2d8ec37f3474ed2625d7914c45d5cf82-1500x1500.jpg"
   ],
   "image_links": [
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASPA276_guantes-de-portero-color-blanco-rinat-asimetrik-pro_1_completa-dorso-mano-derecha.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASPA276_guantes-portero-blancos-rinat-asimetrik-pro_2_completa-palma-mano-izquierda.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASPA276_guantes-de-arquero-rinat-asimetrik-pro-color-blanco_3_detalle-corte.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASPA276_guantes-de-futbol-rinat-asimetrik-pro-blancos_4_conjunto.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASPA276_guantes-guardameta-color-blanco-rinat-asimetrik-pro_5_detalle-cierre-frontal.jpg",
-    "https://media.futbolmania.com/media/catalog/product/cache/1//9df78eab33525d08d6e5fb8d27136e95/A/S/ASPA276_guantes-de-portero-blancos-rinat-asimetrik-pro_6_detalle-cierre-trasera.jpg"
+    "https://cdn.sanity.io/images/p9x9qtoy/production/86fc28f7e7b9c1c2e4e2f9300215e2d8cd3c1c51-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/fc1434c6a9eaa4ee7ba98d6a7b8a39d16e841a2b-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d1b99881b9301a6f0f79ededc8974d3300896465-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/30041077bc9b0022a18a9745012162b6b0a33e5a-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/d280f0b2d1cbaaa0d053e5eb237ce32f13bf5b08-1500x1500.jpg",
+    "https://cdn.sanity.io/images/p9x9qtoy/production/3d52dbbf2d8ec37f3474ed2625d7914c45d5cf82-1500x1500.jpg"
   ],
   "sanity_assets": [],
   "source": {

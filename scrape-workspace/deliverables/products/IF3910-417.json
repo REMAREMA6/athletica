@@ -4,8 +4,8 @@
   "name": "Nike x Jordan 85 Brasil Crew",
   "model": "x Jordan 85 Brasil Crew",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/if3910-417"
   },
   "classification": {
-    "category": "boots",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "x",

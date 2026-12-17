@@ -4,8 +4,8 @@
   "name": "adidas F50 League LL TF",
   "model": "F50 League LL",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/if1339"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "F50",

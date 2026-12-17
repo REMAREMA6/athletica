@@ -4,8 +4,8 @@
   "name": "Nike Show X3 Elite L Sunglasses",
   "model": "Gafas de Sol Nike Show X3 Elite L",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Yellow",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dj5560-012"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Gafas",

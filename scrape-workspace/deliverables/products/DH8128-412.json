@@ -4,8 +4,8 @@
   "name": "Nike Pro Dri-Fit Strike Leggings",
   "model": "Mallas Nike Pro Dri-Fit Strike",
   "brand": "Nike",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -65,7 +65,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dh8128-412"
   },
   "classification": {
-    "category": "clothing",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "Mallas",

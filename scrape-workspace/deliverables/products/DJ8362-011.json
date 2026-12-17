@@ -4,8 +4,8 @@
   "name": "Nike 2nd PSG x Jordan 2023 Stadium OTC",
   "model": "2a PSG x Jordan 2023 Stadium OTC",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Socks",
+  "category_slug": "socks",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/dj8362-011"
   },
   "classification": {
-    "category": "boots",
+    "category": "socks",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "2nd",

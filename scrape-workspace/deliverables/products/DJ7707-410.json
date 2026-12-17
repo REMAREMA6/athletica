@@ -4,8 +4,8 @@
   "name": "Nike PSG 2022 2023 Dri-Fit ADV Match",
   "model": "PSG 2022 2023 Dri-Fit ADV Match",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dj7707-410"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "PSG 2022",

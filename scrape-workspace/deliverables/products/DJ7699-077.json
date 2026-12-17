@@ -4,8 +4,8 @@
   "name": "Nike 2nd PSG 2022 2023 Dri-Fit ADV Match",
   "model": "2a PSG 2022 2023 Dri-Fit ADV Match",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Grey",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dj7699-077"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "2nd",

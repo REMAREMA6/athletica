@@ -4,8 +4,8 @@
   "name": "Nike PSG x Jordan Wordmark",
   "model": "PSG x Jordan Wordmark",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Brown",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dm3092-291"
   },
   "classification": {
-    "category": "boots",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "PSG",

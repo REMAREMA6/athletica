@@ -4,8 +4,8 @@
   "name": "Tracksuit Nike Barcelona Strike 2020 2021",
   "model": "Chándal Nike Barcelona Strike 2020 2021",
   "brand": "Nike",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red",
@@ -66,7 +66,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/cd6003-621"
   },
   "classification": {
-    "category": "clothing",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "Snail",

@@ -4,8 +4,8 @@
   "name": "Nike Barcelona Women's Phoenix Fleece Hoodie",
   "model": "capucha Nike Barcelona Women Phoenix Fleece Hoodie",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Women",
   "color": "Brown",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/io3583-647"
   },
   "classification": {
-    "category": "boots",
+    "category": "apparel",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "capucha",

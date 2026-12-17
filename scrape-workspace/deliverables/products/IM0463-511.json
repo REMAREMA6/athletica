@@ -4,8 +4,8 @@
   "name": "Nike FC Barcelona 25/26 Away Kids Long Sleeve Goalkeeper Jersey DF Stad",
   "model": "Long Sleeve Nike 2a FCB Kids Goalkeeper 25 26 DF Stad",
   "brand": "Nike",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Purple",
@@ -95,7 +95,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/im0463-511"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "manga",

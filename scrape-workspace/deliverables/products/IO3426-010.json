@@ -4,8 +4,8 @@
   "name": "Nike 2nd Barcelona Kobe Bryant Mamba",
   "model": "2a Barcelona Kobe Bryant Mamba",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/io3426-010"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "2nd",

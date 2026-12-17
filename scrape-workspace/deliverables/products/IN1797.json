@@ -4,8 +4,8 @@
   "name": "adidas Football Grip Knitted Anti-Slip Socks",
   "model": "antideslizantes adidas Football Grip Knitted",
   "brand": "adidas",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "Socks",
+  "category_slug": "socks",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/in1797"
   },
   "classification": {
-    "category": "balls",
+    "category": "socks",
     "confidence": "high",
     "rule": "name contains 'ball'",
     "root_model": "antideslizantes",

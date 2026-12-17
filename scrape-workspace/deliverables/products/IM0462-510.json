@@ -4,8 +4,8 @@
   "name": "Nike FC Barcelona Kids Away Goalkeeper Shorts 25/26 DF Stadium",
   "model": "2a Barcelona niño portero 25 26 DF Stadium",
   "brand": "Nike",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "kids",
   "gender": "Kids",
   "color": "Purple",
@@ -91,7 +91,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/im0462-510"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "2nd",

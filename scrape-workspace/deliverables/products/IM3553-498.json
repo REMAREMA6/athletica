@@ -4,8 +4,8 @@
   "name": "Nike Barcelona 26 27 Vapor Fast",
   "model": "Barcelona 26 27 Vapor Fast",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Socks",
+  "category_slug": "socks",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/im3553-498"
   },
   "classification": {
-    "category": "boots",
+    "category": "socks",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Barcelona",

@@ -1,0 +1,71 @@
+[fm] title: Tienda de fútbol | futbolmania
+[fm] clicked cookie button button:has-text("Aceptar todas")
+[mine] title: Athletica — Football boots, jerseys, gloves & gear
+
+=== fm: page 1905 wide, 13068 tall; hero {'x': 0, 'y': 174, 'w': 1905, 'h': 621}; header {'x': 0, 'y': 0, 'w': 1905, 'h': 134}
+  row  0 banner-carousel  x=222   w=1462  h=234   | tile 481x234 | visible 3 | Botas de fútbol adidas
+  row  1 banner-carousel  x=222   w=1462  h=606   | tile 481x606 | visible 3 | Navidad futbolmania | Botas Ni
+  row  2 product          x=222   w=1462  h=341   | tile 233x312 | visible 6 | Botas de fútbolVer más
+  row  3 banner-carousel  x=222   w=1462  h=234   | tile 481x234 | visible 3 | Manchester City | Equipación 2
+  row  4 product          x=222   w=1462  h=341   | tile 233x312 | visible 6 | Sudaderas fútbolVer más
+  row  5 product          x=222   w=1462  h=341   | tile 233x286 | visible 6 | Ropa de entrenamiento fútbolVe
+  row  6 banner-carousel  x=222   w=1462  h=234   | tile 481x234 | visible 3 | Ropa Real Madrid CF
+  row  7 product          x=222   w=1462  h=341   | tile 233x312 | visible 6 | adidas originalsVer más
+  row  8 product          x=222   w=1462  h=315   | tile 233x286 | visible 6 | Nike T90Ver más
+  row  9 banner-carousel  x=222   w=1462  h=234   | tile 481x234 | visible 3 | FC Barcelona | Equipación 26/2
+  row 10 product          x=222   w=1462  h=341   | tile 233x312 | visible 6 | Camisetas Pre-MatchVer más
+  row 11 product          x=222   w=1462  h=341   | tile 233x286 | visible 6 | Pantalón entrenamiento fútbolV
+  row 12 banner-carousel  x=222   w=1462  h=606   | tile 481x606 | visible 3 | Camisetas Barça mujer
+  row 13 product          x=222   w=1462  h=315   | tile 233x286 | visible 6 | Balones competiciones femenina
+  row 14 product          x=222   w=1462  h=315   | tile 233x286 | visible 6 | Botas fútbol mujerVer más
+  row 15 banner-carousel  x=222   w=1462  h=234   | tile 481x234 | visible 3 | España | 1a y 2a equipación
+  row 16 product          x=222   w=1462  h=315   | tile 233x286 | visible 6 | Equipación EspañaVer más
+  row 17 product          x=222   w=1462  h=341   | tile 233x312 | visible 6 | Equipación ArgentinaVer más
+  row 18 product          x=222   w=1462  h=341   | tile 233x312 | visible 6 | Pre-Match SeleccionesVer más
+  row 19 banner-static    x=222   w=1462  h=335   | tile 731x335 | visible 2 | Balón Champions League 26/27
+  row 20 product          x=222   w=1462  h=315   | tile 233x286 | visible 6 | Balones de fútbolVer más
+  row 21 product          x=222   w=1462  h=315   | tile 233x286 | visible 6 | Espinilleras de fútbolVer más
+  row 22 banner-static    x=222   w=1462  h=335   | tile 731x335 | visible 2 | Guantes Reusch
+  row 23 product          x=222   w=1462  h=341   | tile 233x286 | visible 6 | Guantes de porteroVer más
+  row 24 product          x=222   w=1462  h=315   | tile 233x286 | visible 6 | Ropa de porteroVer más
+  row 25 banner-static    x=222   w=1462  h=335   | tile 731x335 | visible 2 | Zapatillas sala adidas
+  row 26 banner-static    x=222   w=1462  h=335   | tile 731x335 | visible 2 | Zapatillas sala Nike
+  row 27 product          x=222   w=1462  h=341   | tile 233x286 | visible 6 | Zapatillas fútbol salaVer más
+  row 28 banner-static    x=222   w=1462  h=335   | tile 731x335 | visible 2 | Botas turf Puma
+  row 29 product          x=222   w=1462  h=341   | tile 233x312 | visible 6 | Botas multitacoVer más
+  row 30 product          x=222   w=1462  h=341   | tile 233x312 | visible 6 | Accesorios fútbolVer más
+  row 31 product          x=222   w=1462  h=315   | tile 233x286 | visible 6 | TrofeosVer más
+  row 32 product          x=222   w=1462  h=315   | tile 233x286 | visible 6 | Tarjetas RegaloVer más
+
+=== mine: page 1905 wide, 15403 tall; hero {'x': 0, 'y': 160, 'w': 1905, 'h': 560}; header {'x': 0, 'y': 0, 'w': 1905, 'h': 116}
+  row  1 banner-carousel  x=0     w=1905  h=297   | tile 619x297 | visible 3 | None
+  row  2 banner-carousel  x=0     w=1905  h=786   | tile 619x786 | visible 3 | None
+  row  3 product          x=273   w=1360  h=395   | tile 238x331 | visible 5 | Boots
+  row  4 banner-carousel  x=0     w=1905  h=297   | tile 619x297 | visible 3 | None
+  row  5 product          x=273   w=1360  h=414   | tile 238x350 | visible 5 | Sweatshirts
+  row  6 product          x=273   w=1360  h=414   | tile 238x350 | visible 5 | Training wear
+  row  7 banner-carousel  x=0     w=1905  h=297   | tile 619x297 | visible 3 | None
+  row  8 product          x=273   w=1360  h=414   | tile 238x350 | visible 5 | adidas Originals
+  row  9 product          x=273   w=1360  h=395   | tile 238x331 | visible 5 | Nike T90
+  row 10 banner-carousel  x=0     w=1905  h=297   | tile 619x297 | visible 3 | None
+  row 11 product          x=273   w=1360  h=414   | tile 238x350 | visible 5 | Pre-match shirts
+  row 12 product          x=273   w=1360  h=414   | tile 238x350 | visible 5 | Training trousers
+  row 13 banner-carousel  x=0     w=1905  h=764   | tile 619x764 | visible 3 | None
+  row 14 product          x=273   w=1360  h=414   | tile 238x350 | visible 5 | Women’s boots
+  row 15 banner-carousel  x=0     w=1905  h=297   | tile 619x297 | visible 3 | None
+  row 16 product          x=273   w=1360  h=414   | tile 238x350 | visible 5 | Spain kit
+  row 17 product          x=273   w=1360  h=414   | tile 238x350 | visible 5 | Argentina kit
+  row 18 product          x=273   w=1360  h=414   | tile 238x350 | visible 5 | National team pre-match
+  row 19 banner-static    x=0     w=1905  h=432   | tile 934x432 | visible 2 | None
+  row 20 product          x=273   w=1360  h=414   | tile 238x350 | visible 5 | Balls
+  row 21 product          x=273   w=1360  h=414   | tile 238x350 | visible 5 | Shin guards
+  row 22 banner-static    x=0     w=1905  h=432   | tile 934x432 | visible 2 | None
+  row 23 product          x=273   w=1360  h=395   | tile 238x331 | visible 5 | Goalkeeper gloves
+  row 24 product          x=273   w=1360  h=414   | tile 238x350 | visible 5 | Goalkeeper wear
+  row 25 banner-static    x=0     w=1905  h=432   | tile 934x432 | visible 2 | None
+  row 26 banner-static    x=0     w=1905  h=432   | tile 934x432 | visible 2 | None
+  row 27 product          x=273   w=1360  h=414   | tile 238x350 | visible 5 | Futsal shoes
+  row 28 banner-static    x=0     w=1905  h=432   | tile 934x432 | visible 2 | None
+  row 29 product          x=273   w=1360  h=414   | tile 238x350 | visible 5 | Multi-stud boots
+  row 30 product          x=273   w=1360  h=414   | tile 238x350 | visible 5 | Accessories
+  row 31 other            x=273   w=1360  h=72    | tile NonexNone | visible 0 | None

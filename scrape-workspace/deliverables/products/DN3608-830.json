@@ -4,8 +4,8 @@
   "name": "Nike Mercurial FlyLite SuperLock",
   "model": "Mercurial Flylite Superlock",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Shin Guards",
+  "category_slug": "shin-guards",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Orange",
@@ -74,7 +74,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dn3608-830"
   },
   "classification": {
-    "category": "boots",
+    "category": "shin-guards",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Mercurial",

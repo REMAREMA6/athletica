@@ -4,8 +4,8 @@
   "name": "Nike Mercurial Lite",
   "model": "Mercurial Lite",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Shin Guards",
+  "category_slug": "shin-guards",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -74,7 +74,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dn3611-013"
   },
   "classification": {
-    "category": "boots",
+    "category": "shin-guards",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Mercurial",

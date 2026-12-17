@@ -4,8 +4,8 @@
   "name": "Nike Pro Warm Mock Thermal Inner Layer",
   "model": "interior termica Nike Pro Warm Mock",
   "brand": "Nike",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -65,7 +65,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dq6607-010"
   },
   "classification": {
-    "category": "jerseys",
+    "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'camiseta'",
     "root_model": "interior",

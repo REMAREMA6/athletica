@@ -4,8 +4,8 @@
   "name": "Joma Dribling TF",
   "model": "Dribling",
   "brand": "Joma",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/driw2501tf"
   },
   "classification": {
-    "category": "accessories",
+    "category": "multi-stud-boots",
     "confidence": "medium",
     "rule": "source fallback 'ofertas'",
     "root_model": "Dribling",

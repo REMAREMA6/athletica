@@ -4,8 +4,8 @@
   "name": "Nike PSG Kids Training Dri-Fit Strike UCL",
   "model": "PSG niño entrenamiento Dri-Fit Strike UCL",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/dr1490-417"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "PSG Kids",

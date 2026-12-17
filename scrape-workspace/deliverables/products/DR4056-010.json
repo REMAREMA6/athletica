@@ -4,8 +4,8 @@
   "name": "Nike 4a PSG x Jordan Kids 2023 Dri-Fit Stadium",
   "model": "4a PSG x Jordan niño 2023 Dri-Fit Stadium",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Kits",
+  "category_slug": "kits",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/dr4056-010"
   },
   "classification": {
-    "category": "boots",
+    "category": "kits",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "4a",

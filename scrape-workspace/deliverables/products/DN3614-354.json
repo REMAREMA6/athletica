@@ -4,8 +4,8 @@
   "name": "Nike Mercurial Hardshell",
   "model": "Mercurial Hardshell",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Shin Guards",
+  "category_slug": "shin-guards",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dn3614-354"
   },
   "classification": {
-    "category": "boots",
+    "category": "shin-guards",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Mercurial",

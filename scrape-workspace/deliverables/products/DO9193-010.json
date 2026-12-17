@@ -4,8 +4,8 @@
   "name": "Nike Brasilia Medium Sports Bag",
   "model": "Bolsa de deporte Nike Brasilia mediana",
   "brand": "Nike",
-  "category": "Socks",
-  "category_slug": "socks",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/do9193-010"
   },
   "classification": {
-    "category": "socks",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'media'",
     "root_model": "Bolsa",

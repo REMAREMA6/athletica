@@ -4,8 +4,8 @@
   "name": "Puma Olympique Marseille 2024/25 Training Shirt",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/778218-11"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Olympique",

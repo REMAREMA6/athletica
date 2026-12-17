@@ -4,8 +4,8 @@
   "name": "adidas Champions League 25/26 League Box Size 4 Ball",
   "model": "Champions League 25 26 League Box talla 4",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Balls",
+  "category_slug": "balls",
   "audience": "kids",
   "gender": "Kids",
   "color": "White / Blue",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/jp1548-4"
   },
   "classification": {
-    "category": "boots",
+    "category": "balls",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Champions",

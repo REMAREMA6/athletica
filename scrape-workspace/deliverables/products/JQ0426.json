@@ -4,8 +4,8 @@
   "name": "adidas Copa Pure 4 Pro TF",
   "model": "Copa Pure 4 Pro",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jq0426"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Copa",

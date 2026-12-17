@@ -4,8 +4,8 @@
   "name": "adidas Champions League 25/26 Training Football Ball Size 4",
   "model": "Champions League 25 26 Training talla 4",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Balls",
+  "category_slug": "balls",
   "audience": "kids",
   "gender": "Kids",
   "color": "White / Blue",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/jp1534-4"
   },
   "classification": {
-    "category": "apparel",
+    "category": "balls",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Champions",

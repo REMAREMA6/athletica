@@ -4,8 +4,8 @@
   "name": "adidas Real Madrid Kids Training Jersey",
   "model": "Real Madrid niño entrenamiento",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Green",
@@ -91,7 +91,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/jp3976"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Real Madrid",

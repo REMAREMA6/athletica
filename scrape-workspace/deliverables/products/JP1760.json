@@ -4,8 +4,8 @@
   "name": "adidas Ajax presentation",
   "model": "Ajax presentación",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jp1760"
   },
   "classification": {
-    "category": "boots",
+    "category": "apparel",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Ajax",

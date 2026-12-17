@@ -4,8 +4,8 @@
   "name": "adidas Real Madrid Kids Goalkeeper Kit 25/26",
   "model": "Kit adidas Real Madrid Kids Goalkeeper 25 26",
   "brand": "adidas",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Kits",
+  "category_slug": "kits",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -97,7 +97,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/jp4174"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "kits",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "Kit",

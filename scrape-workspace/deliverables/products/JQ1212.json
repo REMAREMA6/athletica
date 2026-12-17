@@ -4,8 +4,8 @@
   "name": "adidas Real Madrid Barreda Decode J",
   "model": "Madrid Barreda Decode J",
   "brand": "adidas",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Boots",
+  "category_slug": "boots",
   "audience": "kids",
   "gender": "Kids",
   "color": "White / Grey",
@@ -95,7 +95,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/jq1212"
   },
   "classification": {
-    "category": "accessories",
+    "category": "boots",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Madrid Barreda",

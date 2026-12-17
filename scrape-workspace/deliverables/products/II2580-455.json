@@ -4,8 +4,8 @@
   "name": "Nike Atlético de Madrid Kids 26/27 Dri-FIT Stadium Shorts",
   "model": "Atlético niño 26 27 Dri-Fit Stadium",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Kits",
+  "category_slug": "kits",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/ii2580-455"
   },
   "classification": {
-    "category": "apparel",
+    "category": "kits",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "Atlético",

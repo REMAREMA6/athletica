@@ -4,8 +4,8 @@
   "name": "Nike PSG 26/27 Dri-FIT Stadium",
   "model": "PSG 26 27 Dri-Fit Stadium",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/ii1965-417"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "PSG 26",

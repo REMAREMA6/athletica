@@ -4,8 +4,8 @@
   "name": "Nike FCB Women's Phoenix Fleece Hoodie CE",
   "model": "con capucha Nike FCB Women Phoenix Fleece Hoodie CE",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Women",
   "color": "Blue",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/ii3128-498"
   },
   "classification": {
-    "category": "boots",
+    "category": "apparel",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "con",

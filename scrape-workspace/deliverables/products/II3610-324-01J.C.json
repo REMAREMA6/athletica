@@ -4,8 +4,8 @@
   "name": "Nike FC Barcelona Joan Garcia Kids Goalkeeper Long Sleeve Jersey 26/27 Dri-FIT Stadium",
   "model": "larga Nike FCB J.Garcia Kids Goalkeeper 2627 DFStadium",
   "brand": "Nike",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Green",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/ii3610-324-01j-c"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "larga",

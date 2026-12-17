@@ -1,0 +1,32 @@
+name: compare-structure
+on:
+  push:
+    branches: [frontend-rebuild]
+    paths: ["frontend/scripts/compare.py", ".github/workflows/compare-structure.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: compare-structure
+  cancel-in-progress: true
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: frontend-rebuild }
+      - name: Capture both sites in a real Chrome
+        working-directory: frontend
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+          sudo apt-get install -y xvfb >/dev/null
+          xvfb-run -a --server-args="-screen 0 1920x1200x24" python scripts/compare.py 2>&1 | tee /tmp/compare.log
+      - name: Save results to the branch
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          cp /tmp/compare.log frontend/compare/log.txt
+          git add frontend/compare
+          git commit -m "chore: store structure comparison [skip ci]" || exit 0
+          git pull --rebase -q origin frontend-rebuild
+          git push origin frontend-rebuild

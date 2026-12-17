@@ -4,8 +4,8 @@
   "name": "Nike 3rd Barcelona Women Alexia Stadium 24 25 DF",
   "model": "3a Barcelona mujer Alexia Stadium 24 25 DF",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Women",
   "color": "Green",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/fq2221-701-11a-a"
   },
   "classification": {
-    "category": "boots",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "3rd",

@@ -4,8 +4,8 @@
   "name": "Nike Barcelona Kids Academy Pro Dri-Fit",
   "model": "Barcelona niño Academy Pro Dri-Fit",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/fq0082-010"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "Barcelona Kids",

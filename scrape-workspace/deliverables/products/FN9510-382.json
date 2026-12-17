@@ -4,8 +4,8 @@
   "name": "Nike PSG Women Training Dri-Fit",
   "model": "PSG Mujer entrenamiento Dri-Fit",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Women",
   "color": "Blue",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/fn9510-382"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "PSG Women",

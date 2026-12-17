@@ -4,8 +4,8 @@
   "name": "Nike Atlético Training Dri-Fit Strike",
   "model": "Atlético entrenamiento Dri-Fit Strike",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Grey",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/fn9382-029"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Atlético",

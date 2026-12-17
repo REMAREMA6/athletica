@@ -4,8 +4,8 @@
   "name": "Nike Tiempo Jr Street Gato IC",
   "model": "Tiempo Jr Street Gato",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -91,7 +91,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/ib5039-010"
   },
   "classification": {
-    "category": "boots",
+    "category": "indoor-shoes",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Tiempo",

@@ -4,8 +4,8 @@
   "name": "Nike x Jordan Brazil Polo",
   "model": "Polo Nike x Jordan Brasil",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Yellow",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/ii5381-741"
   },
   "classification": {
-    "category": "boots",
+    "category": "apparel",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Polo",

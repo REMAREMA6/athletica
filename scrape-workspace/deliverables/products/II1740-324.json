@@ -4,8 +4,8 @@
   "name": "Nike FC Barcelona Kids Goalkeeper Shorts 26/27 Dri-FIT Stadium",
   "model": "Barcelona niño portero 26 27 Dri-Fit Stadium",
   "brand": "Nike",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "kids",
   "gender": "Kids",
   "color": "Green",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/ii1740-324"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "Barcelona Kids",

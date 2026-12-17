@@ -4,8 +4,8 @@
   "name": "Nike FC Barcelona Kids Dri-FIT Academy Pro Tracksuit",
   "model": "Chándal Nike Barcelona Kids Dri-Fit Academy Pro",
   "brand": "Nike",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "kids",
   "gender": "Kids",
   "color": "Red",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/ii1692-621"
   },
   "classification": {
-    "category": "accessories",
+    "category": "apparel",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Snail",

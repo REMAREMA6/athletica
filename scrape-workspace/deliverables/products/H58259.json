@@ -4,8 +4,8 @@
   "name": "adidas Ajax Kids Training",
   "model": "Ajax niño entrenamiento",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/h58259"
   },
   "classification": {
-    "category": "boots",
+    "category": "apparel",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Ajax",

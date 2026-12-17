@@ -4,8 +4,8 @@
   "name": "adidas Belgium Kids 2022 2023",
   "model": "Bélgica niño 2022 2023",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Kits",
+  "category_slug": "kits",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/he6633"
   },
   "classification": {
-    "category": "apparel",
+    "category": "kits",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "Belgium",

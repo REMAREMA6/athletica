@@ -4,8 +4,8 @@
   "name": "adidas Women Techfit Leggings",
   "model": "Mallas adidas Women Techfit",
   "brand": "adidas",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Women",
   "color": "Black",
@@ -71,7 +71,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hf6681"
   },
   "classification": {
-    "category": "clothing",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "Mallas",

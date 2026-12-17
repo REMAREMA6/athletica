@@ -4,8 +4,8 @@
   "name": "adidas Adisock 21",
   "model": "Adisock 21",
   "brand": "adidas",
-  "category": "Socks",
-  "category_slug": "socks",
+  "category": "Kits",
+  "category_slug": "kits",
   "audience": "kids",
   "gender": "Kids",
   "color": "Green",
@@ -68,7 +68,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/gu0853"
   },
   "classification": {
-    "category": "socks",
+    "category": "kits",
     "confidence": "high",
     "rule": "name contains 'sock'",
     "root_model": "Adisock",

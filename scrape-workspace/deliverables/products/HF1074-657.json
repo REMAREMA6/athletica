@@ -4,8 +4,8 @@
   "name": "Halftime Nike USA Women's 1999 Reissue",
   "model": "entretiempo Nike USA femenino 1999 Reissue",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hf1074-657"
   },
   "classification": {
-    "category": "boots",
+    "category": "apparel",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "entretiempo",

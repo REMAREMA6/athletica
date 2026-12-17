@@ -4,8 +4,8 @@
   "name": "adidas Ajax 2022 2023",
   "model": "Ajax 2022 2023",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Socks",
+  "category_slug": "socks",
   "audience": "kids",
   "gender": "Kids",
   "color": "White",
@@ -72,7 +72,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/he9752"
   },
   "classification": {
-    "category": "boots",
+    "category": "socks",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Ajax",

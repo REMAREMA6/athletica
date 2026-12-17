@@ -4,8 +4,8 @@
   "name": "adidas 3rd Ajax 2021 2022",
   "model": "3a Ajax 2021 2022",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Socks",
+  "category_slug": "socks",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/h34563"
   },
   "classification": {
-    "category": "boots",
+    "category": "socks",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "3rd",

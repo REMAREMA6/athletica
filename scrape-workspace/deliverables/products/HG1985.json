@@ -4,8 +4,8 @@
   "name": "adidas Salah Kids",
   "model": "Salah niño",
   "brand": "adidas",
-  "category": "Indoor Shoes",
-  "category_slug": "indoor-shoes",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Red",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/hg1985"
   },
   "classification": {
-    "category": "indoor-shoes",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'sala'",
     "root_model": "Salah",

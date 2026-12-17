@@ -4,8 +4,8 @@
   "name": "Nike Dri-FIT Academy Neck Warmer",
   "model": "Braga de cuello Nike Dri-Fit Academy",
   "brand": "Nike",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hf0787-010"
   },
   "classification": {
-    "category": "clothing",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'braga'",
     "root_model": "Braga",

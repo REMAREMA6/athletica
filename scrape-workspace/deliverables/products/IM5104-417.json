@@ -4,8 +4,8 @@
   "name": "Nike x Jordan Brasil Brooklyn Woven",
   "model": "x Jordan Brasil Brooklyn Woven",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/im5104-417"
   },
   "classification": {
-    "category": "boots",
+    "category": "apparel",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "x",

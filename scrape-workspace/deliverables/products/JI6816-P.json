@@ -4,8 +4,8 @@
   "name": "adidas Inter Miami Kids Messi 2025",
   "model": "Inter Miami niño Messi 2025",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Pink",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/ji6816-p"
   },
   "classification": {
-    "category": "boots",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Inter",

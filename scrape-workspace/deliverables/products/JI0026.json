@@ -4,8 +4,8 @@
   "name": "adidas F50 Club TF",
   "model": "F50 Club",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Purple",
@@ -91,7 +91,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/ji0026"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "F50",

@@ -4,8 +4,8 @@
   "name": "adidas Women Squadra25 Padded GK Goalkeeper Tights",
   "model": "Mallas de Goalkeeper adidas Women Squadra25 Padded GK",
   "brand": "adidas",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Women",
   "color": "Black",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jj1943"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "Mallas",

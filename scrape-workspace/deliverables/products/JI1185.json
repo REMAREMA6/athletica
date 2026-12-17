@@ -4,8 +4,8 @@
   "name": "adidas Predator Pro TF",
   "model": "Predator Pro",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Orange",
@@ -91,7 +91,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/ji1185"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Predator",

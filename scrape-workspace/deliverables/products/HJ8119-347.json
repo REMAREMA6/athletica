@@ -4,8 +4,8 @@
   "name": "Nike Chelsea Kids Dri-FIT Academy Pro Tracksuit",
   "model": "Chándal Nike Chelsea Kids Dri-Fit Academy Pro",
   "brand": "Nike",
-  "category": "Kits",
-  "category_slug": "kits",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "kids",
   "gender": "Kids",
   "color": "Green",
@@ -95,7 +95,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/hj8119-347"
   },
   "classification": {
-    "category": "kits",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'equipaciones'",
     "root_model": "Snail",

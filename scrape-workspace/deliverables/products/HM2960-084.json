@@ -4,8 +4,8 @@
   "name": "Nike Atlético Woven",
   "model": "Chándal Nike Atlético Woven",
   "brand": "Nike",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Grey",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hm2960-084"
   },
   "classification": {
-    "category": "accessories",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'equipos'",
     "root_model": "Tracksuit",

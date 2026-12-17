@@ -4,8 +4,8 @@
   "name": "adidas TLRD High Impact Bra",
   "model": "Sujetador adidas TLRD alto impacto",
   "brand": "adidas",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Grey",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hl8678"
   },
   "classification": {
-    "category": "clothing",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "Sujetador",

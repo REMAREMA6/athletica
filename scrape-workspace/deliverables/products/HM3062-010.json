@@ -4,8 +4,8 @@
   "name": "Nike Inter Milan Kids Woven Tracksuit",
   "model": "Chándal Nike Inter Kids Woven",
   "brand": "Nike",
-  "category": "Kits",
-  "category_slug": "kits",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -93,7 +93,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/hm3062-010"
   },
   "classification": {
-    "category": "kits",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'equipaciones'",
     "root_model": "Snail",

@@ -2,7 +2,7 @@ name: compare-structure
 on:
   push:
     branches: [frontend-rebuild]
-    paths: ["frontend/scripts/compare.py", ".github/workflows/compare-structure.yml"]
+    paths: ["frontend/scripts/compare.py", ".github/workflows/compare-structure.yml", "frontend/src/**"]
 permissions:
   contents: write
 concurrency:
@@ -15,8 +15,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { ref: frontend-rebuild }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Build and start our store from this commit
+        working-directory: frontend
+        run: |
+          npm install --no-audit --no-fund
+          npm run build
+          nohup npx next start -p 3100 > /tmp/next.log 2>&1 &
+          for i in $(seq 1 30); do curl -sf localhost:3100 >/dev/null && break; sleep 1; done
       - name: Capture both sites in a real Chrome
         working-directory: frontend
+        env:
+          MINE: http://localhost:3100/
         run: |
           pip install playwright
           python -m playwright install --with-deps chromium

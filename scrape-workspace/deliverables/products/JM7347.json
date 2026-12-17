@@ -4,8 +4,8 @@
   "name": "adidas Ajax Icon",
   "model": "Ajax Icon",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Brown",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jm7347"
   },
   "classification": {
-    "category": "boots",
+    "category": "apparel",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Ajax",

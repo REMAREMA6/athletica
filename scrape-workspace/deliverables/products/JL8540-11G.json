@@ -4,8 +4,8 @@
   "name": "adidas Mexico Gimenez Authentic 26",
   "model": "México Gimenez authentic 26",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Green",
@@ -91,7 +91,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jl8540-11g"
   },
   "classification": {
-    "category": "boots",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Mexico",

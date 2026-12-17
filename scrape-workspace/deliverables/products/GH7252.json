@@ -4,8 +4,8 @@
   "name": "adidas Tiro Thermal Gloves",
   "model": "térmicos adidas Tiro",
   "brand": "adidas",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/gh7252"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'guante'",
     "root_model": "thermal",

@@ -4,8 +4,8 @@
   "name": "adidas Alphaskin Crew Ultralight half-calf socks",
   "model": "media caña adidas Alphaskin Crew Ultralight",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Socks",
+  "category_slug": "socks",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/fs9762"
   },
   "classification": {
-    "category": "boots",
+    "category": "socks",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "average",

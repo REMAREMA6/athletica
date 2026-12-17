@@ -4,8 +4,8 @@
   "name": "New Balance 442 WYC Replica Team GK",
   "model": "442 WYC Replica Team GK",
   "brand": "New Balance",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/gk23004m-bkw"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "jerseys",
     "confidence": "medium",
     "rule": "source fallback 'porteros'",
     "root_model": "442",

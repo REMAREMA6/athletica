@@ -4,8 +4,8 @@
   "name": "adidas Big Logo Tank Top Women",
   "model": "tirantes adidas Big logo Women",
   "brand": "adidas",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Women",
   "color": "Black",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/gl3826"
   },
   "classification": {
-    "category": "jerseys",
+    "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'camiseta'",
     "root_model": "tirantes",

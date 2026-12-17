@@ -4,8 +4,8 @@
   "name": "Nike 2nd Liverpool Kids Woven Tracksuit",
   "model": "Chándal Nike 2a Liverpool Kids Woven",
   "brand": "Nike",
-  "category": "Kits",
-  "category_slug": "kits",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/fz4164-010"
   },
   "classification": {
-    "category": "kits",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'equipaciones'",
     "root_model": "Snail",

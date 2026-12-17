@@ -4,8 +4,8 @@
   "name": "Nike Tiempo Jr Maestro Flex TF PS",
   "model": "Tiempo Jr Maestro Flex PS",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -95,7 +95,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/ib5030-007"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Tiempo",

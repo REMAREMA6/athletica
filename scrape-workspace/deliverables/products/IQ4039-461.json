@@ -4,8 +4,8 @@
   "name": "Nike Kids Mbappé Woven Tracksuit",
   "model": "Chándal Nike Kids Woven Mbappé",
   "brand": "Nike",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "kids",
   "gender": "Kids",
   "color": "Navy Blue",
@@ -97,7 +97,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/iq4039-461"
   },
   "classification": {
-    "category": "accessories",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ofertas'",
     "root_model": "Snail",

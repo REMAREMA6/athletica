@@ -4,8 +4,8 @@
   "name": "adidas Tiro Extra Small Sports Bag",
   "model": "Bolsa de deporte adidas Tiro extra pequeña",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/ip9861"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Bolsa",

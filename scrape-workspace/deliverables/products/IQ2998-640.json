@@ -4,8 +4,8 @@
   "name": "Nike Mercurial Zoom Vapor 16 Academy VJR IC",
   "model": "Mercurial Zoom Vapor 16 Academy VJR",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Pink",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/iq2998-640"
   },
   "classification": {
-    "category": "boots",
+    "category": "indoor-shoes",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Mercurial",

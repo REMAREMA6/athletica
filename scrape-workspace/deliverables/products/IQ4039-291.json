@@ -4,8 +4,8 @@
   "name": "Nike Kids Woven Mbappé",
   "model": "Chándal Nike Kids Woven Mbappé",
   "brand": "Nike",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Brown",
@@ -93,7 +93,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/iq4039-291"
   },
   "classification": {
-    "category": "accessories",
+    "category": "jerseys",
     "confidence": "medium",
     "rule": "source fallback 'ofertas'",
     "root_model": "Snail",

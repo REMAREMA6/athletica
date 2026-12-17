@@ -4,8 +4,8 @@
   "name": "Nike France Vapor Fast",
   "model": "Francia Vapor Fast",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Socks",
+  "category_slug": "socks",
   "audience": "kids",
   "gender": "Kids",
   "color": "Red",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/iq8065-657"
   },
   "classification": {
-    "category": "boots",
+    "category": "socks",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Francia",

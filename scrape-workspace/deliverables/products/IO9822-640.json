@@ -4,8 +4,8 @@
   "name": "Nike Mercurial Jr Zoom Vapor 16 Club VJR IC",
   "model": "Mercurial Jr Zoom Vapor 16 Club VJR",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "kids",
   "gender": "Kids",
   "color": "Pink",
@@ -99,7 +99,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/io9822-640"
   },
   "classification": {
-    "category": "boots",
+    "category": "indoor-shoes",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Mercurial",

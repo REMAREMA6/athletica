@@ -4,8 +4,8 @@
   "name": "Nike Mercurial Vapor 17 Academy TF",
   "model": "Mercurial Vapor 17 Academy",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Pink / White",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/iq2406-900"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Mercurial",

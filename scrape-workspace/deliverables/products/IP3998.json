@@ -4,8 +4,8 @@
   "name": "adidas Tiro Training",
   "model": "Tiro Training",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Shin Guards",
+  "category_slug": "shin-guards",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black / Gold",
@@ -69,7 +69,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/ip3998"
   },
   "classification": {
-    "category": "apparel",
+    "category": "shin-guards",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Tiro",

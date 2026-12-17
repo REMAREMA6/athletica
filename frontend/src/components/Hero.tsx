@@ -1,7 +1,6 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { ChevronLeft, ChevronRight } from "./Icons";
 
 export type Slide = { title: string; text: string; cta: string; href: string; photo: string };
 
@@ -10,33 +9,40 @@ export function Hero({ slides }: { slides: Slide[] }) {
   const [hover, setHover] = useState(false);
   const [dx, setDx] = useState(0);
   const [drag, setDrag] = useState(false);
-  const start = useRef<{ x: number; y: number; lock: boolean | null }>({ x: 0, y: 0, lock: null });
+  const st = useRef<{ x: number; y: number; lock: boolean | null; moved: boolean; down: boolean }>({ x: 0, y: 0, lock: null, moved: false, down: false });
   const go = (d: number) => setI((x) => (x + d + slides.length) % slides.length);
-  const onStart = (e: React.TouchEvent) => { const t = e.touches[0]; start.current = { x: t.clientX, y: t.clientY, lock: null }; setDrag(true); setHover(true); };
-  const onMove = (e: React.TouchEvent) => {
-    const t = e.touches[0]; const mx = t.clientX - start.current.x; const my = t.clientY - start.current.y;
-    if (start.current.lock === null && (Math.abs(mx) > 8 || Math.abs(my) > 8)) start.current.lock = Math.abs(mx) > Math.abs(my);
-    if (start.current.lock) setDx(mx);
+  const onDown = (e: React.PointerEvent) => {
+    if (e.pointerType === "mouse" && e.button !== 0) return;
+    st.current = { x: e.clientX, y: e.clientY, lock: null, moved: false, down: true };
+    setHover(true);
   };
-  const onEnd = () => {
+  const onMove = (e: React.PointerEvent) => {
+    const s = st.current; if (!s.down) return;
+    const mx = e.clientX - s.x, my = e.clientY - s.y;
+    if (s.lock === null && (Math.abs(mx) > 8 || Math.abs(my) > 8)) s.lock = Math.abs(mx) > Math.abs(my);
+    if (s.lock) { s.moved = true; setDrag(true); setDx(mx); }
+  };
+  const onUp = () => {
+    const s = st.current; if (!s.down) return;
+    s.down = false;
     if (Math.abs(dx) > 50) go(dx < 0 ? 1 : -1);
     setDx(0); setDrag(false); setHover(false);
   };
+  const onClickCapture = (e: React.MouseEvent) => { if (st.current.moved) { e.preventDefault(); e.stopPropagation(); st.current.moved = false; } };
   useEffect(() => {
     if (hover) return;
     const t = setInterval(() => setI((x) => (x + 1) % slides.length), 6500);
     return () => clearInterval(t);
   }, [hover, slides.length]);
-  const circle = "focus-ring grid h-11 w-11 place-items-center rounded-full border border-white/25 bg-black/55 text-white backdrop-blur transition hover:border-lime hover:text-lime";
   return (
     <section onMouseEnter={() => setHover(true)} onMouseLeave={() => setHover(false)} aria-roledescription="carousel" aria-label="Featured">
-      <div className="relative overflow-hidden" style={{ touchAction: "pan-y" }} onTouchStart={onStart} onTouchMove={onMove} onTouchEnd={onEnd} onTouchCancel={onEnd}>
+      <div data-hero className={`relative select-none overflow-hidden ${drag ? "cursor-grabbing" : "cursor-grab"}`} style={{ touchAction: "pan-y" }} onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerLeave={onUp} onPointerCancel={onUp} onClickCapture={onClickCapture} onDragStart={(e) => e.preventDefault()}>
         <div className={`flex ${drag ? "" : "transition-transform duration-700 ease-out"}`} style={{ transform: `translateX(calc(-${i * 100}% + ${dx}px))` }}>
           {slides.map((s, n) => (
             <div key={n} className="w-full shrink-0" aria-hidden={n !== i}>
               <div className="relative h-[58vh] min-h-[360px] md:h-[560px]">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={s.photo} alt="" loading={n === 0 ? "eager" : "lazy"} className="absolute inset-0 h-full w-full object-cover" />
+                <img src={s.photo} alt="" draggable={false} loading={n === 0 ? "eager" : "lazy"} className="absolute inset-0 h-full w-full object-cover" />
                 <div className="absolute inset-0 hidden bg-gradient-to-r from-black/85 via-black/40 to-transparent md:block" />
                 <div className="container-x relative hidden h-full items-center md:flex">
                   <div className="max-w-lg">
@@ -53,10 +59,6 @@ export function Hero({ slides }: { slides: Slide[] }) {
               </div>
             </div>
           ))}
-        </div>
-        <div className="absolute bottom-6 right-8 z-20 hidden gap-2 lg:flex">
-          <button aria-label="Previous slide" className={circle} onClick={() => setI((i - 1 + slides.length) % slides.length)}><ChevronLeft /></button>
-          <button aria-label="Next slide" className={circle} onClick={() => setI((i + 1) % slides.length)}><ChevronRight /></button>
         </div>
         <div className="absolute left-1/2 top-[calc(58vh-1.5rem)] z-20 flex -translate-x-1/2 gap-2 md:bottom-7 md:left-[max(2rem,calc((100%-1360px)/2+2rem))] md:top-auto md:translate-x-0">
           {slides.map((_, n) => (

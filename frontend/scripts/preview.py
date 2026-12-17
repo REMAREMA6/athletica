@@ -28,19 +28,46 @@ with sync_playwright() as pw:
             broken = page.evaluate("[...document.images].filter(i => i.complete && i.naturalWidth === 0).length")
             print(vp, name, "broken images:", broken, flush=True)
         ctx.close()
-    # swipe test on a touch phone: swipe the hero left, the slide dot should move on
+    ARROWS = """document.querySelectorAll('button[aria-label="Next slide"],button[aria-label="Previous slide"],button[aria-label="Scroll left"],button[aria-label="Scroll right"]').length"""
+    DOTS = """[...document.querySelectorAll('[aria-label^="Go to slide"]')].findIndex(b => b.className.includes('w-8'))"""
+    # 1) DESKTOP: no arrow buttons, drag the hero and a row with the mouse
+    ctx = b.new_context(viewport={"width": 1440, "height": 900})
+    page = ctx.new_page(); page.goto(BASE + "/", wait_until="load"); page.wait_for_timeout(1000)
+    print("DESKTOP arrow buttons on page:", page.evaluate(ARROWS), flush=True)
+    d0 = page.evaluate(DOTS)
+    page.mouse.move(1100, 300); page.mouse.down(); page.mouse.move(700, 300, steps=10); page.mouse.move(300, 300, steps=10); page.mouse.up(); page.wait_for_timeout(900)
+    d1 = page.evaluate(DOTS)
+    page.mouse.move(300, 300); page.mouse.down(); page.mouse.move(700, 300, steps=10); page.mouse.move(1100, 300, steps=10); page.mouse.up(); page.wait_for_timeout(900)
+    d2 = page.evaluate(DOTS)
+    print(f"DESKTOP hero mouse-drag: slide {d0} -> {d1} (drag left) -> {d2} (drag right)", flush=True)
+    row = page.locator("[data-swipe-row]").nth(2); row.scroll_into_view_if_needed(); page.wait_for_timeout(400)
+    box = row.bounding_box(); y = box["y"] + box["height"] / 2
+    l0 = row.evaluate("e => e.scrollLeft")
+    page.mouse.move(box["x"] + 900, y); page.mouse.down(); page.mouse.move(box["x"] + 600, y, steps=10); page.mouse.move(box["x"] + 300, y, steps=10); page.mouse.up(); page.wait_for_timeout(500)
+    l1 = row.evaluate("e => e.scrollLeft")
+    print(f"DESKTOP row mouse-drag: scrollLeft {l0:.0f} -> {l1:.0f}", flush=True)
+    page.evaluate("window.scrollTo(0,0)"); page.wait_for_timeout(300)
+    page.screenshot(path=f"{OUT}/check-desktop-no-arrows-top.jpg", type="jpeg", quality=70)
+    row.scroll_into_view_if_needed(); page.wait_for_timeout(400)
+    page.screenshot(path=f"{OUT}/check-desktop-no-arrows-rows.jpg", type="jpeg", quality=70)
+    ctx.close()
+    # 2) PHONE: no arrow buttons, swipe the hero with a finger, scroll a row with a finger
     ctx = b.new_context(viewport={"width": 390, "height": 844}, has_touch=True, is_mobile=True)
-    page = ctx.new_page(); page.goto(BASE + "/", wait_until="load"); page.wait_for_timeout(800)
+    page = ctx.new_page(); page.goto(BASE + "/", wait_until="load"); page.wait_for_timeout(1000)
     cdp = ctx.new_cdp_session(page)
-    def active():
-        return page.evaluate("[...document.querySelectorAll('[aria-label^=\"Go to slide\"]')].findIndex(b => b.className.includes('w-8'))")
-    def swipe(x1, x2, y=380):
+    print("PHONE arrow buttons on page:", page.evaluate(ARROWS), flush=True)
+    def swipe(x1, x2, y):
         cdp.send("Input.dispatchTouchEvent", {"type": "touchStart", "touchPoints": [{"x": x1, "y": y}]})
         for k in range(1, 9):
             cdp.send("Input.dispatchTouchEvent", {"type": "touchMove", "touchPoints": [{"x": x1 + (x2 - x1) * k / 8, "y": y}]}); page.wait_for_timeout(15)
         cdp.send("Input.dispatchTouchEvent", {"type": "touchEnd", "touchPoints": []}); page.wait_for_timeout(900)
-    a0 = active(); swipe(320, 60); a1 = active(); swipe(60, 320); a2 = active()
-    arrows = page.evaluate("[...document.querySelectorAll('button[aria-label=\"Next slide\"],button[aria-label=\"Scroll right\"]')].filter(b => b.offsetParent !== null).length")
-    print(f"SWIPE TEST mobile: slide {a0} -> {a1} (swipe left) -> {a2} (swipe right); visible arrow buttons on phone: {arrows}", flush=True)
+    a0 = page.evaluate(DOTS); swipe(320, 60, 380); a1 = page.evaluate(DOTS); swipe(60, 320, 380); a2 = page.evaluate(DOTS)
+    print(f"PHONE hero swipe: slide {a0} -> {a1} (swipe left) -> {a2} (swipe right)", flush=True)
+    row = page.locator("[data-swipe-row]").nth(2); row.scroll_into_view_if_needed(); page.wait_for_timeout(400)
+    box = row.bounding_box(); y = box["y"] + box["height"] / 2
+    l0 = row.evaluate("e => e.scrollLeft"); swipe(330, 60, y); l1 = row.evaluate("e => e.scrollLeft")
+    print(f"PHONE row swipe: scrollLeft {l0:.0f} -> {l1:.0f}", flush=True)
+    page.evaluate("window.scrollTo(0,0)"); page.wait_for_timeout(300)
+    page.screenshot(path=f"{OUT}/check-phone-no-arrows-top.jpg", type="jpeg", quality=70)
     ctx.close()
     b.close()

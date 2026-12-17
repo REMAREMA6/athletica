@@ -3,11 +3,16 @@ desktop boots broken images: 0
 desktop boots-filtered broken images: 0
 desktop product broken images: 0
 desktop brands broken images: 0
-desktop search broken images: 2
+desktop search broken images: 0
 desktop gloves broken images: 0
 desktop jerseys broken images: 0
 mobile home broken images: 0
 mobile boots broken images: 0
 mobile boots-filtered broken images: 0
 mobile product broken images: 0
-SWIPE TEST mobile: slide 0 -> 1 (swipe left) -> 0 (swipe right); visible arrow buttons on phone: 0
+DESKTOP arrow buttons on page: 0
+DESKTOP hero mouse-drag: slide 0 -> 1 (drag left) -> 0 (drag right)
+DESKTOP row mouse-drag: scrollLeft 4 -> 512
+PHONE arrow buttons on page: 0
+PHONE hero swipe: slide 0 -> 1 (swipe left) -> 0 (swipe right)
+PHONE row swipe: scrollLeft 4 -> 192

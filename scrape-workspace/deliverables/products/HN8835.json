@@ -4,8 +4,8 @@
   "name": "adidas Football Padded Shin Guards",
   "model": "media caña adidas Football acolchados",
   "brand": "adidas",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "Shin Guards",
+  "category_slug": "shin-guards",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -71,7 +71,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hn8835"
   },
   "classification": {
-    "category": "balls",
+    "category": "shin-guards",
     "confidence": "high",
     "rule": "name contains 'ball'",
     "root_model": "average",

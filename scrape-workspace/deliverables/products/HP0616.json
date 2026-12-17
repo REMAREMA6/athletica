@@ -4,8 +4,8 @@
   "name": "adidas Men Techfit Tights",
   "model": "Mallas adidas Men Techfit",
   "brand": "adidas",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Men",
   "color": "Red",
@@ -64,7 +64,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hp0616"
   },
   "classification": {
-    "category": "clothing",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "Mallas",

@@ -4,8 +4,8 @@
   "name": "Nike Tiempo Street Gato IC",
   "model": "Tiempo Street Gato",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hq7017-100"
   },
   "classification": {
-    "category": "boots",
+    "category": "indoor-shoes",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Tiempo",

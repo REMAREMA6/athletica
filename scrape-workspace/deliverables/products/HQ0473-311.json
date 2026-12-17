@@ -4,8 +4,8 @@
   "name": "Nike Barcelona Kids Goalkeeper Jersey 25/26 Dri-FIT Stadium",
   "model": "Barcelona niño portero 25 26 Dri-Fit Stadium",
   "brand": "Nike",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Green",
@@ -95,7 +95,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/hq0473-311"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "Barcelona Kids",

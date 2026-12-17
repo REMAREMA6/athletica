@@ -4,8 +4,8 @@
   "name": "adidas Techfit Training Women",
   "model": "Techfit Training mujer",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Women",
   "color": "Black",
@@ -71,7 +71,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hn9088"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Techfit",

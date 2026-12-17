@@ -4,8 +4,8 @@
   "name": "Nike FC Barcelona Kids Second Kit Pre-Match Dri-FIT Strike",
   "model": "2a Barcelona niño Pre-Match Dri-Fit Strike",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -91,7 +91,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/hq0580-011"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'sudadera'",
     "root_model": "2nd",

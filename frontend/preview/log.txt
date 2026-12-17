@@ -10,10 +10,4 @@ mobile home broken images: 0
 mobile boots broken images: 0
 mobile boots-filtered broken images: 0
 mobile product broken images: 0
-DESKTOP visible arrow buttons (want >0): 60
-DESKTOP hero mouse-drag: slide 0 -> 1 (drag left) -> 0 (drag right)
-DESKTOP row mouse-drag: scrollLeft 4 -> 512
-TABLET visible arrow buttons (want 0): 0
-PHONE visible arrow buttons (want 0): 0
-PHONE hero swipe: slide 0 -> 1 (swipe left) -> 0 (swipe right)
-PHONE row swipe: scrollLeft 4 -> 192
+DESKTOP visible arrow buttons (want >0): 52

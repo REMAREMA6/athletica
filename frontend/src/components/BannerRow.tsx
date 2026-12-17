@@ -7,38 +7,31 @@ import { RowArrows } from "./RowArrows";
 
 /**
  * Banner shapes measured on Football Mania (desktop 1920 and 1425):
- *  strip : 3 shown, picture 193px tall, caption bar 41px under it
- *  tall  : 3 shown, picture 565px tall, caption bar under it (also used for the rounded "card" row)
- *  half  : 2 tiles side by side, 335px tall, text and button on top of the picture, stacked on phone
+ *  strip : 3 shown, picture ratio 471:193 (2.44), caption bar 41px under it
+ *  tall  : 3 shown, picture ratio 471:565, caption bar under it (also used for the rounded "card" row)
+ *  half  : 2 tiles side by side, title line above, picture ratio 706:289, stacked on phone
+ * Pictures sit 5px inside their tile, so the gap between two pictures is 20px, like Football Mania.
  */
 export type Shape = "strip" | "tall" | "card" | "half";
 const IMG: Record<Shape, string> = {
-  strip: "aspect-[471/193] lg:aspect-auto lg:h-[193px]",
-  tall: "aspect-[471/565] lg:aspect-auto lg:h-[565px]",
-  card: "aspect-[471/565] lg:aspect-auto lg:h-[565px]",
-  half: "aspect-[731/335] lg:aspect-auto lg:h-[335px]",
+  strip: "aspect-[471/193]",
+  tall: "aspect-[471/565]",
+  card: "aspect-[471/565]",
+  half: "aspect-[706/289]",
 };
 
 function Cell({ t, shape }: { t: Tile; shape: Shape }) {
   const round = shape === "card" ? "rounded-3xl" : "";
   const half = shape === "half";
   return (
-    <Link href={t.href} draggable={false} className="group focus-ring relative block">
-      <div className={`w-full overflow-hidden bg-panel ${round} ${IMG[shape]}`}>
+    <Link href={t.href} draggable={false} className={`group focus-ring block ${half ? "pb-2.5 pl-2.5 pr-[15px]" : "px-[5px]"}`}>
+      {half && <p className="flex h-9 items-center text-base font-bold text-white group-hover:text-lime">{t.title}</p>}
+      <div className={`relative w-full overflow-hidden bg-panel ${round} ${IMG[shape]}`}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={t.photo} alt="" draggable={false} loading="lazy" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
+        {half && <span className="absolute bottom-4 left-4 inline-flex rounded-full bg-lime px-5 py-2 text-xs font-extrabold uppercase text-black">Shop</span>}
       </div>
-      {half ? (
-        <>
-          <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/20 to-transparent" />
-          <div className="absolute left-6 top-6">
-            <p className="font-display text-3xl font-extrabold uppercase leading-none text-white">{t.title}</p>
-            <span className="mt-4 inline-flex rounded-full bg-lime px-5 py-2 text-xs font-extrabold uppercase text-black">Shop</span>
-          </div>
-        </>
-      ) : (
-        <p className="flex h-[41px] items-center justify-center px-1 text-center text-sm font-semibold text-white/90 group-hover:text-lime">{t.title}</p>
-      )}
+      {!half && <p className="flex h-[41px] items-center justify-center px-1 text-center text-sm font-semibold text-white/90 group-hover:text-lime">{t.title}</p>}
     </Link>
   );
 }
@@ -49,7 +42,7 @@ export function BannerRow({ tiles, shape = "strip" }: { tiles: Tile[]; shape?: S
   if (shape === "half") {
     return (
       <section className="home-col mt-2.5" aria-label="Featured" data-banner>
-        <div className="grid gap-2.5 md:grid-cols-2">{tiles.map((t) => <Cell key={t.title} t={t} shape={shape} />)}</div>
+        <div className="grid md:grid-cols-2">{tiles.map((t) => <Cell key={t.title} t={t} shape={shape} />)}</div>
       </section>
     );
   }

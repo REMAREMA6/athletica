@@ -31,8 +31,11 @@ export function Hero({ slides }: { slides: Slide[] }) {
   }, []);
 
   const wide = cw >= 768;
-  const W = !cw ? 0 : wide ? Math.min(1500, cw) - 0.02 * cw : cw;
-  const G = wide ? 10 : 0;
+  // Football Mania: the neighbours only peek in when the screen is wider than the 1500px column
+  const cols = Math.min(1500, cw);
+  const peek = wide && cw > cols;
+  const W = !cw ? 0 : peek ? cols - 40 : cw;
+  const G = peek ? 10 : 0;
   const x = cw ? (cw - W) / 2 - pos * (W + G) + dx : 0;
   const active = (((pos - 1) % n) + n) % n;
 

@@ -9,6 +9,7 @@ on:
         default: "recursive/flint-v1.1:free"
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: categorize
 jobs:
@@ -25,4 +26,15 @@ jobs:
           COUNT: ${{ inputs.count }}
           MODEL: ${{ inputs.model }}
           DEADLINE_MIN: "335"
+          WORKERS: "10"
         run: python scripts/categorize_products.py
+      - name: Start the next run if products are left (only after a full-size run)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COUNT: ${{ inputs.count }}
+        run: |
+          git pull -q --rebase origin main || true
+          LEFT=$(python3 -c "import glob,json,os;d=set(json.load(open('scrape-workspace/deliverables/translation/categorize-done.json')));print(sum(1 for f in glob.glob('scrape-workspace/deliverables/products/*.json') if os.path.basename(f) not in d))")
+          echo "products left: $LEFT"
+          if [ "$LEFT" -gt 0 ] && [ "$COUNT" -ge 1000 ]; then gh workflow run categorize-products.yml -f count=12000; fi

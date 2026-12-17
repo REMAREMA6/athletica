@@ -4,8 +4,8 @@
   "name": "Nike Chelsea Kids Training Dri-Fit Strike",
   "model": "Chándal Nike Chelsea Kids Training Dri-Fit Strike",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Pink",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/fq2656-659"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Snail",

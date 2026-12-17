@@ -4,8 +4,8 @@
   "name": "Nike Barcelona Kids Training StrkDF Drill Top",
   "model": "Barcelona niño entrenamiento StrkDF Drill Top",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/fq2636-418"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Barcelona Kids",

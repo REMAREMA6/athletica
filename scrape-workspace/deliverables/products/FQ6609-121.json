@@ -4,8 +4,8 @@
   "name": "Nike 2nd Inter 2024 2025 Dri-Fit Stadium",
   "model": "2a Inter 2024 2025 Dri-Fit Stadium",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/fq6609-121"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "2nd",

@@ -4,8 +4,8 @@
   "name": "Nike Chelsea Kids Sportswear Woven Tracksuit",
   "model": "Chándal Nike Chelsea Kids Sportswear Woven",
   "brand": "Nike",
-  "category": "Kits",
-  "category_slug": "kits",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/fq3120-495"
   },
   "classification": {
-    "category": "kits",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'equipaciones'",
     "root_model": "Snail",

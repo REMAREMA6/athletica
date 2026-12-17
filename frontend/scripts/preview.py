@@ -42,6 +42,15 @@ with sync_playwright() as pw:
     page.wait_for_timeout(1500)
     bad = page.evaluate("""[...document.querySelectorAll('section[data-banner] img')].filter(i => !(i.complete && i.naturalWidth > 0)).length""")
     print(f"BANNER photos that failed to load: {bad}", flush=True)
+    urls = page.evaluate("""[...new Set([...document.querySelectorAll('section[data-banner] img')].map(i => i.src))]""")
+    dead = []
+    for u in urls:
+        try:
+            r = page.request.get(u, timeout=20000)
+            if r.status != 200: dead.append((u.split('?')[0].split('/')[-1], r.status))
+        except Exception as e:
+            dead.append((u.split('?')[0].split('/')[-1], str(e)[:40]))
+    print(f"BANNER photo links checked: {len(urls)}; dead links: {len(dead)} {dead}", flush=True)
     for i, r in enumerate(rows, 1):
         print(f"BANNER row {i}: {r['n']} banners, each {r['w']} x {r['h']}", flush=True)
     for i in (1, 2, 6, 8):

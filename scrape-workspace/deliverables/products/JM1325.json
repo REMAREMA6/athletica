@@ -4,8 +4,8 @@
   "name": "adidas Argentina 26",
   "model": "Argentina 26",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jm1325"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "Argentina",

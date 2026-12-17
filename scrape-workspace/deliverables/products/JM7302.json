@@ -4,8 +4,8 @@
   "name": "adidas Inter Miami OG",
   "model": "Inter Miami OG",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jm7302"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "Inter Miami",

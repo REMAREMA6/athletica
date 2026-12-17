@@ -4,8 +4,8 @@
   "name": "adidas Bayern Munich Champions League Training Jersey",
   "model": "Bayern entrenamiento UCL",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Olive Green",
@@ -93,7 +93,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jn5623"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Bayern Training",

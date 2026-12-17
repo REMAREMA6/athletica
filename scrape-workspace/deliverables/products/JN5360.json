@@ -4,8 +4,8 @@
   "name": "adidas Predator Match FingerSave J",
   "model": "Predator Match FingerSave J",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "kids",
   "gender": "Kids",
   "color": "Green",
@@ -91,7 +91,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/jn5360"
   },
   "classification": {
-    "category": "boots",
+    "category": "goalkeeper-gloves",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Predator",

@@ -4,8 +4,8 @@
   "name": "adidas WC 2026 Training Foil T.3 Trionda",
   "model": "WC 2026 Training Foil T.3 Trionda",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Silver",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/jd8046-3"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "WC",

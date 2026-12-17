@@ -4,8 +4,8 @@
   "name": "adidas WC 2026 Training Foil T.5 Trionda",
   "model": "WC 2026 Training Foil T.5 Trionda",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Balls",
+  "category_slug": "balls",
   "audience": "kids",
   "gender": "Kids",
   "color": "Silver",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/jd8046-5"
   },
   "classification": {
-    "category": "apparel",
+    "category": "balls",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "WC",

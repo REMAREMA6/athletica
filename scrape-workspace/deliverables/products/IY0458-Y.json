@@ -4,8 +4,8 @@
   "name": "adidas Real Madrid Kids",
   "model": "Real Madrid niño",
   "brand": "adidas",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Orange",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/iy0458-y"
   },
   "classification": {
-    "category": "accessories",
+    "category": "jerseys",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Real Madrid",

@@ -4,8 +4,8 @@
   "name": "Puma Ivory Coast KING Anthem Jacket",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Orange",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/784745-20"
   },
   "classification": {
-    "category": "boots",
+    "category": "apparel",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Costa",

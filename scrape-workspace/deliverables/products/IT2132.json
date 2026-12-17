@@ -4,8 +4,8 @@
   "name": "adidas City Xplorer Backpack",
   "model": "Backpack adidas City Xplorer",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/it2132"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Backpack",

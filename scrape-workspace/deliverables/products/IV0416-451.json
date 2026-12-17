@@ -4,8 +4,8 @@
   "name": "Nike Barcelona Performance Beanie",
   "model": "Gorro Nike Barcelona Performance",
   "brand": "Nike",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/iv0416-451"
   },
   "classification": {
-    "category": "clothing",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'gorro'",
     "root_model": "Gorro",

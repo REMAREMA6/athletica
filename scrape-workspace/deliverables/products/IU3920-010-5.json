@@ -4,8 +4,8 @@
   "name": "Nike Barcelona Academy T.5 2nd Kit",
   "model": "2a Barcelona Academy T.5",
   "brand": "Nike",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/iu3920-010-5"
   },
   "classification": {
-    "category": "balls",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'balon'",
     "root_model": "2nd",

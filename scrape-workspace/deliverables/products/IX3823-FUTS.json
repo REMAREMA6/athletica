@@ -4,8 +4,8 @@
   "name": "adidas Tiro Club Sala FUTS",
   "model": "Tiro Club Sala FUTS",
   "brand": "adidas",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "kids",
   "gender": "Kids",
   "color": "White",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/ix3823-futs"
   },
   "classification": {
-    "category": "balls",
+    "category": "indoor-shoes",
     "confidence": "high",
     "rule": "name contains 'balon'",
     "root_model": "Tiro",

@@ -4,8 +4,8 @@
   "name": "adidas F50 League TF J Messi",
   "model": "F50 League J Messi",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -101,7 +101,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/jr4426"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "F50",

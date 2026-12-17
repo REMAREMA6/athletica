@@ -4,8 +4,8 @@
   "name": "adidas Liverpool 25/26",
   "model": "Liverpool 25 26",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jv6425"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "Liverpool 25",

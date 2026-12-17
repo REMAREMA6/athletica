@@ -34,6 +34,13 @@ with sync_playwright() as pw:
     ctx = b.new_context(viewport={"width": 1440, "height": 900})
     page = ctx.new_page(); page.goto(BASE + "/", wait_until="load"); page.wait_for_timeout(1000)
     print("DESKTOP visible arrow buttons (want >0):", page.evaluate(ARROWS), flush=True)
+    rows = page.evaluate("""[...document.querySelectorAll('section[aria-label="Featured"]')].map(sec => { const links=[...sec.querySelectorAll('a')]; const im=links[0].querySelector('img').parentElement.getBoundingClientRect(); return {n: links.length, w: Math.round(im.width), h: Math.round(im.height)} })""")
+    for i, r in enumerate(rows, 1):
+        print(f"BANNER row {i}: {r['n']} banners, each {r['w']} x {r['h']}", flush=True)
+    for i in (1, 2, 6, 8):
+        sec = page.locator('section[aria-label="Featured"]').nth(i - 1); sec.scroll_into_view_if_needed(); page.wait_for_timeout(600)
+        sec.screenshot(path=f"{OUT}/check-banner-row-{i}.jpg", type="jpeg", quality=70)
+    page.evaluate("window.scrollTo(0,0)")
     d0 = page.evaluate(DOTS)
     page.mouse.move(1100, 300); page.mouse.down(); page.mouse.move(700, 300, steps=10); page.mouse.move(300, 300, steps=10); page.mouse.up(); page.wait_for_timeout(900)
     d1 = page.evaluate(DOTS)

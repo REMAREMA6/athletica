@@ -34,7 +34,7 @@ export function Home() {
     <>
       <Hero slides={slides} />
       <BannerRow tiles={BANNERS.brands} />
-      <BannerRow tiles={BANNERS.featured} />
+      <BannerRow tiles={BANNERS.featured} shape="tall" />
       <Products r={{ title: "Boots", more: "/c/boots", f: { cat: "boots" } }} />
       <BannerRow tiles={BANNERS.clubs} />
       <Products r={{ title: "Sweatshirts", more: "/c/apparel", f: { cat: "apparel" }, re: /sweat|hood|jacket|fleece|pullover|crew/i }} />
@@ -45,22 +45,23 @@ export function Home() {
       <BannerRow tiles={BANNERS.spain} />
       <Products r={{ title: "Pre-match shirts", more: q("pre-match"), re: /pre-?match/i }} />
       <Products r={{ title: "Training trousers", more: "/c/apparel", f: { cat: "apparel" }, re: /pant|trouser|short|jogger/i }} />
-      <BannerRow tiles={BANNERS.women} />
+      <BannerRow tiles={BANNERS.women} shape="card" />
       <Products r={{ title: "Women’s balls", more: "/c/balls", f: { cat: "balls" }, re: /women|ucl|femin/i }} />
       <Products r={{ title: "Women’s boots", more: "/c/boots?gender=Women", f: { cat: "boots", gender: "Women" } }} />
       <BannerRow tiles={BANNERS.nations} />
       <Products r={{ title: "Spain kit", more: q("spain"), f: { cat: "jerseys" }, re: /spain|españa/i }} />
       <Products r={{ title: "Argentina kit", more: q("argentina"), f: { cat: "jerseys" }, re: /argentina/i }} />
       <Products r={{ title: "National team pre-match", more: q("pre-match"), re: new RegExp(`(?=.*pre-?match)(?=.*(${nat.source}))`, "i") }} />
-      <BannerRow tiles={BANNERS.balls} big />
+      <BannerRow tiles={BANNERS.balls} shape="half" />
       <Products r={{ title: "Balls", more: "/c/balls", f: { cat: "balls" } }} />
       <Products r={{ title: "Shin guards", more: "/c/shin-guards", f: { cat: "shin-guards" } }} />
-      <BannerRow tiles={BANNERS.gloves} />
+      <BannerRow tiles={BANNERS.gloves} shape="half" />
       <Products r={{ title: "Goalkeeper gloves", more: "/c/goalkeeper-gloves", f: { cat: "goalkeeper-gloves" } }} />
       <Products r={{ title: "Goalkeeper wear", more: q("goalkeeper"), re: /goalkeeper|\bgk\b/i, f: {} }} />
-      <BannerRow tiles={BANNERS.futsal} />
+      <BannerRow tiles={BANNERS.futsalAdidas} shape="half" />
+      <BannerRow tiles={BANNERS.futsalNike} shape="half" />
       <Products r={{ title: "Futsal shoes", more: "/c/indoor-shoes", f: { cat: "indoor-shoes" } }} />
-      <BannerRow tiles={BANNERS.turf} big />
+      <BannerRow tiles={BANNERS.turf} shape="half" />
       <Products r={{ title: "Multi-stud boots", more: "/c/multi-stud-boots", f: { cat: "multi-stud-boots" } }} />
       <Products r={{ title: "Accessories", more: "/c/accessories", f: { cat: "accessories" } }} />
       <section className="container-x mt-16 text-center">

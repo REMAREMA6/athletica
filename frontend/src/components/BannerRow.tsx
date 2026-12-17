@@ -2,33 +2,53 @@
 import Link from "next/link";
 import { useRef } from "react";
 import type { Tile } from "@/lib/banners";
-import { ArrowRight } from "./Icons";
 import { useDragScroll } from "./useDragScroll";
 import { RowArrows } from "./RowArrows";
 
-export function BannerRow({ tiles, big = false }: { tiles: Tile[]; big?: boolean }) {
+/**
+ * Banner row shapes, measured from the Football Mania home page (desktop, 1425px wide):
+ *  strip : 3 shown, each 464 x 190  (+ caption bar)   -> aspect 464/190
+ *  tall  : 3 shown, each 464 x ~556 (+ caption bar)   -> aspect 464/556
+ *  card  : 3 shown, each 464 x ~540, rounded corners  -> aspect 464/540
+ *  half  : 2 tiles, each half the page width ~685 x 285 -> aspect 685/285 (stacked on phone)
+ */
+export type Shape = "strip" | "tall" | "card" | "half";
+const ASPECT: Record<Shape, string> = { strip: "464 / 190", tall: "464 / 556", card: "464 / 540", half: "685 / 285" };
+
+function Cell({ t, shape }: { t: Tile; shape: Shape }) {
+  const round = shape === "card" ? "rounded-3xl" : "";
+  return (
+    <Link href={t.href} draggable={false} className="group focus-ring block">
+      <div className={`overflow-hidden bg-panel ${round}`} style={{ aspectRatio: ASPECT[shape] }}>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={t.photo} alt="" draggable={false} loading="lazy" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
+      </div>
+      <p className="px-1 py-3 text-center text-sm font-semibold text-white/90 group-hover:text-lime">{t.title}</p>
+    </Link>
+  );
+}
+
+export function BannerRow({ tiles, shape = "strip" }: { tiles: Tile[]; shape?: Shape }) {
   const ref = useRef<HTMLDivElement>(null);
   useDragScroll(ref);
-  const w = big ? "w-[85vw] md:w-[calc((100%-1rem)/2)]" : "w-[78vw] sm:w-[calc((100%-1rem)/2)] lg:w-[calc((100%-2rem)/3)]";
+  if (shape === "half") {
+    return (
+      <section className="mt-10 px-3.5" aria-label="Featured">
+        <div className="grid gap-2.5 md:grid-cols-2">{tiles.map((t) => <Cell key={t.title} t={t} shape={shape} />)}</div>
+      </section>
+    );
+  }
   return (
-    <section className="container-x mt-10" aria-label="Featured categories">
+    <section className="mt-10 px-3.5" aria-label="Featured">
       <div className="relative">
-      <RowArrows target={ref} />
-      <div ref={ref} data-swipe-row className="no-scrollbar flex snap-x gap-4 overflow-x-auto">
-        {tiles.map((t) => (
-          <Link key={t.title} href={t.href} draggable={false} className={`group focus-ring relative shrink-0 snap-start overflow-hidden rounded-3xl border border-line bg-panel ${w}`}>
-            <div className={`${big ? "aspect-[16/8]" : "aspect-[16/10]"} overflow-hidden`}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={t.photo} alt="" draggable={false} loading="lazy" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
+        <RowArrows target={ref} />
+        <div ref={ref} data-swipe-row className="no-scrollbar flex snap-x gap-2.5 overflow-x-auto">
+          {tiles.map((t) => (
+            <div key={t.title} className="w-[78vw] shrink-0 snap-start sm:w-[calc((100%-0.625rem)/2)] lg:w-[calc((100%-1.25rem)/3)]">
+              <Cell t={t} shape={shape} />
             </div>
-            <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-black/10" />
-            <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-5">
-              <span className="font-display text-2xl font-extrabold uppercase leading-none text-white md:text-3xl">{t.title}</span>
-              <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-lime text-black transition group-hover:translate-x-1"><ArrowRight /></span>
-            </div>
-          </Link>
-        ))}
-      </div>
+          ))}
+        </div>
       </div>
     </section>
   );

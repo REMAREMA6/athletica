@@ -4,8 +4,8 @@
   "name": "adidas Predator Club IN Sala J",
   "model": "Predator Club IN Sala J",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "kids",
   "gender": "Kids",
   "color": "Orange",
@@ -101,7 +101,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/jh8860"
   },
   "classification": {
-    "category": "boots",
+    "category": "indoor-shoes",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Predator",

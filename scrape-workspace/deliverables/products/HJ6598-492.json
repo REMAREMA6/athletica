@@ -4,8 +4,8 @@
   "name": "Nike Signature Mercurial Lite Haaland",
   "model": "Signature Mercurial Lite Haaland",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Shin Guards",
+  "category_slug": "shin-guards",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -69,7 +69,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hj6598-492"
   },
   "classification": {
-    "category": "boots",
+    "category": "shin-guards",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Signature",

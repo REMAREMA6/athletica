@@ -4,8 +4,8 @@
   "name": "Nike Atlético de Madrid Women's Dri-FIT Strike Training Jersey",
   "model": "Atlético mujer entrenamiento Dri-Fit Strike",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Women",
   "color": "Purple",
@@ -93,7 +93,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hj6993-557"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Atlético",

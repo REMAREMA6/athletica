@@ -4,8 +4,8 @@
   "name": "Nike Women Park First Layer DF Baselayer Jersey",
   "model": "interior térmica Nike Women Park First Layer DF",
   "brand": "Nike",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Women",
   "color": "Grey",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/av2610-057"
   },
   "classification": {
-    "category": "jerseys",
+    "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'camiseta'",
     "root_model": "interior",

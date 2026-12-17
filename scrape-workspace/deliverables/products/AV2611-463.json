@@ -4,8 +4,8 @@
   "name": "Nike Dri-Fit Park Kids Long Sleeve Thermal Undershirt",
   "model": "interior térmica Nike Dri-Fit Park Kids",
   "brand": "Nike",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/av2611-463"
   },
   "classification": {
-    "category": "jerseys",
+    "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'camiseta'",
     "root_model": "interior",

@@ -4,8 +4,8 @@
   "name": "Nike Dri-Fit Park Thermal Undershirt",
   "model": "interior térmica Nike Dri-Fit Park",
   "brand": "Nike",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Orange",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/av2609-819"
   },
   "classification": {
-    "category": "jerseys",
+    "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'camiseta'",
     "root_model": "interior",

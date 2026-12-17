@@ -4,8 +4,8 @@
   "name": "Rinat Asimetrik Aero Pro",
   "model": "Asimetrik Aero Pro",
   "brand": "Rinat",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/aspa193"
   },
   "classification": {
-    "category": "accessories",
+    "category": "goalkeeper-gloves",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Asimetrik",

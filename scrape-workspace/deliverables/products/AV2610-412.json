@@ -4,8 +4,8 @@
   "name": "Nike Women's Park First Layer Dri-FIT Long Sleeve Baselayer Jersey",
   "model": "interior Nike Women Park First Layer Dri-fit",
   "brand": "Nike",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Women",
   "color": "Blue",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/av2610-412"
   },
   "classification": {
-    "category": "jerseys",
+    "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'camiseta'",
     "root_model": "interior",

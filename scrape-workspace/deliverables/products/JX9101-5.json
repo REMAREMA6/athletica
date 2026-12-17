@@ -4,8 +4,8 @@
   "name": "adidas UCL Final Budapest 25/26 League Ball Size 5 in Box",
   "model": "Final UCL 26 League Box T.5",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Balls",
+  "category_slug": "balls",
   "audience": "kids",
   "gender": "Kids",
   "color": "Purple",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/jx9101-5"
   },
   "classification": {
-    "category": "boots",
+    "category": "balls",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Final",

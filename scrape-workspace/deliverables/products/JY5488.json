@@ -4,8 +4,8 @@
   "name": "adidas Mexico Away Pre-Match Jersey",
   "model": "2a México Pre-Match",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Green",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jy5488"
   },
   "classification": {
-    "category": "boots",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "2nd",

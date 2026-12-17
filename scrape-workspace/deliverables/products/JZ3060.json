@@ -4,8 +4,8 @@
   "name": "adidas Bayern 26 27",
   "model": "Bayern 26 27",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jz3060"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "Bayern 26",

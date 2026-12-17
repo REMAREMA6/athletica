@@ -11,6 +11,8 @@ mobile boots broken images: 0
 mobile boots-filtered broken images: 0
 mobile product broken images: 0
 DESKTOP visible arrow buttons (want >0): 52
+BANNER photos: 90 tiles, 90 different photos (repeats: 0)
+BANNER photos that failed to load: 31
 BANNER row 1: 13 banners, each 464 x 190
 BANNER row 2: 7 banners, each 464 x 556
 BANNER row 3: 13 banners, each 464 x 190
@@ -23,7 +25,7 @@ BANNER row 9: 2 banners, each 701 x 292
 BANNER row 10: 2 banners, each 701 x 292
 BANNER row 11: 2 banners, each 701 x 292
 BANNER row 12: 2 banners, each 701 x 292
-DESKTOP hero mouse-drag: slide 0 -> 1 (drag left) -> 0 (drag right)
+DESKTOP hero mouse-drag: slide 1 -> 2 (drag left) -> 1 (drag right)
 DESKTOP row mouse-drag: scrollLeft 4 -> 512
 TABLET visible arrow buttons (want 0): 0
 PHONE visible arrow buttons (want 0): 0

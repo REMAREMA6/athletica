@@ -4,8 +4,8 @@
   "name": "adidas Liverpool Salah Kids 25/26",
   "model": "Liverpool Salah niño 25 26",
   "brand": "adidas",
-  "category": "Indoor Shoes",
-  "category_slug": "indoor-shoes",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Red",
@@ -93,7 +93,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/jv6436-11mslh-i"
   },
   "classification": {
-    "category": "indoor-shoes",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'sala'",
     "root_model": "Liverpool",

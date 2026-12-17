@@ -4,8 +4,8 @@
   "name": "adidas Predator League IN",
   "model": "Predator League IN",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/if6393"
   },
   "classification": {
-    "category": "boots",
+    "category": "indoor-shoes",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Predator",

@@ -4,8 +4,8 @@
   "name": "Nike GK Phantom Dynamic Fit",
   "model": "GK Phantom Dynamic Fit",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/if8190-010"
   },
   "classification": {
-    "category": "boots",
+    "category": "goalkeeper-gloves",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "GK",

@@ -4,8 +4,8 @@
   "name": "Nike FC Barcelona Women Training Dri-FIT Strike",
   "model": "Barcelona mujer entrenamiento Dri-Fit Strike",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Women",
   "color": "Purple",
@@ -91,7 +91,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/ih0887-552"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Barcelona Women",

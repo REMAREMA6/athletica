@@ -4,8 +4,8 @@
   "name": "Nike Jr Phantom 6 Low Academy IC",
   "model": "Jr Phantom 6 Low Academy",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "kids",
   "gender": "Kids",
   "color": "White / Pink",
@@ -97,7 +97,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/ih1796-901"
   },
   "classification": {
-    "category": "boots",
+    "category": "indoor-shoes",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Jr",

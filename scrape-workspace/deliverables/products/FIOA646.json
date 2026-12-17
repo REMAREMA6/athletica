@@ -4,8 +4,8 @@
   "name": "Rinat Fiera x Training",
   "model": "Fiera x Training",
   "brand": "Rinat",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Gold / Black",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/fioa646"
   },
   "classification": {
-    "category": "apparel",
+    "category": "goalkeeper-gloves",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Fiera",

@@ -4,8 +4,8 @@
   "name": "Mini FFF French Women's Cup 150 mm",
   "model": "Mini Copa FFF Copa Francia Femenina 150 mm",
   "brand": "",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Balls",
+  "category_slug": "balls",
   "audience": "kids",
   "gender": "Kids",
   "color": "Silver",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/ff-fff-cff-150"
   },
   "classification": {
-    "category": "accessories",
+    "category": "balls",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Mini",

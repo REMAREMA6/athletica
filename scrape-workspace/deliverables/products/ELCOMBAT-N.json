@@ -4,8 +4,8 @@
   "name": "Elite COMBAT N",
   "model": "COMBAT N",
   "brand": "Elite",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Brown / Black",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/elcombat-n"
   },
   "classification": {
-    "category": "accessories",
+    "category": "goalkeeper-gloves",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "COMBAT",

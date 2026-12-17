@@ -4,8 +4,8 @@
   "name": "WisePlayer FC Velcro Shin Guard Strap",
   "model": "Cinta sujeta Shin Guards WisePlayer FC",
   "brand": "Wise Player Fc",
-  "category": "Shin Guards",
-  "category_slug": "shin-guards",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "White",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/fba0053"
   },
   "classification": {
-    "category": "shin-guards",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'espinillera'",
     "root_model": "Cinta",

@@ -4,8 +4,8 @@
   "name": "Mini DFL Bundesliga Cup 150 mm",
   "model": "Mini Copa DFL Bundesliga 150 mm",
   "brand": "",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Balls",
+  "category_slug": "balls",
   "audience": "kids",
   "gender": "Kids",
   "color": "Silver",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/fd-dfl-ms-150-25"
   },
   "classification": {
-    "category": "accessories",
+    "category": "balls",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Mini",

@@ -4,8 +4,8 @@
   "name": "Elite NEO REVOLUTION X GS",
   "model": "NEO REVOLUTION X GS",
   "brand": "Elite",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/elspcnrgs-wh"
   },
   "classification": {
-    "category": "accessories",
+    "category": "goalkeeper-gloves",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "NEO",

@@ -4,8 +4,8 @@
   "name": "Nike Pro Dri-Fit Tights",
   "model": "Mallas Nike Pro Dri-Fit",
   "brand": "Nike",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Grey",
@@ -71,7 +71,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/fd0685-084"
   },
   "classification": {
-    "category": "clothing",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "Mallas",

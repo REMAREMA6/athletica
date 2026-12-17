@@ -4,8 +4,8 @@
   "name": "adidas Spain Barreda Decode J",
   "model": "España Barreda Decode J",
   "brand": "adidas",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue / Red",
@@ -95,7 +95,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/hq9464"
   },
   "classification": {
-    "category": "accessories",
+    "category": "jerseys",
     "confidence": "medium",
     "rule": "source fallback 'equipos'",
     "root_model": "Spain",

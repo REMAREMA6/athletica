@@ -4,8 +4,8 @@
   "name": "Nike Mercurial Zoom Vapor 16 Academy IC KM",
   "model": "Mercurial Zoom Vapor 16 Academy KM",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Orange",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hv4222-801"
   },
   "classification": {
-    "category": "boots",
+    "category": "indoor-shoes",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Mercurial",

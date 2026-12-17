@@ -4,8 +4,8 @@
   "name": "Nike Chelsea Academy Size 5",
   "model": "Chelsea Academy talla 5",
   "brand": "Nike",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "Boots",
+  "category_slug": "boots",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/hv1978-480-5"
   },
   "classification": {
-    "category": "balls",
+    "category": "boots",
     "confidence": "high",
     "rule": "name contains 'balon'",
     "root_model": "Chelsea Academy",

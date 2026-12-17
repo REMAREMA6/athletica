@@ -4,8 +4,8 @@
   "name": "Rinat Aries Nemesis Turf",
   "model": "Aries Némesis Turf",
   "brand": "Rinat",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Green",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/arta103"
   },
   "classification": {
-    "category": "accessories",
+    "category": "goalkeeper-gloves",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Aries",

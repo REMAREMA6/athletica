@@ -4,8 +4,8 @@
   "name": "Nike PSG x Jordan",
   "model": "PSG x Jordan",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/db6500-410"
   },
   "classification": {
-    "category": "boots",
+    "category": "apparel",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "PSG",

@@ -4,8 +4,8 @@
   "name": "Nike Jr Street Gato",
   "model": "Jr Street Gato",
   "brand": "Nike",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/dh7723-010"
   },
   "classification": {
-    "category": "accessories",
+    "category": "indoor-shoes",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Jr",

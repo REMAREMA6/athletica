@@ -4,8 +4,8 @@
   "name": "Nike Nigeria Training Dri-Fit Strike",
   "model": "Nigeria entrenamiento Dri-Fit Strike",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dh6472-453"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Nigeria",

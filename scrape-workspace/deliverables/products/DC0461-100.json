@@ -4,8 +4,8 @@
   "name": "Nike PSG x Jordan Women Fleece Hoodie with Hood",
   "model": "con capucha Nike PSG x Jordan Women Fleece Hoodie",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Women",
   "color": "White",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dc0461-100"
   },
   "classification": {
-    "category": "boots",
+    "category": "apparel",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "con",

@@ -4,8 +4,8 @@
   "name": "Nike GK Match Jr",
   "model": "GK Match Jr",
   "brand": "Nike",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "White",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/cq7795-100"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "jerseys",
     "confidence": "medium",
     "rule": "source fallback 'porteros'",
     "root_model": "GK",

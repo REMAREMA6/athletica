@@ -4,8 +4,8 @@
   "name": "Nike Pro Dri-Fit Swoosh High Impact Sports Bra",
   "model": "Sujetador deportivo Nike Pro Dri-Fit Swoosh alto impacto",
   "brand": "Nike",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Brown",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dd0428-104"
   },
   "classification": {
-    "category": "clothing",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "Sujetador",

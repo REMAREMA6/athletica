@@ -4,8 +4,8 @@
   "name": "Nike France Women Training Dri-Fit Academy Pro",
   "model": "Francia mujer entrenamiento Dri-Fit Academy Pro",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Women",
   "color": "Blue",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/cv9132-439"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Francia",

@@ -4,8 +4,8 @@
   "name": "Nike Grip Vapor Strike Crew Anti-Slip Socks",
   "model": "antideslizantes Nike Grip Vapor Strike Crew",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Socks",
+  "category_slug": "socks",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dh6613-010"
   },
   "classification": {
-    "category": "boots",
+    "category": "socks",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "antideslizantes",

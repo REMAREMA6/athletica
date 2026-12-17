@@ -4,8 +4,8 @@
   "name": "Nike Netherlands Women All Weather Fan Graphics Windbreaker",
   "model": "Cortavientos Nike Holanda Women All Weather Fan Graphics",
   "brand": "Nike",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Women",
   "color": "Blue",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dh5022-010"
   },
   "classification": {
-    "category": "clothing",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "Cortavientos",

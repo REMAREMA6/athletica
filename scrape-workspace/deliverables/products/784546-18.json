@@ -4,8 +4,8 @@
   "name": "Puma Morocco KING Anthem Pants",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Beige",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/784546-18"
   },
   "classification": {
-    "category": "boots",
+    "category": "apparel",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Marruecos",

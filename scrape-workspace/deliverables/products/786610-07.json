@@ -4,8 +4,8 @@
   "name": "Puma Borussia Dortmund 2026/27 Slim Training Shirt",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -90,7 +90,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/786610-07"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Borussia",

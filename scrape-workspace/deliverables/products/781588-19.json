@@ -4,8 +4,8 @@
   "name": "Puma Olympique Marseille 2025/26 KING T-Shirt",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Grey",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/781588-19"
   },
   "classification": {
-    "category": "boots",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Olympique",

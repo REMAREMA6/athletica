@@ -4,8 +4,8 @@
   "name": "Nike Pro Women Dri-Fit Strike Leggings",
   "model": "Mallas Nike Pro Women Dri-Fit Strike",
   "brand": "Nike",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Women",
   "color": "Red",
@@ -67,7 +67,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dh8327-657"
   },
   "classification": {
-    "category": "clothing",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "Mallas",

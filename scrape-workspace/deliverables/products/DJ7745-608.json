@@ -4,8 +4,8 @@
   "name": "Nike Liverpool 2022 2023 Dri-Fit Stadium",
   "model": "Liverpool 2022 2023 Dri-Fit Stadium",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dj7745-608"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "Liverpool 2022",

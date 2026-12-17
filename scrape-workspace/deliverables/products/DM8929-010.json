@@ -4,8 +4,8 @@
   "name": "Nike Paris Saint-Germain Training Beanie",
   "model": "Gorro Nike PSG Beanie Training",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dm8929-010"
   },
   "classification": {
-    "category": "apparel",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Gorro",

@@ -4,8 +4,8 @@
   "name": "Nike Brazil Kids Training Dri-Fit Academy Pro",
   "model": "Brasil niño entrenamiento Dri-Fit Academy Pro",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/dm9630-498"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Brasil",

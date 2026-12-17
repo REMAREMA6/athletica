@@ -4,8 +4,8 @@
   "name": "Nike FC Dri-Fit Libero 25 cm",
   "model": "FC Dri-Fit Libero 25 cm",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Socks",
+  "category_slug": "socks",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dh9663-638"
   },
   "classification": {
-    "category": "apparel",
+    "category": "socks",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "FC",

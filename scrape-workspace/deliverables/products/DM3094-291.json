@@ -4,8 +4,8 @@
   "name": "Nike PSG x Jordan Fleece",
   "model": "PSG x Jordan Fleece",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Purple",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dm3094-291"
   },
   "classification": {
-    "category": "boots",
+    "category": "apparel",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "PSG",

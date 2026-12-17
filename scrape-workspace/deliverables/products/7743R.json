@@ -4,8 +4,8 @@
   "name": "McDavid Dual Performance Goalkeeper Tights",
   "model": "",
   "brand": "Mc David",
-  "category": "",
-  "category_slug": "",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -67,7 +67,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/7743r"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "Mallas",

@@ -4,8 +4,8 @@
   "name": "Puma Portugal 2025 Kids' Home Shirt - Cristiano Ronaldo 7",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Red",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/779195-01-07r"
   },
   "classification": {
-    "category": "kits",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'equipacion'",
     "root_model": "Kit",

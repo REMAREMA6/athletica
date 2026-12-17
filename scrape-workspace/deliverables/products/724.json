@@ -4,8 +4,8 @@
   "name": "McDavid HEX Sliding Padded Goalkeeper Shorts",
   "model": "",
   "brand": "Mc David",
-  "category": "",
-  "category_slug": "",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -71,7 +71,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/724"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "Mallas",

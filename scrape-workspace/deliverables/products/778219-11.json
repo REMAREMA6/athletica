@@ -4,8 +4,8 @@
   "name": "Puma Olympique Marseille 2024/25 Kids' Training Shirt",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "White",
@@ -69,7 +69,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/778219-11"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Olympique",

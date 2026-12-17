@@ -26,7 +26,7 @@ BANNER row 9: 2 banners, each 701 x 292
 BANNER row 10: 2 banners, each 701 x 292
 BANNER row 11: 2 banners, each 701 x 292
 BANNER row 12: 2 banners, each 701 x 292
-DESKTOP hero mouse-drag: slide 2 -> 3 (drag left) -> 2 (drag right)
+DESKTOP hero mouse-drag: slide 1 -> 2 (drag left) -> 1 (drag right)
 DESKTOP row mouse-drag: scrollLeft 4 -> 512
 TABLET visible arrow buttons (want 0): 0
 PHONE visible arrow buttons (want 0): 0

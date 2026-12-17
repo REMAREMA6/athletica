@@ -4,8 +4,8 @@
   "name": "Nike PSG x Jordan pre-match Dri-Fit Academy Pro UCL",
   "model": "PSG x Jordan pre-match Dri-Fit Academy Pro UCL",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Grey",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dz1343-231"
   },
   "classification": {
-    "category": "boots",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "PSG",

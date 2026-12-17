@@ -4,8 +4,8 @@
   "name": "Rinat Egotiko Vengador Prime",
   "model": "Egotiko Vengador Prime",
   "brand": "Rinat",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Orange",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/egra191"
   },
   "classification": {
-    "category": "accessories",
+    "category": "goalkeeper-gloves",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Egotiko",

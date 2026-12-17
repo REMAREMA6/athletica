@@ -4,8 +4,8 @@
   "name": "Nike PSG x Jordan Training Women DFStrike UCL",
   "model": "PSG x Jordan entrenamiento mujer DFStrike UCL",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Women",
   "color": "Black",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dz0899-010"
   },
   "classification": {
-    "category": "boots",
+    "category": "apparel",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "PSG",

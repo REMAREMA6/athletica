@@ -4,8 +4,8 @@
   "name": "adidas Argentina Women Originals Dress",
   "model": "Vestido adidas Argentina Women Originals",
   "brand": "adidas",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Women",
   "color": "White",
@@ -91,7 +91,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jz6309"
   },
   "classification": {
-    "category": "accessories",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'equipos'",
     "root_model": "Vestido",

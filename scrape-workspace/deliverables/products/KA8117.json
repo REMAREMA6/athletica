@@ -4,8 +4,8 @@
   "name": "adidas Argentina Messi 26",
   "model": "Argentina Messi 26",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue / White",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/ka8117"
   },
   "classification": {
-    "category": "boots",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Argentina",

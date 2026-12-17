@@ -4,8 +4,8 @@
   "name": "Nike PSG Kids Training Dri-FIT Strike",
   "model": "Chándal Nike PSG Kids Training Dri-Fit Strike",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Kits",
+  "category_slug": "kits",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -95,7 +95,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/hj8032-411"
   },
   "classification": {
-    "category": "apparel",
+    "category": "kits",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Snail",

@@ -4,8 +4,8 @@
   "name": "adidas Powerract Medium Impact Bra",
   "model": "Sujetador adidas Powerract impacto medio",
   "brand": "adidas",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Pink",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hm1094"
   },
   "classification": {
-    "category": "clothing",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "Sujetador",

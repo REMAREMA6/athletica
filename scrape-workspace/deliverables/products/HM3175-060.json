@@ -4,8 +4,8 @@
   "name": "Nike Barcelona Windrunner Vest",
   "model": "Chaleco Nike Barcelona Windrunner",
   "brand": "Nike",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hm3175-060"
   },
   "classification": {
-    "category": "accessories",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'equipos'",
     "root_model": "Chaleco",

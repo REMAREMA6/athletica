@@ -4,8 +4,8 @@
   "name": "Nike Atlético de Madrid Windrunner Vest",
   "model": "Chaleco Nike Atlético Windrunner",
   "brand": "Nike",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hm3174-010"
   },
   "classification": {
-    "category": "accessories",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'equipos'",
     "root_model": "Chaleco",

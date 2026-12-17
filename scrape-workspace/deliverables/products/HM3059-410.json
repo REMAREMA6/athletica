@@ -4,8 +4,8 @@
   "name": "Nike Barcelona Kids Woven Tracksuit",
   "model": "Chándal Nike Barcelona Kids Woven",
   "brand": "Nike",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -93,7 +93,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/hm3059-410"
   },
   "classification": {
-    "category": "accessories",
+    "category": "apparel",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Snail",

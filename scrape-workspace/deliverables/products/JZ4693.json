@@ -4,8 +4,8 @@
   "name": "adidas 2nd Ajax 26 27",
   "model": "2a Ajax 26 27",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jz4693"
   },
   "classification": {
-    "category": "boots",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "2nd",

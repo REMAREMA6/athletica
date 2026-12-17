@@ -4,8 +4,8 @@
   "name": "adidas Kids Padded Goalkeeper Tights",
   "model": "Mallas adidas Kids GK Padded",
   "brand": "adidas",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/jz9225"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'porteros'",
     "root_model": "Mallas",

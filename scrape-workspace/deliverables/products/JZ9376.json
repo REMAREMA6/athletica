@@ -4,8 +4,8 @@
   "name": "adidas Italia Training",
   "model": "Italia entrenamiento",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Green",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jz9376"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Italia",

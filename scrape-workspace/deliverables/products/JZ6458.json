@@ -4,8 +4,8 @@
   "name": "adidas Mexico Anthem Jacket",
   "model": "México himno",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Green",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jz6458"
   },
   "classification": {
-    "category": "boots",
+    "category": "apparel",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Mexico",

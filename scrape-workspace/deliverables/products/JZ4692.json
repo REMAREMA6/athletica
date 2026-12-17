@@ -4,8 +4,8 @@
   "name": "adidas Ajax Third Jersey 26/27",
   "model": "3a Ajax 26 27",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -91,7 +91,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jz4692"
   },
   "classification": {
-    "category": "boots",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "3rd",

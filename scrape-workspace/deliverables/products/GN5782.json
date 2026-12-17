@@ -4,8 +4,8 @@
   "name": "adidas Squad 21 Women",
   "model": "Squad 21 mujer",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Women",
   "color": "White",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/gn5782"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "Squad",

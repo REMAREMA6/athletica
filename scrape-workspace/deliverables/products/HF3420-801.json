@@ -4,8 +4,8 @@
   "name": "Nike Mercurial Zoom Jr Superfly 10 Academy TF KM",
   "model": "Mercurial Zoom Jr Superfly 10 Academy KM",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "kids",
   "gender": "Kids",
   "color": "Orange",
@@ -103,7 +103,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/hf3420-801"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Mercurial",

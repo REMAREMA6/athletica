@@ -4,8 +4,8 @@
   "name": "adidas Juventus Kids 2022 2023",
   "model": "Juventus niño 2022 2023",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "White",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/hb0433"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "Juventus Kids",

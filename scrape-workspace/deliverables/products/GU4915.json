@@ -4,8 +4,8 @@
   "name": "adidas Techfit Tights",
   "model": "Mallas adidas Techfit",
   "brand": "adidas",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -69,7 +69,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/gu4915"
   },
   "classification": {
-    "category": "clothing",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "Mallas",

@@ -4,8 +4,8 @@
   "name": "half cane adidas Football fine",
   "model": "media caña adidas Football finos",
   "brand": "adidas",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "Socks",
+  "category_slug": "socks",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/he9739"
   },
   "classification": {
-    "category": "balls",
+    "category": "socks",
     "confidence": "high",
     "rule": "name contains 'ball'",
     "root_model": "average",

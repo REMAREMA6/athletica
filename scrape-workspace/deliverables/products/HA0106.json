@@ -4,8 +4,8 @@
   "name": "adidas Football Padded Ball",
   "model": "media caña adidas Football acolchados",
   "brand": "adidas",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "Socks",
+  "category_slug": "socks",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/ha0106"
   },
   "classification": {
-    "category": "balls",
+    "category": "socks",
     "confidence": "high",
     "rule": "name contains 'ball'",
     "root_model": "average",

@@ -4,8 +4,8 @@
   "name": "Nike Dri-FIT Academy Thermal Snood",
   "model": "Braga de cuello térmica Nike Dri-Fit Academy Snood",
   "brand": "Nike",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hf0784-010"
   },
   "classification": {
-    "category": "clothing",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'braga'",
     "root_model": "Braga",

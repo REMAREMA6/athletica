@@ -4,8 +4,8 @@
   "name": "adidas 2nd Belgium 2022 2023",
   "model": "2a Bélgica 2022 2023",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hc2882"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "2nd",

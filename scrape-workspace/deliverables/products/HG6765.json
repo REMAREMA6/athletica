@@ -4,8 +4,8 @@
   "name": "adidas Kids Techfit Tights",
   "model": "Mallas adidas Kids Techfit",
   "brand": "adidas",
-  "category": "Kits",
-  "category_slug": "kits",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/hg6765"
   },
   "classification": {
-    "category": "kits",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'equipaciones'",
     "root_model": "Mallas",

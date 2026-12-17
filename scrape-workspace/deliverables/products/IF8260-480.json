@@ -4,8 +4,8 @@
   "name": "Nike Chelsea Kids T90 Remix",
   "model": "Chelsea niño T90 Remix",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -93,7 +93,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/if8260-480"
   },
   "classification": {
-    "category": "boots",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Chelsea",

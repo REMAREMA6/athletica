@@ -28,12 +28,12 @@ with sync_playwright() as pw:
             broken = page.evaluate("[...document.images].filter(i => i.complete && i.naturalWidth === 0).length")
             print(vp, name, "broken images:", broken, flush=True)
         ctx.close()
-    ARROWS = """document.querySelectorAll('button[aria-label="Next slide"],button[aria-label="Previous slide"],button[aria-label="Scroll left"],button[aria-label="Scroll right"]').length"""
+    ARROWS = """[...document.querySelectorAll('button[aria-label="Next slide"],button[aria-label="Previous slide"],button[aria-label="Scroll left"],button[aria-label="Scroll right"]')].filter(e => getComputedStyle(e).display !== 'none' && e.offsetWidth > 0).length"""
     DOTS = """[...document.querySelectorAll('[aria-label^="Go to slide"]')].findIndex(b => b.className.includes('w-8'))"""
     # 1) DESKTOP: no arrow buttons, drag the hero and a row with the mouse
     ctx = b.new_context(viewport={"width": 1440, "height": 900})
     page = ctx.new_page(); page.goto(BASE + "/", wait_until="load"); page.wait_for_timeout(1000)
-    print("DESKTOP arrow buttons on page:", page.evaluate(ARROWS), flush=True)
+    print("DESKTOP visible arrow buttons (want >0):", page.evaluate(ARROWS), flush=True)
     d0 = page.evaluate(DOTS)
     page.mouse.move(1100, 300); page.mouse.down(); page.mouse.move(700, 300, steps=10); page.mouse.move(300, 300, steps=10); page.mouse.up(); page.wait_for_timeout(900)
     d1 = page.evaluate(DOTS)
@@ -47,15 +47,21 @@ with sync_playwright() as pw:
     l1 = row.evaluate("e => e.scrollLeft")
     print(f"DESKTOP row mouse-drag: scrollLeft {l0:.0f} -> {l1:.0f}", flush=True)
     page.evaluate("window.scrollTo(0,0)"); page.wait_for_timeout(300)
-    page.screenshot(path=f"{OUT}/check-desktop-no-arrows-top.jpg", type="jpeg", quality=70)
+    page.screenshot(path=f"{OUT}/check-desktop-arrows-top.jpg", type="jpeg", quality=70)
     row.scroll_into_view_if_needed(); page.wait_for_timeout(400)
-    page.screenshot(path=f"{OUT}/check-desktop-no-arrows-rows.jpg", type="jpeg", quality=70)
+    page.screenshot(path=f"{OUT}/check-desktop-arrows-rows.jpg", type="jpeg", quality=70)
+    ctx.close()
+    # TABLET: no arrows, swipe works
+    ctx = b.new_context(viewport={"width": 820, "height": 1180}, has_touch=True, is_mobile=True)
+    page = ctx.new_page(); page.goto(BASE + "/", wait_until="load"); page.wait_for_timeout(1000)
+    print("TABLET visible arrow buttons (want 0):", page.evaluate(ARROWS), flush=True)
+    page.screenshot(path=f"{OUT}/check-tablet-top.jpg", type="jpeg", quality=70)
     ctx.close()
     # 2) PHONE: no arrow buttons, swipe the hero with a finger, scroll a row with a finger
     ctx = b.new_context(viewport={"width": 390, "height": 844}, has_touch=True, is_mobile=True)
     page = ctx.new_page(); page.goto(BASE + "/", wait_until="load"); page.wait_for_timeout(1000)
     cdp = ctx.new_cdp_session(page)
-    print("PHONE arrow buttons on page:", page.evaluate(ARROWS), flush=True)
+    print("PHONE visible arrow buttons (want 0):", page.evaluate(ARROWS), flush=True)
     def swipe(x1, x2, y):
         cdp.send("Input.dispatchTouchEvent", {"type": "touchStart", "touchPoints": [{"x": x1, "y": y}]})
         for k in range(1, 9):

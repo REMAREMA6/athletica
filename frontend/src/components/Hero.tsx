@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { ChevronLeft, ChevronRight } from "./Icons";
 
 export type Slide = { title: string; text: string; cta: string; href: string; photo: string };
 
@@ -59,6 +60,10 @@ export function Hero({ slides }: { slides: Slide[] }) {
               </div>
             </div>
           ))}
+        </div>
+        <div className="absolute inset-y-0 left-0 right-0 z-20 hidden items-center justify-between px-6 lg:flex" style={{ pointerEvents: "none" }}>
+          <button aria-label="Previous slide" onPointerDown={(e) => e.stopPropagation()} onClick={() => go(-1)} style={{ pointerEvents: "auto" }} className="focus-ring grid h-11 w-11 place-items-center rounded-full border border-white/25 bg-black/55 text-white backdrop-blur transition hover:border-lime hover:text-lime"><ChevronLeft /></button>
+          <button aria-label="Next slide" onPointerDown={(e) => e.stopPropagation()} onClick={() => go(1)} style={{ pointerEvents: "auto" }} className="focus-ring grid h-11 w-11 place-items-center rounded-full border border-white/25 bg-black/55 text-white backdrop-blur transition hover:border-lime hover:text-lime"><ChevronRight /></button>
         </div>
         <div className="absolute left-1/2 top-[calc(58vh-1.5rem)] z-20 flex -translate-x-1/2 gap-2 md:bottom-7 md:left-[max(2rem,calc((100%-1360px)/2+2rem))] md:top-auto md:translate-x-0">
           {slides.map((_, n) => (

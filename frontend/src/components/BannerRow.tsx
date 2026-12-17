@@ -4,6 +4,7 @@ import { useRef } from "react";
 import type { Tile } from "@/lib/banners";
 import { ArrowRight } from "./Icons";
 import { useDragScroll } from "./useDragScroll";
+import { RowArrows } from "./RowArrows";
 
 export function BannerRow({ tiles, big = false }: { tiles: Tile[]; big?: boolean }) {
   const ref = useRef<HTMLDivElement>(null);
@@ -11,6 +12,8 @@ export function BannerRow({ tiles, big = false }: { tiles: Tile[]; big?: boolean
   const w = big ? "w-[85vw] md:w-[calc((100%-1rem)/2)]" : "w-[78vw] sm:w-[calc((100%-1rem)/2)] lg:w-[calc((100%-2rem)/3)]";
   return (
     <section className="container-x mt-10" aria-label="Featured categories">
+      <div className="relative">
+      <RowArrows target={ref} />
       <div ref={ref} data-swipe-row className="no-scrollbar flex snap-x gap-4 overflow-x-auto">
         {tiles.map((t) => (
           <Link key={t.title} href={t.href} draggable={false} className={`group focus-ring relative shrink-0 snap-start overflow-hidden rounded-3xl border border-line bg-panel ${w}`}>
@@ -25,6 +28,7 @@ export function BannerRow({ tiles, big = false }: { tiles: Tile[]; big?: boolean
             </div>
           </Link>
         ))}
+      </div>
       </div>
     </section>
   );

@@ -4,8 +4,8 @@
   "name": "adidas Predator League FT TF",
   "model": "Predator League FT",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Green",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jq1072"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Predator",

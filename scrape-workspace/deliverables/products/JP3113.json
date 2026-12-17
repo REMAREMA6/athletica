@@ -4,8 +4,8 @@
   "name": "adidas Manchester United Training",
   "model": "Manchester United entrenamiento",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -95,7 +95,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jp3113"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Manchester United",

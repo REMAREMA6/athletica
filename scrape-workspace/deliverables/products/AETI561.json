@@ -4,8 +4,8 @@
   "name": "Rinat Aries x Turf Jr",
   "model": "Aries x Turf Jr",
   "brand": "Rinat",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/aeti561"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "multi-stud-boots",
     "confidence": "medium",
     "rule": "source fallback 'porteros'",
     "root_model": "Aries",

@@ -4,8 +4,8 @@
   "name": "Footgel Football Insoles",
   "model": "",
   "brand": "Footgel",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Yellow",
@@ -65,7 +65,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/8600"
   },
   "classification": {
-    "category": "balls",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'ball'",
     "root_model": "Plantilla",

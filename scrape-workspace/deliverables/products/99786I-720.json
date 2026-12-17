@@ -4,8 +4,8 @@
   "name": "Umbro Humter Kids Training Bib",
   "model": "Peto Training infantil Umbro Humter",
   "brand": "Umbro",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Yellow",
@@ -71,7 +71,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/99786i-720"
   },
   "classification": {
-    "category": "apparel",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Peto",

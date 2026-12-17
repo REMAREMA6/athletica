@@ -4,8 +4,8 @@
   "name": "Rinat Arm Guard Goalkeeper Sleeve",
   "model": "Manguito Goalkeeper con protección Rinat Arm Guard",
   "brand": "Rinat",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/aga109"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "Manguito",

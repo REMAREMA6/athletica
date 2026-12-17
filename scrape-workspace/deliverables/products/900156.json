@@ -4,8 +4,8 @@
   "name": "GloveGlu Moisturise + Grip Latex Conditioner – 200 ml",
   "model": "",
   "brand": "Rinat",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/900156"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'glove'",
     "root_model": "Spray",

@@ -4,8 +4,8 @@
   "name": "Rinat Kids' Classic R1 Goalkeeper Socks – Black",
   "model": "",
   "brand": "Rinat",
-  "category": "",
-  "category_slug": "",
+  "category": "Socks",
+  "category_slug": "socks",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/8tmear1y80-109"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "socks",
     "confidence": "high",
     "rule": "name contains 'goalkeeper'",
     "root_model": "Kids",

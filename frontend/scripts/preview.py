@@ -35,6 +35,13 @@ with sync_playwright() as pw:
     page = ctx.new_page(); page.goto(BASE + "/", wait_until="load"); page.wait_for_timeout(1000)
     print("DESKTOP visible arrow buttons (want >0):", page.evaluate(ARROWS), flush=True)
     rows = page.evaluate("""[...document.querySelectorAll('section[data-banner]')].map(sec => { const links=[...sec.querySelectorAll('a')]; const im=links[0].querySelector('img').parentElement.getBoundingClientRect(); return {n: links.length, w: Math.round(im.width), h: Math.round(im.height)} })""")
+    srcs = page.evaluate("""[...document.querySelectorAll('section[data-banner] img')].map(i => i.getAttribute('src').split('?')[0])""")
+    print(f"BANNER photos: {len(srcs)} tiles, {len(set(srcs))} different photos (repeats: {len(srcs)-len(set(srcs))})", flush=True)
+    for sec_i in range(len(rows)):
+        page.locator('section[data-banner]').nth(sec_i).scroll_into_view_if_needed(); page.wait_for_timeout(250)
+    page.wait_for_timeout(1500)
+    bad = page.evaluate("""[...document.querySelectorAll('section[data-banner] img')].filter(i => !(i.complete && i.naturalWidth > 0)).length""")
+    print(f"BANNER photos that failed to load: {bad}", flush=True)
     for i, r in enumerate(rows, 1):
         print(f"BANNER row {i}: {r['n']} banners, each {r['w']} x {r['h']}", flush=True)
     for i in (1, 2, 6, 8):

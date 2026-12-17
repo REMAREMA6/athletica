@@ -4,8 +4,8 @@
   "name": "adidas Arsenal All Weather Windbreaker Jacket",
   "model": "Cortavientos adidas Arsenal All Weather",
   "brand": "adidas",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -91,7 +91,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jj1806"
   },
   "classification": {
-    "category": "clothing",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "Cortavientos",

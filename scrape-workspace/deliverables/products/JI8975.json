@@ -4,8 +4,8 @@
   "name": "adidas Kings League 2025 mini size",
   "model": "Kings League 2025 talla mini",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Balls",
+  "category_slug": "balls",
   "audience": "kids",
   "gender": "Kids",
   "color": "White / Yellow",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/ji8975"
   },
   "classification": {
-    "category": "boots",
+    "category": "balls",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Kings",

@@ -4,8 +4,8 @@
   "name": "adidas Arsenal Men's Sleeveless Training Jersey",
   "model": "sin mangas adidas Arsenal Training",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -95,7 +95,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jj1813"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "sin",

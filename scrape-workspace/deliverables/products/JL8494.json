@@ -4,8 +4,8 @@
   "name": "adidas Inter Miami 26/27 Authentic Messi Away Jersey",
   "model": "2a Inter Miami authentic Messi 26",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -93,7 +93,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jl8494"
   },
   "classification": {
-    "category": "boots",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "2nd",

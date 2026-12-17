@@ -4,8 +4,8 @@
   "name": "adidas Final UCL 26 Training T.4",
   "model": "Final UCL 26 Training T.4",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Balls",
+  "category_slug": "balls",
   "audience": "kids",
   "gender": "Kids",
   "color": "Purple",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/jx9089-4"
   },
   "classification": {
-    "category": "apparel",
+    "category": "balls",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Final",

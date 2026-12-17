@@ -4,8 +4,8 @@
   "name": "adidas Mexico 1986",
   "model": "México 1986",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Green",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jx4102"
   },
   "classification": {
-    "category": "boots",
+    "category": "apparel",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Mexico",

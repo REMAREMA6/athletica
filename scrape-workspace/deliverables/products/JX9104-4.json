@@ -4,8 +4,8 @@
   "name": "adidas UCL Final 26 Training Foil T.4",
   "model": "UCL Final 26 Training Foil T.4",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Balls",
+  "category_slug": "balls",
   "audience": "kids",
   "gender": "Kids",
   "color": "Silver / Purple",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/jx9104-4"
   },
   "classification": {
-    "category": "apparel",
+    "category": "balls",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "UCL",

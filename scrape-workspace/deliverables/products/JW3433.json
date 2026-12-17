@@ -4,8 +4,8 @@
   "name": "adidas Football Padded Half Shin Guards",
   "model": "media caña adidas Football acolchados",
   "brand": "adidas",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "Shin Guards",
+  "category_slug": "shin-guards",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jw3433"
   },
   "classification": {
-    "category": "balls",
+    "category": "shin-guards",
     "confidence": "high",
     "rule": "name contains 'ball'",
     "root_model": "average",

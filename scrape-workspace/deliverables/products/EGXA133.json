@@ -4,8 +4,8 @@
   "name": "Rinat Egotiko x Pro",
   "model": "Egotiko x Pro",
   "brand": "Rinat",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Orange / Black",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/egxa133"
   },
   "classification": {
-    "category": "accessories",
+    "category": "goalkeeper-gloves",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Egotiko",

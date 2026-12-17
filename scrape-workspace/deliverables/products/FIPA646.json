@@ -4,8 +4,8 @@
   "name": "Rinat Fiera x Pro",
   "model": "Fiera x Pro",
   "brand": "Rinat",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Gold / Black",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/fipa646"
   },
   "classification": {
-    "category": "accessories",
+    "category": "goalkeeper-gloves",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Fiera",

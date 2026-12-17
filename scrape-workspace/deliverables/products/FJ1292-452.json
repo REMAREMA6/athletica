@@ -4,8 +4,8 @@
   "name": "Nike 2nd France Match 2024 Dri-Fit",
   "model": "2a Francia Match 2024 Dri-Fit",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/fj1292-452"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "2nd",

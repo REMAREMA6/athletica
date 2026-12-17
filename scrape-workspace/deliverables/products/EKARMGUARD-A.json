@@ -4,8 +4,8 @@
   "name": "Goalkeeper Sleeves with Protections Elitekeepers EK",
   "model": "Manguitos Goalkeeper con protecciones Elitekeepers EK",
   "brand": "Elite Keepers",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -69,7 +69,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/ekarmguard-a"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "Manguitos",

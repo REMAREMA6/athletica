@@ -4,8 +4,8 @@
   "name": "Elite NEO REVOLUTION X BB",
   "model": "NEO REVOLUTION X BB",
   "brand": "Elite",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/elspcnrbb-bk"
   },
   "classification": {
-    "category": "accessories",
+    "category": "goalkeeper-gloves",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "NEO",

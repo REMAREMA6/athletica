@@ -4,8 +4,8 @@
   "name": "Mini Euro 2024 Spain Cup 150 mm with Pedestal",
   "model": "Mini copa Eurocopa 2024 España 150 mm con pedestal",
   "brand": "",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Balls",
+  "category_slug": "balls",
   "audience": "kids",
   "gender": "Kids",
   "color": "Silver",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/em-24-po-150-ap-sp"
   },
   "classification": {
-    "category": "accessories",
+    "category": "balls",
     "confidence": "medium",
     "rule": "source fallback 'equipos'",
     "root_model": "Mini",

@@ -4,8 +4,8 @@
   "name": "Elite NEO REVOLUTION X BC",
   "model": "NEO REVOLUTION X BC",
   "brand": "Elite",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Pink",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/elspcnrbc-wp"
   },
   "classification": {
-    "category": "accessories",
+    "category": "goalkeeper-gloves",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "NEO",

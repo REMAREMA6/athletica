@@ -4,8 +4,8 @@
   "name": "Nike Mercurial Jr Vapor 16 Club TF PS Velcro",
   "model": "Mercurial Jr Vapor 16 Club PS velcro",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "kids",
   "gender": "Kids",
   "color": "Yellow / Green",
@@ -101,7 +101,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/fq8291-300"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Mercurial",

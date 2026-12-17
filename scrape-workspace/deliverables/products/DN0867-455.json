@@ -4,8 +4,8 @@
   "name": "Nike 2nd Netherlands Kids 2022 2023 Dri-Fit Stadium",
   "model": "2a Holanda niño 2022 2023 Dri-Fit Stadium",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Kits",
+  "category_slug": "kits",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/dn0867-455"
   },
   "classification": {
-    "category": "apparel",
+    "category": "kits",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "2nd",

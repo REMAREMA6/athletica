@@ -4,8 +4,8 @@
   "name": "Nike 3rd Barcelona Women Bra with Padding",
   "model": "Sujetador Nike 3a Barcelona Women con relleno",
   "brand": "Nike",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Women",
   "color": "Black",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/fq7808-010"
   },
   "classification": {
-    "category": "clothing",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "Sujetador",

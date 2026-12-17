@@ -4,8 +4,8 @@
   "name": "Nike Mercurial Vapor 16 Club TF",
   "model": "Mercurial Vapor 16 Club",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -91,7 +91,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/fq8446-001"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Mercurial",

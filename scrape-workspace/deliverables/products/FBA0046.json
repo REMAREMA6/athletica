@@ -4,8 +4,8 @@
   "name": "WisePlayer FC football board 31.6 x 21.7 x 4 cm",
   "model": "Pizarra fútbol sala WisePlayer FC 31,6 x 21,7 x 4 cm",
   "brand": "Wise Player Fc",
-  "category": "Indoor Shoes",
-  "category_slug": "indoor-shoes",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "White",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/fba0046"
   },
   "classification": {
-    "category": "indoor-shoes",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'sala'",
     "root_model": "Pizarra",

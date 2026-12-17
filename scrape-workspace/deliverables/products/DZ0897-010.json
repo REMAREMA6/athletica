@@ -4,8 +4,8 @@
   "name": "Nike PSG x Jordan Training Dri-Fit Strike UCL",
   "model": "PSG x Jordan entrenamiento Dri-Fit Strike UCL",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dz0897-010"
   },
   "classification": {
-    "category": "boots",
+    "category": "apparel",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "PSG",

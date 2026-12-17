@@ -4,8 +4,8 @@
   "name": "Nike Chelsea Kids 2023 2024 Dri-Fit Stadium",
   "model": "Chelsea niño 2023 2024 Dri-Fit Stadium",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/dx2780-495"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "Chelsea Kids",

@@ -4,8 +4,8 @@
   "name": "Nike PSG Jordan Training DF ADV Stk Elite UCL",
   "model": "PSG Jordan entrenamiento DF ADV Stk Elite UCL",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Grey",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dz0696-231"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "PSG Jordan",

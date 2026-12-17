@@ -4,8 +4,8 @@
   "name": "Nike Liverpool 24 25 Stadium Dri-Fit",
   "model": "Liverpool 24 25 Stadium Dri-Fit",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/fn8863-687"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "Liverpool 24",

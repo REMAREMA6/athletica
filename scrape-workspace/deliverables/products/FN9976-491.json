@@ -4,8 +4,8 @@
   "name": "Nike Inter Kids Dri-Fit Strike",
   "model": "Chándal Nike Inter Kids Dri-Fit Strike",
   "brand": "Nike",
-  "category": "Kits",
-  "category_slug": "kits",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/fn9976-491"
   },
   "classification": {
-    "category": "kits",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'equipaciones'",
     "root_model": "Snail",

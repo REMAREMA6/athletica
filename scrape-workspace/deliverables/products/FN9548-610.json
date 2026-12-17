@@ -4,8 +4,8 @@
   "name": "Nike PSG Women Dri-Fit Strike",
   "model": "PSG mujer Dri-Fit Strike",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Women",
   "color": "Purple",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/fn9548-610"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "PSG Women",

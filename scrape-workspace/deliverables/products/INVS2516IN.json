@@ -4,8 +4,8 @@
   "name": "Joma Invicto IN",
   "model": "Invicto IN",
   "brand": "Joma",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -71,7 +71,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/invs2516in"
   },
   "classification": {
-    "category": "accessories",
+    "category": "indoor-shoes",
     "confidence": "medium",
     "rule": "source fallback 'ofertas'",
     "root_model": "Invicto",

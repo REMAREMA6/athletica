@@ -4,8 +4,8 @@
   "name": "Nike Barcelona Tech Fleece WindRunner Reflect Windbreaker",
   "model": "Cortavientos Nike Barcelona Tech Fleece WindRunner Reflect",
   "brand": "Nike",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Brown",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/io3645-647"
   },
   "classification": {
-    "category": "clothing",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "Cortavientos",

@@ -4,8 +4,8 @@
   "name": "G-Form Pro-X Protective Ankle Guards",
   "model": "Tobilleras protectoras G-Form Pro-X",
   "brand": "G-Form",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Shin Guards",
+  "category_slug": "shin-guards",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Pink",
@@ -67,7 +67,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/ag490219"
   },
   "classification": {
-    "category": "accessories",
+    "category": "shin-guards",
     "confidence": "medium",
     "rule": "source fallback 'ofertas'",
     "root_model": "Tobilleras",

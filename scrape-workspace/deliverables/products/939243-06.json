@@ -4,8 +4,8 @@
   "name": "Puma Girona FC Training Pro Top – Blue",
   "model": "",
   "brand": "Puma",
-  "category": "",
-  "category_slug": "",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/939243-06"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Girona",

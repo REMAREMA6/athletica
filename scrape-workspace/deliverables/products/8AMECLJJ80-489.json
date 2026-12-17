@@ -4,8 +4,8 @@
   "name": "Rinat Classic R1 Goalkeeper Socks – Black",
   "model": "",
   "brand": "Rinat",
-  "category": "",
-  "category_slug": "",
+  "category": "Socks",
+  "category_slug": "socks",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/8amecljj80-489"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "socks",
     "confidence": "high",
     "rule": "name contains 'goalkeeper'",
     "root_model": "Classic",

@@ -4,8 +4,8 @@
   "name": "McDavid Multisports Calf Compression Sleeves – Black",
   "model": "",
   "brand": "Mc David",
-  "category": "",
-  "category_slug": "",
+  "category": "Socks",
+  "category_slug": "socks",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/8846r"
   },
   "classification": {
-    "category": "accessories",
+    "category": "socks",
     "confidence": "medium",
     "rule": "source fallback 'ofertas'",
     "root_model": "Mangas",

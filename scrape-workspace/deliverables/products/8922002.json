@@ -4,8 +4,8 @@
   "name": "Munich Debut 02 Indoor Football Shoes – White",
   "model": "",
   "brand": "Munich",
-  "category": "",
-  "category_slug": "",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/8922002"
   },
   "classification": {
-    "category": "accessories",
+    "category": "indoor-shoes",
     "confidence": "medium",
     "rule": "source fallback 'ofertas'",
     "root_model": "Debut",

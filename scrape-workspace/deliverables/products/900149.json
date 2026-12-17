@@ -4,8 +4,8 @@
   "name": "GloveGlu MEGAgrip Goalkeeper Grip Spray – 120 ml",
   "model": "",
   "brand": "Rinat",
-  "category": "",
-  "category_slug": "",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Red",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/900149"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'glove'",
     "root_model": "Spray",

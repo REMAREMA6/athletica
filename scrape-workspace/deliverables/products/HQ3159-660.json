@@ -4,8 +4,8 @@
   "name": "Nike Tiempo React Gato IC",
   "model": "Tiempo React Gato",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hq3159-660"
   },
   "classification": {
-    "category": "boots",
+    "category": "indoor-shoes",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Tiempo",

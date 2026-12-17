@@ -4,8 +4,8 @@
   "name": "Nike FCB J. Garcia Goalkeeper 25/26 DF Stadium UCL",
   "model": "FCB J.Garcia portero 25 26 DF Stadium UCL",
   "brand": "Nike",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Green",
@@ -91,7 +91,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hq0477-311-13j-c"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "FCB",

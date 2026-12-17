@@ -4,8 +4,8 @@
   "name": "Nike Total 90",
   "model": "Total 90",
   "brand": "Nike",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Boots",
+  "category_slug": "boots",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Red",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hq2851-100"
   },
   "classification": {
-    "category": "accessories",
+    "category": "boots",
     "confidence": "medium",
     "rule": "source fallback 'ofertas'",
     "root_model": "Total",

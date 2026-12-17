@@ -4,8 +4,8 @@
   "name": "adidas Champions League 2024 2025 Training size 3",
   "model": "Champions League 2024 2025 Training talla 3",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Balls",
+  "category_slug": "balls",
   "audience": "kids",
   "gender": "Kids",
   "color": "White",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/ix4062-3"
   },
   "classification": {
-    "category": "apparel",
+    "category": "balls",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Champions",

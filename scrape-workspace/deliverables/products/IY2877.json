@@ -4,8 +4,8 @@
   "name": "adidas Real Madrid Fingerprint Gloves",
   "model": "Real Madrid Fingerprint",
   "brand": "adidas",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/iy2877"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'guante'",
     "root_model": "Real Madrid",

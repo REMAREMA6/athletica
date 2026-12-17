@@ -4,8 +4,8 @@
   "name": "adidas Tiro Medium Sports Bag",
   "model": "Bolsa de deporte adidas Tiro mediana",
   "brand": "adidas",
-  "category": "Socks",
-  "category_slug": "socks",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Green",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/iz1918"
   },
   "classification": {
-    "category": "socks",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'media'",
     "root_model": "Bolsa",

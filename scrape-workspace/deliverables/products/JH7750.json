@@ -4,8 +4,8 @@
   "name": "adidas F50 League IN J",
   "model": "F50 League IN J",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "kids",
   "gender": "Kids",
   "color": "Purple",
@@ -103,7 +103,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/jh7750"
   },
   "classification": {
-    "category": "boots",
+    "category": "indoor-shoes",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "F50",

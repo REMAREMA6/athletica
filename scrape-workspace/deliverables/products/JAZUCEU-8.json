@@ -4,8 +4,8 @@
   "name": "181Keepers Padded Knee Pads",
   "model": "Rodilleras acolchadas 181Keepers",
   "brand": "181Keepers",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Shin Guards",
+  "category_slug": "shin-guards",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/jazuceu-8"
   },
   "classification": {
-    "category": "accessories",
+    "category": "shin-guards",
     "confidence": "medium",
     "rule": "source fallback 'accesorios'",
     "root_model": "Rodilleras",

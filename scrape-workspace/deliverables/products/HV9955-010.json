@@ -4,8 +4,8 @@
   "name": "Nike Atlético Dri-FIT 2.0 Jersey",
   "model": "Polo Nike Atlético Dri-Fit 2.0",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hv9955-010"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'polo'",
     "root_model": "Polo",

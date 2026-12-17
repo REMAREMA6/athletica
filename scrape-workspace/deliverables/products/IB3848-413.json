@@ -4,8 +4,8 @@
   "name": "Nike Inter x ACG Storm-Fit Skull Peak SE",
   "model": "Inter x ACG Storm-Fit Skull Peak SE",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black / Blue",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/ib3848-413"
   },
   "classification": {
-    "category": "boots",
+    "category": "apparel",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Inter",

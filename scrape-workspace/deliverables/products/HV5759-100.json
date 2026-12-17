@@ -4,8 +4,8 @@
   "name": "Nike Street Gato",
   "model": "Street Gato",
   "brand": "Nike",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hv5759-100"
   },
   "classification": {
-    "category": "accessories",
+    "category": "multi-stud-boots",
     "confidence": "medium",
     "rule": "source fallback 'ofertas'",
     "root_model": "Street",

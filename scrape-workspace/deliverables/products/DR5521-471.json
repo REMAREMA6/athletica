@@ -4,8 +4,8 @@
   "name": "Nike PSG Women All Weather Fan Windbreaker",
   "model": "Cortavientos Nike PSG Women All Weather Fan",
   "brand": "Nike",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Women",
   "color": "Blue",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dr5521-471"
   },
   "classification": {
-    "category": "clothing",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "Cortavientos",

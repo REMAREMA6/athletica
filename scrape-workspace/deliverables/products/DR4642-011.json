@@ -4,8 +4,8 @@
   "name": "Nike 4a PSG x Jordan Training Women Strike",
   "model": "4a PSG x Jordan entrenamiento mujer Strike",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Women",
   "color": "Black",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dr4642-011"
   },
   "classification": {
-    "category": "boots",
+    "category": "apparel",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "4a",

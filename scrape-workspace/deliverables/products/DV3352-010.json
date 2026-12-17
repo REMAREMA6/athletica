@@ -4,8 +4,8 @@
   "name": "Nike Sportswear Fisherman Beanie",
   "model": "Gorro Nike Sportswear Beanie Fisherman",
   "brand": "Nike",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dv3352-010"
   },
   "classification": {
-    "category": "clothing",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'gorro'",
     "root_model": "Gorro",

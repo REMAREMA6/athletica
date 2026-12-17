@@ -11,3 +11,21 @@ mobile boots broken images: 0
 mobile boots-filtered broken images: 0
 mobile product broken images: 0
 DESKTOP visible arrow buttons (want >0): 52
+BANNER row 1: 13 banners, each 464 x 190
+BANNER row 2: 7 banners, each 464 x 556
+BANNER row 3: 13 banners, each 464 x 190
+BANNER row 4: 10 banners, each 464 x 190
+BANNER row 5: 12 banners, each 464 x 190
+BANNER row 6: 7 banners, each 464 x 540
+BANNER row 7: 18 banners, each 464 x 190
+BANNER row 8: 2 banners, each 701 x 292
+BANNER row 9: 2 banners, each 701 x 292
+BANNER row 10: 2 banners, each 701 x 292
+BANNER row 11: 2 banners, each 701 x 292
+BANNER row 12: 2 banners, each 701 x 292
+DESKTOP hero mouse-drag: slide 0 -> 1 (drag left) -> 0 (drag right)
+DESKTOP row mouse-drag: scrollLeft 4 -> 512
+TABLET visible arrow buttons (want 0): 0
+PHONE visible arrow buttons (want 0): 0
+PHONE hero swipe: slide 0 -> 1 (swipe left) -> 0 (swipe right)
+PHONE row swipe: scrollLeft 4 -> 192

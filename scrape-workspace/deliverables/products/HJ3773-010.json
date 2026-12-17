@@ -4,8 +4,8 @@
   "name": "Nike Dri-Fit Academy 25",
   "model": "Chándal Nike Dri-Fit Academy 25",
   "brand": "Nike",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/hj3773-010"
   },
   "classification": {
-    "category": "clothing",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "Snail",

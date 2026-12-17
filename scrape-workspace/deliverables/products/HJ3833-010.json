@@ -4,8 +4,8 @@
   "name": "Nike Kids Dri-Fit Academy 25 HBR",
   "model": "niño Dri-Fit Academy 25 HBR",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Kits",
+  "category_slug": "kits",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -67,7 +67,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/hj3833-010"
   },
   "classification": {
-    "category": "apparel",
+    "category": "kits",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "Kids",

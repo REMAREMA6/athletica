@@ -4,8 +4,8 @@
   "name": "Nike Chelsea Kids 25/26 Dri-FIT Stadium",
   "model": "Chelsea niño 25 26 Dri-Fit Stadium",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -84,7 +84,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/hj5587-495"
   },
   "classification": {
-    "category": "apparel",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "Chelsea Kids",

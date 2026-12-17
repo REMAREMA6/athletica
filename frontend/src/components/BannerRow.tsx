@@ -33,13 +33,13 @@ export function BannerRow({ tiles, shape = "strip" }: { tiles: Tile[]; shape?: S
   useDragScroll(ref);
   if (shape === "half") {
     return (
-      <section className="mt-10 px-3.5" aria-label="Featured">
+      <section className="mt-10 px-3.5" aria-label="Featured" data-banner>
         <div className="grid gap-2.5 md:grid-cols-2">{tiles.map((t) => <Cell key={t.title} t={t} shape={shape} />)}</div>
       </section>
     );
   }
   return (
-    <section className="mt-10 px-3.5" aria-label="Featured">
+    <section className="mt-10 px-3.5" aria-label="Featured" data-banner>
       <div className="relative">
         <RowArrows target={ref} />
         <div ref={ref} data-swipe-row className="no-scrollbar flex snap-x gap-2.5 overflow-x-auto">

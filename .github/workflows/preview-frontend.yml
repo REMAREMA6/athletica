@@ -34,7 +34,7 @@ jobs:
         run: |
           pip install playwright
           python -m playwright install --with-deps chromium
-          python scripts/preview.py | tee /tmp/preview.log
+          python scripts/preview.py 2>&1 | tee /tmp/preview.log
       - name: Save screenshots to the branch
         run: |
           git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"

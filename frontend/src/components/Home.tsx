@@ -15,7 +15,7 @@ function Products({ r }: { r: PRow }) {
   if (items.length < 4) return null;
   return (
     <Row title={r.title} more={r.more}>
-      {items.map((it) => <div key={it.s} className="w-[44vw] shrink-0 snap-start sm:w-[230px] lg:w-[238px]"><ProductCard p={it} /></div>)}
+      {items.map((it) => <div key={it.s} className="w-[44vw] shrink-0 snap-start sm:w-[calc((100%-20px)/3)] md:w-[calc((100%-30px)/4)] lg:w-[calc((100%-40px)/5)] xl:w-[calc((100%-50px)/6)]"><ProductCard p={it} compact /></div>)}
     </Row>
   );
 }
@@ -46,7 +46,7 @@ export function Home() {
       <Products r={{ title: "Pre-match shirts", more: q("pre-match"), re: /pre-?match/i }} />
       <Products r={{ title: "Training trousers", more: "/c/apparel", f: { cat: "apparel" }, re: /pant|trouser|short|jogger/i }} />
       <BannerRow tiles={BANNERS.women} shape="card" />
-      <Products r={{ title: "Women’s balls", more: "/c/balls", f: { cat: "balls" }, re: /women|ucl|femin/i }} />
+      <Products r={{ title: "Women’s balls", more: "/c/balls", f: { cat: "balls", aud: undefined }, re: /women|ucl|champions|femin/i }} />
       <Products r={{ title: "Women’s boots", more: "/c/boots?gender=Women", f: { cat: "boots", gender: "Women" } }} />
       <BannerRow tiles={BANNERS.nations} />
       <Products r={{ title: "Spain kit", more: q("spain"), f: { cat: "jerseys" }, re: /spain|españa/i }} />
@@ -64,7 +64,9 @@ export function Home() {
       <BannerRow tiles={BANNERS.turf} shape="half" />
       <Products r={{ title: "Multi-stud boots", more: "/c/multi-stud-boots", f: { cat: "multi-stud-boots" } }} />
       <Products r={{ title: "Accessories", more: "/c/accessories", f: { cat: "accessories" } }} />
-      <section className="container-x mt-16 text-center">
+      <Products r={{ title: "Trophies", more: q("trophy"), f: { aud: undefined }, re: /trophy|trofeo/i }} />
+      <Products r={{ title: "Gift cards", more: q("gift"), f: { aud: undefined }, re: /gift/i }} />
+      <section className="home-col mt-10 text-center">
         <p className="font-display text-3xl font-extrabold uppercase text-lime md:text-4xl">The biggest football store around</p>
         <p className="mx-auto mt-3 max-w-xl text-sm text-muted">Boots, kits, gloves, balls and gear from the brands you play in.</p>
       </section>

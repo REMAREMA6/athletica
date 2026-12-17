@@ -12,7 +12,7 @@ export function Nav() {
   const path = usePathname();
   return (
     <nav aria-label="Categories" className="border-t border-line">
-      <ul className="container-x no-scrollbar flex gap-1 overflow-x-auto py-1">
+      <ul className="no-scrollbar flex gap-1 overflow-x-auto px-4 md:h-[52px] md:items-center md:px-6 lg:justify-center">
         {ITEMS.map(([label, to]) => {
           const active = path === to || path.startsWith(to + "/");
           const link = to;

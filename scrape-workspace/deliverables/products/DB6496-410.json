@@ -4,8 +4,8 @@
   "name": "Nike PSG x Jordan Statement Fleece Hoodie",
   "model": "con capucha Nike PSG x Jordan Statement Fleece",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/db6496-410"
   },
   "classification": {
-    "category": "boots",
+    "category": "apparel",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "con",

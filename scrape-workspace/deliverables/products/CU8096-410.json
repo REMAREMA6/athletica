@@ -4,8 +4,8 @@
   "name": "Nike Academy Team Medium Sports Bag with Shoe Compartment",
   "model": "Bolsa de deporte Nike Academy Team mediana con zapatillero",
   "brand": "Nike",
-  "category": "Socks",
-  "category_slug": "socks",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/cu8096-410"
   },
   "classification": {
-    "category": "socks",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'media'",
     "root_model": "Bolsa",

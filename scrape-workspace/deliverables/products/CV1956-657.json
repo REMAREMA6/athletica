@@ -4,8 +4,8 @@
   "name": "Nike Goalkeeper Barcelona 2020 2021",
   "model": "portero Barcelona 2020 2021",
   "brand": "Nike",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Socks",
+  "category_slug": "socks",
   "audience": "kids",
   "gender": "Kids",
   "color": "Red",
@@ -71,7 +71,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/cv1956-657"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "socks",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "Goalkeeper",

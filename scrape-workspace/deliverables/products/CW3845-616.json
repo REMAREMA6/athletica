@@ -4,8 +4,8 @@
   "name": "Nike Training Bib",
   "model": "Peto Training Nike Training",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Pink",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/cw3845-616"
   },
   "classification": {
-    "category": "apparel",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Peto",

@@ -4,8 +4,8 @@
   "name": "adidas Pump Ball Inflator",
   "model": "Inflador Balls adidas Pump",
   "brand": "adidas",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/cz9556"
   },
   "classification": {
-    "category": "balls",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'balon'",
     "root_model": "Inflador",

@@ -4,8 +4,8 @@
   "name": "adidas Training Bib 14",
   "model": "Peto adidas Training Bib 14",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Grey",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/d84856"
   },
   "classification": {
-    "category": "apparel",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Peto",

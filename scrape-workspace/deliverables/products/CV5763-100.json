@@ -4,8 +4,8 @@
   "name": "Nike 2nd Netherlands Women 2022 2023 Dri-Fit Stadium",
   "model": "2a Holanda mujer 2022 2023 Dri-Fit Stadium",
   "brand": "Nike",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Women",
   "color": "White",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/cv5763-100"
   },
   "classification": {
-    "category": "clothing",
+    "category": "jerseys",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "2nd",

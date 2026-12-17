@@ -4,8 +4,8 @@
   "name": "Nike Netherlands Women 2022 2023 Vapor Match",
   "model": "Holanda mujer 2022 2023 Vapor Match",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Women",
   "color": "Orange",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/cv5755-803"
   },
   "classification": {
-    "category": "boots",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Holanda",

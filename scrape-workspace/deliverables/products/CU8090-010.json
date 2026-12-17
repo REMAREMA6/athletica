@@ -4,8 +4,8 @@
   "name": "Nike Academy Team Medium Sports Bag",
   "model": "Bolsa de deporte Nike Academy Team mediana",
   "brand": "Nike",
-  "category": "Socks",
-  "category_slug": "socks",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/cu8090-010"
   },
   "classification": {
-    "category": "socks",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'media'",
     "root_model": "Bolsa",

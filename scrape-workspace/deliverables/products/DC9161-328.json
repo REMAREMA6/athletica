@@ -4,8 +4,8 @@
   "name": "Nike Dri-FIT Winter Warrior Neck Warmer",
   "model": "Braga de cuello Nike Dri-Fit Winter Warrior",
   "brand": "Nike",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/dc9161-328"
   },
   "classification": {
-    "category": "clothing",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'braga'",
     "root_model": "Braga",

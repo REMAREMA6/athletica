@@ -4,8 +4,8 @@
   "name": "Nike Training Bib",
   "model": "Peto entrenaminento Nike Training",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Green",
@@ -67,7 +67,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/cw3845-313"
   },
   "classification": {
-    "category": "apparel",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Peto",

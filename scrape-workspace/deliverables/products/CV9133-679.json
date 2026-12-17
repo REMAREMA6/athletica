@@ -4,8 +4,8 @@
   "name": "Nike Netherlands Women Training Dri-Fit Academy Pro",
   "model": "Holanda mujer entrenamiento Dri-Fit Academy Pro",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Women",
   "color": "Red",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/cv9133-679"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Holanda",

@@ -10,25 +10,25 @@ mobile home broken images: 0
 mobile boots broken images: 0
 mobile boots-filtered broken images: 0
 mobile product broken images: 0
-DESKTOP visible arrow buttons (want >0): 52
+DESKTOP visible arrow buttons (want >0): 58
 BANNER photos: 90 tiles, 90 different photos (repeats: 0)
 BANNER photos that failed to load: 31
 BANNER photo links checked: 90; dead links: 0 []
-BANNER row 1: 13 banners, each 464 x 190
-BANNER row 2: 7 banners, each 464 x 556
-BANNER row 3: 13 banners, each 464 x 190
-BANNER row 4: 10 banners, each 464 x 190
-BANNER row 5: 12 banners, each 464 x 190
-BANNER row 6: 7 banners, each 464 x 540
-BANNER row 7: 18 banners, each 464 x 190
-BANNER row 8: 2 banners, each 701 x 292
-BANNER row 9: 2 banners, each 701 x 292
-BANNER row 10: 2 banners, each 701 x 292
-BANNER row 11: 2 banners, each 701 x 292
-BANNER row 12: 2 banners, each 701 x 292
-DESKTOP hero mouse-drag: slide 1 -> 2 (drag left) -> 1 (drag right)
-DESKTOP row mouse-drag: scrollLeft 4 -> 512
+BANNER row 1: 13 banners, each 464 x 193
+BANNER row 2: 7 banners, each 464 x 565
+BANNER row 3: 13 banners, each 464 x 193
+BANNER row 4: 10 banners, each 464 x 193
+BANNER row 5: 12 banners, each 464 x 193
+BANNER row 6: 7 banners, each 464 x 565
+BANNER row 7: 18 banners, each 464 x 193
+BANNER row 8: 2 banners, each 701 x 335
+BANNER row 9: 2 banners, each 701 x 335
+BANNER row 10: 2 banners, each 701 x 335
+BANNER row 11: 2 banners, each 701 x 335
+BANNER row 12: 2 banners, each 701 x 335
+DESKTOP hero mouse-drag: slide 2 -> 3 (drag left) -> 2 (drag right)
+DESKTOP row mouse-drag: scrollLeft 0 -> 711
 TABLET visible arrow buttons (want 0): 0
 PHONE visible arrow buttons (want 0): 0
 PHONE hero swipe: slide 0 -> 1 (swipe left) -> 0 (swipe right)
-PHONE row swipe: scrollLeft 4 -> 192
+PHONE row swipe: scrollLeft 0 -> 363

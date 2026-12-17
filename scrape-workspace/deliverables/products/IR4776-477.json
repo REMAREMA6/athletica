@@ -4,8 +4,8 @@
   "name": "Nike Chelsea Apex Bucket Hat",
   "model": "Gorro Nike Chelsea Apex Bucket",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/ir4776-477"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Gorro",

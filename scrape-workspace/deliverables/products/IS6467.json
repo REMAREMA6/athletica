@@ -4,8 +4,8 @@
   "name": "adidas Messi Kids",
   "model": "Messi niño",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Kits",
+  "category_slug": "kits",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/is6467"
   },
   "classification": {
-    "category": "boots",
+    "category": "kits",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Messi",

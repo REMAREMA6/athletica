@@ -4,8 +4,8 @@
   "name": "adidas Real Madrid Kids 2024 2025",
   "model": "Real Madrid niño 2024 2025",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "White",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/it5176"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "Real Madrid",

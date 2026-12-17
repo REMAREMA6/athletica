@@ -4,8 +4,8 @@
   "name": "Nike Tiempo Street Gato Premium H IC",
   "model": "Tiempo Street Gato Premium H",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Purple",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/iv6555-500"
   },
   "classification": {
-    "category": "boots",
+    "category": "indoor-shoes",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Tiempo",

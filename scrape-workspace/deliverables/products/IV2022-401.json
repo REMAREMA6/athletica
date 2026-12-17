@@ -4,8 +4,8 @@
   "name": "Nike Jr Phantom 6 Low Academy TF Haaland",
   "model": "Jr Phantom 6 Low Academy Haaland",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -103,7 +103,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/iv2022-401"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Jr",

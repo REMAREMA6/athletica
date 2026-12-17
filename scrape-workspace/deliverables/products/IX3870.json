@@ -4,8 +4,8 @@
   "name": "adidas Predator Training",
   "model": "Predator Training",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/ix3870"
   },
   "classification": {
-    "category": "boots",
+    "category": "goalkeeper-gloves",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Predator",

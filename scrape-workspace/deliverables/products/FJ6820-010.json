@@ -4,8 +4,8 @@
   "name": "Nike Pro Kids Dri-Fit Leggings",
   "model": "Mallas Nike Pro Kids Dri-Fit",
   "brand": "Nike",
-  "category": "Kits",
-  "category_slug": "kits",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -69,7 +69,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/fj6820-010"
   },
   "classification": {
-    "category": "kits",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'equipaciones'",
     "root_model": "Mallas",

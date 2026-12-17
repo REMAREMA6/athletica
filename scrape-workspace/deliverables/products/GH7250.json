@@ -4,8 +4,8 @@
   "name": "adidas Tiro Neck Warmer",
   "model": "Braga de cuello adidas Tiro neckwarmer",
   "brand": "adidas",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/gh7250"
   },
   "classification": {
-    "category": "clothing",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'braga'",
     "root_model": "Braga",

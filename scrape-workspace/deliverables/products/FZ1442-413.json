@@ -4,8 +4,8 @@
   "name": "Nike Barcelona Training DFADV Strike Elite SE",
   "model": "Barcelona entrenamiento DFADV Strike Elite SE",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/fz1442-413"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Barcelona Training",

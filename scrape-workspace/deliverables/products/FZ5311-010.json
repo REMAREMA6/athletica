@@ -4,8 +4,8 @@
   "name": "Nike Academy 23 Kids",
   "model": "Academy 23 niño",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Kits",
+  "category_slug": "kits",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -71,7 +71,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/fz5311-010"
   },
   "classification": {
-    "category": "apparel",
+    "category": "kits",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "Academy",

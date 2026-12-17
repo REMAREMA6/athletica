@@ -4,8 +4,8 @@
   "name": "adidas Tiro Pro",
   "model": "Tiro Pro",
   "brand": "adidas",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/gi6380"
   },
   "classification": {
-    "category": "accessories",
+    "category": "goalkeeper-gloves",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Tiro",

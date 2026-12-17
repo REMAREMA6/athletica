@@ -4,8 +4,8 @@
   "name": "Nike FC Barcelona Kids Woven SE Tracksuit",
   "model": "Chándal Nike Barcelona Kids Woven SE",
   "brand": "Nike",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/fz1288-431"
   },
   "classification": {
-    "category": "accessories",
+    "category": "apparel",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Snail",

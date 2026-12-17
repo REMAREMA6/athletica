@@ -4,8 +4,8 @@
   "name": "Nike Netherlands 2024 Stadium Dri-Fit",
   "model": "Holanda 2024 Stadium Dri-Fit",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Orange",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/fj4301-819"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "Holanda",

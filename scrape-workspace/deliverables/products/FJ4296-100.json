@@ -4,8 +4,8 @@
   "name": "Nike France 2024 Stadium Dri-Fit",
   "model": "Francia 2024 Stadium Dri-Fit",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/fj4296-100"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "Francia",

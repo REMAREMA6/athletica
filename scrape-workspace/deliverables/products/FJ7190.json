@@ -4,8 +4,8 @@
   "name": "adidas Women Believe This 2.0 Leggings",
   "model": "Mallas adidas Women Believe This 2.0",
   "brand": "adidas",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Women",
   "color": "Black",
@@ -71,7 +71,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/fj7190"
   },
   "classification": {
-    "category": "clothing",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "Mallas",

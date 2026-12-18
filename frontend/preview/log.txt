@@ -1,15 +1,15 @@
 desktop home broken images: 0
 desktop boots broken images: 0
-desktop boots-filtered broken images: 1
-desktop product broken images: 15
+desktop boots-filtered broken images: 0
+desktop product broken images: 6
 desktop brands broken images: 0
-desktop search broken images: 2
+desktop search broken images: 0
 desktop gloves broken images: 0
 desktop jerseys broken images: 0
 mobile home broken images: 0
 mobile boots broken images: 0
-mobile boots-filtered broken images: 1
-mobile product broken images: 15
+mobile boots-filtered broken images: 0
+mobile product broken images: 6
 DESKTOP visible arrow buttons (want >0): 56
 BANNER photos: 90 tiles, 90 different photos (repeats: 0)
 BANNER photos that failed to load: 31
@@ -48,5 +48,7 @@ PASS phone: filters are hidden on first view
 PASS phone: Filter button and sort dropdown visible 
 PASS phone: first product starts within the first screen y=513
 PASS phone: tapping Filter opens the panel 
+PASS phone: open panel has a solid background (page does not show through) rgb(7, 7, 7)
+PASS phone: panel covers the header (nothing from the page on top of it) 
 PASS phone: Close hides the panel again 
 PASS phone: sort dropdown opens with options 

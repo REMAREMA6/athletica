@@ -4,8 +4,8 @@
   "name": "adidas Manchester United Kids Training Jersey",
   "model": "Manchester United niño entrenamiento",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Purple",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/ka8931"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Manchester United",

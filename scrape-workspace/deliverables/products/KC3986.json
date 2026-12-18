@@ -4,8 +4,8 @@
   "name": "adidas Real Madrid Kids Goalkeeper Jersey 26/27",
   "model": "Real Madrid niño portero 26 27",
   "brand": "adidas",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/kc3986"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "Real Madrid",

@@ -4,8 +4,8 @@
   "name": "Rinat Padded Knee Pad",
   "model": "Rodillera Rinat Acolchada",
   "brand": "Rinat",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Shin Guards",
+  "category_slug": "shin-guards",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -69,7 +69,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/roda109"
   },
   "classification": {
-    "category": "accessories",
+    "category": "shin-guards",
     "confidence": "medium",
     "rule": "source fallback 'accesorios'",
     "root_model": "Rodillera",

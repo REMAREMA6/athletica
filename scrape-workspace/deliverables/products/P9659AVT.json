@@ -4,8 +4,8 @@
   "name": "Studiamonds 14x TPU Rubber Replacement Studs for adidas Football Boots",
   "model": "14x tacos goma TPU Boots fútbol adidas Studiamonds",
   "brand": "Studiamonds",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Fluorescent Green",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/p9659avt"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'bota'",
     "root_model": "14x",

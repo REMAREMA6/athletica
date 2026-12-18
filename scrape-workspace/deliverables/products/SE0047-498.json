@@ -4,8 +4,8 @@
   "name": "Nike Guard Stay Shin Guard Straps",
   "model": "Cinta sujeta Shin Guards Nike",
   "brand": "Nike",
-  "category": "Shin Guards",
-  "category_slug": "shin-guards",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/se0047-498"
   },
   "classification": {
-    "category": "shin-guards",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'espinillera'",
     "root_model": "Cinta",

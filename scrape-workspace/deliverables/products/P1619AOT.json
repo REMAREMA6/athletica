@@ -4,8 +4,8 @@
   "name": "2x Studiamonds TPU rubber replacement studs for adidas football boots - gold",
   "model": "2x tacos goma TPU Boots fútbol adidas Studiamonds oro",
   "brand": "Studiamonds",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Gold",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/p1619aot"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'bota'",
     "root_model": "2x",

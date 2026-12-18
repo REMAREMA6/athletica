@@ -4,8 +4,8 @@
   "name": "Studiamonds 2x TPU Rubber Studs for Standard Football Boots",
   "model": "2x tacos goma TPU Boots fútbol estándar Studiamonds",
   "brand": "Studiamonds",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Pink",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/p1619nrf"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'bota'",
     "root_model": "2x",

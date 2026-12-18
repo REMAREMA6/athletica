@@ -4,8 +4,8 @@
   "name": "Nike Fundamental Medium Towel",
   "model": "Toalla Nike Fundamental mediana",
   "brand": "Nike",
-  "category": "Socks",
-  "category_slug": "socks",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red",
@@ -65,7 +65,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/net17643"
   },
   "classification": {
-    "category": "socks",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'media'",
     "root_model": "Toalla",

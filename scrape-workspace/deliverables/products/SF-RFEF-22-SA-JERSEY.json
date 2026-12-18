@@ -4,8 +4,8 @@
   "name": "RFEF Spain Jersey 2D Keyring",
   "model": "Llavero RFEF España Jersey 2D",
   "brand": "",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/sf-rfef-22-sa-jersey"
   },
   "classification": {
-    "category": "jerseys",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'camiseta'",
     "root_model": "Llavero",

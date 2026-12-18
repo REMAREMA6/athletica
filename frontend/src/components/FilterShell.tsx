@@ -23,7 +23,7 @@ export function FilterPanel({ count, children }: { count: string; children: Reac
   const { open, set } = useContext(Ctx);
   return (
     <div data-filter-panel data-open={open}
-      className={open ? "fixed inset-0 z-[60] overflow-y-auto bg-bg p-5 lg:static lg:z-auto lg:overflow-visible lg:bg-transparent lg:p-0" : "hidden lg:block"}>
+      className={open ? "fixed inset-0 z-[60] overflow-y-auto bg-ink p-5 lg:static lg:z-auto lg:overflow-visible lg:bg-transparent lg:p-0" : "hidden lg:block"}>
       <div className="mb-2 flex items-center justify-between lg:hidden">
         <p className="font-display text-2xl font-bold uppercase">Filter</p>
         <button type="button" onClick={() => set(false)} aria-label="Close filters" className="focus-ring rounded-full border border-line px-4 py-1.5 text-sm font-semibold">Close</button>

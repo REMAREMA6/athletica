@@ -74,7 +74,7 @@ export function Listing({ base, fixed, sp, title, intro, crumbs, hide = [], bran
         {intro && <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted">{intro}</p>}
       </div>
 
-      <div className="sticky top-0 z-40 mt-5 flex items-center justify-between gap-3 border-y border-line bg-bg py-3 lg:static lg:border-0 lg:py-0">
+      <div className="sticky top-0 z-40 mt-5 flex items-center justify-between gap-3 border-y border-line bg-ink py-3 lg:static lg:border-0 lg:py-0">
         <p className="text-sm font-semibold text-neutral-300" data-count>{r.total.toLocaleString()} products</p>
         <div className="flex items-center gap-2">
           <FilterButton active={activeCount} />

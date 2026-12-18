@@ -4,8 +4,8 @@
   "name": "Studiamonds 9mm TPU Rubber Replacement Rear Cleat for Standard Football Boots",
   "model": "Taco goma TPU 9mm Boots fútbol estándar Studiamonds",
   "brand": "Studiamonds",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/t9nrt"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'bota'",
     "root_model": "Taco",

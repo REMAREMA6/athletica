@@ -4,8 +4,8 @@
   "name": "Castore 3rd Utrecht Kids 24 25",
   "model": "3a Utrecht niño 24 25",
   "brand": "Castore",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Kits",
+  "category_slug": "kits",
   "audience": "kids",
   "gender": "Kids",
   "color": "White",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/tj6582-122"
   },
   "classification": {
-    "category": "apparel",
+    "category": "kits",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "3rd",

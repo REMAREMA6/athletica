@@ -4,8 +4,8 @@
   "name": "Pro-Wrap Premier Sock Adhesive Bandage 7.5cm x 4.5m",
   "model": "Venda adhesiva Prowrap Premier Sock 7,5cm x 4,5m",
   "brand": "Premier Sock Tape",
-  "category": "Socks",
-  "category_slug": "socks",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Purple",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/tape7507"
   },
   "classification": {
-    "category": "socks",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'sock'",
     "root_model": "Venda",

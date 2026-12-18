@@ -4,8 +4,8 @@
   "name": "Studiamonds TPU 9mm replacement rear rubber stud for standard football boots - gold",
   "model": "Taco goma TPU 9mm Boots fútbol estándar Studiamonds oro",
   "brand": "Studiamonds",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Gold",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/t9not"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'bota'",
     "root_model": "Taco",

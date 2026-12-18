@@ -4,8 +4,8 @@
   "name": "Joma Top Flex Rebound IN",
   "model": "Top Flex Rebound IN",
   "brand": "Joma",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Yellow / Green",
@@ -69,7 +69,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/tors2511in"
   },
   "classification": {
-    "category": "boots",
+    "category": "indoor-shoes",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Top",

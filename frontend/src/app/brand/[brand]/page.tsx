@@ -8,5 +8,5 @@ export default async function Page({ params, searchParams }: P) {
   const b = brandFromSlug(slug);
   if (!b) notFound();
   const sp = await searchParams;
-  return <Listing base={`/brand/${slug}`} fixed={{ brand: b }} sp={sp} title={b} intro={`Everything from ${b} — boots, kits, gear and more.`} crumbs={[["Brands", "/brands"], [b]]} hide={["brand", "traction"]} />;
+  return <Listing base={`/brand/${slug}`} fixed={{ brand: b }} sp={sp} title={b} intro={`Everything from ${b} — boots, kits, gear and more.`} crumbs={[["Brands", "/brands"], [b]]} hide={["brand"]} />;
 }

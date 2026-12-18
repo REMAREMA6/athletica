@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { CATEGORIES } from "@/lib/data";
+import { CATEGORIES, brandSlug } from "@/lib/data";
 import { Listing } from "@/components/Listing";
 
 type P = { params: Promise<{ cat: string }>; searchParams: Promise<Record<string, string | undefined>> };
@@ -17,6 +17,6 @@ export default async function Page({ params, searchParams }: P) {
   const kids = sp.a === "k";
   return (
     <Listing base={`/c/${c.slug}`} fixed={{ cat: c.slug }} sp={sp} title={kids ? `Kids ${c.label}` : c.label} intro={c.intro}
-      crumbs={[[c.label]]} hide={c.slug === "boots" || c.slug === "multi-stud-boots" || c.slug === "indoor-shoes" ? [] : ["traction"]} />
+      crumbs={[[c.label]]} brandHref={(b) => `/c/${c.slug}/${brandSlug(b)}`} />
   );
 }

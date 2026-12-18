@@ -5,7 +5,7 @@ import catalogJson from "../../data/catalog.json";
 
 export type Card = {
   i: string; s: string; n: string; b: string; c: string; a: "a" | "k"; g: string;
-  k: string; cl: string; m: string; t: string; st: string; pm: string;
+  k: string; cl: string; m: string; t: string; st: string; pm: string; r: string; sm: string;
 };
 export type Product = {
   i: string; s: string; n: string; b: string; c: string; a: "a" | "k"; g: string; cl: string; m: string;
@@ -43,7 +43,7 @@ export const brandSlug = (b: string) => b.toLowerCase().replace(/[^a-z0-9]+/g, "
 export const brandFromSlug = (s: string) => brands.find(([b]) => brandSlug(b) === s)?.[0];
 
 export type Filters = {
-  cat?: string; brand?: string; aud?: string; gender?: string; color?: string; traction?: string;
+  cat?: string; brand?: string; model?: string; sub?: string; aud?: string; gender?: string; color?: string; traction?: string;
   q?: string; sort?: string; page?: number;
 };
 export const PAGE_SIZE = 24;
@@ -51,6 +51,8 @@ export const PAGE_SIZE = 24;
 function matches(c: Card, f: Filters, skip?: keyof Filters) {
   if (skip !== "cat" && f.cat && c.c !== f.cat) return false;
   if (skip !== "brand" && f.brand && c.b !== f.brand) return false;
+  if (skip !== "model" && f.model && c.r !== f.model) return false;
+  if (skip !== "sub" && f.sub && c.sm !== f.sub) return false;
   if (skip !== "aud" && f.aud && c.a !== f.aud) return false;
   if (skip !== "gender" && f.gender && c.g !== f.gender) return false;
   if (skip !== "color" && f.color && c.k !== f.color) return false;
@@ -79,12 +81,19 @@ export function query(f: Filters) {
     items: list.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE),
     facets: {
       brand: facet(f, "brand", (c) => c.b).slice(0, 40),
-      gender: facet(f, "gender", (c) => c.g),
+      model: facet(f, "model", (c) => c.r).slice(0, 60),
+      sub: f.model ? facet(f, "sub", (c) => c.sm).slice(0, 60) : [],
       color: facet(f, "color", (c) => c.k),
-      traction: facet(f, "traction", (c) => c.t).slice(0, 14),
     },
   };
 }
+
+export const brandsInCat = (cat: string) => {
+  const m = new Map<string, number>();
+  for (const c of catalog) if (c.c === cat && c.b) m.set(c.b, (m.get(c.b) ?? 0) + 1);
+  return [...m.entries()].sort((a, b) => b[1] - a[1]);
+};
+export const brandInCatFromSlug = (cat: string, s: string) => brandsInCat(cat).find(([b]) => brandSlug(b) === s)?.[0];
 
 export function pick(f: Filters, n = 12, offset = 0) {
   return catalog.filter((c) => matches(c, f)).slice(offset, offset + n);

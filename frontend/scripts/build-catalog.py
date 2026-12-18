@@ -37,7 +37,8 @@ for f in files:
     ds = d.get("description") or {}
     cat.append({"i":pid,"s":d["slug"],"n":d["name"],"b":d.get("brand") or "","c":slug,"a":"k" if d.get("audience")=="kids" else "a",
                 "g":d.get("gender") or "","k":colour(d.get("color")),"cl":d.get("color") or "","m":main,"t":d.get("traction") or "","st":ds.get("subtitle") or "",
-                "pm":(d.get("classification") or {}).get("product_model") or ""})
+                "pm":(d.get("classification") or {}).get("product_model") or "",
+                "r":(d.get("classification") or {}).get("root_model") or "","sm":(d.get("classification") or {}).get("submodel") or ""})
     gal = [img(u) for u in (d.get("image_gallery") or []) if u]
     if main in gal: gal.remove(main)
     json.dump({"i":pid,"s":d["slug"],"n":d["name"],"b":d.get("brand") or "","c":slug,"a":"k" if d.get("audience")=="kids" else "a",

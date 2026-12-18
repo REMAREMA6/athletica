@@ -4,8 +4,8 @@
   "name": "New Balance 442 V2 Team IN",
   "model": "442 V2 Team IN",
   "brand": "New Balance",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/ms42iib2"
   },
   "classification": {
-    "category": "accessories",
+    "category": "indoor-shoes",
     "confidence": "medium",
     "rule": "source fallback 'ofertas'",
     "root_model": "442",

@@ -4,8 +4,8 @@
   "name": "Nike Flex Classic Hair Ties - Pack of 6",
   "model": "Pack cintas de pelo Nike Flex Classic 6 unidades",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "",
@@ -68,7 +68,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/n1011925702os"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Pack",

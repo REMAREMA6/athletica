@@ -4,8 +4,8 @@
   "name": "Nike Fleece 2.0 Kids Neck Warmer",
   "model": "Braga de cuello Nike Fleece 2.0 Kids",
   "brand": "Nike",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Grey",
@@ -74,7 +74,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/n1000656076os"
   },
   "classification": {
-    "category": "clothing",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'braga'",
     "root_model": "Braga",

@@ -4,8 +4,8 @@
   "name": "Nike Refuel Locking 700 ml bottle",
   "model": "Botellín Nike Refuel Locking 700 ml",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -65,7 +65,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/n100766842324"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Botellin",

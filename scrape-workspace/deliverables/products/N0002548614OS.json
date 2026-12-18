@@ -4,8 +4,8 @@
   "name": "Nike Mixed Width Pack of 3 Hair Bands",
   "model": "Pack 3 cintas de pelo Nike Mixed Width",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Pink",
@@ -67,7 +67,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/n0002548614os"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Pack",

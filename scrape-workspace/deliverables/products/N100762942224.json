@@ -4,8 +4,8 @@
   "name": "Nike Recharge Chug Graphic Stainless Steel Water Bottle 700 ml",
   "model": "Botellín Nike Recharge Chug acero inoxidable Graphic 700 ml",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/n100762942224"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Botellin",

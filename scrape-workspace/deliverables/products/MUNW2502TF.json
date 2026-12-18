@@ -4,8 +4,8 @@
   "name": "Joma Mundial TF",
   "model": "Mundial",
   "brand": "Joma",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/munw2502tf"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "medium",
     "rule": "source fallback 'botas'",
     "root_model": "Mundial",

@@ -4,8 +4,8 @@
   "name": "Nike Women Tech and Grip Club Fleece",
   "model": "mujer Tech and Grip Club Fleece",
   "brand": "Nike",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Women",
   "color": "Grey",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/n1004361096"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'guante'",
     "root_model": "Women",

@@ -4,8 +4,8 @@
   "name": "Joma Mundial IN",
   "model": "Mundial IN",
   "brand": "Joma",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red / Orange",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/muns2507in"
   },
   "classification": {
-    "category": "accessories",
+    "category": "indoor-shoes",
     "confidence": "medium",
     "rule": "source fallback 'ofertas'",
     "root_model": "Mundial",

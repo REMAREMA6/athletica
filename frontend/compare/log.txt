@@ -34,7 +34,7 @@
   row 31 product         x=222   w=1462  h=315  | tile 233x286 img 233x233 | vis 6 | TrofeosVer más
   row 32 product         x=222   w=1462  h=315  | tile 233x286 img 233x233 | vis 6 | Tarjetas RegaloVer más
 
-=== mine-1920: viewport 1905 (scroll width 1905), 12734 tall; hero {'x': 0, 'y': 174, 'w': 1905, 'h': 613}; header h=134
+=== mine-1920: viewport 1905 (scroll width 1905), 12389 tall; hero {'x': 0, 'y': 174, 'w': 1905, 'h': 613}; header h=134
   row  1 banner-carousel x=203   w=1500  h=234  | tile 481x234 img 471x193 | vis 3 | None
   row  2 banner-carousel x=203   w=1500  h=606  | tile 481x606 img 471x565 | vis 3 | None
   row  3 product         x=203   w=1500  h=316  | tile 235x287 img 235x235 | vis 6 | Boots
@@ -49,26 +49,25 @@
   row 12 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | Training trousers
   row 13 banner-carousel x=203   w=1500  h=606  | tile 481x606 img 471x565 | vis 3 | None
   row 14 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | Women’s balls
-  row 15 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | Women’s boots
-  row 16 banner-carousel x=203   w=1500  h=234  | tile 481x234 img 471x193 | vis 3 | None
-  row 17 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | Spain kit
-  row 18 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | Argentina kit
-  row 19 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | National team pre-match
-  row 20 banner-static   x=203   w=1500  h=335  | tile 731x335 img 706x289 | vis 2 | None
-  row 21 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | Balls
-  row 22 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | Shin guards
-  row 23 banner-static   x=203   w=1500  h=335  | tile 731x335 img 706x289 | vis 2 | None
-  row 24 product         x=203   w=1500  h=316  | tile 235x287 img 235x235 | vis 6 | Goalkeeper gloves
-  row 25 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | Goalkeeper wear
+  row 15 banner-carousel x=203   w=1500  h=234  | tile 481x234 img 471x193 | vis 3 | None
+  row 16 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | Spain kit
+  row 17 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | Argentina kit
+  row 18 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | National team pre-match
+  row 19 banner-static   x=203   w=1500  h=335  | tile 731x335 img 706x289 | vis 2 | None
+  row 20 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | Balls
+  row 21 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | Shin guards
+  row 22 banner-static   x=203   w=1500  h=335  | tile 731x335 img 706x289 | vis 2 | None
+  row 23 product         x=203   w=1500  h=316  | tile 235x287 img 235x235 | vis 6 | Goalkeeper gloves
+  row 24 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | Goalkeeper wear
+  row 25 banner-static   x=203   w=1500  h=335  | tile 731x335 img 706x289 | vis 2 | None
   row 26 banner-static   x=203   w=1500  h=335  | tile 731x335 img 706x289 | vis 2 | None
-  row 27 banner-static   x=203   w=1500  h=335  | tile 731x335 img 706x289 | vis 2 | None
-  row 28 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | Futsal shoes
-  row 29 banner-static   x=203   w=1500  h=335  | tile 731x335 img 706x289 | vis 2 | None
-  row 30 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | Multi-stud boots
-  row 31 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | Accessories
-  row 32 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | Trophies
-  row 33 product         x=203   w=1500  h=316  | tile 235x287 img 235x235 | vis 6 | Gift cards
-  row 34 other           x=203   w=1500  h=72   | tile NonexNone img NonexNone | vis 0 | None
+  row 27 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | Futsal shoes
+  row 28 banner-static   x=203   w=1500  h=335  | tile 731x335 img 706x289 | vis 2 | None
+  row 29 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | Multi-stud boots
+  row 30 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | Accessories
+  row 31 product         x=203   w=1500  h=335  | tile 235x306 img 235x235 | vis 6 | Trophies
+  row 32 product         x=203   w=1500  h=316  | tile 235x287 img 235x235 | vis 6 | Gift cards
+  row 33 other           x=203   w=1500  h=72   | tile NonexNone img NonexNone | vis 0 | None
 
 === fm-1425: viewport 1410 (scroll width 1410), 12604 tall; hero {'x': 0, 'y': 174, 'w': 1410, 'h': 600}; header h=134
   row  0 banner-carousel x=14    w=1382  h=226  | tile 454x226 img 454x186 | vis 3 | Botas de fútbol adidas
@@ -105,7 +104,7 @@
   row 31 product         x=14    w=1382  h=302  | tile 220x273 img 220x220 | vis 6 | TrofeosVer más
   row 32 product         x=14    w=1382  h=302  | tile 220x273 img 220x220 | vis 6 | Tarjetas RegaloVer más
 
-=== mine-1425: viewport 1410 (scroll width 1410), 12232 tall; hero {'x': 0, 'y': 174, 'w': 1410, 'h': 593}; header h=134
+=== mine-1425: viewport 1410 (scroll width 1410), 11901 tall; hero {'x': 0, 'y': 174, 'w': 1410, 'h': 593}; header h=134
   row  1 banner-carousel x=0     w=1410  h=223  | tile 454x223 img 444x182 | vis 3 | None
   row  2 banner-carousel x=0     w=1410  h=574  | tile 454x574 img 444x533 | vis 3 | None
   row  3 product         x=0     w=1410  h=303  | tile 222x274 img 222x222 | vis 6 | Boots
@@ -120,26 +119,25 @@
   row 12 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | Training trousers
   row 13 banner-carousel x=0     w=1410  h=574  | tile 454x574 img 444x533 | vis 3 | None
   row 14 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | Women’s balls
-  row 15 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | Women’s boots
-  row 16 banner-carousel x=0     w=1410  h=223  | tile 454x223 img 444x182 | vis 3 | None
-  row 17 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | Spain kit
-  row 18 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | Argentina kit
-  row 19 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | National team pre-match
-  row 20 banner-static   x=0     w=1410  h=319  | tile 691x319 img 666x273 | vis 2 | None
-  row 21 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | Balls
-  row 22 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | Shin guards
-  row 23 banner-static   x=0     w=1410  h=319  | tile 691x319 img 666x273 | vis 2 | None
-  row 24 product         x=0     w=1410  h=303  | tile 222x274 img 222x222 | vis 6 | Goalkeeper gloves
-  row 25 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | Goalkeeper wear
+  row 15 banner-carousel x=0     w=1410  h=223  | tile 454x223 img 444x182 | vis 3 | None
+  row 16 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | Spain kit
+  row 17 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | Argentina kit
+  row 18 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | National team pre-match
+  row 19 banner-static   x=0     w=1410  h=319  | tile 691x319 img 666x273 | vis 2 | None
+  row 20 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | Balls
+  row 21 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | Shin guards
+  row 22 banner-static   x=0     w=1410  h=319  | tile 691x319 img 666x273 | vis 2 | None
+  row 23 product         x=0     w=1410  h=303  | tile 222x274 img 222x222 | vis 6 | Goalkeeper gloves
+  row 24 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | Goalkeeper wear
+  row 25 banner-static   x=0     w=1410  h=319  | tile 691x319 img 666x273 | vis 2 | None
   row 26 banner-static   x=0     w=1410  h=319  | tile 691x319 img 666x273 | vis 2 | None
-  row 27 banner-static   x=0     w=1410  h=319  | tile 691x319 img 666x273 | vis 2 | None
-  row 28 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | Futsal shoes
-  row 29 banner-static   x=0     w=1410  h=319  | tile 691x319 img 666x273 | vis 2 | None
-  row 30 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | Multi-stud boots
-  row 31 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | Accessories
-  row 32 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | Trophies
-  row 33 product         x=0     w=1410  h=303  | tile 222x274 img 222x222 | vis 6 | Gift cards
-  row 34 other           x=0     w=1410  h=72   | tile NonexNone img NonexNone | vis 0 | None
+  row 27 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | Futsal shoes
+  row 28 banner-static   x=0     w=1410  h=319  | tile 691x319 img 666x273 | vis 2 | None
+  row 29 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | Multi-stud boots
+  row 30 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | Accessories
+  row 31 product         x=0     w=1410  h=322  | tile 222x293 img 222x222 | vis 6 | Trophies
+  row 32 product         x=0     w=1410  h=303  | tile 222x274 img 222x222 | vis 6 | Gift cards
+  row 33 other           x=0     w=1410  h=72   | tile NonexNone img NonexNone | vis 0 | None
 
 === fm-1280: viewport 1265 (scroll width 1265), 11581 tall; hero {'x': 0, 'y': 170, 'w': 1265, 'h': 541}; header h=130
   row  0 banner-carousel x=13    w=1240  h=204  | tile 407x204 img 407x167 | vis 3 | Botas de fútbol adidas
@@ -176,7 +174,7 @@
   row 31 product         x=13    w=1240  h=275  | tile 196x246 img 196x196 | vis 6 | TrofeosVer más
   row 32 product         x=13    w=1240  h=275  | tile 196x246 img 196x196 | vis 6 | Tarjetas RegaloVer más
 
-=== mine-1280: viewport 1265 (scroll width 1265), 11339 tall; hero {'x': 0, 'y': 174, 'w': 1265, 'h': 533}; header h=134
+=== mine-1280: viewport 1265 (scroll width 1265), 11031 tall; hero {'x': 0, 'y': 174, 'w': 1265, 'h': 533}; header h=134
   row  1 banner-carousel x=0     w=1265  h=203  | tile 407x203 img 397x162 | vis 3 | None
   row  2 banner-carousel x=0     w=1265  h=517  | tile 407x517 img 397x476 | vis 3 | None
   row  3 product         x=0     w=1265  h=279  | tile 198x250 img 198x198 | vis 6 | Boots
@@ -191,23 +189,22 @@
   row 12 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Training trousers
   row 13 banner-carousel x=0     w=1265  h=517  | tile 407x517 img 397x476 | vis 3 | None
   row 14 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Women’s balls
-  row 15 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Women’s boots
-  row 16 banner-carousel x=0     w=1265  h=203  | tile 407x203 img 397x162 | vis 3 | None
-  row 17 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Spain kit
-  row 18 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Argentina kit
-  row 19 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | National team pre-match
-  row 20 banner-static   x=0     w=1265  h=290  | tile 620x290 img 595x244 | vis 2 | None
-  row 21 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Balls
-  row 22 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Shin guards
-  row 23 banner-static   x=0     w=1265  h=290  | tile 620x290 img 595x244 | vis 2 | None
-  row 24 product         x=0     w=1265  h=279  | tile 198x250 img 198x198 | vis 6 | Goalkeeper gloves
-  row 25 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Goalkeeper wear
+  row 15 banner-carousel x=0     w=1265  h=203  | tile 407x203 img 397x162 | vis 3 | None
+  row 16 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Spain kit
+  row 17 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Argentina kit
+  row 18 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | National team pre-match
+  row 19 banner-static   x=0     w=1265  h=290  | tile 620x290 img 595x244 | vis 2 | None
+  row 20 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Balls
+  row 21 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Shin guards
+  row 22 banner-static   x=0     w=1265  h=290  | tile 620x290 img 595x244 | vis 2 | None
+  row 23 product         x=0     w=1265  h=279  | tile 198x250 img 198x198 | vis 6 | Goalkeeper gloves
+  row 24 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Goalkeeper wear
+  row 25 banner-static   x=0     w=1265  h=290  | tile 620x290 img 595x244 | vis 2 | None
   row 26 banner-static   x=0     w=1265  h=290  | tile 620x290 img 595x244 | vis 2 | None
-  row 27 banner-static   x=0     w=1265  h=290  | tile 620x290 img 595x244 | vis 2 | None
-  row 28 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Futsal shoes
-  row 29 banner-static   x=0     w=1265  h=290  | tile 620x290 img 595x244 | vis 2 | None
-  row 30 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Multi-stud boots
-  row 31 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Accessories
-  row 32 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Trophies
-  row 33 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Gift cards
-  row 34 other           x=0     w=1265  h=72   | tile NonexNone img NonexNone | vis 0 | None
+  row 27 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Futsal shoes
+  row 28 banner-static   x=0     w=1265  h=290  | tile 620x290 img 595x244 | vis 2 | None
+  row 29 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Multi-stud boots
+  row 30 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Accessories
+  row 31 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Trophies
+  row 32 product         x=0     w=1265  h=298  | tile 198x269 img 198x198 | vis 6 | Gift cards
+  row 33 other           x=0     w=1265  h=72   | tile NonexNone img NonexNone | vis 0 | None

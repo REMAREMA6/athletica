@@ -4,8 +4,8 @@
   "name": "Studiamonds TPU 9mm Standard Rubber Stud - Transparent",
   "model": "Taco goma TPU 9mm Boots estándar Studiamonds transparente",
   "brand": "Studiamonds",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Transparent",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/t9ntt"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'bota'",
     "root_model": "Taco",

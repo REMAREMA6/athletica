@@ -4,8 +4,8 @@
   "name": "Tape Premier Sock 3.8cm x 20m",
   "model": "Tape Premier Sock 3,8cm x 20m",
   "brand": "Premier Sock Tape",
-  "category": "Socks",
-  "category_slug": "socks",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Yellow",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/tape3805"
   },
   "classification": {
-    "category": "socks",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'sock'",
     "root_model": "Tape",

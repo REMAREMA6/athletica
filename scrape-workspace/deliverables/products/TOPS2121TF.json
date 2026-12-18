@@ -4,8 +4,8 @@
   "name": "Joma Top Flex TF",
   "model": "Top Flex",
   "brand": "Joma",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -69,7 +69,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/tops2121tf"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Top",

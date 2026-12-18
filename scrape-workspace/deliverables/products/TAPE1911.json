@@ -4,8 +4,8 @@
   "name": "Premier Sock Tape 1.9cm x 33m",
   "model": "Tape Premier Sock 1,9cm x 33m",
   "brand": "Premier Sock Tape",
-  "category": "Socks",
-  "category_slug": "socks",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/tape1911"
   },
   "classification": {
-    "category": "socks",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'sock'",
     "root_model": "Tape",

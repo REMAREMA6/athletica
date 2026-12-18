@@ -4,8 +4,8 @@
   "name": "Castore Athletic Club 25 26",
   "model": "Athletic Club 25 26",
   "brand": "Castore",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Kits",
+  "category_slug": "kits",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -91,7 +91,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/tm11090-015"
   },
   "classification": {
-    "category": "apparel",
+    "category": "kits",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "Athletic",

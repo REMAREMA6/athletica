@@ -4,8 +4,8 @@
   "name": "Castore Athletic Club 2024 2025",
   "model": "Athletic Club 2024 2025",
   "brand": "Castore",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Kits",
+  "category_slug": "kits",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/tm6289-010"
   },
   "classification": {
-    "category": "apparel",
+    "category": "kits",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "Athletic",

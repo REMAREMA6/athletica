@@ -4,8 +4,8 @@
   "name": "Rinat Kratos Turf Jr",
   "model": "Kratos Turf Jr",
   "brand": "Rinat",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/krtfi109"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "multi-stud-boots",
     "confidence": "medium",
     "rule": "source fallback 'porteros'",
     "root_model": "Kratos",

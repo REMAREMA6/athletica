@@ -4,8 +4,8 @@
   "name": "adidas UCL 26 27 Training T.4",
   "model": "UCL 26 27 Training T.4",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kz2981-4"
   },
   "classification": {
-    "category": "apparel",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "UCL",

@@ -4,8 +4,8 @@
   "name": "Joma Liga 5 TF",
   "model": "Liga 5",
   "brand": "Joma",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red / Orange",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/ligw2507tf"
   },
   "classification": {
-    "category": "accessories",
+    "category": "multi-stud-boots",
     "confidence": "medium",
     "rule": "source fallback 'ofertas'",
     "root_model": "Liga 5",

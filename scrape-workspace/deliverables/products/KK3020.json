@@ -4,8 +4,8 @@
   "name": "adidas Arsenal Handball Spezial",
   "model": "Arsenal Handball Spezial",
   "brand": "adidas",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "Boots",
+  "category_slug": "boots",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Yellow",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kk3020"
   },
   "classification": {
-    "category": "balls",
+    "category": "boots",
     "confidence": "high",
     "rule": "name contains 'ball'",
     "root_model": "Arsenal Handball",

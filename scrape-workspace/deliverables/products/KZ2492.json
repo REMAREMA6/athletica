@@ -4,8 +4,8 @@
   "name": "adidas Real Madrid All Weather UCL Windbreaker Jacket",
   "model": "Cortavientos adidas Real Madrid All Weather UCL",
   "brand": "adidas",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kz2492"
   },
   "classification": {
-    "category": "clothing",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "Cortavientos",

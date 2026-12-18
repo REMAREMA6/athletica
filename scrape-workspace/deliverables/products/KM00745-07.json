@@ -4,8 +4,8 @@
   "name": "Leggings Knap'man Compression 45%",
   "model": "Mallas Knap'man Compression 45%",
   "brand": "Knap'Man",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Green",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/km00745-07"
   },
   "classification": {
-    "category": "clothing",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "Mallas",

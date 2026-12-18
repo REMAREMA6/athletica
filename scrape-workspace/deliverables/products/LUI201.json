@@ -4,8 +4,8 @@
   "name": "Rinat Mallas Kids Goalkeeper Gloves",
   "model": "Mallas de Goalkeeper Rinat Kids",
   "brand": "Rinat",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Kits",
+  "category_slug": "kits",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/lui201"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "kits",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "Mallas",

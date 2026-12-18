@@ -4,8 +4,8 @@
   "name": "adidas Real Madrid x Marvel Kids Training",
   "model": "Real Madrid x Marvel niño entrenamiento",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/kd6392"
   },
   "classification": {
-    "category": "boots",
+    "category": "apparel",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Real",

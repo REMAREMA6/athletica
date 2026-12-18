@@ -4,8 +4,8 @@
   "name": "adidas UCL 26 27 League Box T.4",
   "model": "UCL 26 27 League Box T.4",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Balls",
+  "category_slug": "balls",
   "audience": "kids",
   "gender": "Kids",
   "color": "White",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/ke9771-4"
   },
   "classification": {
-    "category": "boots",
+    "category": "balls",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "UCL",

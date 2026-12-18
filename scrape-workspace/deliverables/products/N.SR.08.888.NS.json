@@ -4,8 +4,8 @@
   "name": "Nike Training Cones - Pack of 10",
   "model": "Conos Nike training 10 unidades",
   "brand": "Nike",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Orange",
@@ -77,7 +77,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/n-sr-08-888-ns"
   },
   "classification": {
-    "category": "apparel",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains training",
     "root_model": "Conos",

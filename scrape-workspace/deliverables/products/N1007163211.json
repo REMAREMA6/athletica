@@ -4,8 +4,8 @@
   "name": "Nike Tech and Grip Club Fleece 2.0",
   "model": "Tech and Grip Club Fleece 2.0",
   "brand": "Nike",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Orange",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/n1007163211"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'guante'",
     "root_model": "Tech",

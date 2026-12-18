@@ -4,8 +4,8 @@
   "name": "Nike Flex Hair Bands (Pack of 2)",
   "model": "Pack 2 cintas de pelo Nike Flex",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Black",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/n1009191036os"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Pack",

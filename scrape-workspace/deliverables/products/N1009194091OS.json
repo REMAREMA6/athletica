@@ -4,8 +4,8 @@
   "name": "Nike Flex Pack of 6 Hair Ties",
   "model": "Pack 6 coleteros Nike Flex",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -60,7 +60,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/n1009194091os"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Pack",

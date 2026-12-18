@@ -4,8 +4,8 @@
   "name": "Nike Essential Ball Pump",
   "model": "Inflador Balls Nike Essential",
   "brand": "Nike",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Green",
@@ -71,7 +71,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/n-kj-02-753-ns"
   },
   "classification": {
-    "category": "balls",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'balon'",
     "root_model": "Inflador",

@@ -4,8 +4,8 @@
   "name": "Pack of 9 Nike Mixed Hair Bands",
   "model": "Pack 9 cintas de pelo Nike Mixed",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black / White",
@@ -67,7 +67,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/n0003537036os"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Pack",

@@ -4,8 +4,8 @@
   "name": "New Balance Tekela V4+ Magique Jr FG",
   "model": "Tekela V4+ Magique Jr",
   "brand": "New Balance",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Boots",
+  "category_slug": "boots",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black / Red",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/sjt3fr45"
   },
   "classification": {
-    "category": "accessories",
+    "category": "boots",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Tekela",

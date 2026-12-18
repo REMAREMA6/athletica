@@ -4,8 +4,8 @@
   "name": "Rinat Egotiko Kids Goalkeeper Shorts",
   "model": "de Goalkeeper Rinat Egotiko Kids",
   "brand": "Rinat",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/shsi109"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "de",

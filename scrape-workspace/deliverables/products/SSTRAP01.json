@@ -4,8 +4,8 @@
   "name": "ShortyStrap anti-pubalgia tights",
   "model": "Mallas ShortyStrap anti-pubalgia",
   "brand": "Shortystrap",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -65,7 +65,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/sstrap01"
   },
   "classification": {
-    "category": "apparel",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'short'",
     "root_model": "Mallas",

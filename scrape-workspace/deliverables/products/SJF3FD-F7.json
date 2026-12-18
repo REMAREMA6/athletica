@@ -4,8 +4,8 @@
   "name": "New Balance Furon v7 Dispatch Jr FG",
   "model": "Furon v7 Dispatch Jr",
   "brand": "New Balance",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Boots",
+  "category_slug": "boots",
   "audience": "kids",
   "gender": "Kids",
   "color": "Orange / Red",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/sjf3fd-f7"
   },
   "classification": {
-    "category": "accessories",
+    "category": "boots",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Furon",

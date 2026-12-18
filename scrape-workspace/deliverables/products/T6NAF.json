@@ -4,8 +4,8 @@
   "name": "Studiamonds 6 mm TPU Rubber Front Replacement Cleat for Standard Football Boots",
   "model": "Taco goma TPU 6mm Boots fútbol estándar Studiamonds",
   "brand": "Studiamonds",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Yellow",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/t6naf"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'bota'",
     "root_model": "Taco",

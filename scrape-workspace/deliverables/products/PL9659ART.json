@@ -4,8 +4,8 @@
   "name": "14x adidas Studiamonds TPU Studs Red + 2 Wrenches",
   "model": "14x tacos TPU adidas Studiamonds Red + 2 llaves",
   "brand": "Studiamonds",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/pl9659art"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'taco'",
     "root_model": "14x",

@@ -4,8 +4,8 @@
   "name": "SAK Adhesive Bandage 7.5cm x 4.5m",
   "model": "Venda adhesiva SAK 7,5cm x 4,5m",
   "brand": "Sak Project",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/sak1264-05"
   },
   "classification": {
-    "category": "clothing",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'venda'",
     "root_model": "Venda",

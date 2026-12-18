@@ -4,8 +4,8 @@
   "name": "Pretape Premier Sock Underwrap 7cm x 27m",
   "model": "Pretape Premier Sock Underwrap 7cm x 27m",
   "brand": "Premier Sock Tape",
-  "category": "Socks",
-  "category_slug": "socks",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Brown",
@@ -70,7 +70,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/pretape01"
   },
   "classification": {
-    "category": "socks",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'sock'",
     "root_model": "Pretape",

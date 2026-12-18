@@ -4,8 +4,8 @@
   "name": "Rinat Goalkeeper Kids Moyá Protec",
   "model": "portero niño Moyá Protec",
   "brand": "Rinat",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -68,7 +68,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/pmi109"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "Goalkeeper",

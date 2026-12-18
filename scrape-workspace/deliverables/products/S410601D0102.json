@@ -4,8 +4,8 @@
   "name": "Joma Spain Futsal Second Kit Jersey 2026",
   "model": "2a España Fútbol Sala 26",
   "brand": "Joma",
-  "category": "Indoor Shoes",
-  "category_slug": "indoor-shoes",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Brown",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/s410601d0102"
   },
   "classification": {
-    "category": "indoor-shoes",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'sala'",
     "root_model": "2nd",

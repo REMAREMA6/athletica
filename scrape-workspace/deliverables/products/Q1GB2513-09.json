@@ -4,8 +4,8 @@
   "name": "Mizuno Morelia Sala Pro TF",
   "model": "Morelia Sala Pro",
   "brand": "Mizuno",
-  "category": "Indoor Shoes",
-  "category_slug": "indoor-shoes",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/q1gb2513-09"
   },
   "classification": {
-    "category": "indoor-shoes",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "name contains 'sala'",
     "root_model": "Morelia",

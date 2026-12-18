@@ -4,8 +4,8 @@
   "name": "2x TPU Rubber Studs for adidas Football Boots - Studiamonds",
   "model": "2x tacos goma TPU Boots fútbol adidas Studiamonds",
   "brand": "Studiamonds",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Orange",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/p1619anf"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'bota'",
     "root_model": "2x",

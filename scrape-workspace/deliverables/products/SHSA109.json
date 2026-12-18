@@ -4,8 +4,8 @@
   "name": "Rinat Egotiko Goalkeeper Shorts",
   "model": "de Goalkeeper Rinat Egotiko",
   "brand": "Rinat",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/shsa109"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "apparel",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "de",

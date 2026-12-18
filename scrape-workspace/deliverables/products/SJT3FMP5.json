@@ -4,8 +4,8 @@
   "name": "New Balance Tekela V5 Team Low Laced Jr FG",
   "model": "Tekela V5 Team Low Laced Jr",
   "brand": "New Balance",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Boots",
+  "category_slug": "boots",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -97,7 +97,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/sjt3fmp5"
   },
   "classification": {
-    "category": "accessories",
+    "category": "boots",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Tekela",

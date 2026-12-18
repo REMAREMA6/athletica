@@ -4,8 +4,8 @@
   "name": "Nike Max Cushioned Ankle Socks - 3 Pairs",
   "model": "tobilleros Nike Max Cushioned 3 pares",
   "brand": "Nike",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Socks",
+  "category_slug": "socks",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/sx5549-010"
   },
   "classification": {
-    "category": "boots",
+    "category": "socks",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "tobilleros",

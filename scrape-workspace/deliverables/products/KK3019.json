@@ -4,8 +4,8 @@
   "name": "adidas Madrid Handball Spezial",
   "model": "Madrid Handball Spezial",
   "brand": "adidas",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Brown",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kk3019"
   },
   "classification": {
-    "category": "balls",
+    "category": "indoor-shoes",
     "confidence": "high",
     "rule": "name contains 'ball'",
     "root_model": "Madrid Handball",

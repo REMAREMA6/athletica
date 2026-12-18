@@ -4,8 +4,8 @@
   "name": "Knap'Man Compression 25% Tights",
   "model": "Mallas Knap'man Compression 25%",
   "brand": "Knap'Man",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/km00725-02"
   },
   "classification": {
-    "category": "clothing",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'ropa'",
     "root_model": "Mallas",

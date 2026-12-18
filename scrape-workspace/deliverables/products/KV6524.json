@@ -4,8 +4,8 @@
   "name": "adidas Predator Pro",
   "model": "Predator Pro",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Red / Orange",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kv6524"
   },
   "classification": {
-    "category": "boots",
+    "category": "goalkeeper-gloves",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Predator",

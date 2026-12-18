@@ -4,8 +4,8 @@
   "name": "Joma Liga 5 IN",
   "model": "Liga 5 IN",
   "brand": "Joma",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Indoor Shoes",
+  "category_slug": "indoor-shoes",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/ligw2501in"
   },
   "classification": {
-    "category": "accessories",
+    "category": "indoor-shoes",
     "confidence": "medium",
     "rule": "source fallback 'ofertas'",
     "root_model": "Liga 5",

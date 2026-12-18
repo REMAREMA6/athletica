@@ -4,8 +4,8 @@
   "name": "Mini FCB UEFA Champions League Cup 45 mm with Pedestal",
   "model": "Mini Copa UEFA Champions League FCB 45 mm con pedestal",
   "brand": "",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Balls",
+  "category_slug": "balls",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Silver",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/uefa-cl-barca-45-hp"
   },
   "classification": {
-    "category": "accessories",
+    "category": "balls",
     "confidence": "medium",
     "rule": "source fallback 'equipos'",
     "root_model": "Mini",

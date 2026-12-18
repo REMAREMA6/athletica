@@ -4,8 +4,8 @@
   "name": "Rinat Uno Premier Turf Jr",
   "model": "Uno Premier Turf Jr",
   "brand": "Rinat",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "kids",
   "gender": "Kids",
   "color": "White / Red",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/unti131"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "multi-stud-boots",
     "confidence": "medium",
     "rule": "source fallback 'porteros'",
     "root_model": "Uno",

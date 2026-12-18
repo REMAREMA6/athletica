@@ -4,8 +4,8 @@
   "name": "UEFA Champions League Starball Key Ring with Trophy",
   "model": "Llavero UEFA Champions League starball con trofeo",
   "brand": "",
-  "category": "Balls",
-  "category_slug": "balls",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Silver / Blue",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/uefa-cl-sa-star"
   },
   "classification": {
-    "category": "balls",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'ball'",
     "root_model": "Llavero",

@@ -4,8 +4,8 @@
   "name": "Mini Europa League Cup with Pedestal",
   "model": "Mini Copa con pedestal Europa League",
   "brand": "",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Silver / Grey",
@@ -71,7 +71,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/uefa-el-45-hp"
   },
   "classification": {
-    "category": "clothing",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'ropa'",
     "root_model": "Mini",

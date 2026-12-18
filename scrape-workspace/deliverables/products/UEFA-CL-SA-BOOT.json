@@ -4,8 +4,8 @@
   "name": "UEFA Champions League 2D Keyring 30 mm with 45 mm Boot",
   "model": "Llavero UEFA Champions League 2D 30 mm bota 45 mm",
   "brand": "",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Silver",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/uefa-cl-sa-boot"
   },
   "classification": {
-    "category": "boots",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'bota'",
     "root_model": "Llavero",

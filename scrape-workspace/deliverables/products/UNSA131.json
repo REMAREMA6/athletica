@@ -4,8 +4,8 @@
   "name": "Rinat Uno Premier AS",
   "model": "Uno Premier AS",
   "brand": "Rinat",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "White / Red",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/unsa131"
   },
   "classification": {
-    "category": "accessories",
+    "category": "goalkeeper-gloves",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Uno",

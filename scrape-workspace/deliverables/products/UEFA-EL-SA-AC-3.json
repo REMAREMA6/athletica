@@ -4,8 +4,8 @@
   "name": "UEFA Europa League 2-Piece Keyring",
   "model": "Llavero UEFA Europa League 2 partes",
   "brand": "",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Silver",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/uefa-el-sa-ac-3"
   },
   "classification": {
-    "category": "clothing",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'ropa'",
     "root_model": "Llavero",

@@ -4,8 +4,8 @@
   "name": "adidas Real Madrid x FARM Rio",
   "model": "Real Madrid x Farm Rio",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Green",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kg5377"
   },
   "classification": {
-    "category": "boots",
+    "category": "apparel",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Real",

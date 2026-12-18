@@ -4,8 +4,8 @@
   "name": "adidas Real Madrid Kids EQT",
   "model": "Real Madrid niño EQT",
   "brand": "adidas",
-  "category": "Jerseys",
-  "category_slug": "jerseys",
+  "category": "Kits",
+  "category_slug": "kits",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -81,7 +81,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/kg2978"
   },
   "classification": {
-    "category": "jerseys",
+    "category": "kits",
     "confidence": "high",
     "rule": "name contains 'camiseta'",
     "root_model": "Real Madrid",

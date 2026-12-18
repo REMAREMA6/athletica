@@ -4,8 +4,8 @@
   "name": "Rinat Goalkeeper Sleeves",
   "model": "Manguitos Rinat Goalkeeper",
   "brand": "Rinat",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Shin Guards",
+  "category_slug": "shin-guards",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -73,7 +73,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/rinatco-mne-a"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "shin-guards",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "Manguitos",

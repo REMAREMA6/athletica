@@ -4,8 +4,8 @@
   "name": "adidas F50 League",
   "model": "F50 League",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Shin Guards",
+  "category_slug": "shin-guards",
   "audience": "kids",
   "gender": "Kids",
   "color": "Purple",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/ke5212"
   },
   "classification": {
-    "category": "boots",
+    "category": "shin-guards",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "F50",

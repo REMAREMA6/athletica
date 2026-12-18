@@ -4,8 +4,8 @@
   "name": "adidas Predator Match FingerSave",
   "model": "Predator Match FingerSave",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black / Green",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/ke9701"
   },
   "classification": {
-    "category": "boots",
+    "category": "goalkeeper-gloves",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Predator",

@@ -1,15 +1,15 @@
 desktop home broken images: 0
 desktop boots broken images: 0
-desktop boots-filtered broken images: 0
-desktop product broken images: 6
+desktop boots-filtered broken images: 1
+desktop product broken images: 15
 desktop brands broken images: 0
-desktop search broken images: 0
+desktop search broken images: 2
 desktop gloves broken images: 0
 desktop jerseys broken images: 0
 mobile home broken images: 0
 mobile boots broken images: 0
-mobile boots-filtered broken images: 0
-mobile product broken images: 6
+mobile boots-filtered broken images: 1
+mobile product broken images: 15
 DESKTOP visible arrow buttons (want >0): 56
 BANNER photos: 90 tiles, 90 different photos (repeats: 0)
 BANNER photos that failed to load: 31
@@ -26,9 +26,27 @@ BANNER row 9: 2 banners, each 681 x 279
 BANNER row 10: 2 banners, each 681 x 279
 BANNER row 11: 2 banners, each 681 x 279
 BANNER row 12: 2 banners, each 681 x 279
-DESKTOP hero mouse-drag: slide 4 -> 0 (drag left) -> 4 (drag right)
+DESKTOP hero mouse-drag: slide 1 -> 2 (drag left) -> 1 (drag right)
 DESKTOP row mouse-drag: scrollLeft 0 -> 711
 TABLET visible arrow buttons (want 0): 0
 PHONE visible arrow buttons (want 0): 0
 PHONE hero swipe: slide 0 -> 1 (swipe left) -> 0 (swipe right)
 PHONE row swipe: scrollLeft 0 -> 363
+PASS desktop: filter panel visible in the side column 
+PASS desktop: no Filter button 
+PASS desktop: only Brand/Model/Colour filters (no gender/traction/season/size/price) ['brand', 'model', 'color']
+PASS desktop: sort dropdown present 
+PASS brand link goes to /c/boots/nike http://localhost:3100/c/boots/nike
+PASS breadcrumb is Home / Boots / Nike Home / Boots / Nike
+PASS title is 'Nike Boots' NIKE BOOTS
+PASS Nike page has fewer products than all Boots 620 < 1738
+PASS brand page has no Brand filter, has Model ['model', 'color']
+PASS picking model 'Mercurial' narrows to 280 products page says 280
+PASS sub-model list appears after picking a model (when it has any) ['model', 'sub', 'color']
+PASS unknown brand in category gives 404 404
+PASS phone: filters are hidden on first view 
+PASS phone: Filter button and sort dropdown visible 
+PASS phone: first product starts within the first screen y=513
+PASS phone: tapping Filter opens the panel 
+PASS phone: Close hides the panel again 
+PASS phone: sort dropdown opens with options 

@@ -4,8 +4,8 @@
   "name": "Mini UEFA Champions League Cup 100 mm",
   "model": "Mini copa UEFA Champions League 100 mm",
   "brand": "",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Balls",
+  "category_slug": "balls",
   "audience": "kids",
   "gender": "Kids",
   "color": "Silver",
@@ -79,7 +79,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/uefa-cl-100"
   },
   "classification": {
-    "category": "accessories",
+    "category": "balls",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Mini",

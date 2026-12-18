@@ -4,8 +4,8 @@
   "name": "Mini UEFA Europa League Trophy 80 mm",
   "model": "Mini Copa UEFA Europa League 80 mm",
   "brand": "",
-  "category": "Clothing",
-  "category_slug": "clothing",
+  "category": "Accessories",
+  "category_slug": "accessories",
   "audience": "kids",
   "gender": "Kids",
   "color": "Silver",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/uefa-el-80"
   },
   "classification": {
-    "category": "clothing",
+    "category": "accessories",
     "confidence": "high",
     "rule": "name contains 'ropa'",
     "root_model": "Mini",

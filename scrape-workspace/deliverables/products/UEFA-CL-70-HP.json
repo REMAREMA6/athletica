@@ -4,8 +4,8 @@
   "name": "UEFA Champions League Mini Cup 70 mm",
   "model": "Mini copa UEFA Champions League 70 mm",
   "brand": "",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Balls",
+  "category_slug": "balls",
   "audience": "kids",
   "gender": "Kids",
   "color": "Silver",
@@ -75,7 +75,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/uefa-cl-70-hp"
   },
   "classification": {
-    "category": "accessories",
+    "category": "balls",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Mini",

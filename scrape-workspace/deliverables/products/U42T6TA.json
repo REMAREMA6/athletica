@@ -4,8 +4,8 @@
   "name": "New Balance 442 V3 Pro TF",
   "model": "442 V3 Pro",
   "brand": "New Balance",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -83,7 +83,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/u42t6ta"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "medium",
     "rule": "source fallback 'botas'",
     "root_model": "442",

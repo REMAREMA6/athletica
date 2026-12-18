@@ -4,8 +4,8 @@
   "name": "adidas Argentina 2026 Kids Away Jersey - Messi",
   "model": "2a Argentina niño Messi 26",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/kh3942"
   },
   "classification": {
-    "category": "boots",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "2nd",

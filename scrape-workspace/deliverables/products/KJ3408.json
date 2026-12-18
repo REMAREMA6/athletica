@@ -4,8 +4,8 @@
   "name": "adidas F50 Hyperfast Club TF",
   "model": "F50 Hyperfast Club",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Multi-Stud Boots",
+  "category_slug": "multi-stud-boots",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kj3408"
   },
   "classification": {
-    "category": "boots",
+    "category": "multi-stud-boots",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "F50",

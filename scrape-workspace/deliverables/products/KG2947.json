@@ -4,8 +4,8 @@
   "name": "adidas Real Madrid DNA Baby Tracksuit",
   "model": "Chándal adidas Real Madrid bebé DNA",
   "brand": "adidas",
-  "category": "Accessories",
-  "category_slug": "accessories",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "kids",
   "gender": "Kids",
   "color": "Blue",
@@ -89,7 +89,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/kg2947"
   },
   "classification": {
-    "category": "accessories",
+    "category": "apparel",
     "confidence": "low",
     "rule": "no rule matched",
     "root_model": "Snail",

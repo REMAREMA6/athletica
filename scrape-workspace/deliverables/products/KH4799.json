@@ -4,8 +4,8 @@
   "name": "adidas Manchester United Kids Tracksuit",
   "model": "Chándal adidas Manchester United Kids",
   "brand": "adidas",
-  "category": "Kits",
-  "category_slug": "kits",
+  "category": "Apparel",
+  "category_slug": "apparel",
   "audience": "kids",
   "gender": "Kids",
   "color": "Red / Black",
@@ -87,7 +87,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/kh4799"
   },
   "classification": {
-    "category": "kits",
+    "category": "apparel",
     "confidence": "medium",
     "rule": "source fallback 'equipaciones'",
     "root_model": "Snail",

@@ -4,8 +4,8 @@
   "name": "adidas Kids Tierro 26 GK",
   "model": "niño Tierro 26 GK",
   "brand": "adidas",
-  "category": "Apparel",
-  "category_slug": "apparel",
+  "category": "Goalkeeper Gloves",
+  "category_slug": "goalkeeper-gloves",
   "audience": "kids",
   "gender": "Kids",
   "color": "Black",
@@ -85,7 +85,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kids-producto/kf5961"
   },
   "classification": {
-    "category": "apparel",
+    "category": "goalkeeper-gloves",
     "confidence": "high",
     "rule": "name contains 'pantalon'",
     "root_model": "Kids",

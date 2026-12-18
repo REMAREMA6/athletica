@@ -4,8 +4,8 @@
   "name": "adidas Spain Unai Simón Goalkeeper Final WC 26",
   "model": "España Unai Simón portero Final WC 26",
   "brand": "adidas",
-  "category": "Goalkeeper Gloves",
-  "category_slug": "goalkeeper-gloves",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Blue",
@@ -93,7 +93,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kb8371-23u"
   },
   "classification": {
-    "category": "goalkeeper-gloves",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "name contains 'portero'",
     "root_model": "Spain",

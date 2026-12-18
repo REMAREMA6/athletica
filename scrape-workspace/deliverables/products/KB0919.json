@@ -4,8 +4,8 @@
   "name": "adidas Mexico Training",
   "model": "México entrenamiento",
   "brand": "adidas",
-  "category": "Boots",
-  "category_slug": "boots",
+  "category": "Jerseys",
+  "category_slug": "jerseys",
   "audience": "adult",
   "gender": "Unisex",
   "color": "Black",
@@ -93,7 +93,7 @@
     "futbolmania_url": "https://www.futbolmania.com/es/kb0919"
   },
   "classification": {
-    "category": "boots",
+    "category": "jerseys",
     "confidence": "high",
     "rule": "boot model",
     "root_model": "Mexico",

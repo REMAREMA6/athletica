@@ -59,8 +59,8 @@ export default async function Page({ params }: P) {
         ["Grip socks and socks", "/c/socks", not(pick({ ...aud, cat: "socks" }, 12))],
         ["Shin guards", "/c/shin-guards", not(pick({ ...aud, cat: "shin-guards" }, 12))],
         ["Goalkeeper gloves", "/c/goalkeeper-gloves", not(pick({ ...aud, cat: "goalkeeper-gloves" }, 12))],
-        ["Supports and tape", "/c/accessories", acc(/tape|support|wrist|ankle|knee/i)],
-        ["Boot accessories", "/c/accessories", acc(/lace|\bstuds?\b|insole|boot bag/i)],
+        ["Supports and tape", "/c/accessories", acc(/\btape\b|\bsupport\b|\bankle\b|\bknee\b|wristband/i)],
+        ["Boot accessories", "/c/accessories", acc(/\blaces?\b|\bstuds?\b|\binsoles?\b|boot bag/i)],
         ["Bags and bottles", "/c/accessories", acc(/\bbag\b|backpack|bottle/i)],
         ["Balls", "/c/balls", not(pick({ ...aud, cat: "balls" }, 12))],
       ]

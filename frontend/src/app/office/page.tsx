@@ -3,6 +3,7 @@ import Link from "next/link";
 import { cookies } from "next/headers";
 import { officeReady, validSession } from "@/lib/office";
 import { login, logout } from "./actions";
+import { OPEN } from "./shared";
 import { Products } from "./Products";
 import { HomeContent } from "./HomeContent";
 import { Categories } from "./Categories";
@@ -17,7 +18,7 @@ const TABS = [["products", "Products"], ["home", "Home page"], ["categories", "C
 export default async function Office({ searchParams }: P) {
   const all = await searchParams;
   const { tab = "products", part, saved, error } = all;
-  const signedIn = validSession((await cookies()).get("office_token")?.value);
+  const signedIn = OPEN || validSession((await cookies()).get("office_token")?.value);
 
   if (!officeReady)
     return <div className="container-x py-10"><h1 className="font-display text-3xl font-extrabold uppercase">Office</h1><p className="mt-3 text-sm text-muted">The office is not connected to a database yet.</p></div>;

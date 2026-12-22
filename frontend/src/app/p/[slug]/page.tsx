@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { brandSlug, catLabel, getProduct, img, options, pick, pickRe, type Card } from "@/lib/data";
+import { getOverride } from "@/lib/office";
 import { Gallery } from "@/components/Gallery";
 import { FavButton } from "@/components/Fav";
 import { ProductCard } from "@/components/ProductCard";
@@ -29,8 +30,14 @@ function Rows({ rows }: { rows: RowDef[] }) {
 }
 
 export default async function Page({ params }: P) {
-  const p = getProduct((await params).slug);
-  if (!p) notFound();
+  const { slug } = await params;
+  const base = getProduct(slug);
+  if (!base) notFound();
+  // Changes made in the office sit on top of the product file.
+  const o = await getOverride(slug);
+  if (o?.hidden) notFound();
+  const p = { ...base, pr: o?.price ?? base.pr, sz: o?.sizes ?? base.sz };
+  const inStock = o?.in_stock ?? true;
   const opts = options(p.pm, p.s);
   const aud = { aud: p.a };
   const cat = catLabel(p.c).toLowerCase();
@@ -138,7 +145,9 @@ export default async function Page({ params }: P) {
                 ? <div className="mt-2 grid grid-cols-4 gap-2">{p.sz.map((s) => <span key={s} className="rounded-lg border border-line py-2 text-center text-sm">{s}</span>)}</div>
                 : <p className="mt-2 rounded-lg border border-dashed border-line py-3 text-center text-sm text-muted">Sizes coming soon</p>}
             </div>
-            <p className="mt-5 flex items-center gap-2 text-sm font-semibold text-lime"><span className="h-2 w-2 rounded-full bg-lime" />In stock</p>
+            {inStock
+              ? <p className="mt-5 flex items-center gap-2 text-sm font-semibold text-lime"><span className="h-2 w-2 rounded-full bg-lime" />In stock</p>
+              : <p className="mt-5 flex items-center gap-2 text-sm font-semibold text-neutral-400"><span className="h-2 w-2 rounded-full bg-neutral-500" />Out of stock</p>}
             <button disabled className="mt-3 w-full cursor-not-allowed rounded-full bg-lime/30 py-3.5 text-sm font-extrabold uppercase tracking-wide text-lime/70">Add to bag</button>
             <div className="mt-3 flex justify-center"><FavButton slug={p.s} label className="rounded-full border border-line px-5 py-2.5 hover:border-lime" /></div>
           </div>

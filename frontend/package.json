@@ -12,6 +12,7 @@
     "@fontsource-variable/inter": "^5.1.0",
     "@fontsource/barlow-condensed": "^5.1.0",
     "next": "^15.1.0",
+    "postgres": "^3.4.11",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },

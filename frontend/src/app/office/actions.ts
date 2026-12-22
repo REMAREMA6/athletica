@@ -3,15 +3,17 @@
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
-import { saveOverride, signIn } from "@/lib/office";
+import { checkPassword, newSession, saveOverride, SESSION_SECONDS, validSession } from "@/lib/office";
 import { getProduct } from "@/lib/data";
 
 const COOKIE = "office_token";
 
 export async function login(form: FormData) {
-  const s = await signIn(String(form.get("email")), String(form.get("password")));
-  if (!s) redirect("/office?error=login");
-  (await cookies()).set(COOKIE, s.token, { httpOnly: true, secure: process.env.NODE_ENV === "production", sameSite: "strict", path: "/office", maxAge: s.maxAge });
+  if (!checkPassword(String(form.get("password")))) {
+    await new Promise((r) => setTimeout(r, 1000)); // slows down guessing
+    redirect("/office?error=login");
+  }
+  (await cookies()).set(COOKIE, newSession(), { httpOnly: true, secure: process.env.NODE_ENV === "production", sameSite: "strict", path: "/office", maxAge: SESSION_SECONDS });
   redirect("/office");
 }
 
@@ -21,13 +23,12 @@ export async function logout() {
 }
 
 export async function save(form: FormData) {
-  const token = (await cookies()).get(COOKIE)?.value;
-  if (!token) redirect("/office");
+  if (!validSession((await cookies()).get(COOKIE)?.value)) redirect("/office");
   const slug = String(form.get("slug"));
   if (!getProduct(slug)) redirect("/office");
   const price = String(form.get("price")).trim();
   const sizes = String(form.get("sizes")).split(",").map((s) => s.trim()).filter(Boolean);
-  const ok = await saveOverride(token, {
+  const ok = await saveOverride({
     slug,
     price: price === "" ? null : Number(price),
     sizes: sizes.length ? sizes : null,

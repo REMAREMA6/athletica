@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { cookies } from "next/headers";
 import { getProduct, query } from "@/lib/data";
-import { getOverride, officeReady } from "@/lib/office";
+import { getOverride, officeReady, validSession } from "@/lib/office";
 import { login, logout, save } from "./actions";
 
 export const metadata: Metadata = { title: "Office", robots: { index: false, follow: false } };
@@ -13,7 +13,7 @@ const button = "rounded-full bg-lime px-6 py-3 text-sm font-extrabold uppercase 
 
 export default async function Office({ searchParams }: P) {
   const { q, p: slug, saved, error } = await searchParams;
-  const signedIn = Boolean((await cookies()).get("office_token"));
+  const signedIn = validSession((await cookies()).get("office_token")?.value);
 
   if (!officeReady)
     return <div className="container-x py-10"><h1 className="font-display text-3xl font-extrabold uppercase">Office</h1><p className="mt-3 text-sm text-muted">The office is not connected to a database yet.</p></div>;
@@ -22,8 +22,7 @@ export default async function Office({ searchParams }: P) {
     return (
       <form action={login} className="container-x max-w-sm space-y-4 py-10">
         <h1 className="font-display text-3xl font-extrabold uppercase">Office sign in</h1>
-        {error && <p role="alert" className="text-sm text-red-400">That email and password did not work.</p>}
-        <label className="block text-sm">Email<input name="email" type="email" required className={input} /></label>
+        {error && <p role="alert" className="text-sm text-red-400">That password did not work.</p>}
         <label className="block text-sm">Password<input name="password" type="password" required className={input} /></label>
         <button className={button}>Sign in</button>
       </form>
@@ -55,7 +54,7 @@ export default async function Office({ searchParams }: P) {
         <form action={save} key={slug} className="max-w-md space-y-4 rounded-3xl border border-line bg-panel p-6">
           <h2 className="font-bold">{product.n} <span className="text-muted">· {product.cl}</span></h2>
           {saved && <p role="status" className="text-sm text-lime">Saved. The store shows it within a minute.</p>}
-          {error === "save" && <p role="alert" className="text-sm text-red-400">Not saved. Sign out, sign in again and retry.</p>}
+          {error === "save" && <p role="alert" className="text-sm text-red-400">Not saved. The database did not answer. Try again.</p>}
           <input type="hidden" name="slug" value={slug} />
           <label className="block text-sm">Price (€)<input name="price" type="number" step="0.01" min="0" defaultValue={o?.price ?? ""} className={input} /></label>
           <label className="block text-sm">Sizes, separated by commas<input name="sizes" defaultValue={(o?.sizes ?? product.sz).join(", ")} placeholder="39, 40, 41" className={input} /></label>

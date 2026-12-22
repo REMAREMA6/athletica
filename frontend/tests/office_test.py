@@ -29,7 +29,7 @@ def check(label, passed, proof=""):
     print("PASS" if passed else "FAIL", label, proof)
 
 
-sql("delete from office_products; delete from office_settings; delete from office_clicks")
+sql("delete from office_products; delete from office_settings; delete from office_clicks; delete from office_images")
 with sync_playwright() as p:
     browser = p.chromium.launch()
     page = browser.new_page(viewport={"width": 1280, "height": 900})
@@ -206,6 +206,146 @@ with sync_playwright() as p:
     original("/office?tab=categories")
     check("Original categories come back", menu()[0] == "Boots")
 
+    # --- add a product
+    def db(q):
+        return sql(q)
+
+    def visit(path):
+        response = page.goto(f"{BASE}{path}")
+        return response.status, page.locator("main").inner_text()
+
+    def found(term, s):
+        page.goto(f"{BASE}/search?q={quote(term)}")
+        page.locator("main [data-count]").wait_for()
+        return page.locator(f'main a[href="/p/{s}"]').count() > 0
+
+    page.goto(f"{BASE}/office")
+    page.get_by_role("link", name="Add product").click()
+    page.fill("main input[name=name]", "Zed Test Boot")
+    page.fill("main input[name=brand]", "Zedbrand")
+    page.select_option("main select[name=category]", "boots")
+    page.fill("main input[name=colour]", "Red")
+    page.fill("main textarea[name=description]", "First line.\nSecond line.")
+    page.set_input_files("main input[name=files]", str(shots / "01-product-before.png"))
+    page.wait_for_function("!document.querySelector('main button').disabled")
+    page.fill("main input[name=price]", "55")
+    page.fill("main input[name=sizes]", "40, 41")
+    save()
+    new = "zed-test-boot-red"
+    check("New product is in the database", db(f"select is_new, price, details->>'n' from office_products where slug='{new}'") == "t|55.00|Zed Test Boot")
+    shot("14-new-product-form")
+    picture = db(f"select details->'gal'->>0 from office_products where slug='{new}'")
+    loaded = page.request.get(f"{BASE}{picture}")
+    check("Uploaded picture is served", loaded.status == 200 and loaded.headers["content-type"] == "image/jpeg", picture)
+    status, text = visit(f"/p/{new}")
+    check("New product has its own store page", status == 200 and "55.00" in text and "41" in text and "Second line." in text, f"status {status}")
+    shot("15-new-product-page")
+    check("New product is in search", found("Zed Test", new))
+    status, text = visit("/brand/zedbrand")
+    check("New brand has its own page", status == 200 and "Zed Test Boot" in text, f"status {status}")
+
+    # --- change name, brand, category, description and pictures of an existing product
+    def fields():
+        return {k: page.locator(f"main [name={k}]").input_value() for k in ["name", "brand", "category", "description"]}
+
+    edit()
+    before = fields()
+    pictures = page.locator("main input[name=gal]").count()
+    page.fill("main input[name=name]", "Renamed Test Studs")
+    page.fill("main input[name=brand]", "Zedbrand")
+    page.select_option("main select[name=category]", "socks")
+    page.fill("main textarea[name=description]", "A new description.")
+    address = "https://example.com/new-picture.jpg"
+    page.fill("main textarea[name=addresses]", address)
+    save()
+    status, text = visit(f"/p/{slug}")
+    check("Store page shows the new name and description", "renamed test studs" in text.lower() and "A new description." in text)
+    check("Picture was added", page.locator(f'main img[src="{address}"]').count() > 0)
+    status, text = visit("/c/socks/zedbrand")
+    check("Product moved to the new category and brand", status == 200 and "Renamed Test Studs" in text)
+    shot("16-moved-product")
+    edit()
+    page.fill("main input[name=name]", before["name"])
+    page.fill("main input[name=brand]", before["brand"])
+    page.select_option("main select[name=category]", before["category"])
+    page.fill("main textarea[name=description]", before["description"])
+    page.locator("main input[name=remove]").nth(pictures).check()
+    save()
+    left = db(f"select coalesce(details::text,'') from office_products where slug='{slug}'")
+    check("Putting everything back leaves no changes saved", left == "", left)
+
+    # --- delete one product and bring it back
+    def delete(sure):
+        page.goto(f"{BASE}/office?p={new}")
+        if sure:
+            page.check("main input[name=sure]")
+        page.get_by_role("button", name="Delete product").click()
+
+    delete(False)
+    page.wait_for_url("**error=sure")
+    check("Delete without confirming does nothing", db(f"select deleted from office_products where slug='{new}'") == "f")
+    delete(True)
+    page.wait_for_url("**view=deleted*")
+    shot("17-deleted-list")
+    status, _ = visit(f"/p/{new}")
+    check("Deleted product page is gone", status == 404, f"status {status}")
+    check("Deleted product is gone from search", not found("Zed Test", new))
+    page.goto(f"{BASE}/office?view=deleted")
+    page.get_by_role("button", name="Bring back").click()
+    page.get_by_role("status").filter(has_text="Saved").wait_for()
+    status, _ = visit(f"/p/{new}")
+    check("Deleted product can be brought back", status == 200, f"status {status}")
+
+    # --- many products at once
+    def apply(action, everything=False, value="", category=""):
+        if everything:
+            page.check("main input[name=all]")
+        page.select_option("main select[name=action]", action)
+        page.fill("main input[name=value]", value)
+        page.select_option("main select[name=to_category]", category)
+        page.get_by_role("button", name="Apply").click()
+
+    def saved():
+        page.get_by_role("status").filter(has_text="Saved").wait_for()
+
+    page.goto(f"{BASE}/office?q=studiamonds")
+    ticks = page.locator("main input[name=slug]")
+    chosen = [ticks.nth(0).get_attribute("value"), ticks.nth(1).get_attribute("value")]
+    ticks.nth(0).check()
+    ticks.nth(1).check()
+    apply("price", value="12.50")
+    saved()
+    inlist = ",".join(f"'{c}'" for c in chosen)
+    check("Price set on the two ticked products only", db(f"select count(*) from office_products where price=12.50") == "2" and db(f"select count(*) from office_products where price=12.50 and slug in ({inlist})") == "2")
+    status, text = visit(f"/p/{chosen[1]}")
+    check("Store shows the bulk price", "12.50" in text)
+
+    page.goto(f"{BASE}/office?cat=accessories")
+    apply("out", everything=True)
+    saved()
+    count = int(db("select count(*) from office_products where not in_stock"))
+    shot("18-bulk")
+    check("Every product in a category changed in one go", count > 500, f"{count} products")
+    status, text = visit(f"/p/{chosen[0]}")
+    check("Store still shows changes after a very large one", "out of stock" in text.lower() and "12.50" in text)
+    page.goto(f"{BASE}/office?cat=accessories")
+    apply("in", everything=True)
+    saved()
+    check("And changed back", db("select count(*) from office_products where not in_stock") == "0")
+
+    page.goto(f"{BASE}/office?brand=Zedbrand")
+    apply("category", everything=True, category="balls")
+    saved()
+    status, text = visit("/c/balls/zedbrand")
+    check("Many products can move category", status == 200 and "Zed Test Boot" in text)
+    page.goto(f"{BASE}/office?brand=Zedbrand")
+    apply("delete", everything=True)
+    page.wait_for_url("**error=sure")
+    check("Bulk delete needs confirming", db(f"select deleted from office_products where slug='{new}'") == "f")
+    page.goto(f"{BASE}/office")
+    check("Changing all results needs a search first", page.locator("main input[name=all]").count() == 0)
+
+    page.goto(f"{BASE}/office")
     page.goto(f"{BASE}/office")
     page.click("text=Sign out")
     page.locator("main input[name=password]").wait_for()

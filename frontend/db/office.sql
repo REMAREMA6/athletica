@@ -23,3 +23,15 @@ create table if not exists office_clicks (
   clicks integer not null default 0,
   primary key (slug, day)
 );
+
+-- Managing products: edited or new details, deleted products, uploaded pictures.
+alter table office_products add column if not exists details jsonb;
+alter table office_products add column if not exists is_new boolean not null default false;
+alter table office_products add column if not exists deleted boolean not null default false;
+
+create table if not exists office_images (
+  id uuid primary key default gen_random_uuid(),
+  type text not null,
+  bytes bytea not null,
+  created_at timestamptz not null default now()
+);

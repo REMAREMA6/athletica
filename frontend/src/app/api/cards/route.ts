@@ -1,8 +1,10 @@
 import { NextResponse } from "next/server";
-import { catalog } from "@/lib/data";
+import { liveCards } from "@/lib/data";
+import { loadStore } from "@/lib/store";
 
-export function GET(req: Request) {
+export async function GET(req: Request) {
+  await loadStore();
   const slugs = (new URL(req.url).searchParams.get("slugs") ?? "").split(",").filter(Boolean).slice(0, 200);
-  const map = new Map(catalog.map((c) => [c.s, c]));
+  const map = new Map(liveCards().map((c) => [c.s, c]));
   return NextResponse.json(slugs.map((s) => map.get(s)).filter(Boolean));
 }

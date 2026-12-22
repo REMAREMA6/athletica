@@ -1,18 +1,21 @@
+import { loadStore } from "@/lib/store";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { CATEGORIES, brandInCatFromSlug } from "@/lib/data";
+import { categories, brandInCatFromSlug } from "@/lib/data";
 import { Listing } from "@/components/Listing";
 
 type P = { params: Promise<{ cat: string; brand: string }>; searchParams: Promise<Record<string, string | undefined>> };
 export async function generateMetadata({ params }: P): Promise<Metadata> {
+  await loadStore();
   const { cat, brand } = await params;
-  const c = CATEGORIES.find((x) => x.slug === cat);
+  const c = categories().find((x) => x.slug === cat);
   const b = c && brandInCatFromSlug(cat, brand);
   return { title: c && b ? `${b} ${c.label}` : "Shop" };
 }
 export default async function Page({ params, searchParams }: P) {
+  await loadStore();
   const { cat, brand } = await params;
-  const c = CATEGORIES.find((x) => x.slug === cat);
+  const c = categories().find((x) => x.slug === cat);
   const b = c && brandInCatFromSlug(cat, brand);
   if (!c || !b) notFound();
   const sp = await searchParams;

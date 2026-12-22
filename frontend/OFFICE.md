@@ -1,6 +1,11 @@
 # Office (`/office`)
 
-Where the marketer changes a product's price, sizes and stock, or hides its page. Data is in Neon Postgres.
+Where the marketer controls the store. Data is in Neon Postgres.
+
+- **Products:** price, sizes, stock, hide, affiliate link.
+- **Home page:** announcement, top slides, banner rows.
+- **Categories:** names and order.
+- **Affiliate clicks:** clicks per product, last 7 days and all time.
 
 ## Setup
 1. Create a Neon project.
@@ -12,6 +17,8 @@ Where the marketer changes a product's price, sizes and stock, or hides its page
 
 Changing `OFFICE_PASSWORD` signs everyone out.
 
-## Limits for now
-- Hidden products still appear in lists and search.
-- Lists do not show the new price.
+## Database changes
+Run `db/office.sql` again after an update. It only adds what is missing. Make a Neon branch first as a backup.
+
+## Testing
+The "Office test" GitHub Action runs the office in a real browser with a throwaway database.

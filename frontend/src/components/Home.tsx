@@ -1,6 +1,6 @@
 import { pick, pickRe, type Card, type Filters } from "@/lib/data";
-import { BANNERS, PHOTO } from "@/lib/banners";
-import { Hero, type Slide } from "./Hero";
+import { loadStore } from "@/lib/store";
+import { Hero } from "./Hero";
 import { Row } from "./Row";
 import { BannerRow } from "./BannerRow";
 import { ProductCard } from "./ProductCard";
@@ -20,19 +20,12 @@ function Products({ r }: { r: PRow }) {
   );
 }
 
-export function Home() {
-  const big = (p: string) => p.replace("w=900", "w=1800");
-  const slides: Slide[] = [
-    { title: "Born to fly", text: "Boots built for speed from Nike, adidas, Puma and more.", cta: "Shop boots", href: "/c/boots", photo: big(PHOTO.whiteBoots) },
-    { title: "Own the pitch", text: "The new season’s boots, ready for every surface.", cta: "Shop Nike", href: "/brand/nike", photo: big(PHOTO.cleatsNight) },
-    { title: "Match day ready", text: "Club and national team jerseys, home, away and retro.", cta: "Shop jerseys", href: "/c/jerseys", photo: big(PHOTO.stadium) },
-    { title: "Safe hands", text: "Goalkeeper gloves with the grip to hold on to everything.", cta: "Shop gloves", href: "/c/goalkeeper-gloves", photo: big(PHOTO.keeper) },
-    { title: "Play for the crowd", text: "Balls, kits and gear for the biggest nights.", cta: "Shop balls", href: "/c/balls", photo: big(PHOTO.crowd) },
-  ];
+export async function Home() {
+  const { hero, banners: BANNERS } = await loadStore();
   const nat = /spain|españa|argentina|france|brazil|germany|portugal|italy|netherlands|england/i;
   return (
     <>
-      <Hero slides={slides} />
+      <Hero slides={hero} />
       <BannerRow tiles={BANNERS.brands} />
       <BannerRow tiles={BANNERS.featured} shape="tall" />
       <Products r={{ title: "Boots", more: "/c/boots", f: { cat: "boots" } }} />

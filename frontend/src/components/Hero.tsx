@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight } from "./Icons";
 
-export type Slide = { title: string; text: string; cta: string; href: string; photo: string };
+import type { Slide } from "@/lib/banners";
 
 /**
  * Same structure as Football Mania's hero (desktop): the current slide sits in the 1500px column

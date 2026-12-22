@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { brandSlug, catLabel, getProduct, img, options, pick, pickRe, type Card } from "@/lib/data";
-import { getOverride } from "@/lib/office";
+import { loadStore } from "@/lib/store";
 import { Gallery } from "@/components/Gallery";
 import { FavButton } from "@/components/Fav";
 import { ProductCard } from "@/components/ProductCard";
@@ -34,7 +34,7 @@ export default async function Page({ params }: P) {
   const base = getProduct(slug);
   if (!base) notFound();
   // Changes made in the office sit on top of the product file.
-  const o = await getOverride(slug);
+  const o = (await loadStore()).products.find((x) => x.slug === slug);
   if (o?.hidden) notFound();
   const p = { ...base, pr: o?.price ?? base.pr, sz: o?.sizes ?? base.sz };
   const inStock = o?.in_stock ?? true;
@@ -148,7 +148,9 @@ export default async function Page({ params }: P) {
             {inStock
               ? <p className="mt-5 flex items-center gap-2 text-sm font-semibold text-lime"><span className="h-2 w-2 rounded-full bg-lime" />In stock</p>
               : <p className="mt-5 flex items-center gap-2 text-sm font-semibold text-neutral-400"><span className="h-2 w-2 rounded-full bg-neutral-500" />Out of stock</p>}
-            <button disabled className="mt-3 w-full cursor-not-allowed rounded-full bg-lime/30 py-3.5 text-sm font-extrabold uppercase tracking-wide text-lime/70">Add to bag</button>
+            {o?.affiliate_url && inStock
+              ? <a href={`/go/${p.s}`} target="_blank" rel="sponsored nofollow noopener" className="mt-3 block w-full rounded-full bg-lime py-3.5 text-center text-sm font-extrabold uppercase tracking-wide text-black transition hover:bg-white">Buy now</a>
+              : <button disabled className="mt-3 w-full cursor-not-allowed rounded-full bg-lime/30 py-3.5 text-sm font-extrabold uppercase tracking-wide text-lime/70">Add to bag</button>}
             <div className="mt-3 flex justify-center"><FavButton slug={p.s} label className="rounded-full border border-line px-5 py-2.5 hover:border-lime" /></div>
           </div>
         </aside>

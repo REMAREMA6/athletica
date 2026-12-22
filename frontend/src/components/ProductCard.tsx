@@ -16,6 +16,7 @@ export function ProductCard({ p, priority = false, compact = false }: { p: Card;
       <Link href={`/p/${p.s}`} className="mt-2 block">
         <h3 className="line-clamp-2 text-[14px] font-semibold leading-snug text-white transition group-hover:text-lime">{p.n}</h3>
         {!compact && p.st && <p className="mt-1 line-clamp-2 text-[12px] leading-snug text-muted">{p.st}</p>}
+        {p.pr ? <p className="mt-1 text-[15px] font-extrabold text-white">€{p.pr.toFixed(2)}</p> : null}
         {p.cl && <p className="mt-2 text-[11px] font-semibold uppercase tracking-wider text-neutral-500">{p.cl}</p>}
       </Link>
     </article>

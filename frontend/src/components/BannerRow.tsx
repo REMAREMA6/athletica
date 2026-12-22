@@ -42,7 +42,7 @@ export function BannerRow({ tiles, shape = "strip" }: { tiles: Tile[]; shape?: S
   if (shape === "half") {
     return (
       <section className="home-col mt-2.5" aria-label="Featured" data-banner>
-        <div className="grid md:grid-cols-2">{tiles.map((t) => <Cell key={t.title} t={t} shape={shape} />)}</div>
+        <div className="grid md:grid-cols-2">{tiles.map((t, i) => <Cell key={i} t={t} shape={shape} />)}</div>
       </section>
     );
   }
@@ -51,8 +51,8 @@ export function BannerRow({ tiles, shape = "strip" }: { tiles: Tile[]; shape?: S
       <div className="relative">
         <RowArrows target={ref} />
         <div ref={ref} data-swipe-row className="no-scrollbar flex snap-x gap-2.5 overflow-x-auto">
-          {tiles.map((t) => (
-            <div key={t.title} className="w-[78vw] shrink-0 snap-start sm:w-[calc((100%-0.625rem)/2)] lg:w-[calc((100%-1.25rem)/3)]">
+          {tiles.map((t, i) => (
+            <div key={i} className="w-[78vw] shrink-0 snap-start sm:w-[calc((100%-0.625rem)/2)] lg:w-[calc((100%-1.25rem)/3)]">
               <Cell t={t} shape={shape} />
             </div>
           ))}

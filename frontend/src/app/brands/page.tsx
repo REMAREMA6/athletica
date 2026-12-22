@@ -1,15 +1,17 @@
 import Link from "next/link";
-import { brands, brandSlug, catalog, img } from "@/lib/data";
+import { brands, brandSlug, img, liveCards } from "@/lib/data";
+import { loadStore } from "@/lib/store";
 export const metadata = { title: "Brands" };
-export default function Page() {
-  const top = brands.slice(0, 60);
+export default async function Page() {
+  await loadStore();
+  const top = brands().slice(0, 60);
   return (
     <div className="container-x pt-8">
       <h1 className="font-display text-5xl font-extrabold uppercase md:text-6xl">Brands</h1>
       <p className="mt-3 text-sm text-muted">Shop by the names you play in.</p>
       <div className="mt-8 grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
         {top.map(([b, n]) => {
-          const sample = catalog.find((c) => c.b === b);
+          const sample = liveCards().find((c) => c.b === b);
           return (
             <Link key={b} href={`/brand/${brandSlug(b)}`} className="group focus-ring relative overflow-hidden rounded-2xl border border-line bg-panel p-5 transition hover:border-lime">
               <div className="aspect-[4/3] overflow-hidden rounded-xl bg-white">

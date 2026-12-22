@@ -2,18 +2,13 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-const ITEMS = [
-  ["Boots", "/c/boots"], ["Multi-Stud", "/c/multi-stud-boots"], ["Indoor Shoes", "/c/indoor-shoes"], ["Shin Guards", "/c/shin-guards"],
-  ["Balls", "/c/balls"], ["Goalkeeper Gloves", "/c/goalkeeper-gloves"], ["Socks", "/c/socks"], ["Jerseys", "/c/jerseys"],
-  ["Kits", "/c/kits"], ["Apparel", "/c/apparel"], ["Accessories", "/c/accessories"], ["Brands", "/brands"],
-] as const;
-
-export function Nav() {
+export function Nav({ categories }: { categories: { slug: string; label: string }[] }) {
   const path = usePathname();
+  const items = [...categories.map((c) => [c.label, `/c/${c.slug}`]), ["Brands", "/brands"]];
   return (
     <nav aria-label="Categories" className="border-t border-line">
       <ul className="no-scrollbar flex gap-1 overflow-x-auto px-4 md:h-[52px] md:items-center md:px-6 lg:justify-center">
-        {ITEMS.map(([label, to]) => {
+        {items.map(([label, to]) => {
           const active = path === to || path.startsWith(to + "/");
           const link = to;
           return (

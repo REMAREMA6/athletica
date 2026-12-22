@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { Logo } from "./Header";
-import { CATEGORIES } from "@/lib/data";
+import type { Category } from "@/lib/data";
 
-export function Footer() {
+export function Footer({ categories }: { categories: readonly Category[] }) {
   return (
     <footer className="mt-24 border-t border-line bg-panel">
       <div className="container-x grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
@@ -13,13 +13,13 @@ export function Footer() {
         <div>
           <h3 className="font-display text-lg font-bold uppercase tracking-wide text-white">Shop</h3>
           <ul className="mt-3 space-y-2 text-sm text-muted">
-            {CATEGORIES.slice(0, 6).map((c) => <li key={c.slug}><Link className="transition hover:text-lime" href={`/c/${c.slug}`}>{c.label}</Link></li>)}
+            {categories.slice(0, 6).map((c) => <li key={c.slug}><Link className="transition hover:text-lime" href={`/c/${c.slug}`}>{c.label}</Link></li>)}
           </ul>
         </div>
         <div>
           <h3 className="font-display text-lg font-bold uppercase tracking-wide text-white">More</h3>
           <ul className="mt-3 space-y-2 text-sm text-muted">
-            {CATEGORIES.slice(6).map((c) => <li key={c.slug}><Link className="transition hover:text-lime" href={`/c/${c.slug}`}>{c.label}</Link></li>)}
+            {categories.slice(6).map((c) => <li key={c.slug}><Link className="transition hover:text-lime" href={`/c/${c.slug}`}>{c.label}</Link></li>)}
             <li><Link className="transition hover:text-lime" href="/brands">All brands</Link></li>
           </ul>
         </div>

@@ -5,7 +5,7 @@ import { useFavs } from "./Fav";
 import { img } from "@/lib/img";
 import { FavButton } from "./Fav";
 
-type C = { s: string; n: string; b: string; m: string; st: string };
+type C = { s: string; n: string; b: string; m: string; st: string; pr?: number };
 export function FavList() {
   const favs = useFavs();
   const [items, setItems] = useState<C[] | null>(null);
@@ -30,7 +30,7 @@ export function FavList() {
             <img src={img(p.m, 520)} alt={p.n} loading="lazy" className="h-full w-full object-contain p-4 transition duration-500 group-hover:scale-105" />
           </Link>
           <FavButton slug={p.s} className="absolute right-2 top-2 rounded-full bg-black/70 p-2" />
-          <Link href={`/p/${p.s}`} className="mt-3 block"><p className="text-[11px] font-bold uppercase tracking-wider text-lime">{p.b}</p><h3 className="mt-1 line-clamp-2 text-sm font-semibold">{p.n}</h3></Link>
+          <Link href={`/p/${p.s}`} className="mt-3 block"><p className="text-[11px] font-bold uppercase tracking-wider text-lime">{p.b}</p><h3 className="mt-1 line-clamp-2 text-sm font-semibold">{p.n}</h3>{p.pr ? <p className="mt-1 text-sm font-extrabold">€{p.pr.toFixed(2)}</p> : null}</Link>
         </article>
       ))}
     </div>

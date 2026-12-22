@@ -11,6 +11,9 @@ export const PHOTO = {
   keeperRed: u("photo-1611122261270-3171e87a5567"),
 };
 export type Tile = { title: string; href: string; photo: string };
+export type Slide = { title: string; text: string; cta: string; href: string; photo: string };
+export type Announcement = { text: string; button: string; href: string };
+export const ANNOUNCEMENT: Announcement = { text: "Thousands of football products", button: "Shop by brand", href: "/brands" };
 const s = (q: string) => `/search?q=${encodeURIComponent(q)}`;
 const P = PHOTO;
 const club = (t: string, photo: string): Tile => ({ title: t, href: s(t), photo });
@@ -131,3 +134,14 @@ export const BANNERS = {
     { title: "Nike multi-stud", href: "/c/multi-stud-boots?brand=Nike", photo: u("photo-1763727288483-ea361a563531") },
   ] as Tile[],
 };
+
+export type BannerKey = keyof typeof BANNERS;
+
+const big = (p: string) => p.replace("w=900", "w=1800");
+export const HERO: Slide[] = [
+  { title: "Born to fly", text: "Boots built for speed from Nike, adidas, Puma and more.", cta: "Shop boots", href: "/c/boots", photo: big(PHOTO.whiteBoots) },
+  { title: "Own the pitch", text: "The new season’s boots, ready for every surface.", cta: "Shop Nike", href: "/brand/nike", photo: big(PHOTO.cleatsNight) },
+  { title: "Match day ready", text: "Club and national team jerseys, home, away and retro.", cta: "Shop jerseys", href: "/c/jerseys", photo: big(PHOTO.stadium) },
+  { title: "Safe hands", text: "Goalkeeper gloves with the grip to hold on to everything.", cta: "Shop gloves", href: "/c/goalkeeper-gloves", photo: big(PHOTO.keeper) },
+  { title: "Play for the crowd", text: "Balls, kits and gear for the biggest nights.", cta: "Shop balls", href: "/c/balls", photo: big(PHOTO.crowd) },
+];

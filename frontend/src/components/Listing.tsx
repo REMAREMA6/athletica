@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { query, PAGE_SIZE, type Filters } from "@/lib/data";
+import { loadStore } from "@/lib/store";
 import { ProductCard } from "./ProductCard";
 import { SWATCH, cap, href } from "@/lib/format";
 import { CheckIcon, ChevronLeft, ChevronRight } from "./Icons";
@@ -11,10 +12,11 @@ const SORTS = [["", "Featured"], ["az", "Name A–Z"], ["za", "Name Z–A"]] as 
 
 type K = "brand" | "model" | "sub" | "color";
 
-export function Listing({ base, fixed, sp, title, intro, crumbs, hide = [], brandHref }: Props) {
+export async function Listing({ base, fixed, sp, title, intro, crumbs, hide = [], brandHref }: Props) {
   const cur = { brand: sp.brand, model: sp.model, sub: sp.sub, color: sp.color, a: sp.a, sort: sp.sort, q: sp.q };
   // choosing a new brand or model resets the levels below it, so the lists always depend on what was picked above
   const filters: Filters = { ...fixed, brand: fixed.brand ?? cur.brand, model: cur.model, sub: cur.model ? cur.sub : undefined, color: cur.color, aud: cur.a === "k" ? "k" : cur.a === "a" ? "a" : fixed.aud, q: fixed.q ?? cur.q, sort: cur.sort, page: Number(sp.page) || 1 };
+  await loadStore();
   const r = query(filters);
   const link = (over: Record<string, string | number | undefined>) => href(base, { ...cur, ...over, page: over.page as number | undefined });
   const activeCount = [fixed.brand ? undefined : cur.brand, cur.model, cur.sub, cur.color].filter(Boolean).length;

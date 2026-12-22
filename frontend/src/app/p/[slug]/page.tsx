@@ -16,10 +16,9 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
 
 type RowDef = [string, string, Card[]];
 
-// `inColumn`: the row sits inside a grid column beside the buy box, so it lines up with the column edges.
-function Rows({ rows, inColumn }: { rows: RowDef[]; inColumn?: boolean }) {
+function Rows({ rows }: { rows: RowDef[] }) {
   return (
-    <div className={`-mx-[clamp(14px,3vw,32px)] ${inColumn ? "lg:mx-0 lg:[&_.home-col]:px-0" : ""}`}>
+    <div className="-mx-[clamp(14px,3vw,32px)]">
       {rows.map(([t, more, items]) => (
         <Row key={t} title={t} more={more}>
           {items.map((it) => <div key={it.s} className="w-[44vw] shrink-0 snap-start sm:w-[230px]"><ProductCard p={it} /></div>)}
@@ -53,9 +52,6 @@ export default async function Page({ params }: P) {
         [`Other brands’ ${cat}`, `/c/${p.c}`, rivals],
       ];
 
-  // The first row sits under the photos and description, beside the buy box. The rest are full width.
-  const [first, ...rest] = rows.filter(([, , items]) => items.length >= 3);
-
   // Accessory rows: close the page on boots.
   const acc = (re: RegExp) => not(pickRe({ ...aud, cat: "accessories" }, re, 12));
   const extras: RowDef[] = isBoot
@@ -80,8 +76,8 @@ export default async function Page({ params }: P) {
       </nav>
 
       {/* Phone: name, photos, options + intro, buy box, rows.
-          Desktop: (photos | name + options + intro) over the first row, with the buy box beside both. */}
-      <div className="mt-6 grid gap-x-8 gap-y-6 lg:grid-cols-[minmax(0,1fr)_320px] lg:grid-rows-[auto_1fr]">
+          Desktop: photos | name + options + intro | buy box, then full-width rows. */}
+      <div className="mt-6 grid gap-x-8 gap-y-6 lg:grid-cols-[minmax(0,1fr)_320px]">
       <div className="grid min-w-0 content-start gap-x-8 gap-y-5 lg:col-start-1 lg:row-start-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:grid-rows-[auto_1fr]">
         <header className="min-w-0 lg:col-start-2 lg:row-start-1">
           <Link href={`/brand/${brandSlug(p.b)}`} className="text-xs font-bold uppercase tracking-[0.2em] text-lime">{p.b}</Link>
@@ -122,7 +118,7 @@ export default async function Page({ params }: P) {
         </div>
       </div>
 
-        <aside className="lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-start">
+        <aside className="lg:col-start-2 lg:row-start-1 lg:self-start">
           <div className="rounded-3xl border border-line bg-panel p-6">
             <div className="flex items-center justify-between">
               <span className="text-xs font-bold uppercase tracking-[0.2em] text-neutral-400">{p.b}</span>
@@ -147,11 +143,9 @@ export default async function Page({ params }: P) {
             <div className="mt-3 flex justify-center"><FavButton slug={p.s} label className="rounded-full border border-line px-5 py-2.5 hover:border-lime" /></div>
           </div>
         </aside>
-
-        {first && <div className="min-w-0 lg:col-start-1 lg:row-start-2"><Rows rows={[first]} inColumn /></div>}
       </div>
 
-      <Rows rows={rest} />
+      <Rows rows={rows.filter(([, , items]) => items.length >= 3)} />
 
       <section id="details" className="mt-14 scroll-mt-40">
         <h2 className="font-display text-3xl font-extrabold uppercase">{p.n}</h2>

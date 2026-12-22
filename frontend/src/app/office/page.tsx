@@ -11,11 +11,12 @@ import { button, input, plain } from "./ui";
 
 export const metadata: Metadata = { title: "Office", robots: { index: false, follow: false } };
 
-type P = { searchParams: Promise<{ tab?: string; part?: string; q?: string; p?: string; saved?: string; error?: string }> };
+type P = { searchParams: Promise<{ tab?: string; part?: string; q?: string; cat?: string; brand?: string; page?: string; new?: string; view?: string; count?: string; p?: string; saved?: string; error?: string }> };
 const TABS = [["products", "Products"], ["home", "Home page"], ["categories", "Categories"], ["clicks", "Affiliate clicks"]] as const;
 
 export default async function Office({ searchParams }: P) {
-  const { tab = "products", part, q, p: slug, saved, error } = await searchParams;
+  const all = await searchParams;
+  const { tab = "products", part, saved, error } = all;
   const signedIn = validSession((await cookies()).get("office_token")?.value);
 
   if (!officeReady)
@@ -45,7 +46,7 @@ export default async function Office({ searchParams }: P) {
       {tab === "home" ? <HomeContent part={part} saved={saved} error={error} />
         : tab === "categories" ? <Categories saved={saved} error={error} />
         : tab === "clicks" ? <Clicks />
-        : <Products q={q} slug={slug} saved={saved} error={error} />}
+        : <Products {...all} />}
     </div>
   );
 }

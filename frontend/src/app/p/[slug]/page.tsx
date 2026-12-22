@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { brandSlug, catLabel, getProduct, img, options, pick, pickRe, type Card } from "@/lib/data";
+import { brandSlug, catLabel, img, options, pick, pickRe, productFor, type Card } from "@/lib/data";
 import { loadStore } from "@/lib/store";
 import { Gallery } from "@/components/Gallery";
 import { FavButton } from "@/components/Fav";
@@ -11,7 +11,8 @@ import { CheckIcon, ReturnIcon, ShieldIcon, TruckIcon } from "@/components/Icons
 
 type P = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: P): Promise<Metadata> {
-  const p = getProduct((await params).slug);
+  const { slug } = await params;
+  const p = productFor(slug, (await loadStore()).products.find((x) => x.slug === slug));
   return { title: p?.n ?? "Product", description: p?.st };
 }
 
@@ -31,11 +32,10 @@ function Rows({ rows }: { rows: RowDef[] }) {
 
 export default async function Page({ params }: P) {
   const { slug } = await params;
-  const base = getProduct(slug);
-  if (!base) notFound();
-  // Changes made in the office sit on top of the product file.
+  // Changes made in the office sit on top of the product file. New products exist only there.
   const o = (await loadStore()).products.find((x) => x.slug === slug);
-  if (o?.hidden) notFound();
+  const base = productFor(slug, o);
+  if (!base || o?.hidden) notFound();
   const p = { ...base, pr: o?.price ?? base.pr, sz: o?.sizes ?? base.sz };
   const inStock = o?.in_stock ?? true;
   const opts = options(p.pm, p.s);
@@ -89,7 +89,7 @@ export default async function Page({ params }: P) {
         <header className="min-w-0 lg:col-start-2 lg:row-start-1">
           <Link href={`/brand/${brandSlug(p.b)}`} className="text-xs font-bold uppercase tracking-[0.2em] text-lime">{p.b}</Link>
           <h1 className="font-display mt-2 text-4xl font-extrabold uppercase leading-[0.98] lg:text-3xl">{p.n}</h1>
-          <p className="mt-2 text-xs text-neutral-500">Ref: {p.i}</p>
+          {p.i && <p className="mt-2 text-xs text-neutral-500">Ref: {p.i}</p>}
           {p.st && <p className="mt-3 text-sm text-neutral-300">{p.st}</p>}
         </header>
 

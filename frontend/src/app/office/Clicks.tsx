@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { getProduct } from "@/lib/data";
+import { productFor } from "@/lib/data";
 import { getClicks, getSaved } from "@/lib/office";
 
 export async function Clicks() {
@@ -16,7 +16,7 @@ export async function Clicks() {
         {slugs.map((s) => (
           <tr key={s} className="border-t border-line">
             <td className="py-3 pr-3">
-              <Link href={`/office?p=${s}`} className="hover:text-lime">{getProduct(s)?.n ?? s}</Link>
+              <Link href={`/office?p=${s}`} className="hover:text-lime">{productFor(s, products.find((p) => p.slug === s))?.n ?? s}</Link>
               <span className="block break-all text-xs text-muted">{links.get(s) ?? "Link removed"}</span>
             </td>
             <td>{counted.get(s)?.week ?? 0}</td>

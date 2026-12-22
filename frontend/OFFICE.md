@@ -2,7 +2,8 @@
 
 Where the marketer controls the store. Data is in Neon Postgres.
 
-- **Products:** price, sizes, stock, hide, affiliate link.
+- **Products:** add, edit (name, brand, category, description, pictures), delete and bring back, price, sizes, stock, hide, affiliate link.
+- **Many products at once:** price, category, brand, hide, show, stock, delete.
 - **Home page:** announcement, top slides, banner rows.
 - **Categories:** names and order.
 - **Affiliate clicks:** clicks per product, last 7 days and all time.

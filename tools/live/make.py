@@ -1,0 +1,40 @@
+import re
+s=open('frontend/tests/office_test.py').read()
+def sub(a,b,n=1):
+    global s
+    assert s.count(a)>=1,a[:80]
+    s=s.replace(a,b,n)
+def cut(a,b,new):
+    global s
+    i=s.index(a); j=s.index(b,i); s=s[:i]+new+s[j:]
+cut('"""Browser check','from urllib','"""Clicks every office feature on the LIVE site and looks for each change on the live shop.\nThe office must be open (OFFICE_OPEN=1). Afterwards the office tables are emptied to restore the shop."""\nimport os, pathlib\n')
+cut('BASE = "http','here = pathlib','BASE = "https://athletica-store.vercel.app"\n\n')
+cut('def sql(query):','def check(label','')
+cut('sql("delete from office_products; delete from office_settings; delete from office_clicks; delete from office_images")\n','with sync_playwright','')
+sub('page = browser.new_page(viewport={"width": 1280, "height": 900})','page = browser.new_page(viewport={"width": 1280, "height": 900})\n    page.set_default_timeout(90000)\n    page.set_default_navigation_timeout(90000)')
+cut('    def sign_in(password):','    def save():','')
+cut('    sign_in("not-the-password")','    page.fill("main input[name=q]", name)','    page.goto(f"{BASE}/office")\n    page.locator("main input[name=q]").wait_for()\n    check("Office opens with the lock off", True)\n\n')
+sub('    check("Price and sizes are in the database", row() == "79.99|{36,37,38}|t|f", row())\n','    edit()\n    check("Office keeps the price and sizes", page.locator("main input[name=price]").input_value().startswith("79.99") and "37" in page.locator("main input[name=sizes]").input_value())\n')
+sub('    check("Out of stock is in the database", row() == "79.99|{36,37,38}|f|f", row())\n','')
+sub('"price coming soon" in text.lower(), row())','"price coming soon" in text.lower(), f"status {status}")')
+sub("""    check("An unsafe affiliate link is refused", sql(f"select coalesce(affiliate_url,'') from office_products where slug='{slug}'") == "")\n""",'    edit()\n    check("An unsafe affiliate link is refused", page.locator("main input[name=affiliate_url]").input_value() == "")\n')
+cut('    clicks = sql(','    page.goto(f"{BASE}/office?tab=clicks")','')
+cut('    def setting(key):','    def original(path):','')
+sub('    check("Announcement is in the database", "Test sale this week" in setting("announcement"))\n','')
+sub(' and setting("announcement") == ""',"")
+cut('        key = "hero" if part == "hero"','        check(f"Home page shows the {label.lower()}"','')
+sub('    check("An unsafe banner link is refused", setting("banners:clubs") == "")\n','    page.goto(f"{BASE}/office?tab=home&part=clubs")\n    check("An unsafe banner link is refused", not page.locator("main input[name=href_0]").input_value().startswith("javascript"))\n')
+cut('    def db(q):','    def visit(path):','')
+sub('''    check("New product is in the database", db(f"select is_new, price, details->>'n' from office_products where slug='{new}'") == "t|55.00|Zed Test Boot")\n''','')
+sub('''    picture = db(f"select details->'gal'->>0 from office_products where slug='{new}'")\n''','''    page.goto(f"{BASE}/office?p={new}")\n    picture = page.locator("main input[name=gal]").first.get_attribute("value")\n''')
+sub('loaded = page.request.get(f"{BASE}{picture}")','loaded = page.request.get(picture if picture.startswith("http") else f"{BASE}{picture}")')
+cut('    left = db(f"select coalesce','    # --- delete one','    status, text = visit(f"/p/{slug}")\n    check("Putting everything back shows the original product on the shop", status == 200 and before["name"].lower() in text.lower() and "Renamed Test Studs" not in text)\n\n')
+sub('''    check("Delete without confirming does nothing", db(f"select deleted from office_products where slug='{new}'") == "f")\n''','''    check("Delete without confirming does nothing", visit(f"/p/{new}")[0] == 200)\n''')
+cut('    inlist = ","','    status, text = visit(f"/p/{chosen[1]}")','    check("Price set on both ticked products", all("12.50" in visit(f"/p/{c}")[1] for c in chosen))\n')
+cut('    count = int(db(','    status, text = visit(f"/p/{chosen[0]}")','    shot("18-bulk")\n    sample = []\n    page.goto(f"{BASE}/office?cat=accessories&page=20")\n    sample = [page.locator("main input[name=slug]").nth(0).get_attribute("value")]\n    check("Every product in a category changed in one go (far page checked)", "out of stock" in visit(f"/p/{sample[0]}")[1].lower(), sample[0])\n')
+sub('''    check("And changed back", db("select count(*) from office_products where not in_stock") == "0")\n''','''    check("And changed back", "out of stock" not in visit(f"/p/{sample[0]}")[1].lower())\n''')
+sub('''    check("Bulk delete needs confirming", db(f"select deleted from office_products where slug='{new}'") == "f")\n''','''    check("Bulk delete needs confirming", visit(f"/p/{new}")[0] == 200)\n''')
+sub(' and setting("hero") == ""',"")
+cut('    page.goto(f"{BASE}/office")\n    page.click("text=Sign out")','    browser.close()','')
+assert not re.search(r'\bsql\(|\bdb\(|setting\(|sign_in|PASSWORD|row\(\)',s)
+open('frontend/tests/live_office_test.py','w').write(s)

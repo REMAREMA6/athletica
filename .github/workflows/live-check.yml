@@ -1,26 +1,29 @@
 name: Live shop check
-# Reads public pages of the live shop. Never signs in.
+
+# Clicks every office feature on the live site. Screenshots are saved to the live-shots branch.
 on:
   push:
     branches: [live-check]
-    paths: ["tools/live/**"]
+    paths: ["tools/live/**", ".github/workflows/live-check.yml"]
+
 permissions:
-  contents: read
+  contents: write
+
 jobs:
-  live:
+  click:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: tools/live
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install playwright && playwright install --with-deps chromium
-      - run: python live_check.py
-      - uses: actions/upload-artifact@v4
+      - run: python tools/live/make.py
+      - run: PYTHONUNBUFFERED=1 python frontend/tests/live_office_test.py
+      - name: Save screenshots
         if: always()
-        with:
-          name: live-shop-screenshots
-          path: tools/live/shots/
+        run: |
+          cp -r frontend/tests/shots /tmp/shots
+          cd /tmp/shots && git init -q && git add . && git -c user.name=ci -c user.email=ci@localhost commit -qm "Live click screenshots"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/live-shots

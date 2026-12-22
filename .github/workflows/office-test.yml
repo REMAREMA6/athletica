@@ -1,0 +1,51 @@
+name: Office test
+
+# Runs the office in a real browser with a throwaway database and a test password made for this run.
+# It never touches the live store or the Neon database.
+on:
+  pull_request:
+    paths: ["frontend/**", ".github/workflows/office-test.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  office:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_HOST_AUTH_METHOD: trust
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-retries 10
+    env:
+      DATABASE_URL: postgres://postgres@127.0.0.1:5432/postgres
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: npm ci
+      - run: pip install playwright && playwright install --with-deps chromium
+      - run: psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f db/office.sql
+      - run: echo "OFFICE_PASSWORD=$(openssl rand -hex 16)" >> "$GITHUB_ENV"
+      - run: npm run build
+      - name: Test the office
+        run: |
+          npx next start -p 3111 > server.log 2>&1 &
+          timeout 60 bash -c 'until curl -sf -o /dev/null http://localhost:3111/office; do sleep 1; done'
+          python tests/office_test.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: office-screenshots
+          path: frontend/tests/shots/
